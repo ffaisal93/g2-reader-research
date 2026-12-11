@@ -1,0 +1,17 @@
+{
+  "family": "q35",
+  "feature": "adapted",
+  "adapter": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b309_all_expert_source_critic/training/q35/adapter",
+  "adapter_sha256": "bdec3e40cb82cc95d362453545defb75eabe46c5566f4479ae73cf91228869b8",
+  "absolute_head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b311_all_expert_role_readouts/training/q35/adapted_source_head.pt",
+  "absolute_sha256": "490ed3f859541e771c11fef8152abb0784d61387b36d75abdf403fc7abca3a1d",
+  "ranking_head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b312_all_expert_difference_ranker/training/q35/adapted_head.pt",
+  "ranking_sha256": "8acf0b54b46cbef8964b1031d79847c54322327707d1c442ff0f4bfe34363ab6",
+  "threshold": 0.00381235655264559,
+  "initial": "Always actual J plus SEARCH->T, with J parallel to the other stream.",
+  "rule": "Rank observed J/T by mean within-question quality score; if selected answer minimum absolute source quality is below threshold, execute actual LOCATE/GROUND/SOLVE and rank observed J/T/R. Equal scores retain earlier candidate. Exact duplicate score reuse.",
+  "no_online_teacher": true,
+  "no_question_lookup": true,
+  "calibration_only_on134_public_train_dev": true,
+  "old_check_is_development_not_confirmation": true
+}

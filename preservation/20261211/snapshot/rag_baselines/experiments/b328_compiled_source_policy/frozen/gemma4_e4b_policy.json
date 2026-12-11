@@ -1,0 +1,54 @@
+{
+  "tree": {
+    "feature": 19,
+    "threshold": 0.2010834947108993,
+    "count": 234,
+    "left": {
+      "action": 2,
+      "count": 140
+    },
+    "right": {
+      "action": 0,
+      "count": 94
+    }
+  },
+  "calibrated_profile": {
+    "price": 0.0,
+    "chosen_depth": 1,
+    "FIT_grouped_cv_utilities": [
+      0.06837606837606838,
+      0.07407407407407407,
+      0.07264957264957266,
+      0.05413105413105413
+    ],
+    "counts": [
+      52,
+      74,
+      80
+    ],
+    "actions": [
+      48,
+      0,
+      86,
+      0,
+      0
+    ],
+    "preserve_scope_every_metric": true,
+    "eligible": true,
+    "reaches_best_fixed_strict_and_exceeds_avg": true,
+    "generation_only_work_proxy_below_fusion": true,
+    "predicted_total_generation_work": 9986.290754242336,
+    "fixed_fusion_generation_work": 13013.504014631744
+  },
+  "promoted_new_branch": true,
+  "no_promotion_means_exact_existing_scope": false,
+  "features_sorted": [
+    19
+  ],
+  "decision_inputs": "Only supplied retrieval metadata and, when needed, the already-observed selected SCOPE source-ranking score.",
+  "actions": [
+    "keep SCOPE",
+    "structured visual reader",
+    "VisDoM fusion1000"
+  ]
+}

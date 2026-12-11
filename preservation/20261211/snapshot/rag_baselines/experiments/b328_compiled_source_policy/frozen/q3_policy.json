@@ -1,0 +1,16 @@
+{
+  "tree": {
+    "action": 0,
+    "count": 234
+  },
+  "calibrated_profile": null,
+  "promoted_new_branch": false,
+  "no_promotion_means_exact_existing_scope": true,
+  "features_sorted": [],
+  "decision_inputs": "Only supplied retrieval metadata and, when needed, the already-observed selected SCOPE source-ranking score.",
+  "actions": [
+    "keep SCOPE",
+    "structured visual reader",
+    "VisDoM fusion1000"
+  ]
+}

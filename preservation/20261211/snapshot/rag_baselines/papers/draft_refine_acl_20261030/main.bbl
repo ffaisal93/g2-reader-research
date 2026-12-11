@@ -1,0 +1,65 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Bai et~al.(2025)Bai, Cai, Chen et~al.}]{bai2025qwen3vl}
+Shuai Bai, Yuxuan Cai, Ruizhe Chen, et~al. 2025.
+\newblock \href {https://arxiv.org/abs/2511.21631} {{Qwen3-VL} technical report}.
+\newblock \emph{Preprint}, arXiv:2511.21631.
+
+\bibitem[{Du et~al.(2026)Du, Song, Zhou, Wang, Gu, Chen, Chen, Yao, Yang, Wen, and Chen}]{du2026g2reader}
+Yaxin Du, Junru Song, Yifan Zhou, Cheng Wang, Jiahao Gu, Zimeng Chen, Menglan Chen, Wen Yao, Yang Yang, Ying Wen, and Siheng Chen. 2026.
+\newblock \href {https://arxiv.org/abs/2601.22055} {{G$^2$-Reader}: Dual evolving graphs for multimodal document qa}.
+\newblock \emph{Preprint}, arXiv:2601.22055.
+
+\bibitem[{Faysse et~al.(2025)Faysse, Sibille, Wu, Omrani, Viaud, Hudelot, and Colombo}]{faysse2025colpali}
+Manuel Faysse, Hugues Sibille, Tony Wu, Bilel Omrani, Gautier Viaud, Celine Hudelot, and Pierre Colombo. 2025.
+\newblock \href {https://openreview.net/forum?id=ogjBpZ8uSi} {{ColPali}: Efficient document retrieval with vision language models}.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Jeong et~al.(2024)Jeong, Baek, Cho, Hwang, and Park}]{jeong-etal-2024-adaptive}
+Soyeong Jeong, Jinheon Baek, Sukmin Cho, Sung~Ju Hwang, and Jong Park. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.naacl-long.389} {Adaptive-{RAG}: Learning to adapt retrieval-augmented large language models through question complexity}.
+\newblock In \emph{Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)}, pages 7036--7050. Association for Computational Linguistics.
+
+\bibitem[{Jitkrittum et~al.(2023)Jitkrittum, Gupta, Menon, Narasimhan, Rawat, and Kumar}]{jitkrittum2023deferral}
+Wittawat Jitkrittum, Neha Gupta, Aditya~Krishna Menon, Harikrishna Narasimhan, Ankit~Singh Rawat, and Sanjiv Kumar. 2023.
+\newblock \href {https://papers.neurips.cc/paper_files/paper/2023/file/1f09e1ee5035a4c3fe38a5681cae5815-Paper-Conference.pdf} {When does confidence-based cascade deferral suffice?}
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~36.
+
+\bibitem[{Kulmatycski and Maldonado(2025)}]{kulmatycski2025eicassistant}
+Kyle Kulmatycski and Jennefer Maldonado. 2025.
+\newblock \href {https://indico.cern.ch/event/1382428/contributions/6289049/attachments/3046095/5382114/Digital%20Assistants%20using%20LLMs%20for%20the%20Electron%20Ion%20Collider%20Project.pdf} {Digital assistants using {LLMs} for the electron ion collider project}.
+\newblock Poster presented at the 5th ICFA Beam Dynamics Mini-Workshop on Machine Learning for Particle Accelerators.
+\newblock Brookhaven National Laboratory.
+
+\bibitem[{Lewis et~al.(2020)Lewis, Perez, Piktus et~al.}]{lewis2020rag}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, et~al. 2020.
+\newblock \href {https://arxiv.org/abs/2005.11401} {Retrieval-augmented generation for knowledge-intensive nlp tasks}.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~33.
+
+\bibitem[{Liu et~al.(2023)Liu, Duan, Zhang, Li, Zhang, Zhao, Yuan, Wang, He, Liu, Chen, and Lin}]{liu2023mmbench}
+Yuan Liu, Haodong Duan, Yuanhan Zhang, Bo~Li, Songyang Zhang, Wangbo Zhao, Yike Yuan, Jiaqi Wang, Conghui He, Ziwei Liu, Kai Chen, and Dahua Lin. 2023.
+\newblock \href {https://arxiv.org/abs/2307.06281} {{MMBench}: Is your multi-modal model an all-around player?}
+\newblock \emph{Preprint}, arXiv:2307.06281.
+
+\bibitem[{Narasimhan et~al.(2024)Narasimhan, Jitkrittum, Rawat, Kim, Gupta, Menon, and Kumar}]{narasimhan2024speculative}
+Harikrishna Narasimhan, Wittawat Jitkrittum, Ankit~Singh Rawat, Seungyeon Kim, Neha Gupta, Aditya~Krishna Menon, and Sanjiv Kumar. 2024.
+\newblock \href {https://arxiv.org/abs/2405.19261} {Faster cascades via speculative decoding}.
+\newblock \emph{arXiv preprint arXiv:2405.19261}.
+
+\bibitem[{Niu et~al.(2024)Niu, Wu, Zhu, Xu, Shum, Zhong, Song, and Zhang}]{niu2024ragtruth}
+Cheng Niu, Yuanhao Wu, Juno Zhu, Siliang Xu, KaShun Shum, Randy Zhong, Juntong Song, and Tong Zhang. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.acl-long.585} {{RAGTruth}: A hallucination corpus for developing trustworthy retrieval-augmented language models}.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 10862--10878.
+
+\bibitem[{Sclar et~al.(2024)Sclar, Choi, Tsvetkov, and Suhr}]{sclar2024formatting}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr. 2024.
+\newblock \href {https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html} {Quantifying language models' sensitivity to spurious features in prompt design or: How i learned to start worrying about prompt formatting}.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Suri et~al.(2025)Suri, Mathur, Dernoncourt, Goswami, Rossi, and Manocha}]{suri-etal-2025-visdom}
+Manan Suri, Puneet Mathur, Franck Dernoncourt, Kanika Goswami, Ryan~A. Rossi, and Dinesh Manocha. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.naacl-long.310} {{V}is{D}o{M}: Multi-document {QA} with visually rich elements using multimodal retrieval-augmented generation}.
+\newblock In \emph{Proceedings of the 2025 Conference of the Nations of the {A}mericas Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies (Volume 1: Long Papers)}, pages 6088--6109, Albuquerque, New Mexico. Association for Computational Linguistics.
+
+\end{thebibliography}

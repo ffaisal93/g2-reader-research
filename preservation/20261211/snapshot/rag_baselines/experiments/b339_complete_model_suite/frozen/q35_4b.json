@@ -1,0 +1,15 @@
+{
+  "family": "q35_4b",
+  "feature": "adapted",
+  "threshold": 0.0,
+  "adapter": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapter",
+  "adapter_sha256": "bae8ede7d8df1d34cd4d9685aebfefda7c1d4e66432d9734b44f81ec3d862788",
+  "absolute_head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapted_source_head.pt",
+  "absolute_sha256": "bd9c4d5fb68fd0178c699663d01e760112a79394e68bda7301e4c231279237c0",
+  "ranking_head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapted_rank_head.pt",
+  "ranking_sha256": "4346cb42e86218d5808054088f54dbfc1b21541da8666ef8c594501f5ba95d35",
+  "no_online_teacher": true,
+  "calibrated_only_on_public_development": true,
+  "threshold_promotion_passed": false,
+  "no_eligible_threshold_means_rank_J_T_without_refinement": true
+}

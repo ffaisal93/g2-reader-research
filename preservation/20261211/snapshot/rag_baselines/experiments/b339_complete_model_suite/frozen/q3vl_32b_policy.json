@@ -1,0 +1,377 @@
+{
+  "tree": {
+    "action": 0,
+    "count": 234
+  },
+  "selected_index": null,
+  "promoted_new_branch": false,
+  "actions": [
+    "keep",
+    "visual_expert",
+    "fusion",
+    "dr_v",
+    "dr_vt"
+  ],
+  "profiles": [
+    {
+      "price": 0.0,
+      "depth": 3,
+      "FIT_grouped_cv_utilities": [
+        -0.02849002849002849,
+        -0.03133903133903134,
+        -0.027065527065527065,
+        -0.004273504273504271
+      ],
+      "counts": [
+        69,
+        80,
+        98
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 6190.728916375876,
+      "actions": [
+        47,
+        33,
+        0,
+        31,
+        23
+      ]
+    },
+    {
+      "price": 0.01,
+      "depth": 1,
+      "FIT_grouped_cv_utilities": [
+        -0.02225568870392209,
+        -0.013223777540939723,
+        -0.02623470947341022,
+        -0.01808120081719164
+      ],
+      "counts": [
+        67,
+        78,
+        97
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 4166.586657750627,
+      "actions": [
+        118,
+        0,
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "price": 0.025,
+      "depth": 1,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        0.0017383808767918332,
+        -0.018613787562597146,
+        -0.015966962956130332
+      ],
+      "counts": [
+        67,
+        78,
+        97
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 4166.586657750627,
+      "actions": [
+        118,
+        0,
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "price": 0.05,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        -0.006632337533025757,
+        -0.018476275758378118,
+        -0.018462850596200994
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 0.1,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        -0.017107802494257508,
+        -0.023564944941579558,
+        -0.02481702351933973
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 0.2,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        -0.019952159435316183,
+        -0.019952159435316183,
+        -0.019952159435316183
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 0.4,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 0.8,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 1.6,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": 10.0,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "price": null,
+      "depth": 0,
+      "FIT_grouped_cv_utilities": [],
+      "counts": [
+        68,
+        78,
+        96
+      ],
+      "eligible": false,
+      "predicted_total_generation_work": 3476.2151233478994,
+      "actions": [
+        134,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "candidate_trees": [
+    {
+      "feature": 8,
+      "threshold": -8.57327339694006,
+      "count": 234,
+      "left": {
+        "action": 4,
+        "count": 24
+      },
+      "right": {
+        "feature": 16,
+        "threshold": 0.999945691584819,
+        "count": 210,
+        "left": {
+          "feature": 15,
+          "threshold": -0.20597889604458508,
+          "count": 126,
+          "left": {
+            "action": 0,
+            "count": 76
+          },
+          "right": {
+            "action": 1,
+            "count": 50
+          }
+        },
+        "right": {
+          "feature": 2,
+          "threshold": 3.2909464954304606,
+          "count": 84,
+          "left": {
+            "action": 3,
+            "count": 59
+          },
+          "right": {
+            "action": 4,
+            "count": 25
+          }
+        }
+      }
+    },
+    {
+      "feature": 8,
+      "threshold": -8.57327339694006,
+      "count": 234,
+      "left": {
+        "action": 4,
+        "count": 24
+      },
+      "right": {
+        "action": 0,
+        "count": 210
+      }
+    },
+    {
+      "feature": 8,
+      "threshold": -8.57327339694006,
+      "count": 234,
+      "left": {
+        "action": 4,
+        "count": 24
+      },
+      "right": {
+        "action": 0,
+        "count": 210
+      }
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    },
+    {
+      "action": 0,
+      "count": 234
+    }
+  ],
+  "constant_check_refine_if_no_eligible_policy": true
+}

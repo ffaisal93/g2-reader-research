@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "config_sha256": "80b911a795e501f5f4b0dde8c86e8c028e527ee07a9dc7e18011070de561cb04",
+  "policy_sha256": "c97c866bff003f20e1b6f5e77d87e3c2c449401fd8ec14be567366e134b2573a",
+  "no_benchmark_inputs_or_outcomes_fitted": true,
+  "cost_proxy_excludes_checker_overhead": true,
+  "estimated_cost_unit": "FIT generation HTTP wall time; not CUDA busy time",
+  "unix": 1796401645.8143778
+}
