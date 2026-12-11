@@ -1,0 +1,113 @@
+{
+  "all_passed": true,
+  "groups": [
+    {
+      "group": "document-parses",
+      "files": 1277,
+      "bytes": 100518332,
+      "verified": true
+    },
+    {
+      "group": "environment-overlays",
+      "files": 9112,
+      "bytes": 189023093,
+      "verified": true
+    },
+    {
+      "group": "experiment-metadata",
+      "files": 1771,
+      "bytes": 2225976550,
+      "verified": true
+    },
+    {
+      "group": "graph-and-evaluation-images",
+      "files": 25271,
+      "bytes": 8916666211,
+      "verified": true
+    },
+    {
+      "group": "graph-b340_global_content_graph",
+      "files": 4,
+      "bytes": 533894557,
+      "verified": true
+    },
+    {
+      "group": "graph-b341_global_qwen3_2b",
+      "files": 4,
+      "bytes": 527417033,
+      "verified": true
+    },
+    {
+      "group": "graph-b342_global_qwen35_2b",
+      "files": 4,
+      "bytes": 523172966,
+      "verified": true
+    },
+    {
+      "group": "graph-b343_global_gemma4_e4b",
+      "files": 4,
+      "bytes": 527999438,
+      "verified": true
+    },
+    {
+      "group": "graph-b358_global_qwen35_4b",
+      "files": 4,
+      "bytes": 526354921,
+      "verified": true
+    },
+    {
+      "group": "incomplete-timing-logs",
+      "files": 747,
+      "bytes": 13748912,
+      "verified": true
+    },
+    {
+      "group": "learned-weights",
+      "files": 371,
+      "bytes": 2052543247,
+      "verified": true
+    },
+    {
+      "group": "original-tuning-evaluation",
+      "files": 45529,
+      "bytes": 228017449,
+      "verified": true
+    },
+    {
+      "group": "paper-history",
+      "files": 154,
+      "bytes": 7417545,
+      "verified": true
+    },
+    {
+      "group": "retrieval-and-benchmark",
+      "files": 1362,
+      "bytes": 322288871,
+      "verified": true
+    },
+    {
+      "group": "runtime-tools",
+      "files": 1,
+      "bytes": 26401904,
+      "verified": true
+    },
+    {
+      "group": "selected-experiments",
+      "files": 507230,
+      "bytes": 14706672255,
+      "verified": true
+    },
+    {
+      "group": "source-documents",
+      "files": 1419,
+      "bytes": 2057174429,
+      "verified": true
+    },
+    {
+      "group": "training-packet",
+      "files": 5725,
+      "bytes": 2264848767,
+      "verified": true
+    }
+  ]
+}

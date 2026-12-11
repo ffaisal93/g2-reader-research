@@ -28,7 +28,7 @@ python papers/draft_refine_acl_20261030/scripts/export_main_comparison.py
 python papers/draft_refine_acl_20261030/scripts/export_transition_results.py
 ```
 
-The first exporter verifies all 45 model-method cells against the selected per-question answers and labels, then invokes the timing refresh. The latter may compile standalone previews using the Tectonic 0.17.0 binary restored by the `runtime-tools` archive. Its TeX bundle cache may need downloading on a new machine; generated tables and existing review PDFs are also preserved. The transition exporter checks 34,065 before/after pairs against final main-table scores. Run these commands in a disposable restored copy because exporters rewrite generated tables/ledgers.
+The first exporter verifies all 45 model-method cells against the selected per-question answers and labels, then invokes the timing refresh. The latter may compile standalone previews using the Tectonic 0.17.0 binary restored by the `runtime-tools` archive. The `tex-cache` archive also restores the TeX bundle files used by the previews, so their build does not depend on a fresh download. Generated tables and existing review PDFs are preserved as well. The transition exporter checks 34,065 before/after pairs against final main-table scores. Run these commands in a disposable restored copy because exporters rewrite generated tables/ledgers.
 
 The main full-paper build currently lacks `figures/visual-rag.drawio.png`. This archive retains that state and existing standalone review PDFs; it does not silently invent a replacement figure.
 
