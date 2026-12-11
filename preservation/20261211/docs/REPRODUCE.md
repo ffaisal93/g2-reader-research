@@ -4,7 +4,7 @@ This archive preserves the original Check-and-Refine and Adaptive-Refine runs se
 
 ## 1. Download and restore
 
-Install Git LFS, Python 3.10+ and `zstd`. Clone this repository and check out `archive/draft-refine-20261211`, then run `git lfs pull`. The numbered `.part` files are consecutive portions of one zstd stream per group; they are not independent archives. LFS pointers alone are not a backup of the data.
+Install Git LFS, Python 3.10+ and `zstd`. For a fresh clone, use `GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch archive/draft-refine-20261211 git@github.com:ffaisal93/g2-reader-research.git`. Inside it, set `git config lfs.storage /large-volume/draft-refine-lfs` before `git lfs pull` if home has a quota. Keep the LFS cache and restored workspace on a volume with enough room: the restored study is about 33 GiB, in addition to archive files and any downloaded public models. The numbered `.part` files are consecutive portions of one zstd stream per group; they are not independent archives. LFS pointers alone are not a backup of the data.
 
 From the repository root:
 
