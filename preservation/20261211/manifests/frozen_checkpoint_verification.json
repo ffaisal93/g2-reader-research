@@ -1,0 +1,110 @@
+{
+  "all_recorded_hashes_match": true,
+  "artifacts": [
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/gemma4_e4b.json",
+      "artifact": "experiments/b309_all_expert_source_critic/training/gemma4_e4b/adapter/adapter_model.safetensors",
+      "sha256": "4697dc0d34cfd5b0b3d327365bc091a471bf6c160a2021215d3eae80855dfd60",
+      "expected_sha256": "4697dc0d34cfd5b0b3d327365bc091a471bf6c160a2021215d3eae80855dfd60",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/gemma4_e4b.json",
+      "artifact": "experiments/b311_all_expert_role_readouts/training/gemma4_e4b/adapted_source_head.pt",
+      "sha256": "7f8696dc89a3d5306eff4041904c58bf418cff5dda0979a2df6ef2b9282a2de5",
+      "expected_sha256": "7f8696dc89a3d5306eff4041904c58bf418cff5dda0979a2df6ef2b9282a2de5",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/gemma4_e4b.json",
+      "artifact": "experiments/b312_all_expert_difference_ranker/training/gemma4_e4b/adapted_head.pt",
+      "sha256": "c6f61c93805eb95f36842eadd86543ed1000b9bdbb23d20b0095eaf8a9f33746",
+      "expected_sha256": "c6f61c93805eb95f36842eadd86543ed1000b9bdbb23d20b0095eaf8a9f33746",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q35.json",
+      "artifact": "experiments/b309_all_expert_source_critic/training/q35/adapter/adapter_model.safetensors",
+      "sha256": "bdec3e40cb82cc95d362453545defb75eabe46c5566f4479ae73cf91228869b8",
+      "expected_sha256": "bdec3e40cb82cc95d362453545defb75eabe46c5566f4479ae73cf91228869b8",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q35.json",
+      "artifact": "experiments/b311_all_expert_role_readouts/training/q35/adapted_source_head.pt",
+      "sha256": "490ed3f859541e771c11fef8152abb0784d61387b36d75abdf403fc7abca3a1d",
+      "expected_sha256": "490ed3f859541e771c11fef8152abb0784d61387b36d75abdf403fc7abca3a1d",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q35.json",
+      "artifact": "experiments/b312_all_expert_difference_ranker/training/q35/adapted_head.pt",
+      "sha256": "8acf0b54b46cbef8964b1031d79847c54322327707d1c442ff0f4bfe34363ab6",
+      "expected_sha256": "8acf0b54b46cbef8964b1031d79847c54322327707d1c442ff0f4bfe34363ab6",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q3.json",
+      "artifact": "experiments/b309_all_expert_source_critic/training/q3/adapter/adapter_model.safetensors",
+      "sha256": "0c27d99e4d133970a2bc0c320c383d39e90ee880e2a5e11355b4ce919beda3d1",
+      "expected_sha256": "0c27d99e4d133970a2bc0c320c383d39e90ee880e2a5e11355b4ce919beda3d1",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q3.json",
+      "artifact": "experiments/b311_all_expert_role_readouts/training/q3/adapted_source_head.pt",
+      "sha256": "c9a7b520a92151eb2aa4e269233536a220faa1509f465bc189d761e6db61a964",
+      "expected_sha256": "c9a7b520a92151eb2aa4e269233536a220faa1509f465bc189d761e6db61a964",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b328_compiled_source_policy/frozen/q3.json",
+      "artifact": "experiments/b312_all_expert_difference_ranker/training/q3/adapted_head.pt",
+      "sha256": "c58c18a5e964ca8adad7ae98f7ae59b180f79d68bec0dff685eac4abad45baec",
+      "expected_sha256": "c58c18a5e964ca8adad7ae98f7ae59b180f79d68bec0dff685eac4abad45baec",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q35_4b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q35_4b/adapter/adapter_model.safetensors",
+      "sha256": "bae8ede7d8df1d34cd4d9685aebfefda7c1d4e66432d9734b44f81ec3d862788",
+      "expected_sha256": "bae8ede7d8df1d34cd4d9685aebfefda7c1d4e66432d9734b44f81ec3d862788",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q35_4b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q35_4b/adapted_source_head.pt",
+      "sha256": "bd9c4d5fb68fd0178c699663d01e760112a79394e68bda7301e4c231279237c0",
+      "expected_sha256": "bd9c4d5fb68fd0178c699663d01e760112a79394e68bda7301e4c231279237c0",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q35_4b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q35_4b/adapted_rank_head.pt",
+      "sha256": "4346cb42e86218d5808054088f54dbfc1b21541da8666ef8c594501f5ba95d35",
+      "expected_sha256": "4346cb42e86218d5808054088f54dbfc1b21541da8666ef8c594501f5ba95d35",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q3vl_32b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q3vl_32b/adapter/adapter_model.safetensors",
+      "sha256": "40a9438790f53a71c91faf6c8d6c53fe93c1404a0de3cb0fa7f74436993defd2",
+      "expected_sha256": "40a9438790f53a71c91faf6c8d6c53fe93c1404a0de3cb0fa7f74436993defd2",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q3vl_32b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q3vl_32b/frozen_source_head.pt",
+      "sha256": "e24a9bae2c541e2c0ab23ef7f8055df0bde77ff5a387dd2638a7ecaa5370ae7a",
+      "expected_sha256": "e24a9bae2c541e2c0ab23ef7f8055df0bde77ff5a387dd2638a7ecaa5370ae7a",
+      "matches_frozen": true
+    },
+    {
+      "config": "experiments/b339_complete_model_suite/frozen/q3vl_32b.json",
+      "artifact": "experiments/b339_complete_model_suite/training/q3vl_32b/frozen_rank_head.pt",
+      "sha256": "aa5dc7518c74d54d990900ddf1e70dce7a7859bec7fc76caca6e30e70bb699a3",
+      "expected_sha256": "aa5dc7518c74d54d990900ddf1e70dce7a7859bec7fc76caca6e30e70bb699a3",
+      "matches_frozen": true
+    }
+  ]
+}

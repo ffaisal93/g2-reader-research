@@ -1,0 +1,28 @@
+{
+  "verified_cells": 45,
+  "questions_per_cell": 2271,
+  "quality_labels_checked": true,
+  "original_selected_variants": true,
+  "new_inference": false,
+  "dr_empty_answers": 0,
+  "results_preview_compiles": true,
+  "sha256": {
+    "main.tex": "5f533cb2acc1559ac2334006829ce54028c9b925c73cb00d538473c1d9df3fca",
+    "tables/current_comparison.tex": "b2f403bfb722bd4a0958583c75c98da852baa5972520ab55c9ffd0548aee18ac",
+    "tables/learned_routes.tex": "e91c00d546a0b3c5392fe52c8ec8a79890eaa986d148659aa44fcc8172595716",
+    "tables/g2_step_diagnostics.tex": "05ead7dfa0cbaec9c41aaaf32494b2692a0182e24c8e691b30142793b270b102",
+    "tables/main_rubric_scores.tex": "f63ecf38db8d830f4955c1ac5a94234dc7ca66be231bcd34e3eb74a4687e93d4",
+    "scripts/export_main_comparison.py": "38e2d941a3d523ca5cd27cab761f7507e957106ae097e32e036099a8b17d52f6",
+    "Makefile": "192daecbfa4fccbde23947832a4e9ca879baf72665262cd27481f63e937ecf96",
+    "results_review.tex": "c64097c597555e89886c406d32f517187961da19b446c323c32cfa4e6942f2ce",
+    "build/results_review.pdf": "6eb4122e38205034111198f450bedbfc9b29a1e3d073365775d6bb7e83597869"
+  },
+  "full_manuscript_build_blocker": "Missing figures/visual-rag.drawio.png",
+  "timing": "Non-graph: warm 64-question panel; G2: full 2271, with extra graph/retrieval operations. No matched G2 speedup claimed.",
+  "interpretation": [
+    "Plan exceptions and output-cap stops are deterministic execution diagnostics, not semantic-error labels.",
+    "Only Qwen3.5-2B and Gemma have promoted alternative routes.",
+    "32B DR-VT is strongest overall; constant-keep repeat differences are not policy improvements.",
+    "Global graph metadata can incorporate context outside online allowed pools."
+  ]
+}

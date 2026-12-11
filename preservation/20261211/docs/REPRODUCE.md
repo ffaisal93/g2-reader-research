@@ -15,7 +15,7 @@ cp -a preservation/20261211/snapshot/rag_baselines/. /path/to/recovery/rag_basel
 
 The restore script checks the SHA256 and size of every archive part, rejects absolute/traversal paths and checks each extracted file against its manifest. Copying the readable snapshot last preserves the exact manuscript/code captured here. Use `--verify-only` to check archive parts without extraction or `--groups GROUP` to restore selected groups.
 
-Every `manifests/<group>.json` lists the original relative paths, sizes and hashes. `inventory.json` records the selected file closure and missing-path diagnostics. Archive groups are deduplicated by original relative path. Public base-model weight files and the 22 GB container are recovered separately, not duplicated in LFS.
+Every `manifests/<group>.json` lists the original relative paths, sizes and hashes. `inventory.json` records the selected file closure and missing-path diagnostics. Archive groups are deduplicated by original relative path. Identical small-file content within a group is stored once with safe archive hardlinks; restoration recreates every original path. Public base-model weight files and the 22 GB container are recovered separately, not duplicated in LFS.
 
 ## 2. Reproduce published tables without GPUs
 
@@ -28,7 +28,7 @@ python papers/draft_refine_acl_20261030/scripts/export_main_comparison.py
 python papers/draft_refine_acl_20261030/scripts/export_transition_results.py
 ```
 
-The first exporter verifies all 45 model-method cells against the selected per-question answers and labels, then invokes the timing refresh. The latter may compile standalone previews using Tectonic; install the binary at the location expected by the script or use the preserved generated tables. The transition exporter checks 34,065 before/after pairs against final main-table scores. Run these commands in a disposable restored copy because exporters rewrite generated tables/ledgers.
+The first exporter verifies all 45 model-method cells against the selected per-question answers and labels, then invokes the timing refresh. The latter may compile standalone previews using the Tectonic 0.17.0 binary restored by the `runtime-tools` archive. Its TeX bundle cache may need downloading on a new machine; generated tables and existing review PDFs are also preserved. The transition exporter checks 34,065 before/after pairs against final main-table scores. Run these commands in a disposable restored copy because exporters rewrite generated tables/ledgers.
 
 The main full-paper build currently lacks `figures/visual-rag.drawio.png`. This archive retains that state and existing standalone review PDFs; it does not silently invent a replacement figure.
 

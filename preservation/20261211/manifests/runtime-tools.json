@@ -1,0 +1,19 @@
+{
+  "group": "runtime-tools",
+  "compression": "zstd",
+  "tar_prefix": "",
+  "chunks": [
+    {
+      "path": "artifacts/runtime-tools.tar.zst.part0000",
+      "bytes": 9192808,
+      "sha256": "af30e066b118375744546fe5fd4967aa1dbd7c9bc69a32173bbd718e0f3f8ee1"
+    }
+  ],
+  "members": [
+    {
+      "path": "tools/tectonic-0.17.0/tectonic",
+      "bytes": 26401904,
+      "sha256": "a98aa59ad5c1df39a6c9e56cbfc5088f2b11d6c179c0130b97998e4bd46a46da"
+    }
+  ]
+}

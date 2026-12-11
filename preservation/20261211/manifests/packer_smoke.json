@@ -1,5 +1,7 @@
 {
   "round_trip": true,
   "multi_part": true,
+  "content_deduplication": true,
+  "payload_verifier": true,
   "corrupt_part_rejected": true
 }

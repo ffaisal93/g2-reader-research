@@ -1,5 +1,5 @@
 """Verify archive chunks and extract the original tree without absolute-path writes."""
-import argparse,hashlib,json,subprocess,tarfile
+import argparse,hashlib,json,os,subprocess,tarfile
 from pathlib import Path
 HERE=Path(__file__).resolve().parents[1]
 def digest(p):
@@ -16,7 +16,7 @@ for path in sorted((HERE/'manifests').glob('*.json')):
  for c,f in zip(m['chunks'],chunks):
   assert f.stat().st_size==c['bytes'] and digest(f)==c['sha256'],str(f)
  if not a.verify_only:
-  proc=subprocess.Popen(['zstd','-q','-d','-c',*[str(f) for f in []]],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+  proc=subprocess.Popen(['zstd','-q','-d','-c'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
   import threading
   def feed():
    for f in chunks:
@@ -24,11 +24,20 @@ for path in sorted((HERE/'manifests').glob('*.json')):
      for b in iter(lambda:stream.read(8*1024*1024),b''):proc.stdin.write(b)
    proc.stdin.close()
   t=threading.Thread(target=feed);t.start()
+  seen=set()
   with tarfile.open(fileobj=proc.stdout,mode='r|') as tar:
    for member in tar:
     rel=Path(member.name)
-    assert member.isfile() and not rel.is_absolute() and '..' not in rel.parts,member.name
-    tar.extract(member,path=a.destination)
+    assert (member.isfile() or member.islnk()) and not rel.is_absolute() and '..' not in rel.parts,member.name
+    target=a.destination/rel
+    assert target.resolve().is_relative_to(a.destination.resolve()),member.name
+    if member.islnk():
+     assert member.linkname in seen,member.linkname
+     target.parent.mkdir(parents=True,exist_ok=True)
+     if target.exists():target.unlink()
+     os.link(a.destination/member.linkname,target)
+    else:tar.extract(member,path=a.destination)
+    seen.add(member.name)
   t.join();assert proc.wait()==0
   for f in m['members']:
    target=a.destination/f['path'];assert target.stat().st_size==f['bytes'] and digest(target)==f['sha256'],str(target)
