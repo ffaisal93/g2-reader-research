@@ -1,0 +1,2028 @@
+{
+  "group": "learned-weights",
+  "compression": "zstd",
+  "tar_prefix": "rag_baselines",
+  "chunks": [
+    {
+      "path": "artifacts/learned-weights.tar.zst.part0000",
+      "bytes": 943718400,
+      "sha256": "11536ae3b4a384bf0c1dc2ac261e4c2e3910bc000715550855e7a37bcbec65a5"
+    },
+    {
+      "path": "artifacts/learned-weights.tar.zst.part0001",
+      "bytes": 526420313,
+      "sha256": "a40108958e597a068d6ca97ec8bb558b6fdb7e87929639a198528917d6e21a19"
+    }
+  ],
+  "members": [
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/README.md",
+      "bytes": 5264,
+      "sha256": "d35f24485f09d0e31b942d3fe51958366f92e0f8956cb67aa2fdec31df0fe976"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/adapter_config.json",
+      "bytes": 942,
+      "sha256": "1887834533600693775e5634befaac32a7b3cf4cea67141bf343ab3d402f0194"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "5b6ed4af952c00a970ad3df8eeaea286b51c7ce1d64a0a31a621f35cbe49e25a"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/added_tokens.json",
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/preprocessor_config.json",
+      "bytes": 782,
+      "sha256": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/special_tokens_map.json",
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer.json",
+      "bytes": 11422822,
+      "sha256": "f54b55fa0c3aba0c91ce09ea79ae4e62da24e2a1a630f96c4bae34aba25e234a"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer_config.json",
+      "bytes": 5445,
+      "sha256": "81ec7bb9530159b326c0bef1d0b6c33d392090524014ea3f0123a3c1eb9c2af5"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/video_preprocessor_config.json",
+      "bytes": 817,
+      "sha256": "59c5c9eb52182eb14c06ffb10ca9effd29adce5f238a95de23ca14a38dbd2cb1"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/README.md",
+      "bytes": 5264,
+      "sha256": "d35f24485f09d0e31b942d3fe51958366f92e0f8956cb67aa2fdec31df0fe976",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/README.md"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/adapter_config.json",
+      "bytes": 942,
+      "sha256": "1887834533600693775e5634befaac32a7b3cf4cea67141bf343ab3d402f0194",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "5b1513fcaed1a5e13b63dd4fba33010f78d5f5778ac3123660d49e9f57277f3e"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/added_tokens.json",
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/added_tokens.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/merges.txt"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/preprocessor_config.json",
+      "bytes": 782,
+      "sha256": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/preprocessor_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/special_tokens_map.json",
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/special_tokens_map.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/tokenizer.json",
+      "bytes": 11422822,
+      "sha256": "f54b55fa0c3aba0c91ce09ea79ae4e62da24e2a1a630f96c4bae34aba25e234a",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/tokenizer_config.json",
+      "bytes": 5445,
+      "sha256": "81ec7bb9530159b326c0bef1d0b6c33d392090524014ea3f0123a3c1eb9c2af5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/video_preprocessor_config.json",
+      "bytes": 817,
+      "sha256": "59c5c9eb52182eb14c06ffb10ca9effd29adce5f238a95de23ca14a38dbd2cb1",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/video_preprocessor_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b47_final/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/vocab.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/README.md",
+      "bytes": 5264,
+      "sha256": "d35f24485f09d0e31b942d3fe51958366f92e0f8956cb67aa2fdec31df0fe976",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/README.md"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/adapter_config.json",
+      "bytes": 942,
+      "sha256": "1887834533600693775e5634befaac32a7b3cf4cea67141bf343ab3d402f0194",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "dca9684ae0609330150daac132f3df42bbefe1508bdfff22eab2bd5951a228ed"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/added_tokens.json",
+      "bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/added_tokens.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/merges.txt"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/preprocessor_config.json",
+      "bytes": 782,
+      "sha256": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/preprocessor_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/special_tokens_map.json",
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/special_tokens_map.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/tokenizer.json",
+      "bytes": 11422822,
+      "sha256": "f54b55fa0c3aba0c91ce09ea79ae4e62da24e2a1a630f96c4bae34aba25e234a",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/tokenizer_config.json",
+      "bytes": 5445,
+      "sha256": "81ec7bb9530159b326c0bef1d0b6c33d392090524014ea3f0123a3c1eb9c2af5",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/video_preprocessor_config.json",
+      "bytes": 817,
+      "sha256": "59c5c9eb52182eb14c06ffb10ca9effd29adce5f238a95de23ca14a38dbd2cb1",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/video_preprocessor_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b79_final/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/vocab.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b80_checkpoint72/README.md",
+      "bytes": 5264,
+      "sha256": "d35f24485f09d0e31b942d3fe51958366f92e0f8956cb67aa2fdec31df0fe976",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/README.md"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b80_checkpoint72/adapter_config.json",
+      "bytes": 942,
+      "sha256": "1887834533600693775e5634befaac32a7b3cf4cea67141bf343ab3d402f0194",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b80_checkpoint72/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "c7960ad5bb3b393ae7c1ca0c1bb9b2b82daa95fb786bb27da65d45da670c9c32"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/gemma4_e4b/adapter/README.md",
+      "bytes": 5214,
+      "sha256": "0b00b6f9be68be8a24f9069b3482e26270e86a3d1eab904d6ed77155697b3ea2"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/gemma4_e4b/adapter/adapter_config.json",
+      "bytes": 10046,
+      "sha256": "c97eff3bdf76c6b4fc2ad5d047c83a28a8289371c23be5ae467f8caa22471bd8"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/gemma4_e4b/adapter/adapter_model.safetensors",
+      "bytes": 77433808,
+      "sha256": "4697dc0d34cfd5b0b3d327365bc091a471bf6c160a2021215d3eae80855dfd60"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q3/adapter/README.md",
+      "bytes": 5214,
+      "sha256": "7bc925e2fdcfdba76d62c538add39a1ad4706b1dac5977597fd2c91ce1f45ad0"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q3/adapter/adapter_config.json",
+      "bytes": 1201,
+      "sha256": "d3b807fdaebd2f046b5e6096b40b051f4bda9b5295af9d8e2b8a2b0ec42de73c"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q3/adapter/adapter_model.safetensors",
+      "bytes": 34922600,
+      "sha256": "0c27d99e4d133970a2bc0c320c383d39e90ee880e2a5e11355b4ce919beda3d1"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q35/adapter/README.md",
+      "bytes": 5214,
+      "sha256": "cb6d30531b18490eb7d6d0a9699a65f4b6b06fd78d0f179f92654f8ff756bc67"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q35/adapter/adapter_config.json",
+      "bytes": 1277,
+      "sha256": "967eddd43ddb91a1197ae62f3037da7d678f7c5423e29a06dba5e650e0c244af"
+    },
+    {
+      "path": "rag_baselines/experiments/b309_all_expert_source_critic/training/q35/adapter/adapter_model.safetensors",
+      "bytes": 33693784,
+      "sha256": "bdec3e40cb82cc95d362453545defb75eabe46c5566f4479ae73cf91228869b8"
+    },
+    {
+      "path": "rag_baselines/experiments/b311_all_expert_role_readouts/training/gemma4_e4b/adapted_source_head.pt",
+      "bytes": 63429,
+      "sha256": "7f8696dc89a3d5306eff4041904c58bf418cff5dda0979a2df6ef2b9282a2de5"
+    },
+    {
+      "path": "rag_baselines/experiments/b311_all_expert_role_readouts/training/q3/adapted_source_head.pt",
+      "bytes": 51141,
+      "sha256": "c9a7b520a92151eb2aa4e269233536a220faa1509f465bc189d761e6db61a964"
+    },
+    {
+      "path": "rag_baselines/experiments/b311_all_expert_role_readouts/training/q35/adapted_source_head.pt",
+      "bytes": 51141,
+      "sha256": "490ed3f859541e771c11fef8152abb0784d61387b36d75abdf403fc7abca3a1d"
+    },
+    {
+      "path": "rag_baselines/experiments/b312_all_expert_difference_ranker/training/gemma4_e4b/adapted_head.pt",
+      "bytes": 63309,
+      "sha256": "c6f61c93805eb95f36842eadd86543ed1000b9bdbb23d20b0095eaf8a9f33746"
+    },
+    {
+      "path": "rag_baselines/experiments/b312_all_expert_difference_ranker/training/q3/adapted_head.pt",
+      "bytes": 51021,
+      "sha256": "c58c18a5e964ca8adad7ae98f7ae59b180f79d68bec0dff685eac4abad45baec"
+    },
+    {
+      "path": "rag_baselines/experiments/b312_all_expert_difference_ranker/training/q35/adapted_head.pt",
+      "bytes": 51021,
+      "sha256": "8acf0b54b46cbef8964b1031d79847c54322327707d1c442ff0f4bfe34363ab6"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapted_rank_head.pt",
+      "bytes": 63349,
+      "sha256": "4346cb42e86218d5808054088f54dbfc1b21541da8666ef8c594501f5ba95d35"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapted_source_head.pt",
+      "bytes": 63429,
+      "sha256": "bd9c4d5fb68fd0178c699663d01e760112a79394e68bda7301e4c231279237c0"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapter/README.md",
+      "bytes": 5272,
+      "sha256": "65c11ecbb342b0e7e66752745dd451ff9c28166f5be212c9203a423568e46cac"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapter/adapter_config.json",
+      "bytes": 1277,
+      "sha256": "d641de1a7e32ea225685d9d4965af7b0e84d86f0eb08ef88a32752cdb1354bf5"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q35_4b/adapter/adapter_model.safetensors",
+      "bytes": 65003848,
+      "sha256": "bae8ede7d8df1d34cd4d9685aebfefda7c1d4e66432d9734b44f81ec3d862788"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q3vl_32b/adapter/README.md",
+      "bytes": 5294,
+      "sha256": "126c7b8972eb8ed1895ee4a1bb1b4227f589cfe4eebf9f4603595fd1f3c18413"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q3vl_32b/adapter/adapter_config.json",
+      "bytes": 1202,
+      "sha256": "d0df354264fdb49a9d79679cd7979c13d7718bd2fbce4dd3d4cf14ba15e4d705"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q3vl_32b/adapter/adapter_model.safetensors",
+      "bytes": 268568704,
+      "sha256": "40a9438790f53a71c91faf6c8d6c53fe93c1404a0de3cb0fa7f74436993defd2"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q3vl_32b/frozen_rank_head.pt",
+      "bytes": 124781,
+      "sha256": "aa5dc7518c74d54d990900ddf1e70dce7a7859bec7fc76caca6e30e70bb699a3"
+    },
+    {
+      "path": "rag_baselines/experiments/b339_complete_model_suite/training/q3vl_32b/frozen_source_head.pt",
+      "bytes": 124797,
+      "sha256": "e24a9bae2c541e2c0ab23ef7f8055df0bde77ff5a387dd2638a7ecaa5370ae7a"
+    },
+    {
+      "path": "rag_baselines/experiments/b354_gemma_original_plus_visual/training/gemma4_e4b/adapted_rank_head.pt",
+      "bytes": 63349,
+      "sha256": "2c00cd61dca8e96ab9aa375819cc6dff7d1e9eebfb64038bd915c44c37899bd9"
+    },
+    {
+      "path": "rag_baselines/experiments/b354_gemma_original_plus_visual/training/gemma4_e4b/adapted_source_head.pt",
+      "bytes": 63429,
+      "sha256": "5a99abfcfe631afe3d20d9811cc18125ed71221ee0bbe01bb2408ff9da7c41d7"
+    },
+    {
+      "path": "rag_baselines/experiments/b354_gemma_original_plus_visual/training/gemma4_e4b/adapter/README.md",
+      "bytes": 5284,
+      "sha256": "82c52b5821efbc9d9f8150716de6b2e54ea60715c586b3cb8101083cde4d6d9d"
+    },
+    {
+      "path": "rag_baselines/experiments/b354_gemma_original_plus_visual/training/gemma4_e4b/adapter/adapter_config.json",
+      "bytes": 10046,
+      "sha256": "b668151c7d1a86632081e49718a2a04601560e2fdf43faf2f0338f1a44a6c552"
+    },
+    {
+      "path": "rag_baselines/experiments/b354_gemma_original_plus_visual/training/gemma4_e4b/adapter/adapter_model.safetensors",
+      "bytes": 77433808,
+      "sha256": "70fa121bd598431ddf01c3b6791bc5a3acd0a53b64550bfafa84fe0d812fb8bf"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/B82_TASK_MANIFEST.json",
+      "bytes": 198,
+      "sha256": "9eaa4331554f21c9bf15457005d208b6d7a9d49be9a0ee59dccd46cb9baa5142"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/README.md",
+      "bytes": 1786,
+      "sha256": "205d4646a63028a007d1a0d2ebffd745843bf2d4addead056046f9aa046874e8"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "2305e98e06c8323d87d3a9d4d929c143eda0ff1d311b8268e6275eb451094ba5"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "451105ceb40d437e2920f16f47f15317957a20ed7cd196bf0134393a62921e08"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/all_results.json",
+      "bytes": 217,
+      "sha256": "9289c22d06ac81274cc828236a79d57bf7ad2f2511c7ee81bc73f5165fb7e554"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "2305e98e06c8323d87d3a9d4d929c143eda0ff1d311b8268e6275eb451094ba5",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "7023418e22e40c8f4e8d73778401b9710b6635dd430186c6a52b8e7c7a55bd8e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "832d99f35b8bed13a877be52db0d1ddc3616223ab2485c557fa7648ce7a76c7e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "19826c851b8d97e6c523d48d67f367178f857c79925125e1b8f4bde36c22ca58"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "f93a0258330b774b1ce942ddc1a8202ae872467e3550b97d5d72f30e170907e2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "6ff15606de3feb8121b56315a2717563da2e47f08b108ad87dd21f20e74ccd95"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "170a150b5e915a81007a80c53a8a501e00f9e9025e24942a9d4340728f34adc9"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "1f4f4384672b58ad09495d3a6c9cc97015063f8e7406fbddd2e4eb0fe0eea89a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "f592a3bab7d0a6fcf4c2696b6b1356cb1fd192889c88312632d9074154110df1"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "54d197cf42bfa700b08a79d224af5f41afbf14273e8977207f00c547b89b9220"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "6bbc951221b1a37463f5a759c1d7047443c07e73f8ee72d81f537be68c34967e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "87183239d78ff73c40e71cffb70491d98efd054e294315876e68a6b29ebc0e5c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/trainer_state.json",
+      "bytes": 11712,
+      "sha256": "5c8d6f479a9dfb8251ee5bf6e377b7ec7f9ac768d6550fc9450d159c6dde749a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/training_args.bin",
+      "bytes": 5969,
+      "sha256": "fd06e8a8ece761f6619a72e506c2c3e7f8345d940a6a0ac762e58eedea5b0f9c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "2305e98e06c8323d87d3a9d4d929c143eda0ff1d311b8268e6275eb451094ba5",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "451105ceb40d437e2920f16f47f15317957a20ed7cd196bf0134393a62921e08",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/adapter_model.safetensors"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "f59d6a6aabd1d6c2bc9e5ee10061db4152b6f832cbc64d0db5189ef93e5b1a1c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "854db26bd2e047e82c094025bf81fa57c556e2d27bf5d35594e48d3311d57c3a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "94fae525a6333d3c152ddd802f913d1823e119e08fc59f96f2d37a57a1375f2d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "6e7308dd6e9f49c30c6847382b0204002b994b2b2b1f713811adaa5e7dc96a96"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "53cabd054687cccb2f01cb1d727696c34bade078826c4761636f603560c854e0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "a96f70885a37d78961ea345778dd5f8e32d9419768823e03cfc60a321be99ef0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "64ed38f1a904a096abe863a2292d2e644e8b46336932c6bc9f52a997de2e791c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "ad37ebb9ed673a7fd363d928dea88b10b4e2dc129b719be7565fc949e29ed1bd"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "4db2394699ddd26b455ae88b56e4eea85ffa272074698974ba9c437fa70d29ec"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "5a6fcfaf04ab23c1ec136b1af7abb6c8cc2054630737f466fd3d15a31058943e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/trainer_state.json",
+      "bytes": 14466,
+      "sha256": "97fa332cddef6b2a62758b3610c799af7cca7539c77108313c7f1e331c784d33"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/training_args.bin",
+      "bytes": 5969,
+      "sha256": "fd06e8a8ece761f6619a72e506c2c3e7f8345d940a6a0ac762e58eedea5b0f9c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/train_results.json",
+      "bytes": 217,
+      "sha256": "9289c22d06ac81274cc828236a79d57bf7ad2f2511c7ee81bc73f5165fb7e554",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/all_results.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/trainer_log.jsonl",
+      "bytes": 15311,
+      "sha256": "3be4888f77d773cc142024ff432c50d9973ad092642c5ff0ed6b3b56fad5f5da"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/trainer_state.json",
+      "bytes": 14723,
+      "sha256": "2c11a6174b433baad77f076d1129674d9df860f4185bc0b961f5a313846bedd4"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/training_args.bin",
+      "bytes": 5969,
+      "sha256": "fd06e8a8ece761f6619a72e506c2c3e7f8345d940a6a0ac762e58eedea5b0f9c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ask/training_loss.png",
+      "bytes": 59540,
+      "sha256": "1251a2e8ea4cbbcab8060c579b160862d12a3bbb53abced891f70fbb9e4c3de8"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/B82_TASK_MANIFEST.json",
+      "bytes": 201,
+      "sha256": "d765667f49cab80022c5cc029e0a10ae046294ae8c39363a96e9f809222a5407"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/README.md",
+      "bytes": 1795,
+      "sha256": "b4f80e4e2598f3659d12ee32f4a29e5308e0259804fc47259c8c2b3ea8247cd2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "13309b81f419c39b35a8b387b9bfb4aaa51c9808cebfb011914b8583de619d1e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "8403b73193a26c0dc6c0ea511a58b5a28cbfec742c263b46f2c455eb8f945da8"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/all_results.json",
+      "bytes": 205,
+      "sha256": "3534a919f93550026b3b5d457bf35a0e197c11e6e53f48b9b2dcc74b3227e83d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "13309b81f419c39b35a8b387b9bfb4aaa51c9808cebfb011914b8583de619d1e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "489ee866c17d80df9b426db6baa474852df1ee843b4eea3d4248666805e57138"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "8d359b20913541cc38130fe341a7761c496549a8fc7d2ce1f6917ec4931ee10a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "332bba29282e2df99a13deb3d133c0fd265be191bc354c447b82f2492ad1bd3c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "c3fc9cb0bf0202c52cbd08d1ee0f9ec5c63f58ea0cbb83a8b32c8a96dc0543a3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "ce198247289a14e7eaa9b3c66787d319e5f48083dd03136988b08210e5ee811c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "a80b1f72bd73ef02d2b60ff3b191a4ca03c139baaab7a4d78c9cc5bca867c058"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "f54b041ad29c9ba4c0038375b1fb963908d30d7dfe09cd3a0cbbd86f062b5097"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "5f5a9c914961b8c8735df06e928d2d020791b2a845bf5295ba18b90e5e0c9b4c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "137e13f8827f31a368ecc624174f6f80ff0b05b0f0efda1d1e207ead8b26b2e3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "ed2a8294e5589c72cc8d57f5efe94a1cdd954a249a48841e54a4d3fb2bf35be0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "87183239d78ff73c40e71cffb70491d98efd054e294315876e68a6b29ebc0e5c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/trainer_state.json",
+      "bytes": 11478,
+      "sha256": "b2816f2bb09cdbb0babe167951efc3d67e5b5c7feabbc8d342f357266227fa42"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/training_args.bin",
+      "bytes": 5969,
+      "sha256": "4305b4962ef78cf70125a039f7043844d63773a1dbc1b53fcba24e4008853e5f"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "13309b81f419c39b35a8b387b9bfb4aaa51c9808cebfb011914b8583de619d1e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "8403b73193a26c0dc6c0ea511a58b5a28cbfec742c263b46f2c455eb8f945da8",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/adapter_model.safetensors"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "dbbcdffcbe307033a8afacaa0819f59c4e24be70fc5cfd31d5a18e9535b417ea"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "d4239850d4af84793f447d881e8350200e00c364147be48e8a57ba9b75a21de5"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "f61220c60fa0717d7a31ffebed8d002dba8bc24d914ca5ca8ae3dc6b17136656"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "7df85e63c858362fd6923924fa96f945ca6d2cefd4c7e45ca9f99bbaa97478b9"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "96028c259e732db009c74776a974f73c7a798ee48c8df2a20343f4521f444b28"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "9e86c13cd5a0cb56971ef418bd6efe0f669ed434173fbcbcfe45d389524bf81e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "fa8a3fca506a112f2e625d24c2911bff767197c517f4f91eb66c5b4d75589b4d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "77ef17cc79df7e22a3cad57424c051edbf7a0a6481a87026212d4d6b37914a4e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "dd3ef5deb200a4521d251e26079b64b60a736db37ec088b00efc7edfb849f7c9"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "5a6fcfaf04ab23c1ec136b1af7abb6c8cc2054630737f466fd3d15a31058943e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/trainer_state.json",
+      "bytes": 14168,
+      "sha256": "5f6a75d39a89f8908c83b0ba7ec023bb942446d852e56603035d3f6e4855ec92"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-75/training_args.bin",
+      "bytes": 5969,
+      "sha256": "4305b4962ef78cf70125a039f7043844d63773a1dbc1b53fcba24e4008853e5f",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/train_results.json",
+      "bytes": 205,
+      "sha256": "3534a919f93550026b3b5d457bf35a0e197c11e6e53f48b9b2dcc74b3227e83d",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/all_results.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/trainer_log.jsonl",
+      "bytes": 15006,
+      "sha256": "4a43687d522e9a55bdf8d4b58bb28cbad3af264f5fc79e778f29121af9e058e8"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/trainer_state.json",
+      "bytes": 14413,
+      "sha256": "623d1344e7dd4ff973fc45af0d4d5fc5e856bd9a930921838653ab85d88b5cd3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/training_args.bin",
+      "bytes": 5969,
+      "sha256": "4305b4962ef78cf70125a039f7043844d63773a1dbc1b53fcba24e4008853e5f",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ground/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/ground/training_loss.png",
+      "bytes": 60952,
+      "sha256": "c4d7566d296c8e3c5c39ad287c43b1f2b11323dc7b6b16cd045345d7b0523842"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/B82_TASK_MANIFEST.json",
+      "bytes": 201,
+      "sha256": "0f9946471ec65ed39c9c36a70226c15437fd0b649211fff01549d4745574c43e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/README.md",
+      "bytes": 1795,
+      "sha256": "3108ced648214c1d8e38ab427c5fc37144a5a2bb42d7e7d474db93ebb44ceb23"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "b34b80aa378b4b73c399518bab161295be1be25b1c92afa8cb14d0b4ddd924a2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "470d8eccad40c8878be2c4a83eaa5649a9f6d0cbba17edc318b28fd25391d6df"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/all_results.json",
+      "bytes": 219,
+      "sha256": "9136aaaf6dbb3cd5fc6aebd33dfc05144cb96bc9e1f4ff8a283f25d4f5442a22"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "b34b80aa378b4b73c399518bab161295be1be25b1c92afa8cb14d0b4ddd924a2",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "d9513a648a2157e6308286540082fde39e4ae1d3b61e32973a46d7d1e950a263"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "f5f3557ed11259e990d52661e315cf150e5bf0d5493b19b4111bd256c0d92635"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "79013514f6cea7142dc43c230f896be56ef0b40cafd4f940f31063b1d51b9f73"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "aad03a1465848525f0f1c5414cdccd475657f722743f0adeeab8671839132329"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "9407c8ce31299ae3ca41576a4c9aa605b90da3880b77bb2006fb6926b5e9e15a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "bd4606db46ccf3a0aff56d51166d8efe1e58b1db881c449c462b8ce1e594f351"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "64406c629120bfef4fee060b6715c1f3f1ff92281876fcbf6be605ca48cd4cb3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "d6ce188ffeaaed14ff1f4150b8fad356bca0f915da766e6d4a911ecc7720da19"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "062037f5a69607d6526424dcd2d811c694c1b53ff39d689adf053694cfd423e3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "75b1d494bcea152bd03579cff3ad66e1889b3f0dcb4db9b44b98d5da06541c6a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "87183239d78ff73c40e71cffb70491d98efd054e294315876e68a6b29ebc0e5c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/trainer_state.json",
+      "bytes": 11704,
+      "sha256": "f4d8d8936d801d950c3aa384ed5d0891cc800a86be783bd452c97c6f91b5ac0f"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/training_args.bin",
+      "bytes": 5969,
+      "sha256": "7b08cabfd500103cfbd590b666617d9bc6cbc2f179308989b920acb2af90c6fe"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "b34b80aa378b4b73c399518bab161295be1be25b1c92afa8cb14d0b4ddd924a2",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "470d8eccad40c8878be2c4a83eaa5649a9f6d0cbba17edc318b28fd25391d6df",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/adapter_model.safetensors"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "e2b97ca3c4e10fe1eb947482869853d7f11c8b26e3ea29a7d1515b8cf1574bea"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "69ee3d58fa34b24609fcbf3744e07f2d575769bfa2c33b802f0e8f2411ae3536"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "bd712da8006afa3cdad1b7bd986dadf4f5dc1c44005be50c7b032331a2fd48ab"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "9bcad5026fa52f3846f7ab81eeb1695f4c401e75367ee7e2f9997584440dea0e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "7caec59c63251f7635f50ddc2883ba4a70f750e0cee59c48b37c9e9a7afc21e2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "df63b1481191f03963f39656831e854a23a4962cb6171f73f65200ad6e0a7f42"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "8dc26c86ad3493c9e5ef6629a4e48f84a6d8e13a22652a8a48ff4469d692ed14"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "4e2bb135944259f21a8f9d29a5bdbd016e78bac47422848a876b4508d4b6bff8"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "f5b3026f5bd6d4b548c2b5c8733bf81d18f78b4dd9276737841d82c16fb6056e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "5a6fcfaf04ab23c1ec136b1af7abb6c8cc2054630737f466fd3d15a31058943e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/trainer_state.json",
+      "bytes": 14455,
+      "sha256": "792f88bb325623a9e5a2292330c7dec42c94d758de5c51fb6b4d39c554484c54"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-75/training_args.bin",
+      "bytes": 5969,
+      "sha256": "7b08cabfd500103cfbd590b666617d9bc6cbc2f179308989b920acb2af90c6fe",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/train_results.json",
+      "bytes": 219,
+      "sha256": "9136aaaf6dbb3cd5fc6aebd33dfc05144cb96bc9e1f4ff8a283f25d4f5442a22",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/all_results.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/trainer_log.jsonl",
+      "bytes": 15320,
+      "sha256": "0fed196b7caaae78ea6ac7760c5820b1e0bdd2def225b98db2c41ca9fe77384c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/trainer_state.json",
+      "bytes": 14714,
+      "sha256": "776100894ce1aa9a39d2a85a0ea219938c8bc36b93cbad691779031552edcf5d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/training_args.bin",
+      "bytes": 5969,
+      "sha256": "7b08cabfd500103cfbd590b666617d9bc6cbc2f179308989b920acb2af90c6fe",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/locate/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/locate/training_loss.png",
+      "bytes": 50633,
+      "sha256": "81c6d1c6a69ee589a15db1eeb2e07bc225be7b20d6d1f871479047677672e45e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/B82_TASK_MANIFEST.json",
+      "bytes": 201,
+      "sha256": "a449b8bcd3d5107cfe2d57b7b5b487d91fcad0f4345dd1136c68c5cc3442bba6"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/README.md",
+      "bytes": 1795,
+      "sha256": "77c68c2344af5f9f8045e4a33b5dda416d58a4d9ff922adb290de5b14ac5f94a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "d463e91a5c1393f8d808e158423ab505eb0f230ebc8f2cedc3e76d29ae713e3d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "116b6b2e0f3b5b2c9d4d16331bdca1005b48df71f835c8fb62cdf38253e99f70"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/all_results.json",
+      "bytes": 217,
+      "sha256": "3ce4c5fed522a12fae1559eddd326fea2df35872000595dca691417f68dc063d"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "d463e91a5c1393f8d808e158423ab505eb0f230ebc8f2cedc3e76d29ae713e3d",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "e13b0e6833034f56cc8a10d4ad072f3bc8c1c78178438347a38a4fae7f02c379"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "f03a941c850995ad9dc293e4f6b2acfaf58477324088005ad698a7864090b17c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "85ec18308a87fd5878b800f6017977c693517c99e00fb15dde86e7f3cb7f7bf0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "e19fc0e56c923a437ac0b19367ca99b4e844a719542528a4911142e205353e74"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "4633ccf372109aa6e3eb39a04cd975d0287b11b1f6dc73bed251d416d8f60faa"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "339c6cd8a01c06e4b0808f556fdf47d37217caddf7f64485b38b44ceea5339a3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "cbb14fa2bb7fe379cdefa620796360003086ffa4b1cca19f874419e830d4bd3c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "2a767cd65ed5812eec457698e6feda59c9f8f6be26bee7db940a0105b2952d17"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "70d147f00c92644d8cead5acc53e6144140493574721d1601eaf60c74fbe823c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "a43258fb94bc3619e061ea8b5c29bb2429a0bcc84e29f7c2d296448678a8da42"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "87183239d78ff73c40e71cffb70491d98efd054e294315876e68a6b29ebc0e5c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/trainer_state.json",
+      "bytes": 11700,
+      "sha256": "d51458294570510ef37549d59084ba869590a5de20e19e5ed68d9794bb3ad2b7"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/training_args.bin",
+      "bytes": 5969,
+      "sha256": "abd7c26ef06dd8326ab892fbfcb18ed62b2c2d8240fa9a4d0bb409e9ef5244a2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "d463e91a5c1393f8d808e158423ab505eb0f230ebc8f2cedc3e76d29ae713e3d",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "116b6b2e0f3b5b2c9d4d16331bdca1005b48df71f835c8fb62cdf38253e99f70",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/adapter_model.safetensors"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "a37c8b6d20e616b4a900496293d1d6f02bd79e680bf2c48510cde94cc2cf65a9"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "eb24838b11e7c68ba3c3979f174a6ee421f68cdcdd4bc37c1d5831e13ec2c3b0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "ed460a83748e7dcee922792fccbd7f212ae32e1870af03493e56a7d8a6de0329"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "2f2bc06622a5a2155626ef34925d0d411c1b99fd6a32fba118d1a1ebed1156ea"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "98bf92181c7fd1d1684e8915e6506046c53ee27bbc92bae37a325bbef2c304d2"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "f2c8d22a33f27fd0776e032510b0735851e1272cf08968ff89075d7531657c2f"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "f8b577fd5b6ab0669b66399f6a61b08b71e625c9252d4397b85c7d75d2c47aca"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "6dfd2a8df68173cde40a715980db96ecc97bd2000b2e9774304c0523ae2c6e9e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "cd9c9b033e1b5391198cafbb82d44d1936459aa097f9f65e5059acfe3efef204"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "5a6fcfaf04ab23c1ec136b1af7abb6c8cc2054630737f466fd3d15a31058943e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/trainer_state.json",
+      "bytes": 14448,
+      "sha256": "b20ae58150edb3d0beb7e9a9dcadb3978d990954d827a23f69adb2f17f7a6eda"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-75/training_args.bin",
+      "bytes": 5969,
+      "sha256": "abd7c26ef06dd8326ab892fbfcb18ed62b2c2d8240fa9a4d0bb409e9ef5244a2",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/train_results.json",
+      "bytes": 217,
+      "sha256": "3ce4c5fed522a12fae1559eddd326fea2df35872000595dca691417f68dc063d",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/all_results.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/trainer_log.jsonl",
+      "bytes": 15308,
+      "sha256": "3a577280ab5605da019208643895fe898cf3dafdbc0fd69e94245eb1f976433c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/trainer_state.json",
+      "bytes": 14705,
+      "sha256": "a88b539d219738e46e88ac13e3cbf753cabce10fdfe33ccbe6d2f200b94b2ba1"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/training_args.bin",
+      "bytes": 5969,
+      "sha256": "abd7c26ef06dd8326ab892fbfcb18ed62b2c2d8240fa9a4d0bb409e9ef5244a2",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/search/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/search/training_loss.png",
+      "bytes": 57906,
+      "sha256": "8b2fa63e8541751f91a7976084640f530c94b6679b43dd088cb6d2ecc5402257"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/B82_TASK_MANIFEST.json",
+      "bytes": 200,
+      "sha256": "53d7c9363ccdb4805bf409d959a009988fe8447d750f20df2fe54f28aeff7936"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/README.md",
+      "bytes": 1792,
+      "sha256": "4cf5849d957a7cbc6dfbab592b12c008b74358dd05e091eda24e4256431d81ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "733f23eeca8a60145a828b338d1f601c796a78f61815eb41a89d1d589fa100d0"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "3c8be0f401dbc4b040efa08f4608875599be26ad2757385e784019a1e6ff7672"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/all_results.json",
+      "bytes": 214,
+      "sha256": "3cd4003e744656595c072cf8dfb9e9314258b9cf22ed6e376d1e3ca6a7909d70"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "733f23eeca8a60145a828b338d1f601c796a78f61815eb41a89d1d589fa100d0",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "3c50bc8615ad0a94c9e3dae51c3304735588e3595da4d5f05d64886382bac47c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "cfa7fc5aa697748b9e78afa2da57f3458c6709891a39ef18be1bcef26b6d5dd5"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "3780e3a89b13784acae4495b45a95525b70885fcadc82e9e32ec629f78445a9c"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "1cc13ada9adc23a5c00c2b8d1635bc0b0d7200561a37a51f84ec6412aa61ab63"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "23be7bd2020f2809b4344653ac27ece89946652776b3d668553429deee775732"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "d325d98fcb6dfc007c13379acf4258f6030f51fbe80256190ce7f71a7d701dd4"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "d0f0688ccaddc64fc146ec4d4c5a23a07c0a98cb7e34c8105b9953f96a9180b3"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "a18d2fd948cbc88023dd1d10c6d4f7d4c2561a3ff81c7bcceb78ba4ad8c30222"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "3727889d9c8ac6418dc1d98fb807c2bea777757a570edc42142920045125da0a"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "0b6bdefffdbbe43da53f82b6dd6a7170b4420b55da5149b9f6633fd69598e406"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "87183239d78ff73c40e71cffb70491d98efd054e294315876e68a6b29ebc0e5c",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/trainer_state.json",
+      "bytes": 11721,
+      "sha256": "178aeb2562ac9fb565dac9a247f762be70f8893a790aeb2287af564cfb09d05e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/training_args.bin",
+      "bytes": 5969,
+      "sha256": "686e3c7a08aa4299c4de7aaabd9ed1fe48a49c4e73af99d6345556158adc1798"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/README.md",
+      "bytes": 5410,
+      "sha256": "d5c27b23b3c50afe40e3af0c70b91ae08883aeede298add7b2acee52c1f4a574",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/README.md"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/adapter_config.json",
+      "bytes": 1102,
+      "sha256": "733f23eeca8a60145a828b338d1f601c796a78f61815eb41a89d1d589fa100d0",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/adapter_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/adapter_model.safetensors",
+      "bytes": 25723480,
+      "sha256": "3c8be0f401dbc4b040efa08f4608875599be26ad2757385e784019a1e6ff7672",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/adapter_model.safetensors"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/chat_template.jinja",
+      "bytes": 5292,
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+      "hardlink_to": "rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/adapters/b40_final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/optimizer.pt",
+      "bytes": 51571787,
+      "sha256": "87aa9221fd4342dc4addea4d2875a575cb4f4b8343774eb3f1c3b6569039f13e"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_0.pth",
+      "bytes": 16389,
+      "sha256": "438c09ed63ed3d2c56363d58095d9e537d73bf7e892baada5f2bfc3ed19c2a69"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_1.pth",
+      "bytes": 16389,
+      "sha256": "470a2f7d3a0ef651867755b95a627d2373eeb618626b9fc7ebc8a5b5e575d58f"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_2.pth",
+      "bytes": 16389,
+      "sha256": "bb2c3afeaa777d5765e0cb9b6444ec5e45444d8f767bedfef1fe6dac5ffd0174"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_3.pth",
+      "bytes": 16389,
+      "sha256": "d9a5f34932656e1d9d7a9d5a9d55847e285df2dbba15a75933a06724bfbbd711"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_4.pth",
+      "bytes": 16389,
+      "sha256": "0d71f082527c4f652a7e423acd6a2a506812ea468a81602cd39fbb226125d124"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_5.pth",
+      "bytes": 16389,
+      "sha256": "171a635165f916400b5b2ae98e29fcb6556330d663935db500108e21a6129ed1"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_6.pth",
+      "bytes": 16389,
+      "sha256": "ee22f8d120f38d16f5fb7627c080de60197da3d0458f29ea69c086f6028afd35"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/rng_state_7.pth",
+      "bytes": 16389,
+      "sha256": "ad4cc46483dcbca32c75d7ac1f54a83a809de45f51bb2f49a823818d9bee8257"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/scheduler.pt",
+      "bytes": 1465,
+      "sha256": "5a6fcfaf04ab23c1ec136b1af7abb6c8cc2054630737f466fd3d15a31058943e",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-75/scheduler.pt"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/trainer_state.json",
+      "bytes": 14468,
+      "sha256": "33f1652bd215c97da7fbdf4dd6e4b68432055d0f4610d306ad0e0f78117b1e35"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-75/training_args.bin",
+      "bytes": 5969,
+      "sha256": "686e3c7a08aa4299c4de7aaabd9ed1fe48a49c4e73af99d6345556158adc1798",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/tokenizer.json",
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/tokenizer_config.json",
+      "bytes": 761,
+      "sha256": "19c77b1bd9a633df0af8e56512b94bf92ec4c75a2d7ffc114efb75132822f6b6",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/train_results.json",
+      "bytes": 214,
+      "sha256": "3cd4003e744656595c072cf8dfb9e9314258b9cf22ed6e376d1e3ca6a7909d70",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/all_results.json"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/trainer_log.jsonl",
+      "bytes": 15317,
+      "sha256": "f4d1448a3d25075ada5a4e90c80bb63b060e005762bd6717810cebff85440fe4"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/trainer_state.json",
+      "bytes": 14722,
+      "sha256": "0bb40bc14740bd3fc39be45a0fb9c8e69fed97f8d7d17eddde1559afdf123b38"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/training_args.bin",
+      "bytes": 5969,
+      "sha256": "686e3c7a08aa4299c4de7aaabd9ed1fe48a49c4e73af99d6345556158adc1798",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/solve/checkpoint-60/training_args.bin"
+    },
+    {
+      "path": "rag_baselines/experiments/b82_modular_agent/adapters/solve/training_loss.png",
+      "bytes": 52249,
+      "sha256": "6b60b87aeffe3539e1ea650d99aab925770b7d05ba701418ce8a604712003ce8"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/adapter_config.json",
+      "bytes": 1127,
+      "sha256": "9b540ebbec1117bf6177c526b57ce4530e148d1ac44d0ad854a1e02ad4a431d1"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/adapter_model.safetensors",
+      "bytes": 29562888,
+      "sha256": "8ceafbb1d0e58683fed29fb53799b3f7d2a87cddb3960a4ae18525bbeafc874b"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/adapter_config.json",
+      "bytes": 1127,
+      "sha256": "5e10b7ddc402dd7f3162c3ff40797489daf8351a2c3ccb52e585c588592dea40"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/adapter_model.safetensors",
+      "bytes": 29562888,
+      "sha256": "7a27e59fd8c32c50b2dfe6ada1b7cb16214bf84abdd99af8d3f4e452b543220f"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b40/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/adapter_config.json",
+      "bytes": 1127,
+      "sha256": "aa2f405300922c08340861ebc6be135a883fa5e6eff3ab7f26c917cbc9ba7145"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/adapter_model.safetensors",
+      "bytes": 29562888,
+      "sha256": "b6d1c4d5895746547c6261c90cca3e6aa8e2cf5fd37b1a048e05e49c5763c6e5"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/adapter_config.json",
+      "bytes": 1076,
+      "sha256": "781688dd65039713d2e8e117174b723d0f29b8a9fd0ebdaafaddbc0929101c65"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/adapter_model.safetensors",
+      "bytes": 20072264,
+      "sha256": "13cd62a881fc98e8c03bf75b25b642c8daec0b0104ad0bff526a1f2849ba91c3"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b39/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/adapter_config.json",
+      "bytes": 1076,
+      "sha256": "922f15f64938d88b16564e8b1f513badacf00765b130b5134ecd4b3422f51070"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/adapter_model.safetensors",
+      "bytes": 20072264,
+      "sha256": "5d82b027a08b63019a7318e1f8a1bf2eb3cd6250504f8b95aa8eacb8ab7e8a1c"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b40/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/README.md",
+      "bytes": 5272,
+      "sha256": "8b726f4a959d29882c56729d38c57a490e7994b6eba79a3d0e6a2cae7dc13caf",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/README.md"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/adapter_config.json",
+      "bytes": 1076,
+      "sha256": "845a70559a6dc2c8514399cee93bdea801bbeeebc6ca496434bf20329d0f367b"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/adapter_model.safetensors",
+      "bytes": 20072264,
+      "sha256": "323bc5314d495577f058112e8d4ad8724c2dd95ec2c4660d4f982cb9a3674e45"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/chat_template.jinja",
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/chat_template.jinja"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/processor_config.json",
+      "bytes": 1220,
+      "sha256": "bfbc24af59a3e73a9cd0653b8d4ae758dfaec4e3e6c15dfb1c6c8ee8d5683c85",
+      "hardlink_to": "rag_baselines/experiments/b82_modular_agent/adapters/ask/checkpoint-60/processor_config.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/tokenizer.json",
+      "bytes": 19989507,
+      "sha256": "5a41e6e9d92018a0d3b5dcdfc626e6563d993cef9c506928add7929b54a47e73",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer.json"
+    },
+    {
+      "path": "rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/outputs_frontier8_bf16/b47/adapter/final/tokenizer_config.json",
+      "bytes": 1506,
+      "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0",
+      "hardlink_to": "rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b39/adapter/final/tokenizer_config.json"
+    }
+  ]
+}

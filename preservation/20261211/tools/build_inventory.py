@@ -14,7 +14,7 @@ def add(group,p):
  for parent,dirs,files in os.walk(p,followlinks=False):
   dirs[:]=[d for d in dirs if d not in EXCLUDE and not d.startswith(('full_', 'job_', 'runtime_'))]
   for n in files:
-   if n.endswith(('.lock','.pyc','.pyo')):continue
+   if n.endswith(('.lock','.pyc','.pyo')) or (n=='testing_utils.py' and '/transformers' in str(parent)):continue
    f=Path(parent)/n
    if f.is_file():add(group,f)
 def readable(p):

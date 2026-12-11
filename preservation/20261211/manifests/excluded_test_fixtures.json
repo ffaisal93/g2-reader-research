@@ -1,0 +1,12 @@
+[
+  {
+    "path": "experiments/b329_split_vllm_critic/deps/gemma_vllm_overlay/transformers/testing_utils.py",
+    "sha256": "29528f198edf9b5cfb9817dd914873447c53bd8d9b99738d59c67f505cc5fcb5",
+    "reason": "Unused upstream Transformers CI test utility containing its sandbox-only CI token; not required by generation or training. Original source left unchanged."
+  },
+  {
+    "path": "training_packets/qwen35_b40_b47_replication_20261022/env/site-packages/transformers/testing_utils.py",
+    "sha256": "92ed0d84509c6d231aef0292a54a2848061534731fde82d1221ea7fde5c90a96",
+    "reason": "Unused upstream Transformers CI test utility containing its sandbox-only CI token; not required by generation or training. Original source left unchanged."
+  }
+]

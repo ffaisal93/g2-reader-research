@@ -1,0 +1,34 @@
+{
+  "group": "graph-b340_global_content_graph",
+  "compression": "zstd",
+  "tar_prefix": "rag_baselines",
+  "chunks": [
+    {
+      "path": "artifacts/graph-b340_global_content_graph.tar.zst.part0000",
+      "bytes": 274778014,
+      "sha256": "e9d444e259a6664758c7bc0ad47e0dffa3bdf9ef128142dedf027c2f724f0030"
+    }
+  ],
+  "members": [
+    {
+      "path": "rag_baselines/experiments/b340_global_content_graph/graph/3/COMPLETE.json",
+      "bytes": 444,
+      "sha256": "252e9d6245d94522ddc7b39c3f5094f0e0b782cb8f5b6f61150ae81c1c5625ab"
+    },
+    {
+      "path": "rag_baselines/experiments/b340_global_content_graph/graph/3/embeddings.npy",
+      "bytes": 133094528,
+      "sha256": "a38cff59229ed45997e4ba04ab5364a541b9b5a81b60e0553eb98bc39184b072"
+    },
+    {
+      "path": "rag_baselines/experiments/b340_global_content_graph/graph/3/nodes.json",
+      "bytes": 267705057,
+      "sha256": "682bc3f0e1ede4b8e579a871ca00141870fec3275e26784e5c0ebc741e4f03c6"
+    },
+    {
+      "path": "rag_baselines/experiments/b340_global_content_graph/graph/3/queries.npy",
+      "bytes": 133094528,
+      "sha256": "f7667acc2e60e4821a418650a7137adba259421df71f7cf58d03e40059bba19b"
+    }
+  ]
+}

@@ -1,0 +1,3749 @@
+{
+  "group": "incomplete-timing-logs",
+  "compression": "zstd",
+  "tar_prefix": "rag_baselines",
+  "chunks": [
+    {
+      "path": "artifacts/incomplete-timing-logs.tar.zst.part0000",
+      "bytes": 524429,
+      "sha256": "a130e51c816ab7dbe9b645fad29deb7f1534ce02b7f49b2fc6075962e63115fd"
+    }
+  ],
+  "members": [
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/CONTROLLER.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/controller-6120042.err",
+      "bytes": 639,
+      "sha256": "1c43012998b9de4d7d2872118ca7bb8b90e28db5301e18f131885df062daef13"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/controller-6120042.out",
+      "bytes": 332,
+      "sha256": "73b69e508c87b87f8c5cb62c236119e560fb0d4d4442025f52703141f8bde473"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_0.err",
+      "bytes": 19581,
+      "sha256": "f1a426c71c6dcdfdc94dcef332e94b43f811e3728761676b3d1e15e5c57382bd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_0.out",
+      "bytes": 556,
+      "sha256": "1b4a33e377f1b01dacfd8f22310b19d5119ca174f09b6aeeec551e36b7736dff"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_1.err",
+      "bytes": 26594,
+      "sha256": "5aa702d87fef4d6440d3854943deae3f3159f70d5c31e983665a26dd19268c95"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_1.out",
+      "bytes": 555,
+      "sha256": "7943f53e85851c5440d706f008eccc08b68396fa6a9b03dbd23d703f3144d5cc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_10.err",
+      "bytes": 17535,
+      "sha256": "d1e33940a7d5f4b1cd3c68784abddf06b607e8d6238688fa16603d345f3ab12f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_10.out",
+      "bytes": 1118,
+      "sha256": "d515b69204d6b801d69b389919dd9b43d982e32e0689bbb1dbd1942a1cf010d9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_11.err",
+      "bytes": 9511,
+      "sha256": "42bbcf6a00acb9030f87a07120948a6b015875e65ac95b3c5d1ae8f6f8f6d2e6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_11.out",
+      "bytes": 1114,
+      "sha256": "cfa7ea7197acc7e159b48ac29f8a01cf121d41e32029a45108d080b8f438aec3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_12.err",
+      "bytes": 25710,
+      "sha256": "0ef79c5976c67a2987b4824fff9796151887f8976a379bcc87361ca0f543394a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_12.out",
+      "bytes": 1114,
+      "sha256": "31a5d0de33c51b98d4fa4a3d7f0678d874bcf243e8a78cb22599302df1b4e3a8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_13.err",
+      "bytes": 17535,
+      "sha256": "4878f81f04b86b9d4891fddd72bef753f04a503905436c5bf293bbad84c5dc9f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_13.out",
+      "bytes": 1116,
+      "sha256": "cfb9e37114bacb4f10981f1b9a8e1d8c61ce03a20d3dd7ef6e0370423d039c41"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_14.err",
+      "bytes": 17538,
+      "sha256": "d235c65585fa6e56181e9570c63c6f689e82b1f819393042bc28a2ebf331e23a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_14.out",
+      "bytes": 1112,
+      "sha256": "a78560e3b1c895844e29b603de92c15529c20fc96233527de6b7ef5e1bd62a18"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_15.err",
+      "bytes": 9511,
+      "sha256": "6146832c497a4a1042e41157b354baaaa530c76da118169224d4dcf1346112eb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_15.out",
+      "bytes": 1114,
+      "sha256": "639c09952abea921170c049c52bee1c35b8d6f6d1f61ccf41c7c873bd0f1a8c0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_16.err",
+      "bytes": 17538,
+      "sha256": "e62d23d391d2362eb100b84e6966ed025af6ad3af31d597aba4b4756e025bf50"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_16.out",
+      "bytes": 1112,
+      "sha256": "d54dbd40725dc8a2b004015d47f3f61758c37308b9fc243d71a65faee976a2f8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_17.err",
+      "bytes": 17538,
+      "sha256": "d949e38b9698473837366cb36c8cdcf6715ce4e9de2956f9e69683d746d27880"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_17.out",
+      "bytes": 1115,
+      "sha256": "2f318e938bb415ae9fcb84aacc5c474d4a5327ea86ee0a8c9f229c9a11d36090"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_18.err",
+      "bytes": 18060,
+      "sha256": "10a6e4747665b19d2aea854eae88614c82d505883c2971f4e26004f28e87a4cd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_18.out",
+      "bytes": 1115,
+      "sha256": "1f0ad2aaad47b9b151594789f03ad03a3e49c35d5d8fe4c14b891f9950868075"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_19.err",
+      "bytes": 18147,
+      "sha256": "2b5617dc37d965654dccd16e676defc33caa90d8e86218b09001e42ea4e6b9be"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_19.out",
+      "bytes": 1114,
+      "sha256": "17734387de9c0a15196b5835273d64a5ef9c10be7efa53a8b9bda46670c12463"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_2.err",
+      "bytes": 19393,
+      "sha256": "288f17a4453af6be893599bc35557939ae6c2334dc37043d9da12e91dde21b72"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_2.out",
+      "bytes": 555,
+      "sha256": "473f3b38a129375e0d84caab479c76bb7572a7aefa34ffe20509007966a2efe4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_20.err",
+      "bytes": 17977,
+      "sha256": "834c0a9081d1e2c7157bd60ff9e7e15d79d21ce1c0278600d9e50492b3cb0ab2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_20.out",
+      "bytes": 1115,
+      "sha256": "c69e408970c27f242b187bc1cc9a312912b950c33778311b4b3367473aff2de0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_21.err",
+      "bytes": 18057,
+      "sha256": "53c79e5f285379848f849eaa8b5dad53699f7b16a1fb0be7ebff5514440a3cb7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_21.out",
+      "bytes": 1118,
+      "sha256": "54452bee017244cc84e4f427e2065e81b569e8817bcfca3fd4f04f817c052aec"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_22.err",
+      "bytes": 33586,
+      "sha256": "8336edd181440d168d22c53057990503ca1eb397274903ac047502aadde89da3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_22.out",
+      "bytes": 1119,
+      "sha256": "f9048c173a3584dbabcea4e83767a2b0b759be253b08a575964006edc7a03387"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_23.err",
+      "bytes": 17535,
+      "sha256": "435693afc919f82e07efa1f53baf8a6e938944f234839b3a3b6247c6be2fad8d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_23.out",
+      "bytes": 1119,
+      "sha256": "828925fb12902af94c2bf4d7a816c8807a56dc6e39fcf4a720412e66523760d7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_24.err",
+      "bytes": 17535,
+      "sha256": "e6131d866d6bcd8d2116cf78027311437e8dcfe61291422a8a5cf4e7f2e79d6f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_24.out",
+      "bytes": 1119,
+      "sha256": "3fd0228f90dc206a3ecaf72d17c546d0a16e2512ef34a02a05127fbd0df6647c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_3.err",
+      "bytes": 19097,
+      "sha256": "344e01247950d712e9e22b1e7a56cdb1c1ccd67637e08487b019265f4bb343f7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_3.out",
+      "bytes": 558,
+      "sha256": "c56366408983403a32ae3cbf66b58a0921223b8572c9790f6df6d75e1b1dafff"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_4.err",
+      "bytes": 18968,
+      "sha256": "cba4ac6eae58c86712507ee3bde86f2ea905b6276639e8ad38021f958d3d9d9e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_4.out",
+      "bytes": 559,
+      "sha256": "097c18f581c11ee11227971e27f425ca89ed8c7b527554cf0fc0d98ebd8b36bd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_5.err",
+      "bytes": 18820,
+      "sha256": "1ad3e4cb732265844a167d804f2c0f2908599db1ed1c6eec161a8402a99f0ea0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_5.out",
+      "bytes": 559,
+      "sha256": "a381cc3f266aaa64ec3860e293987314fa4adc84d408aab70bd2f7e5c4f026a9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_6.err",
+      "bytes": 18827,
+      "sha256": "f381f531f5bbf1febf9ebc190a3b981991c7679c3634b9ec7fd138601809dd70"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_6.out",
+      "bytes": 555,
+      "sha256": "9fa697c98f2b65137541eda1b86f519373cd0d9f630e12e480f781b6aa23cbc9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_7.err",
+      "bytes": 18401,
+      "sha256": "340015f8108454d09672f85f5656455fa600ae9a9dd549612c24b57f8e4fb920"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_7.out",
+      "bytes": 560,
+      "sha256": "39844787f21790a1860a6683ab0d7db9d7be7f9d51aa70b872c27ffdccb8ddcb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_8.err",
+      "bytes": 18165,
+      "sha256": "d000fd8a9fe11deb5b23e540815d76a5a91d1b9bfa24f07de94f481e3ca3ddeb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_8.out",
+      "bytes": 557,
+      "sha256": "6e9ceaca53a5f0eaa278c09eaabe4b8cd2c87ef7383083280c4b6646821a4e6a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_9.err",
+      "bytes": 9511,
+      "sha256": "84c2e25c55fb2fd7c9a955702c548a9a82fb45959879c2588f684a293f53cb30"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120034_9.out",
+      "bytes": 1113,
+      "sha256": "96c9ff734676a41522de92ce21b85f1de7de33b48b57fc1ff3485b0ab9796b5b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_0.err",
+      "bytes": 18197,
+      "sha256": "aedfe6d0f5e04717e9871efc3d357e3c0b579b5f7549fc86f81002f72eaf97ef"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_0.out",
+      "bytes": 559,
+      "sha256": "7956e00ccab36d4f5ba2b5be38b398309b9ee00ffb8e09deea84b6eb5c13385b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_1.err",
+      "bytes": 26843,
+      "sha256": "cff846f1ed284a1e87399e363acb66c51fba6035c711b16b52a595c0b211452e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_1.out",
+      "bytes": 557,
+      "sha256": "b0ab03206e040721d7aca3fb6860e1d14e99f8f6fb6da4a9f47c30f1ef134a96"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_2.err",
+      "bytes": 18469,
+      "sha256": "c4feb8e44318188ab9d9a7e320754df347847dacd02987dfbf7248a0af574554"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_2.out",
+      "bytes": 553,
+      "sha256": "78d400aedc7f297101c1fec4e492986eddd5440b8f2503b95cc5b2d64b491712"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_3.err",
+      "bytes": 18835,
+      "sha256": "5839e09823c4e7e711cf42f6c6aabf517b7517e681f9d07a8d665b63b97def1b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120151_3.out",
+      "bytes": 554,
+      "sha256": "2ba0e82c6b4f2e0b5bd80dc72874eae95dd52ab75cfb4e3770a3407b056bc806"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_4.err",
+      "bytes": 18724,
+      "sha256": "9b6a0f871055578a8eb21ba21d0b7c4b6f9e6f6539fc696d4110a9e975b2575c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_4.out",
+      "bytes": 560,
+      "sha256": "e8beb591c30d332f05b4f7d6eee97e47f0a34f3bd8a79217884fdedd41f472a4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_5.err",
+      "bytes": 18398,
+      "sha256": "45b218e11aa8d67b01589de390f77b3dbc6e2af98ecfd21f2d080aed645c71de"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_5.out",
+      "bytes": 556,
+      "sha256": "8d2f7532f21759ca6069157ab1ca25a684de68adaca65ca2624ab28713414205"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_6.err",
+      "bytes": 18678,
+      "sha256": "933ca65d337a373a312a8dc3ab50331d51b98597fac5da6c1f66384cf602ad65"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120187_6.out",
+      "bytes": 560,
+      "sha256": "c937659b68475516cc9cbc0135ce8be3c025c94756da131c14ab3503eaba2329"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120197_7.err",
+      "bytes": 18510,
+      "sha256": "650337390f3c973bf0c85119ac316f0c064337c18c52c050be6e51386503c567"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120197_7.out",
+      "bytes": 559,
+      "sha256": "4a2d7ba490b6ff8fcc470cc1421feb34149a5ad4b95f415e29ef1e5a39985ff7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120210_9.err",
+      "bytes": 9513,
+      "sha256": "b64c75408f01065e794e42a52738437392544229dbcb2adbf7dd98903fd20f60"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120210_9.out",
+      "bytes": 1111,
+      "sha256": "8c9d678c5d451f9f57be84bf6b664ffb3de7456b944a9e04def7c8da8063e3c1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120229_10.err",
+      "bytes": 17536,
+      "sha256": "e7de4306f6540c951b886f94b641fc62606cc8afbdcfa353ac3682326321eea1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120229_10.out",
+      "bytes": 1115,
+      "sha256": "c52943415658f8e9c084731beee7410fb788cf1cd5d1a686a4b835bf064aa87f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120257_8.err",
+      "bytes": 19086,
+      "sha256": "0b87ddf9460a45bfe3535df75e912b5e914a1084f04ac9ca5704a78700876c18"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120257_8.out",
+      "bytes": 557,
+      "sha256": "3faab8880ba60df789c7b8bb949ded517facf7ce1160e94db9b330f3151b5d46"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120260_11.err",
+      "bytes": 17538,
+      "sha256": "b51fb32d3e9fdc3d17d33e48d15e96b9a3e2ba8f4e8ea24d1e9379a978f9b678"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120260_11.out",
+      "bytes": 1115,
+      "sha256": "33714245c76ee6023a72bc0f0c62e0145b8c58029576fc9cdbe83c6ebade492b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120320_12.err",
+      "bytes": 33584,
+      "sha256": "416e030ff4227e2be8de2da31cccf4bd9a94db1573aaf7a12ca8f6d698047336"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120320_12.out",
+      "bytes": 1112,
+      "sha256": "ecb1460524ae129e859e4e93c54b64aae6865720b65d705ad5d80a737c7f692c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120337_13.err",
+      "bytes": 17535,
+      "sha256": "b4ae7db761ce36d7ac170822e410d0b8096606c2b45306d25ea3672d3513f291"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120337_13.out",
+      "bytes": 1113,
+      "sha256": "7f91eb882bf3c54f26bb4beae58dfb727dd21b110f046b1484705180ca8e0977"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120339_0.err",
+      "bytes": 19025,
+      "sha256": "9907f2a98fdde7104950d0338fb3c3f6bb673a0c2af5fb4c68333ed99df170a2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120339_0.out",
+      "bytes": 554,
+      "sha256": "2a824d2811d54a1509ac87bcc4c93e97ed90d6b12c7fb1135fcda58c8e78c45c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_22.err",
+      "bytes": 33370,
+      "sha256": "a36fef02664d910f4f282693b3b752b550c1b22061454fe21f5cbe66b131dac6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_22.out",
+      "bytes": 1121,
+      "sha256": "3e5fab73977da84144fb3a63ac7280f73a8e61a20b863a63783aadc25b864a2d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_23.err",
+      "bytes": 9511,
+      "sha256": "bf59b458338fdad03e306c5ef6bab8bb88731cb369596ab413b1c5300b55596e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_23.out",
+      "bytes": 1116,
+      "sha256": "b8d01f2c0f04dca8609ae7d52175e598d240972b87172b3f12d593abb476b253"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_24.err",
+      "bytes": 17535,
+      "sha256": "589ae510a2136c1e88283b8a3fa942611ab3b9085a4dd386984a3cc3e91e6ef8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120343_24.out",
+      "bytes": 1120,
+      "sha256": "f934ba3dab8414548d4bc7afb575bebb282fcff2696246b3619e70c090550722"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120349_9.err",
+      "bytes": 9511,
+      "sha256": "c5db6b34ce4d1086d90128363203ab07fe481166f8aca88efe0e94b93cd7b4b9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120349_9.out",
+      "bytes": 1107,
+      "sha256": "ab96761c069f7108760edce15e63fdd28d5473048fbe42fe80668dfcc2708bb6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_10.err",
+      "bytes": 17535,
+      "sha256": "2a73464c1d858cb55e4d6f72b0cb262bca3af0afb520b0543fa36439305386ba"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_10.out",
+      "bytes": 1113,
+      "sha256": "173c7cdd89f32c6a94bdc5da0c40f0b7b339b4f0e7c574bd439b058bc42fb331"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_18.err",
+      "bytes": 34114,
+      "sha256": "7238eb7929114bc2a52ba362cfb559c32b3f37d76134da8ae790e9f158119033"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_18.out",
+      "bytes": 1107,
+      "sha256": "123e729ae7b579e09428927707ea568fb1155b60f2d52937c858b55ae4ab79e0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_19.err",
+      "bytes": 18196,
+      "sha256": "7b40aae4b7fc5024cc1ca64c1e4060964a6ea8b53aa2ba4b5faeb267dfaa8f9a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_19.out",
+      "bytes": 1109,
+      "sha256": "cc06893d614bda01d39e6c8d1266d26a5f55b3218127c7dd768373b584326b65"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_20.err",
+      "bytes": 17975,
+      "sha256": "b1c50fed69b7f57aa6f95694cd50e39374127d9f22365f1e26cffb127e613fe6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_20.out",
+      "bytes": 1115,
+      "sha256": "8fc1a62746a0c9bacc0141cf90dbb329815284e22f01878c21cd0dd8e89e8319"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_21.err",
+      "bytes": 18063,
+      "sha256": "0cd0574146045c7e971b191101f785f2da698fd1d4008e57b67cb2ccb1e03710"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120352_21.out",
+      "bytes": 1115,
+      "sha256": "65ab928210082b6eec6ac723a0a7970178d37605c0c45e24a04745658c99e2df"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_1.err",
+      "bytes": 26562,
+      "sha256": "097807102b6c1bb42065ffe519e49a788bf9b97843d7861c9b0850ca00c844f7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_1.out",
+      "bytes": 553,
+      "sha256": "fcb93a2813f5f2b528d8979643b3c45667e00cbd03db300bfe088d49db6ce0d5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_14.err",
+      "bytes": 33586,
+      "sha256": "e66738ed34765cdbe5ebd87fde3279c99cae90c94fff3e506d507edec4b1f099"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_14.out",
+      "bytes": 1118,
+      "sha256": "794331359f495b21f5fc25b30b2cd31745d83a6949404f88de8ba765feed9ca3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_15.err",
+      "bytes": 9511,
+      "sha256": "676d5a681d6e5b051a49f0ca9cac77c085498fe29f771a6914d9a3ea01883aed"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_15.out",
+      "bytes": 1116,
+      "sha256": "94e8c22bcba480bc6e74952047c85b123147e2cdaf4c8cb19ff6359a6b50f985"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_16.err",
+      "bytes": 17539,
+      "sha256": "ea67bd260936944a9c16734533dc31658ea9e01dfeca4653d2292a0aef2be34c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_16.out",
+      "bytes": 1112,
+      "sha256": "8e29babcc42086475c27c5636edf526d5cd4ed2edebbd1e3d7787029ea78063f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_17.err",
+      "bytes": 17539,
+      "sha256": "39ca424e5bd17ca0671452d6c25ef9402824e71e343c02d87d37471ba85edeeb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_17.out",
+      "bytes": 1109,
+      "sha256": "fd70f55bc2b5e7d9646ebc26826237d4c1eb2821f2c8273ee51b0a8c14132440"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_2.err",
+      "bytes": 18648,
+      "sha256": "d5d5851ca459c428193582615a04adbef43ab6ab99e51abb148302779dbe1b20"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_2.out",
+      "bytes": 555,
+      "sha256": "2c45dc0ab6481346bf22509d3a783f2316ae782a6baa041e97f5b53b2cb0de0a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_3.err",
+      "bytes": 17753,
+      "sha256": "a612682a46a636085d31817b4bb0c6a1bc78c768e03b5b69a8a1eb3d5b5957bc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120359_3.out",
+      "bytes": 557,
+      "sha256": "4836a9298e2cc2ccd855bddaa301bbe0ae937f29b51d73e1eaabca9e92539ce9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_11.err",
+      "bytes": 17540,
+      "sha256": "09181e6f552211f2a434dfcd7c33f4b41f1e2582debe0d44776017ed97435712"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_11.out",
+      "bytes": 1114,
+      "sha256": "e1365f40de6f3396a223400c868ffc1f59cdef9004db12f41fe0d48c92af5f54"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_4.err",
+      "bytes": 18738,
+      "sha256": "2a91f228778f43b6c6e4fb439dda23df1327c7f2a3c3e9d6902a5138c349fbb7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_4.out",
+      "bytes": 557,
+      "sha256": "1b4af9b4b827ad1fbd92056de88cfca88031ad80b32ce00bbf55b2505b4c7a6e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_5.err",
+      "bytes": 18509,
+      "sha256": "245babb9984c46097e393c2ba34f6ef08f945f94413b5943282d3169b0c26d2e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_5.out",
+      "bytes": 557,
+      "sha256": "35bcfd3e7eb1579d16de16014436653b3abbac867ee080a1cdd55ef46129d31d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_6.err",
+      "bytes": 18151,
+      "sha256": "547e73d5e974727d96d12ee46798be92db73a6da6d17dd8e96204785e220f80b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_6.out",
+      "bytes": 560,
+      "sha256": "9be5bbaff0c0cabe1df995e14832aef91912bf2b4ffc5a0ef485880403acafa5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_7.err",
+      "bytes": 18307,
+      "sha256": "ce46777f8e220288e4c27fe57ab86c0920bc4e725d1660199ff9282532c5d642"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120366_7.out",
+      "bytes": 559,
+      "sha256": "1db65e044e2273551a60c5db7ce51be80f3e1dccd97e9c9d539ee638936c21ae"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120373_8.err",
+      "bytes": 17983,
+      "sha256": "e26c03c1fd9f754849af241ca1446308fc9d168b5782a3bf04b368c8fd67b245"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120373_8.out",
+      "bytes": 559,
+      "sha256": "685aeddef057ad4e3af6f95f0eb5498cc126b84782e8a516161d695ade58e8c1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_22.err",
+      "bytes": 25559,
+      "sha256": "97dff7189ce6738aa46d2573b9b63a038d018f3a028aff23c28fea4f877bb068"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_22.out",
+      "bytes": 1119,
+      "sha256": "95f9ac24f44f961a2acb34ce02213b0a5335eaac474c98f57f15407a14fc7e2f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_23.err",
+      "bytes": 17535,
+      "sha256": "7837d807e870e0d6e975eaeaf6f394da99fa980abfcc97c7bef353fe7707f6f2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_23.out",
+      "bytes": 1117,
+      "sha256": "da1ac06addea22d7bdaf8e972ed89475dfa73796b7d2a566e3af9e8c0da24b6e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_24.err",
+      "bytes": 9512,
+      "sha256": "8a86eb68c5c8d4dc5d39641e474f1c6614a249042a17a75a1c98c2bbf56b90cc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120421_24.out",
+      "bytes": 1117,
+      "sha256": "d097808b0de21a1229acdd59dbcb3b714a41fb4958b91422c6d4d63024fe22b3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120429_12.err",
+      "bytes": 9511,
+      "sha256": "4c4dabd5bff9b930fcf826529b21e3e5a37b1b88c5f51c72367b40ee89f73345"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120429_12.out",
+      "bytes": 1113,
+      "sha256": "cf3e5259083bc7c6d71754e9911f405d16a00e8d643ba400a55c1338885598b5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120429_13.err",
+      "bytes": 17539,
+      "sha256": "8d6d7269cfbaf391939058c12a9e83fc0ae6790f42e7036c3b4d3470c69ec0cd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120429_13.out",
+      "bytes": 1112,
+      "sha256": "99f386e552f93aa0c246bc3b91c3ecbbfa045da77a1180586a5de9da4123d655"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120435_0.err",
+      "bytes": 18514,
+      "sha256": "8edc9d1a8bc6d373da786b50c53a15ee3559bedfb3bd67a4e588ebc240643768"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120435_0.out",
+      "bytes": 552,
+      "sha256": "73f5022ba064d6cbfafc61d0aa802872c174370d3f5c22e092fe0e419d4cb68a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120448_9.err",
+      "bytes": 9512,
+      "sha256": "d4f1bcb60b11da7c757c2602163d36ede6db25361e3a385471218f6926409fb0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120448_9.out",
+      "bytes": 1107,
+      "sha256": "22185007b028caccf2143608d06a948c6674f3ee268bae4a20eda0707cfd2385"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120454_10.err",
+      "bytes": 17535,
+      "sha256": "f07411b6fee1b40a357391913bc490aff48e676622b1ad32a02f7762897015a6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120454_10.out",
+      "bytes": 1117,
+      "sha256": "46d49f8d2031f0f3216a4c4a6896fc5cb5b907b1e7888973fec6b3c281c0d0f1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_18.err",
+      "bytes": 34025,
+      "sha256": "d2cd849bf43455145472595cfcb7f23f43a71493a697b44c4fce2ac2aaf23ac5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_18.out",
+      "bytes": 1115,
+      "sha256": "4f0b59c13b347a885399b95e9265218759c93070deaffd5edfad13ee1ed9f028"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_19.err",
+      "bytes": 18152,
+      "sha256": "c932712695cb18a3262c7da4a29583ede675d3b4b7ad2ac506ce9d5be0f68b97"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_19.out",
+      "bytes": 1116,
+      "sha256": "b1dd1b9e240a0b7cd2cfaacdb21c04793a6f9585208d0f401ca9547a36d2ab79"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_20.err",
+      "bytes": 26167,
+      "sha256": "78e0e9e25dc70e706ae2fa99e30c3c42d46ea34eee122ddf80809bf234a84f80"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_20.out",
+      "bytes": 1113,
+      "sha256": "9dcf7d86196a390736fcf6e5b25b7308d45acaf4298c0197c4964156efd9b2e8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_21.err",
+      "bytes": 18062,
+      "sha256": "274cc9706fc2468bad9dea3f58a278a4fdc6f2c72683f3f488fa8f3a21c18d3e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120457_21.out",
+      "bytes": 1114,
+      "sha256": "777bbdc989d3d94b14cfd84023ed51c319fe3583118bd55e7e490cdc1afbe405"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120463_11.err",
+      "bytes": 17535,
+      "sha256": "68876abb4f24732651a06077287969f12570e0515bb8efb2093ab7221985fdaa"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120463_11.out",
+      "bytes": 1116,
+      "sha256": "356aa66f647cf2dea4515731fdfbb055804fe908a0b30adc4467546c9b435cfe"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_1.err",
+      "bytes": 27019,
+      "sha256": "0e33e8f382246ad205dee95e19d7ca90e590edcfa109e337077a1253c45d6e06"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_1.out",
+      "bytes": 557,
+      "sha256": "a942f3650910d03079c5b3fe637e32dac6797b36b7dc228de7d2ae656c23fc68"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_15.err",
+      "bytes": 9511,
+      "sha256": "0ad3175523b9c8cd0477e00c943adbab25202da35e991dfbcd8b68449f8762ba"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_15.out",
+      "bytes": 1116,
+      "sha256": "576b617a8a510d3c5ba0ffe627620689e021bd95fc99a5c8da9cb82893f93c3d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_16.err",
+      "bytes": 17539,
+      "sha256": "c95dfd91f7d0de871249bc8778aa29c485f09d831eddd2784f399e678d6971c5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_16.out",
+      "bytes": 1113,
+      "sha256": "afd692d204d9583cb99ff774c704c1413dcbf0ee5a1edeaf03f2012e6b89b4b5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_3.err",
+      "bytes": 18658,
+      "sha256": "c198e8ff824ad6722ab35e3c2cdc45a7231e78f55ff355b99e7418ad7a607874"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120466_3.out",
+      "bytes": 558,
+      "sha256": "0f47ebe56fea605ad806f43221f44880aa70cd41dce8b2ba8c889f1d4fe8137f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_14.err",
+      "bytes": 33586,
+      "sha256": "0fa7db9ddcb64fb2c2885364f1ca6ad5413d24ba347b5ae20222f17479079367"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_14.out",
+      "bytes": 1115,
+      "sha256": "4885c4afe247760b29d1527273181f5c23d879f2d5b3f4becd895e04bbeea764"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_17.err",
+      "bytes": 17537,
+      "sha256": "a1e42feb92acace7ea39fa2e83c1367e8572dcac244a19cca4c774366d34ce39"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_17.out",
+      "bytes": 1116,
+      "sha256": "a975f7b8ca7842a1c628577ee98b4adb34d20b275bf715cfe45418be6da8604e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_2.err",
+      "bytes": 18282,
+      "sha256": "6267bbd78631684812234af0095a2d0f9425dbb91a7049d2d0cfead00b451352"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120489_2.out",
+      "bytes": 555,
+      "sha256": "9d7ad37d5492e061d1dfdd86440c9ffb152bf19a2e6434d159f83cd68184e566"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_4.err",
+      "bytes": 18900,
+      "sha256": "de7e6993473aee85c7bd963183f2d1df66af9f992d873fb87712c2fe341a5be2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_4.out",
+      "bytes": 559,
+      "sha256": "7e973b167a672e246c7cd7d0753c3ee0f12c9869bc5840e03727318fb315dfe1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_5.err",
+      "bytes": 18960,
+      "sha256": "c874620ca93afbb37ad2dd9cdae644bcdf95ea51a9b8d2758bb12baa807074d7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_5.out",
+      "bytes": 551,
+      "sha256": "434245819eec6adfb807db2ff9757859dc5d91f4b0d8e96f1077fa8917cfd680"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_6.err",
+      "bytes": 18573,
+      "sha256": "7ab7945bfb6f7f685299bbad60166b52ae993782dbb539591f759eb0bb64a084"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_6.out",
+      "bytes": 557,
+      "sha256": "5038ab361aa9dcd7277800483aa6a856c8de47c96874b1389349aa162df9dca3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_7.err",
+      "bytes": 18751,
+      "sha256": "2de75bc90f90fb9cac1d00950701292c17fc8ccc48b46284ec1e58d224331b88"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120502_7.out",
+      "bytes": 558,
+      "sha256": "839f126ead55e19de3ca786e9935e6eabb672545b466109f38489b24c18edb39"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120511_8.err",
+      "bytes": 18733,
+      "sha256": "667f662bd2b51026be4a362e4e52c0636aa4dae1109580027df32f260f3dadcb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120511_8.out",
+      "bytes": 559,
+      "sha256": "71c00bec30c2d369aed4fa83717c0538b796ad23b3ba0f0a9bec2e9c75784832"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120521_23.err",
+      "bytes": 17535,
+      "sha256": "b0d9e269325ffaec086b0a2aa5060e8be2e0501715e048ed397fbb6a621d96f6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120521_23.out",
+      "bytes": 1115,
+      "sha256": "0481df3a886aa8f1212c757bb5c08f18e38fa7ed3da5fd66fb12a53380b58f33"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120521_24.err",
+      "bytes": 17535,
+      "sha256": "f2c2b0a2f95dadddbca9e8acb73d97696ab7c2b50126c3986a913e827a28c2f4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120521_24.out",
+      "bytes": 1117,
+      "sha256": "86902687042fff76e83d4fdbcf65784696d9b8f6fd667535ed3ec03b7abd056a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120526_22.err",
+      "bytes": 33370,
+      "sha256": "e1820da7ece5c8ee562fed4a0f337dfcc9cb6334b0e630b4ae4119b921a8a65d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120526_22.out",
+      "bytes": 1118,
+      "sha256": "fe448e35c5f5d1359d1cbd24bb1e0d83b60fd55e50135d80e63870c3d27ccf2a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120566_12.err",
+      "bytes": 9512,
+      "sha256": "ff97ac8c66fca5c3a32e15d83dc9081354dd22a6f6590617cb566c50f2ace444"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120566_12.out",
+      "bytes": 1116,
+      "sha256": "4c5ef2481b28f3c50b6f7a15effd21c07a934f4e6e63ea52df5f58728885557b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120566_13.err",
+      "bytes": 17538,
+      "sha256": "383b4ca19cab995aaec525552f061a50f519af9ef4003ba373d1d32441174468"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120566_13.out",
+      "bytes": 1110,
+      "sha256": "fc0357ff4b38c6cb549709ea86f94a3cc059979d80b892864177195d11b79ded"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120595_0.err",
+      "bytes": 18389,
+      "sha256": "28d1447f80bd612171e25898b716613f17d43e83b245de00a3f11caa685a6bcc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120595_0.out",
+      "bytes": 557,
+      "sha256": "4e8f43dd4091e9b007b6dc0b3b6989e79f4bc42dfcff6b5ed4fcbc92cc5fdcdd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120607_9.err",
+      "bytes": 9511,
+      "sha256": "098709f1b03802002b10be96e0b5924a687eee9f7e82683ddf8e3c00b6ae32b9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120607_9.out",
+      "bytes": 1110,
+      "sha256": "3e2750d0234c4eb32c918ce3228b443cc9b80915b25a5c2708eee7711edcf283"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120613_10.err",
+      "bytes": 17536,
+      "sha256": "5965b4d40917e42595b1131af6d7de29e4e5d8389d9a00b13ba8b52cdb649483"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120613_10.out",
+      "bytes": 1117,
+      "sha256": "44f3adab6ac0f4b3b80fefe7054aa82bba3b4b050afcfe497884ca7118acd8c6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_18.err",
+      "bytes": 34019,
+      "sha256": "13e4a17324e9989a6098b71017888f6b5003051c49a9ebb0984665e8a18a6cc9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_18.out",
+      "bytes": 1118,
+      "sha256": "05636ac4af56d209d68836a43f3b50ac16e2ae76e6be529133d54a8f03ef3c65"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_19.err",
+      "bytes": 17936,
+      "sha256": "b4f48ba0bc78087d28bc2898b08c4485ccb0f10f97ed14359bd60a2c13487431"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_19.out",
+      "bytes": 1111,
+      "sha256": "74bfbd91b5b82dd8946f71112f6fe70289c925106db21c0f93e582d0e4dbedcd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_20.err",
+      "bytes": 18065,
+      "sha256": "a9686207db2b164af44418f7dea59604b1ab369e0072d20e0a043528af3db1ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_20.out",
+      "bytes": 1117,
+      "sha256": "d99270b6c4492cfd8cf519b6004ba4cab2921e7902c2880a48192ea32f00f883"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_21.err",
+      "bytes": 25999,
+      "sha256": "0ab3e2667f80ef401b131d739d73dc739d89ebc645caf8039e9cda88f019f6ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120621_21.out",
+      "bytes": 1110,
+      "sha256": "4a09711a6e2024c4c0111165e528511d0339df4386a8dba173408dd031d4be6a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120632_11.err",
+      "bytes": 17535,
+      "sha256": "4b4b021c2f41b7eb7ae8cf7712dd1cfd713936252165821a6efe9f151838c423"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120632_11.out",
+      "bytes": 1113,
+      "sha256": "3013908a0ac4b14dd6bd3630d2c21380ed9b27d0077b16eb31c41c7a6f759b5f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120671_16.err",
+      "bytes": 17535,
+      "sha256": "4b32ae624ce070a2eb2b5284ed01a40a228a2faf05c63875284bb5f20654f3be"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120671_16.out",
+      "bytes": 1110,
+      "sha256": "b423bde1bb2d8483dedc401efee69718b693334b32b133eb43d91056815b35fd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120671_3.err",
+      "bytes": 18563,
+      "sha256": "01abe3d127993ca13fa6b3a5ee2bf6d3e2208ec77cafae7e767e001781726805"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120671_3.out",
+      "bytes": 557,
+      "sha256": "347e8b54d789747e44e681403d46a004cf4c7e0b9534b8b3e531a63780ee3f0d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_1.err",
+      "bytes": 26244,
+      "sha256": "ff3f815af3303fedc780028b6ec24c232442b8dfcc65be24645bc6617082f150"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_1.out",
+      "bytes": 555,
+      "sha256": "4bb0da96ec05a91ee0c693c9fc6f212880cd4476e1781abf3578508ca447ac42"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_15.err",
+      "bytes": 9511,
+      "sha256": "9e27a9d6404d33373f80f17e92cf4e7c59f6b6cf16ae9c2affa329b25526dac6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_15.out",
+      "bytes": 1114,
+      "sha256": "f5988ee10bc164d10b42472976f308c1c750fadb9637bb44a61bafa51dee518c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_2.err",
+      "bytes": 18904,
+      "sha256": "ae37147ad50cefa6b4447c18f2f228fde76e17fd22304346f6f7754bbd43d453"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_2.out",
+      "bytes": 556,
+      "sha256": "1fc7457e4d8a7557e9032392e2c16ae83ac307c9de7fbfb422bd636cd5f3b696"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_23.err",
+      "bytes": 17536,
+      "sha256": "11facc7570f7aa5918909963d75778bc97bef561c09899be752c113fabde78be"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_23.out",
+      "bytes": 1113,
+      "sha256": "8a2fa9ee9db6c9eebc9db85845823a1f83adf3e1a773c6d1af151c85a7c5c93a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_24.err",
+      "bytes": 17535,
+      "sha256": "86001662474e8bfac2c25d65c20a3b962a8a5b526118dab1d9ec205c12ccfae4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120675_24.out",
+      "bytes": 1119,
+      "sha256": "7102226e8cbc0ba1c1e0395c71151b169ce1659ae9b5e301b29c73e545e8682f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120694_14.err",
+      "bytes": 17535,
+      "sha256": "a7068f97190a60127a50cb068490392d157ef2c336982ff0d37c17fcc6b9116c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120694_14.out",
+      "bytes": 1113,
+      "sha256": "177ec66cbad95425bd880a37029b3bd7d1c617a5f7b08819a1f002e758a69bf0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120694_17.err",
+      "bytes": 17535,
+      "sha256": "a3a313fb50a7dfbfa95fe28eccdb2e0ff2bc97b659e9a70abd1f787bd75ba764"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120694_17.out",
+      "bytes": 1113,
+      "sha256": "71bd5bae211d5075c788b0d11349bbd5fbc7a9a0dee23133d46a548a5cc88268"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_22.err",
+      "bytes": 25563,
+      "sha256": "85b5b5477f940e95fab3dc6450496179e73ac9a9afd7f79f8c740ac4506d5e4b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_22.out",
+      "bytes": 1117,
+      "sha256": "3cbd42a3bc7fdea75ac7c3fd6f16988dfcf9e6760c3f24fcf519d063bd88278b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_4.err",
+      "bytes": 18157,
+      "sha256": "42afbaa1f49f3a65c9b4d45ae9e6fd8a870888f6fc1b726f388d785ed8d6dd61"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_4.out",
+      "bytes": 560,
+      "sha256": "b6d8435865abc23f7a2b23526d5712d8542266e3a7fd1f1ff0d1c44c4a7b13f5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_5.err",
+      "bytes": 19246,
+      "sha256": "4a8d8da55147c6997fde9269966d6b6d7c0993ca97c81ee9c8dab17a98608d92"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_5.out",
+      "bytes": 557,
+      "sha256": "bf79217444e548dc3180f194c27d5bd67d21746ca5b72d9906adbb5314ae7b84"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_6.err",
+      "bytes": 18529,
+      "sha256": "2c41247143b72c3fb5c56dac4cc5b6c21b99ac0b078553182f00a24da8fe0ad7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_6.out",
+      "bytes": 558,
+      "sha256": "ba06600c31acb7e0711b99fb7694004b8ccccd16ec7d714dbb23d8d2ffee4c49"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_7.err",
+      "bytes": 18573,
+      "sha256": "754c43ff7653aeccb6d78643c95ea404af59d4e1ca68aa5f8bab938482b3a2fa"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120703_7.out",
+      "bytes": 556,
+      "sha256": "3960091d02657cc95e6c396b9aeae8ff93a95b8d541f47459689811d90ff1631"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120709_8.err",
+      "bytes": 18282,
+      "sha256": "7c3badde689f1399f6dbc354e2002e772d31934773500b9fa05f3cd86f9f05ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120709_8.out",
+      "bytes": 557,
+      "sha256": "fee515cec67221b54bbd5f8ca5fe5d586f4f28264638a2a20610b850db8181ed"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120724_13.err",
+      "bytes": 17538,
+      "sha256": "7a5f6fe2e5c8d65fed945186799eaee6ee393f8beb259431752184d7fa481d2b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120724_13.out",
+      "bytes": 1112,
+      "sha256": "d4c4c0fec958845cbdfe3df63900800086b1081aa751b7c6dbf40a68792b007a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120727_12.err",
+      "bytes": 9511,
+      "sha256": "7898d8e1b2c41b11904b27047eaacd27ee9e9e51f97c6f721dd5dd95b3910fa8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120727_12.out",
+      "bytes": 1117,
+      "sha256": "44791fcbd69826154d1203e08b69782cd36af2cd547e87863255ccebca31d2ab"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120735_9.err",
+      "bytes": 9513,
+      "sha256": "0674fb8a62b31345ad981a8d7f6c55fd9ace2324fff74d25550729dd9b2ca3dc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120735_9.out",
+      "bytes": 1109,
+      "sha256": "dc5caf0292974c1af506eda5308a69d63e4deed52923f516c57694b6ce17aa54"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120738_0.err",
+      "bytes": 18459,
+      "sha256": "21539a6ed5b3a435197d5d6eee942105c3bcebd989c44463bc7893ca9aac4990"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120738_0.out",
+      "bytes": 556,
+      "sha256": "39599a85ed22dfd272f4a31a937b59626901d416871540d16fbb2569983718e0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120744_10.err",
+      "bytes": 17536,
+      "sha256": "7e33edc3895d7d35af4be30e67984afb65c7e406c508c9ccdf0fca0f56ca6207"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120744_10.out",
+      "bytes": 1121,
+      "sha256": "e51c9ccd1b1f9eb5f211a214573798aee9c675058f69f0b713688b23e21db967"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_11.err",
+      "bytes": 17536,
+      "sha256": "1b03b857716b11e746249bc058f3dc64db3e6b6fbee45014850ecb37cc7bd3e6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_11.out",
+      "bytes": 1111,
+      "sha256": "87cbb61634f38ab147d9c68ab3bdc8b0d012dbb754caad1e9ebd926fdcf486d4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_23.err",
+      "bytes": 17536,
+      "sha256": "5a7ec681d09147e8eafa5b41f58f589233791e7e48ebc78c286d707bd2d80c4d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_23.out",
+      "bytes": 1120,
+      "sha256": "f6a77846c339e23fa6949bcc43784928a0f3c74a9698f9f2cafd20d63f2f7bf6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_24.err",
+      "bytes": 17538,
+      "sha256": "54c6a96a985c2011e9b4b2cd0857f4d18fdfa14cef8b906ada8ca2b083f4335a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120747_24.out",
+      "bytes": 1119,
+      "sha256": "5e933614ab96557265f31800bd3926fc1ee86ef7fb3918d6348ef4e37cb5edc1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_18.err",
+      "bytes": 26092,
+      "sha256": "2456fb4d12b20a2198ccf3009afc9a0b1cadfcdd57d88c245297fed9321eaba5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_18.out",
+      "bytes": 1114,
+      "sha256": "ded696187d054d82a64585c9f728d4bb33e90f1398696f167423682e10780bea"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_19.err",
+      "bytes": 18059,
+      "sha256": "cf1d6d59fb86a9cdf23d7dad8547f737af949c43cbd4519bb6994bd2507eac8a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_19.out",
+      "bytes": 1113,
+      "sha256": "b999678f5c4fee247c133a78ee1a4b3d218d4cf4644980f12c56622ba3e0ae19"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_20.err",
+      "bytes": 26045,
+      "sha256": "4a3361a849e973eab816e793c357e2f130feea6a0b8256604afa8f0e466d1a9e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_20.out",
+      "bytes": 1107,
+      "sha256": "c815c933f3474dfb374b5cd762e635ad242b623d4c420bfeefe4f0cb03a27599"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_21.err",
+      "bytes": 18149,
+      "sha256": "04ae240227bc95fc7da27d55f7cb5e884977f12c2d177e9004987092abb8c07e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_21.out",
+      "bytes": 1112,
+      "sha256": "e856d7ce95f34b435fba904bf79c1d6851e58e8ce97996d052b9d26350903420"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_22.err",
+      "bytes": 25559,
+      "sha256": "85105e2589b9cd85eb389253aed3292cf7d9c4af5cf1cc9432c2c23b107f52bc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120751_22.out",
+      "bytes": 1114,
+      "sha256": "309caa6f74845db3da77d8474118bd707ca49e71a14574ffd9455ab3becc38cb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120760_3.err",
+      "bytes": 19117,
+      "sha256": "393b59b2cd2b836fff23d36dd2bd5923cdbb96fbf9deae899e744b12f90ec43f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120760_3.out",
+      "bytes": 556,
+      "sha256": "3370399849fa13fa1bfb96815c67d18545bb4d9fabdf366b7b9195f5e1bfe079"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120761_16.err",
+      "bytes": 17536,
+      "sha256": "c034b71ee2599816c63efd74ca8b800586d1cc5450a5655f9c693906327ce44c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120761_16.out",
+      "bytes": 1112,
+      "sha256": "ceece13f379e734ad9d4b62606fb3ffc2318bd6dfee69a5f720bc588d46f50f5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_1.err",
+      "bytes": 27042,
+      "sha256": "35d7bd01a86975bc5ce2387c6b3cf848ce39de5bb48143ccc753181ea9e59caf"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_1.out",
+      "bytes": 556,
+      "sha256": "42a5ccb61a31d92652f5322ff695e6c8a1823efd39117407582e891c29debad4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_14.err",
+      "bytes": 33587,
+      "sha256": "f0c4cd62d12e32d752184a01caa4c63d4e94e57a27c9c871c5578ce6d7777bd1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_14.out",
+      "bytes": 1119,
+      "sha256": "b93b1610981d9a369a592b75744191ba50acb6c0945bc67685a3b12bb991465d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_15.err",
+      "bytes": 9511,
+      "sha256": "bc7821d6d3c0802cedb8fb2fe434d796dbe1a65129f4b8d378ad7b1592b02484"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_15.out",
+      "bytes": 1114,
+      "sha256": "3a436f7962c0b2a85d735da9f7b67155fe5a2c98e7c39de4ad0cb92fe3c3f45e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_17.err",
+      "bytes": 17535,
+      "sha256": "1e947acd95666812d09eaf1a994890f11468dfe97e5fbafde0fcbc2cb2a7223f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_17.out",
+      "bytes": 1110,
+      "sha256": "3ea2e30b6eae4ebab0a9d17ff9a80786254056b5638be091a54b7f044da392e9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_2.err",
+      "bytes": 18783,
+      "sha256": "a8a9fdb7d8c56813ca0faa8cc272601853a1a436552e139f6efcf4b7d0180625"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120767_2.out",
+      "bytes": 557,
+      "sha256": "05fbda125c18c7595e60969a08bc8d4236a0a77a21241513bad3623530e22148"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_4.err",
+      "bytes": 18459,
+      "sha256": "9f4f27f4a4c2a7f96631926676dc38a7f56cfb061a1b4cbdd45782a095a3bfeb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_4.out",
+      "bytes": 556,
+      "sha256": "6f43b82f1a9ef91e966e2a975a0b69d9c1169cae124777c0924628a77e6eb790"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_5.err",
+      "bytes": 18796,
+      "sha256": "685aa0bc328b242894aae9ec043f5f6b7b5896a3d857066559c60a585cafe2dd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_5.out",
+      "bytes": 557,
+      "sha256": "d65263bfa3b6b37990a97273e2cc14b0b756c5deb1180f90e07cf727a3f557d5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_6.err",
+      "bytes": 17443,
+      "sha256": "fd3d178e5803a7a98f004a12506c98c888dc4023866ba8c1fcc023062f42327a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_6.out",
+      "bytes": 559,
+      "sha256": "c5c8da869a0f0553053e5ab41193aca16022456d157a266998eb22cc523cf870"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_7.err",
+      "bytes": 18380,
+      "sha256": "70c74451e171fc29a223f71f0f06c4952051460fe1861b55afc2ccfd07321e80"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120771_7.out",
+      "bytes": 558,
+      "sha256": "46e7a216381207477b8f1ec9db5f94e2e71a446dec2ab13db5e9e0d1d05fe5da"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120781_8.err",
+      "bytes": 18815,
+      "sha256": "1609ea074ff0d668875a815aa17add8171663c526411caf8b85174efddc7f2ad"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120781_8.out",
+      "bytes": 558,
+      "sha256": "c1668f59869575d029b5facb620bc4ad60c2951a7731c5ed4468dde426e6190a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120789_12.err",
+      "bytes": 9511,
+      "sha256": "31d08ecebb57e8393acabad8777275a7322a8b87deb04dfbe6d5fe118bb7f816"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120789_12.out",
+      "bytes": 1111,
+      "sha256": "be13e42e832e49576bb7e87a9af42c8903adfcf27dcb79bd2159dda8333650c6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120792_13.err",
+      "bytes": 17535,
+      "sha256": "a1aa44969a22e675d48f026bf92642ee5de4a8a246022f5d5ae6d47088575870"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/job-6120792_13.out",
+      "bytes": 1109,
+      "sha256": "a9c3b7cea6dfd0656af48ff2417f182ec6da643c7f22a2b3e7046c9f13ef68a1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120034_0.log",
+      "bytes": 20881,
+      "sha256": "222ed00d5ceb541293b9a4418149ee4d183e69568ce237c73e44aacd887e348d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120034_1.log",
+      "bytes": 20883,
+      "sha256": "cfbb4dfcf3ef6d08bb76ae60ae2a13dbc80640e915dcb96ed55b58e1eba99097"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120034_2.log",
+      "bytes": 20882,
+      "sha256": "bb212c7adbf356ab90bbaf8545d666342c57ff92dc783644eedb8614407aed1f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120034_3.log",
+      "bytes": 20834,
+      "sha256": "5b98e413b00f3b379f62631fac684e27be06df2dd6f8576007c746ee8989652a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120035_0.log",
+      "bytes": 28459,
+      "sha256": "33ebd84b0fa65b060a7f2e3a5a6feb3a9ab1aba5490d002d4988b41c5edd7c1a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120035_1.log",
+      "bytes": 29088,
+      "sha256": "80e7a3e270e7e70b52b17a9d8da0364b932ec49e848c9923501805163226c0e1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120036_0.log",
+      "bytes": 28902,
+      "sha256": "7b9f963872183aa13719e493f0bb7b11b36e0f8a7201fc5523f06e2053de0966"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120036_1.log",
+      "bytes": 28735,
+      "sha256": "d74699d4338ae0ccc9c9931287c33253140b8592a54500bd61eefa155ea78bda"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120037_0.log",
+      "bytes": 29537,
+      "sha256": "a4cc32e201f45c671d6d4383e43b87fe2bba3e6b4a39c7c06ac946c1feeb9d69"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120037_1.log",
+      "bytes": 28903,
+      "sha256": "81c809f91c29b9fb1d09bf9937c26ddb0f41c64a253220e550d339ea92267d70"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120038_0.log",
+      "bytes": 28826,
+      "sha256": "b3696266d9db10b9dfe5686bae53afe8e83c2e6e58b6a426100bb8fde30906d9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120038_1.log",
+      "bytes": 28458,
+      "sha256": "6392ad0b1f390398e3ac73b3b853547bd53cf9ba5f9ae3cd70fea00396bc15b0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120096_0.log",
+      "bytes": 29090,
+      "sha256": "398c4a61872a2d7124c2c62ee4f2f2d7691105f96d37e608cb9ab798062e74d6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120096_1.log",
+      "bytes": 28993,
+      "sha256": "3c3771f9d19d86e2beb3831b2fd92a379a7161e0038f8227b2b70e54cf4c9e4c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120097_0.log",
+      "bytes": 29667,
+      "sha256": "b45b48f323ca4847b8f47607c7db89bdb9863573ecc00550a4d6d44a3fb71c7d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120097_1.log",
+      "bytes": 28990,
+      "sha256": "93b484d70da8377f29d5032dc025c5555b2a54d09756c58bad8d654a747db047"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120098_0.log",
+      "bytes": 29255,
+      "sha256": "aebdd145064a53a0b77ee5698cbdc08d5e1754318cd9bdc86fad932b12922ec6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120098_1.log",
+      "bytes": 29520,
+      "sha256": "9ea3cca91a7801ca01fa3c25771bf99f0e3e35e0892d791f31441b9f53a16cc0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120101_0.log",
+      "bytes": 29570,
+      "sha256": "609caf88b40cbf31d6d3a6a017f457aacaa1e4537ff983785c5257e82230515c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120101_1.log",
+      "bytes": 29258,
+      "sha256": "8a9bd3253b6af39b21ba28629a9bbb1ccf8c57a66d303d5675623c957e9b8eb0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120122_0.log",
+      "bytes": 29437,
+      "sha256": "b2798fb6d502248057603a8b6719a3af36b6701c017bbd920243c62d98f2545e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120122_1.log",
+      "bytes": 30066,
+      "sha256": "f051df401b9dfc908ebcb96ba89b2885c7889fe257f892843f8b1c556c702fc7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120123_0.log",
+      "bytes": 22788,
+      "sha256": "3f282b265d8250cc9611e08516d8649782db52c14651ce3d31ef2a814b39a822"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120123_1.log",
+      "bytes": 23320,
+      "sha256": "9d08bacf9ba7b50a3cb47a11665df8807b71449afc3feb8c973aa8db8b33c877"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120123_2.log",
+      "bytes": 22888,
+      "sha256": "6c1e09e7f39eed2cf63e9bd83123e22e54ec79fcfb5a501b31da407bbc9bd316"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120123_3.log",
+      "bytes": 23056,
+      "sha256": "c7d5325a85082a7e1ea9921e50a2dcb3d76773e060f7b15d268ac12b84069dbe"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120124_0.log",
+      "bytes": 22751,
+      "sha256": "6aeb0e91f44baeb29470e830bc941b1c7220ae923f4ab8354c345e39d6bcd1c6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120124_1.log",
+      "bytes": 22917,
+      "sha256": "48f842cb3ac4de98184c526526f87621ab70682f2a9129289429eb333313e340"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120124_2.log",
+      "bytes": 22653,
+      "sha256": "402bdd7f5c9a44a72aac01cd743392c4fa7b62ec64b5691ef5ebce17298a55f9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120124_3.log",
+      "bytes": 22653,
+      "sha256": "7dadcf8e30063fe42aa79f10c0a353ec653eac3570fc475da472c1795dd14544"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120126_0.log",
+      "bytes": 22962,
+      "sha256": "74c7c98320fe4debbd697c6f2afe614c470b72742a3619e1e6f25c2577b67bf2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120126_1.log",
+      "bytes": 22962,
+      "sha256": "420a143df7dfcd936887108170b40cb17195be59fd76f9720e7f775e700dfb0a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120126_2.log",
+      "bytes": 23494,
+      "sha256": "79234eefa17e3ee1fd4635b0a0ff0420bc9b12c005084c9e93c53503396f851e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120126_3.log",
+      "bytes": 22797,
+      "sha256": "d9559555661f2b52092732976119e59fdf4d2be1a3c270cb6a96e2a94766ebf4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120151_0.log",
+      "bytes": 29172,
+      "sha256": "bb9e934af2e1e121f036cd8077be7aaab079025085aa1225f827407121cb7169"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120151_1.log",
+      "bytes": 28638,
+      "sha256": "dc53f7500337de6b40efa45204e8490c23cdbba39c43e7b817341c9a4dafc771"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120152_0.log",
+      "bytes": 23320,
+      "sha256": "76820df91c910c9e5972192d11da09db88b68dfcab5c8ef6c9593df24f4998ae"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120152_1.log",
+      "bytes": 23156,
+      "sha256": "09f52026aaf19bb3ca634043b6f6db2b6a9fc0ea565250b41991b79a44c28528"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120152_2.log",
+      "bytes": 23205,
+      "sha256": "94e3b876e126a5013b1e6ae7db66e13ec68fa3a8fcb9cea5eb3006d98ee34835"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120152_3.log",
+      "bytes": 23103,
+      "sha256": "a08e8b0ce3d4e7102189990332faa4e4cf67391548fc6568fcec03695e02a4cc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120153_0.log",
+      "bytes": 22961,
+      "sha256": "9c79b5f3c625389f95a054ead6820b5129c10945b6b7d7546dddea1cb25dae03"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120153_1.log",
+      "bytes": 23179,
+      "sha256": "65d627d1f3cad55ec68ad70a70a840611d500f640f475c40a99f250127f8c450"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120153_2.log",
+      "bytes": 24033,
+      "sha256": "d46cbf9f91bfd14af31ac7fc1d418d2842af07c7c2897aa86e8ee82ef48d1810"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120153_3.log",
+      "bytes": 23394,
+      "sha256": "61f7cb55f3dbbddad2bbd8e7de9d2055365979de7155db4cd7e27c4ae0959347"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120155_0.log",
+      "bytes": 28723,
+      "sha256": "8875f567f84f70cb1269cd07d3826d38772064cbcbf32a7ef06cd1faaa9fe277"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120155_1.log",
+      "bytes": 30326,
+      "sha256": "a6bb46f3c9c98c8cc82c537bb15950c8cce87e90280a579016a37c2878a711b4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120165_0.log",
+      "bytes": 23444,
+      "sha256": "070a925456321324dd50d50e90fb980a6b329b85ff8cdf0259b4e50937add1bf"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120165_1.log",
+      "bytes": 23495,
+      "sha256": "a7bd6216a4ce7dd6fea99fe904937ff83321d59a2b214eddab71b7aac44ffb7e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120165_2.log",
+      "bytes": 23661,
+      "sha256": "8630b151ee61deced31c9acd47ab8ce729edb4a18cde7f93dbd5b2fd63cf993e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120165_3.log",
+      "bytes": 23399,
+      "sha256": "ba33b91f886f2ad9308a3abb8c03b5366f64b1683660d7a341d1302fd3e70f36"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120182_0.log",
+      "bytes": 28991,
+      "sha256": "20eeb26fbd607dc15ac47f3016538bf54520b647c44fcf6e668dfd2d6559411b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120182_1.log",
+      "bytes": 28990,
+      "sha256": "df7c4667b4a2d40e9dc2fb940fca8fcf9d5664d02fef2969efbddb87e26812cd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120187_0.log",
+      "bytes": 29305,
+      "sha256": "c297ffdc922cd31e702484d5fa2558c13a9b702dc29f0099f5d068e7e1020579"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120187_1.log",
+      "bytes": 29357,
+      "sha256": "32c31679da5e49601c7067e156cde384cd18585d831022dffe789286d9707650"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120188_0.log",
+      "bytes": 23710,
+      "sha256": "19762b7e312bac0d8bd8ad6e6ad023a8d5d9e0af2cf1622c1c5705a4469dff81"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120188_1.log",
+      "bytes": 23277,
+      "sha256": "1efaff8bd1cd3474054fb503d1fb362b975123a9a7dfcc1b3f5fa3c15e2fe25c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120188_2.log",
+      "bytes": 23661,
+      "sha256": "20115ab9cbe4e4fcad37f03eeba9e27184ba27cd0d705b7f7c7260acef77ec9e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120188_3.log",
+      "bytes": 23131,
+      "sha256": "047d7ec80217e1be0f1435b5e5577f22973568ce046c7fb6224256874fbb260e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120189_0.log",
+      "bytes": 23763,
+      "sha256": "8c5268da8a598816ba67600dcf7333d90fc2e1b3a53c1367f50d653aa2d570f2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120189_1.log",
+      "bytes": 23132,
+      "sha256": "c0702884d0d285626004a8ef276406bdb7f070e5de6dd569a9ef777d6c981b35"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120189_2.log",
+      "bytes": 24193,
+      "sha256": "775c35ba825e60deca0930a7f8016fb8cfbbe8bfc1516ec4975dc4c89206740a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120189_3.log",
+      "bytes": 23132,
+      "sha256": "400a47f0bb8544962c1a1bb0f1a1a68520334bec6a6cacc4e9663a740fd8d7a6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120197_0.log",
+      "bytes": 29522,
+      "sha256": "6df72968452506568d71ca0a824859257fe04e976584538caf18f1b0640dc0cb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120197_1.log",
+      "bytes": 29259,
+      "sha256": "d72ad4bed5d69838637840e74acc49abaea415972aae1291d999257f0e36a280"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120210_0.log",
+      "bytes": 22789,
+      "sha256": "53abd007ccdc63cb509811448f7df902c79c5c2dd55d00cace8d041bded8e550"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120210_1.log",
+      "bytes": 23321,
+      "sha256": "cb31940d07d3ada3032ab89e4be122c6e9b71414d576fd79dac8ea6236cf0f9d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120210_2.log",
+      "bytes": 23055,
+      "sha256": "789f69280ac99c107d65f7a59080c40a8c419e58905192d014f353b847f3d305"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120210_3.log",
+      "bytes": 22891,
+      "sha256": "16191b1e66918f6609c462f2d7a84c894ea2121a870bfdb76f0b4b8baf2a49d0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120228_0.log",
+      "bytes": 29585,
+      "sha256": "65e1aadf875df7431c1b987a503dcc28a7516d4567c24605264cead757d44b71"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120228_1.log",
+      "bytes": 28784,
+      "sha256": "5d6525c8931de40e23be992ed9a825900b98b1c0929fc2b7791e467b3d902ed9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120229_0.log",
+      "bytes": 23056,
+      "sha256": "13d9a453f3e87a6a6c1d98af51dae7a8979bd7158ee153a8cd45aff4846ee902"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120229_1.log",
+      "bytes": 23055,
+      "sha256": "77702a1c4d0e0ddd63dbab30b855905e8d805966c6908be43efaeed1e46d92c4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120229_2.log",
+      "bytes": 22790,
+      "sha256": "2acf76b066141225b231ebe83472e4da44bbad09aad4f12218075f5fa0568d5b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120229_3.log",
+      "bytes": 22789,
+      "sha256": "895fe0ddf767a121fc24fec1f54e8009aa9e84f0dfa7b3bb926d14886669993c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120231_0.log",
+      "bytes": 29355,
+      "sha256": "ced073ead02976caf21cd195c4fefe23fd8d23d8890916f14641b41925b5ca81"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120231_1.log",
+      "bytes": 29303,
+      "sha256": "dbd35c3df6a4d69ddd89ee6af9c84bc7a9cbe72d9a78692f589cfa702fad582d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120232_0.log",
+      "bytes": 23278,
+      "sha256": "e9ac3043cb6f8b963884a69912a97c1f4502bcbff0f085b6422e04a52b0fd772"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120232_1.log",
+      "bytes": 23620,
+      "sha256": "6343427247e438cfd90644527fe269ace721179517171d15bd76db3742624f8d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120232_2.log",
+      "bytes": 23662,
+      "sha256": "d63c468cb62dd944de6d334c66bd35881853830031a9a29904aa91caeba54f54"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120232_3.log",
+      "bytes": 23496,
+      "sha256": "ae936ff37174592c91130c04210a388155bbcbcb2f45504ce45f2a9e172053aa"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120233_0.log",
+      "bytes": 20358,
+      "sha256": "4eb5e50310c7df4f0c719337333a2e6e0483edb3a4b2c7145765f6b0127555a0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120233_1.log",
+      "bytes": 20406,
+      "sha256": "12def748737066cb32dbedd7012986f2d9a0bf323fab6d00f81f395fde040970"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120233_2.log",
+      "bytes": 20241,
+      "sha256": "ccb6e72bda3929a36d1b5f77239559f153383ef0320b1d41c209188d01c8f235"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120233_3.log",
+      "bytes": 20093,
+      "sha256": "bbf27f66a20f97e2e4c1516f85cab8d470d1b07ff5cfd3a68c020a29486b9aa1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120234_0.log",
+      "bytes": 20626,
+      "sha256": "63cb8de1c0f01cb2175ced18fe871a742430db79a7a0a4251734b4670dd34eb2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120234_1.log",
+      "bytes": 20093,
+      "sha256": "6841ae3a8c0b205b4d6504149980ac82a9bc39eb393d4b785f23dff72bf7d45f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120234_2.log",
+      "bytes": 20358,
+      "sha256": "e0b8cf070038a084eb9ed21595ef6b64605c9e864868bc9b25d9f8ee76c0123b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120234_3.log",
+      "bytes": 20141,
+      "sha256": "e3eb6bbe57b82ed108633ec7a930a6ae9bc3d812d16c8dcf910d883673b2d559"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120235_0.log",
+      "bytes": 20236,
+      "sha256": "861e4d092215863f0f02befb8931f2d8f6b9561895293578bc8803078a459b8e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120235_1.log",
+      "bytes": 20068,
+      "sha256": "fd70a01d86e8b102d17889fe60b3cbc5956d7dec59bb5b36487f0a48b895c9ac"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120235_2.log",
+      "bytes": 20765,
+      "sha256": "4f3298cef7d2ec8541cb55043fc98e480830176890cc3370c2b8462df1aa7024"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120235_3.log",
+      "bytes": 20234,
+      "sha256": "c2495bec42a3b9ae8bd6e923c50285162c527bce927527706b96f5bde852c0e3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120236_0.log",
+      "bytes": 20275,
+      "sha256": "a4e4a1bd5c64eb0680b64713051503d475ef68ba4f9dcc35312bbfba9e958c5f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120236_1.log",
+      "bytes": 20277,
+      "sha256": "bff7645948d4a5d8af4580e45f4f254e183b158f1385124b428c0305ac24c48a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120236_2.log",
+      "bytes": 20277,
+      "sha256": "f49fe82a91ccd2d5dcfaec9c554a06c92968f5b3c34c45602f65aa3775ba330a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120236_3.log",
+      "bytes": 20011,
+      "sha256": "fe7fad79cfc7d3b8494c447615c7161b17af3af072b188784fbd5b6c213a42c9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120237_0.log",
+      "bytes": 20961,
+      "sha256": "f5e6d7397f3fc028ca22f5e4c873aae1f2ee90f7b22b8b18fad82134f079b513"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120237_1.log",
+      "bytes": 20964,
+      "sha256": "20872e624d3ad2888a9746ae01ee1bf59e7e7d4e095a63fa4993bbb286d6429d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120237_2.log",
+      "bytes": 20961,
+      "sha256": "f81463602370defefd2681ca49018f3c3fadc8b7c4eec00c6a027ea88cc48be0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120237_3.log",
+      "bytes": 20962,
+      "sha256": "867cc9a3833734eaadfbd99b30b243a34cfacd7698bcf42d6659ffbc873d54cf"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120238_0.log",
+      "bytes": 21228,
+      "sha256": "1037758d29ab93f77a82c2dcc159afbf22355541b576b3c73a5e654b7967596a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120238_1.log",
+      "bytes": 20962,
+      "sha256": "80e4b69e6fc52ff9a493a48ed326ca4132c45f62d3b0169e12dfde3b41fc2b70"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120238_2.log",
+      "bytes": 20794,
+      "sha256": "329c2e3db8c2d2160c205ebc8a88f1d6694a5b5ccd1f47c8d828fe56a8bb1d00"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120238_3.log",
+      "bytes": 20694,
+      "sha256": "4c3682bef8d245bf85a54e21d0b434e8506d5c01919b2f8112f72591017567b8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120249_0.log",
+      "bytes": 29621,
+      "sha256": "fe2b7d81691dda804dc02cc69e69f304df2cdb0a407af2af7310580db2dc6021"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120249_1.log",
+      "bytes": 30107,
+      "sha256": "c7700006840a5d9cbbc61ac687cefd70776cb1673a9a268fce4193e2ad5f265b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120257_0.log",
+      "bytes": 29259,
+      "sha256": "1ede28f69910254243f98ec1526bf20f42e682c7dade63f62dccb865f2dd02c7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120257_1.log",
+      "bytes": 30051,
+      "sha256": "5eda23fd0c03212372458f93cc6c12e2af3440682372d06683e0bb3949661e97"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120260_0.log",
+      "bytes": 22651,
+      "sha256": "3bc237cc3ffc6b67aa8c8131d73e70f46d47f90c2d5c319abfc6e390e9f76550"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120260_1.log",
+      "bytes": 22917,
+      "sha256": "fa8eb6d7e5ddfafbab496fd6dcd18442a53d64357a5f6da6811ac2574c91d72d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120260_2.log",
+      "bytes": 23330,
+      "sha256": "f125d28e976f0cb3c1f7b4702046b444aa896f3ddcefe422c6e746b9e620eaf1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120260_3.log",
+      "bytes": 22964,
+      "sha256": "139205955197d95d83c738df9ecbf054c970f10f82062ff47c00d73171f34e71"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120320_0.log",
+      "bytes": 23225,
+      "sha256": "814dc83d1a96f8f46cfe8a18e14c62cec9dfd5280751730ca89143ffdf3342fc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120320_1.log",
+      "bytes": 23227,
+      "sha256": "a713bdab25a270b604d7cdbdd00a2cf606e39a611153ce61b7ae68cc19d9602a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120320_2.log",
+      "bytes": 23061,
+      "sha256": "8b593c57e9eaf39576e10889cb3392ee68d464c8fea61c1a7d8de6165404e8b5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120320_3.log",
+      "bytes": 22651,
+      "sha256": "78b527ecb8208232bf35537ab25f9c6361bf55ac2c5389868e279314354d6b44"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120337_0.log",
+      "bytes": 22912,
+      "sha256": "22ec3e538f329a1a167f20fdc552258763b77565e7c0a709cbca1a939a886d8c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120337_1.log",
+      "bytes": 23178,
+      "sha256": "d6c62ed5f3121435fb19bd6b22833e92828d9612eb267d8e395d6546ebe8bd1c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120337_2.log",
+      "bytes": 22962,
+      "sha256": "b48204128923478f7b380103ce92b4a215466eefaac1c1259ce2c9519c117b68"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120337_3.log",
+      "bytes": 23128,
+      "sha256": "d19c7ce2127d56af91617b5bf4a7046ab9b1298f15f174a752d05b3a58113e2d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120339_0.log",
+      "bytes": 28459,
+      "sha256": "71f328a32b57bcb54bab39e81ee3ba0d5c83684b6bd6bd50b68adfd0b95b8128"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120339_1.log",
+      "bytes": 29088,
+      "sha256": "9999661ddaa5878b5e228aff9c20991ca0b44df3c747e02773b4a7895971c639"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120343_0.log",
+      "bytes": 20932,
+      "sha256": "d4ca15914b6f7db42ea2029d82283078ac7b6b8af9df0e36789ad9f29a625697"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120343_1.log",
+      "bytes": 20833,
+      "sha256": "2ffeba4689937759cc706dcb852ca804538fb9fbe0bd4b7e1e3e7184ccc894f7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120343_2.log",
+      "bytes": 20979,
+      "sha256": "27554dba6cd984a35cb5681879bdeae0aed77e9c4f3105bb9789bd657ff28543"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120343_3.log",
+      "bytes": 20832,
+      "sha256": "d018ce9f595384066a65d25c99fdf44c04f36f1635ba08384c193e96700482fe"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120344_0.log",
+      "bytes": 20958,
+      "sha256": "bb6a92c61787aaf7365d4212cd600d41636f8a611cf07638b01b0ac66c963c0c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120344_1.log",
+      "bytes": 20793,
+      "sha256": "ff5725b314599f272c953fc845f9c29748c8f615181a7236daf9efe7c2fdca0e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120344_2.log",
+      "bytes": 20960,
+      "sha256": "890d46c75546ff7f0e42ebcd0eed2d69047e8ba1134cd6ec47b3ce8a32aa0401"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120344_3.log",
+      "bytes": 21005,
+      "sha256": "ec6d7cfe629d338b4749e6798d5d32261ebb7bf3e1f41e64631f8592999ce4ee"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120345_0.log",
+      "bytes": 21227,
+      "sha256": "088c4ec41235deb060874366af5bd3b436d5f6b905ff05f179e681afc1d3c82d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120345_1.log",
+      "bytes": 20843,
+      "sha256": "fd23dd8e4af5a3f54b0bbfa4fcaa6a7fe63e0cf0db82ca0273537cc607e5f144"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120345_2.log",
+      "bytes": 21007,
+      "sha256": "e420e2e3deca0305f380591d35f128ef233d66b80bcdce598cd4416c57549b2a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120345_3.log",
+      "bytes": 20959,
+      "sha256": "98ded02b6468c82437b8c58494add2fc35eb5c1639051ddad74a468e64d4e82e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120349_0.log",
+      "bytes": 22782,
+      "sha256": "ba12cf58ada260878b30eb28f7d1ed0851b33d8bc4406b05cc6f4cf507ffe072"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120349_1.log",
+      "bytes": 22887,
+      "sha256": "0035d575945170ba501e881a05612569544dda744f9148772d98fea9e3e7819f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120349_2.log",
+      "bytes": 23053,
+      "sha256": "27582c80483736b5dceee236e374cbf5f5dabe7d1e4b0d5a0b8a898cc66e361c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120349_3.log",
+      "bytes": 23052,
+      "sha256": "45c35451ab30a1b1fe926f32d1e4ad367570008a84cc107b46aba99200833fdc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120352_0.log",
+      "bytes": 20067,
+      "sha256": "152542317d1f32c4b96117f071e9fab71be98130eb5c17ac0d32897286ee2c14"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120352_1.log",
+      "bytes": 20068,
+      "sha256": "d0fb3c6db0b5cb9e97b128495669f1220e5bdcb6ac84a14de12d9085a054ca37"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120352_2.log",
+      "bytes": 20235,
+      "sha256": "fd2d87cfbc2cfc8bb61ce804c03347276eed86639201ef8ef8a0732cbb5f4c62"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120352_3.log",
+      "bytes": 20233,
+      "sha256": "74e2d8be98eae3a48d04f86c121c4cfc9a66030fb63c443393c4f32e1a43cec2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120353_0.log",
+      "bytes": 22960,
+      "sha256": "2c91fb24ad5811860402a00c295d5ac8dc461c43851bc1e4b35d31445ddfaf29"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120353_1.log",
+      "bytes": 22913,
+      "sha256": "861e0b02a9303d874c5addb2ba464161039f411d3b8050d89de7e165459a4733"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120353_2.log",
+      "bytes": 22530,
+      "sha256": "b541c5e6a1e1f359f09221f044c8c015f79abcb0c13b402d2372a30e12a14121"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120353_3.log",
+      "bytes": 22648,
+      "sha256": "70a06f87a04aed60da72473a898a056e395026546bf4057f488206f1419772a6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120354_0.log",
+      "bytes": 20232,
+      "sha256": "ffb6e01d6207e59994e44968382cfec69c937951e4b77ffffb1b72bb671431ea"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120354_1.log",
+      "bytes": 20233,
+      "sha256": "cf234f19a6013675ca3f2ad6bf4369c5dfa2e5d39dc520b8976096e64b9b7810"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120354_2.log",
+      "bytes": 20113,
+      "sha256": "7d83926bf27cc90c961d5248e9ed8d1b8677d23994b8723ee97ad17f32fdf002"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120354_3.log",
+      "bytes": 19803,
+      "sha256": "2549e23e8e6b01fd9256382f796a08c47014fdc4191bf46a8a747c83b346f01e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120355_0.log",
+      "bytes": 20624,
+      "sha256": "18c15d00f8185d448012e43389152282b08d2baca280c1d92a02fa22929ad5b7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120355_1.log",
+      "bytes": 20091,
+      "sha256": "0087408cd3271e15c831fe33153b40210a0ad4f48bd153ef498000228b71d484"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120355_2.log",
+      "bytes": 20190,
+      "sha256": "a7bc2bacede26a15550c5af6e0f767cdd5064d92763221db563e349429fbb6dd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120355_3.log",
+      "bytes": 20139,
+      "sha256": "4e8c10db288c702acc1c860acc43a602b2f6a5617857b6524a4bdadffb921cbe"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120356_0.log",
+      "bytes": 20358,
+      "sha256": "5991944b91bc961ace16c78ef55a2c774e8e7d67a72ab2a78ebe27c704dc0dc7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120356_1.log",
+      "bytes": 20356,
+      "sha256": "baeae63e2b4cf7b459119a142504e0e3730719d7f116989f2d53e55e2aeb308a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120356_2.log",
+      "bytes": 20937,
+      "sha256": "98f38b079714617bd797af6d5e94927ef883d76338451dc4ce9ab3d7e114fc27"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120356_3.log",
+      "bytes": 20356,
+      "sha256": "2b81680dc47e5f205aaca0ba3babbf4f0246215d6751fb850d11ef4ce946d8b3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120359_0.log",
+      "bytes": 23585,
+      "sha256": "b6db58a3233d9e49e94cbb57b328320fe64ebac12ace859680e5d55d91aa7aab"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120359_1.log",
+      "bytes": 23809,
+      "sha256": "08e0ab7d47de0b4147667037a9a755cf31a15f5854ac17d56009a3c2747cd975"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120359_2.log",
+      "bytes": 23803,
+      "sha256": "ba176f9ef2624e7d6f84aff255fb971de7679403e13b84be2942452d4717c4fd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120359_3.log",
+      "bytes": 23685,
+      "sha256": "d556a3e720d23e0c39b4e142c56c3c30ebbc9edf9baefe206cb60f26a0c88e91"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120360_0.log",
+      "bytes": 28989,
+      "sha256": "0c23487f6866defa27dda09db6ec3b2111e29ef6e72a0d8bba24aa17dc3675ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120360_1.log",
+      "bytes": 28869,
+      "sha256": "201e5663d15e45f3365f7aa8757185ef6af851cde196de417a3eca77e0ecfca1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120361_0.log",
+      "bytes": 29535,
+      "sha256": "a2d6a62b1e3477244de6c1929b5bc3abb717360597ae45d21145da07ef77c11c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120361_1.log",
+      "bytes": 28949,
+      "sha256": "f9e6f9381c5a5d3fe464e316270c1d077df8dc69534ef75bb53be91e9f6ac992"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120362_0.log",
+      "bytes": 28873,
+      "sha256": "4576201201142bc9b864f26b657c01edd3b6e0b89cd315689694131b3c9662d5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120362_1.log",
+      "bytes": 28460,
+      "sha256": "a683da7e9c7ead9fa17067d99b56ce1400c66cc34c596218f6f77f92aa628814"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120363_0.log",
+      "bytes": 23394,
+      "sha256": "519597fe22b0f9a95a7fb5d06db36de35d92e4663cc6dd07fc3c1cb822c21c14"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120363_1.log",
+      "bytes": 23228,
+      "sha256": "d19a56293cc26f59e5d06ce04afc84736194696596323c352312f02ae189226a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120363_2.log",
+      "bytes": 24465,
+      "sha256": "2aadd9597611ab816b67b588bf9636d5627cf0981fd02ae24259ed08f274cc4c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120363_3.log",
+      "bytes": 23396,
+      "sha256": "1b02ccd304f4f9ce84540a0aacf66bf8e1e4d89306da865ba9c307b13cf81325"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120364_0.log",
+      "bytes": 23804,
+      "sha256": "1ff4a5d33c571371d6216c5abbc8d1bf6d80c4e0ffb2aeb3d9469c6eece76939"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120364_1.log",
+      "bytes": 23536,
+      "sha256": "574f9f5236b5993890750668a13997372e4752ba486941c5be5caab8bb80f83f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120364_2.log",
+      "bytes": 23683,
+      "sha256": "1a66ab526b3c2d3a5ac5e73f168230530ec63c827dd1250a6920fc0446fd6bb8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120364_3.log",
+      "bytes": 23270,
+      "sha256": "6ba3a6bfd2772d5ed8bc3b22070a79b1fac822364781c700a4005bbfcb32d3bc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120365_0.log",
+      "bytes": 23927,
+      "sha256": "8be4408b605655242363cb2a44a7753fb804e2592169ee6e7526933b752d4709"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120365_1.log",
+      "bytes": 23177,
+      "sha256": "0ca220227654ea1294454bec877cfb049923a227ec1a25a0accaa03a599299b8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120365_2.log",
+      "bytes": 24191,
+      "sha256": "287f2da1b00979fb4b589b2ac2ec352599a06b504e5f76e8fa2bf7a1f39f30b9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120365_3.log",
+      "bytes": 23130,
+      "sha256": "429aeaabc4f08bca6f1ac7a487ddf923285edf9cf1c4ac4d4b1a7db464664971"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120366_0.log",
+      "bytes": 22916,
+      "sha256": "d44a8d17d7d7eb6ad74ae62f0a3f6ce80734481bc40c50e2ecd2b34fb1126e57"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120366_1.log",
+      "bytes": 23014,
+      "sha256": "97b8ec64cb5673c55884bb84557273754c32413653b0f726f69e57a51b426f73"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120366_2.log",
+      "bytes": 23495,
+      "sha256": "7ea341ce20e94ea4ce173e36256f8250f075ab266159ae87b7d3eacaed136245"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120366_3.log",
+      "bytes": 22917,
+      "sha256": "571516c8bc17b8dbd2319fbb3a0dd94a1fc27aa93c636b1c684460b2b1f30ef8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120367_0.log",
+      "bytes": 29401,
+      "sha256": "2ca4d9ff82c8e2f7700b3fd4ca72ce2e9da5e9bb333bacd49b3fb41e8946baaa"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120367_1.log",
+      "bytes": 29255,
+      "sha256": "a9097d6b441ede65c3e8eafe362a2263230d401f567c99272b3b7c6a635f971a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120368_0.log",
+      "bytes": 29667,
+      "sha256": "5d367df4330f2b9b7605f28a72c2b9c3c2baaaff7a2a5b39e87c41b1e6df4d59"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120368_1.log",
+      "bytes": 28988,
+      "sha256": "dac337f8f0654a4883d88539302bcbf26ebb6ae8328182bd4251154acdc69078"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120369_0.log",
+      "bytes": 28993,
+      "sha256": "c4be69966f87132f8308cfe41a593ecd43db81c2f3b325878e0b09597e7d9707"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120369_1.log",
+      "bytes": 29356,
+      "sha256": "76f6309282f519d6b8fd31ffb82b21e1591c245cce36c22c8e165cafca118c7e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120370_0.log",
+      "bytes": 29138,
+      "sha256": "11a319c106b2a74a339ff0ea4227ae285c0adf3688a743d6043a2f970c4e68e6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120370_1.log",
+      "bytes": 29258,
+      "sha256": "ad309db20240de3075c674365e6accdfadcd7658a732cf70158e685004879e8b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120373_0.log",
+      "bytes": 29258,
+      "sha256": "f3da6a8d6b9b43b5e0179630f500cc091d1b897e05d5ee2e75cc9c52bb88f5be"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120373_1.log",
+      "bytes": 29885,
+      "sha256": "8935647da4719023a5695b7a310c8d575b564c3aa896e6b29f7a423c15f521eb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120421_0.log",
+      "bytes": 20834,
+      "sha256": "4eccac751be5d37ab34e0517485be129d42b081090e50bde4c2a96cd4adff45d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120421_1.log",
+      "bytes": 20670,
+      "sha256": "c12273f57668170e1ff08e7937474194aeed8baa2284bb953c00d0ec8c2b68f7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120421_2.log",
+      "bytes": 20835,
+      "sha256": "26264d48ac213028803f4d8533d691f372be85cc05e01f18f72f66ded03a6098"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120421_3.log",
+      "bytes": 20834,
+      "sha256": "08a2afecf67963e243f8cd81954edcda28d4f21ff424ee6cc146bb72486065ca"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120422_0.log",
+      "bytes": 20834,
+      "sha256": "6d6b05ef30f49229ab5c12e45890c3d4af578d855f8f8f94d18cd3c37e369eb5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120422_1.log",
+      "bytes": 20668,
+      "sha256": "b12bc7d019868a9b90e980cd09fa7e3a6e03ff5696310250dbfad7ea6ed6fed4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120422_2.log",
+      "bytes": 20667,
+      "sha256": "cdbc1bd3326a305a38fc6067f6426024da5d7b6c305e695c1914942cac12b4c9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120422_3.log",
+      "bytes": 20932,
+      "sha256": "50962288b02e76be1dfd685d556360f6e31082dd8858d501a22d7cf135fe96b6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120423_0.log",
+      "bytes": 21146,
+      "sha256": "b50e4e39e7d5bc0dd7011543415ee7fc283107092258fbf35dd3fe0665f2ad97"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120423_1.log",
+      "bytes": 20834,
+      "sha256": "aff87c7e5f2698ae9e979a933b9af27f812e960a9bc4dafbb54cf14cc9de2d8c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120423_2.log",
+      "bytes": 20712,
+      "sha256": "0d56439165ad20ba7a9d7feb60aee36f315ebe1d83b9d4bd2f89c61237825259"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120423_3.log",
+      "bytes": 20567,
+      "sha256": "138e9b49474724711070f147cde01b0c676f769d2cfdde1411ae53dcc8041c67"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120429_0.log",
+      "bytes": 22649,
+      "sha256": "78e466d10a98708af1ceb4240bcc582b943b24d1078f4d6244d31a59be915b72"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120429_1.log",
+      "bytes": 22750,
+      "sha256": "03c4b66b91120e7db402376e686089982d7659712c07bc8e7fb2a2af7dd1c93e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120429_2.log",
+      "bytes": 22910,
+      "sha256": "a95ba9495ba128a26628d6eed5542023b01384745a7246f3aea88ec6ab572f60"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120429_3.log",
+      "bytes": 23130,
+      "sha256": "da90bd265e1d559e2e174aea8739bdc64082c3d1d16277987d3ca5c215642ae9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120430_0.log",
+      "bytes": 22885,
+      "sha256": "7e7f20f257ec95e603f46cb88a96da9e45f78f6f146e683fbb64bc635fa54949"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120430_1.log",
+      "bytes": 23053,
+      "sha256": "ee842622e86791c64e26cebf4377be42537b3fe37ebbe2762753fcd5cbfc9306"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120430_2.log",
+      "bytes": 23055,
+      "sha256": "783221e8b62fbb1867727f776ea331840aab23c24c6f9822f50caa7492aa55ef"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120430_3.log",
+      "bytes": 22835,
+      "sha256": "52de82a693a906a5e797637692b9eae21a88198b3b5437f923dcd157a2e9482c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120435_0.log",
+      "bytes": 28458,
+      "sha256": "ab6daacb1010fbfa14b3ad160985bc94a14a2f4f73a54c04a4154006e104a52f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120435_1.log",
+      "bytes": 28825,
+      "sha256": "2b0b5fd3b92ce55b34c2e8f49421acdfe5de819c7cd8f95d15d5a12f33b57018"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120448_0.log",
+      "bytes": 22649,
+      "sha256": "b671c613dabfa2f04bd7c863b4854f04370542876b731706578bef02783cdf25"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120448_1.log",
+      "bytes": 23179,
+      "sha256": "1de24ed8f3bfba3a7644eaabe47b23f2d7d066512dd2bd5135802557d324d821"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120448_2.log",
+      "bytes": 23012,
+      "sha256": "e14b298b21da6d477a671fcd50dd84bdf3cfa38d64ee2dd2d43f9ba0c5cd45db"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120448_3.log",
+      "bytes": 22962,
+      "sha256": "69fee4270fa1316b593cd361c6e74a2961b83f758c0428827ca2502c3d81634d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120454_0.log",
+      "bytes": 23101,
+      "sha256": "de3003d31e51b0d185f9da9e34e69b301124f08a911565392d37bb6f22558bcb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120454_1.log",
+      "bytes": 23053,
+      "sha256": "0df872c86e3e09dd8a31784210dc1365e9a58f2a63402c82b4ca8ac3f2353a83"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120454_2.log",
+      "bytes": 22836,
+      "sha256": "d7c4eb3e9098d2dc64cc9bcb760e409808f420ef2d34b2c6e4acb60b23fb80bf"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120454_3.log",
+      "bytes": 22787,
+      "sha256": "d3b37cb71ea44eb1308fdde441a897f97b46f6fcd9b777b79537b4f96da2ff1a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120457_0.log",
+      "bytes": 20067,
+      "sha256": "b342d6d4bfdf10b46973f83aabf80c0ef2d5f43b54b77c0629b961df3cf815d5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120457_1.log",
+      "bytes": 20498,
+      "sha256": "77a46a07eafdf85dfccf90f57bc7031b11a81f0db459ba7032e808d6827baaba"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120457_2.log",
+      "bytes": 20234,
+      "sha256": "edda845fa55006e908d95f25df780d6a3ff3327d8ebc707fc1785e882d598112"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120457_3.log",
+      "bytes": 20233,
+      "sha256": "3651b94dbc9badb48b8e0839a85ef79772f33391f90c20632932108e9e348304"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120458_0.log",
+      "bytes": 20233,
+      "sha256": "eb8f65a75767a6b4bc45869f40eac4e9d90c0cab713b780fe7d51002654062b3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120458_1.log",
+      "bytes": 20279,
+      "sha256": "d9db1a24eefefc93e9119238f302ddaa2f766cdf738561c813c53d2e8bbd6ec0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120458_2.log",
+      "bytes": 20232,
+      "sha256": "ca1d553c000bb78a092ef6dcd6ebf771f131877ac250299786a427659784f486"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120458_3.log",
+      "bytes": 20279,
+      "sha256": "d21961b974f5a424999702855e02ed5facc6aa9f387f8da3e886ec3c04760c73"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120459_0.log",
+      "bytes": 20672,
+      "sha256": "0d574a2adbc4058e2fb75e7c6e78f4c54f5490bcf473b161640783e0d43eeb9c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120459_1.log",
+      "bytes": 20139,
+      "sha256": "0264a22eb0339eec8097988eb4f0f27744cd35623a75c52176257e59c490a74f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120459_2.log",
+      "bytes": 20356,
+      "sha256": "39919b52cac2ae5ce926996ac768eea0ce546a4a251941be322effde9e010890"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120459_3.log",
+      "bytes": 19925,
+      "sha256": "0b368bffc94cfc6393f85b5ce5ffe4af132c1af091aa28d9297c2a3a2886c49a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120460_0.log",
+      "bytes": 20406,
+      "sha256": "47c645473272645ab02b655da5e8c3020abb9e2b32072117e9fce9bf804c57a9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120460_1.log",
+      "bytes": 20357,
+      "sha256": "44df3d27b4d5fa980dc72d6dc24e3474e8e88a8556ce3aaef7af47c59b1a3932"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120460_2.log",
+      "bytes": 20889,
+      "sha256": "17154455c1796c6619d64ec43a6a84090a704e5a1f3a25959371b9de7faa40e2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120460_3.log",
+      "bytes": 20356,
+      "sha256": "4436aab7704eb2fde1ea35566aaf4d27f2d19d304d9dbfb06877f8ebb07f605b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120463_0.log",
+      "bytes": 23052,
+      "sha256": "97bf490c55971bac70c3df72a5509c4775908c5e8dd6f5a2037269267b591d1f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120463_1.log",
+      "bytes": 23318,
+      "sha256": "27ea064cc3da94131cd554825bfebbcf242955c6453141adb4e6ef64fed1e8a2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120463_2.log",
+      "bytes": 23587,
+      "sha256": "11c28937fe760ca5fe2bdbf7e5b1efeffa67f80402a25f2396b5f51342e8bc26"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120463_3.log",
+      "bytes": 22935,
+      "sha256": "29d69934a7661e35553ee48e365adc373152107a198a619223e5ff801f7f4358"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120466_0.log",
+      "bytes": 23762,
+      "sha256": "3384b3b90ab4c7a00e0f1a3814703b983e46df0bc3b57f131e20f6e1db1d197a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120466_1.log",
+      "bytes": 23178,
+      "sha256": "65df5880f45963b460d194a5b699fbfa1849b00955541014884b7278ac1878cd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120466_2.log",
+      "bytes": 24239,
+      "sha256": "30032402a78e5ea2dee5af1352e9bb2956f27874e5bedf7909eca1f5c0a5643a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120466_3.log",
+      "bytes": 23131,
+      "sha256": "97bfa179559b94b44e305cbeddc58da408367828ddf96062a6b90f56e95ab597"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120467_0.log",
+      "bytes": 29166,
+      "sha256": "b0faa1ec96b55a03edb0454dc4258086072f38a638377da9471ba062c654a7fb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120467_1.log",
+      "bytes": 29047,
+      "sha256": "ad3b73e8d46ee15bd14fe3dfa91c3bdf7c9589c3d7407b3fe61b0cfb48b45d35"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120468_0.log",
+      "bytes": 29003,
+      "sha256": "4ed9825262dafef36128931104dda59357f4bb1fde6429ea73d1af79170a1980"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120468_1.log",
+      "bytes": 28634,
+      "sha256": "d6baeb0a7a3b1e8004855ad8723585636a98c9fafae6f9df52335cd3993c695e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120469_0.log",
+      "bytes": 23661,
+      "sha256": "9274335bfbd2e20793ada4228beb6c0f745e98f68831e88948b1d7de0f7fb60a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120469_1.log",
+      "bytes": 22964,
+      "sha256": "76ce8d833aa69826f4751338dba7d4840ff004899a93cbdd3ced95374077c427"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120469_2.log",
+      "bytes": 23397,
+      "sha256": "f9f8f0960c7c6dd826b712f284e46af9507d033ea1ec498b84f1fb75bcb8990b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120469_3.log",
+      "bytes": 23394,
+      "sha256": "49b0231f589894ffcde853aaf7a0626ac2834f471740eafab840359ee4837e68"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120489_0.log",
+      "bytes": 23583,
+      "sha256": "8a98aeddf68a5b293a4f098e44e995668e275b7e91e8189592d3a43eb595c00b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120489_1.log",
+      "bytes": 23594,
+      "sha256": "defdb535801c2c8379202493a22f0d87447cb2d48c6d01e997deb903189507be"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120489_2.log",
+      "bytes": 23803,
+      "sha256": "26a762ff6f7aefaec1fec821c5113312ad920e0a93cbc37fd215d9bfbc95e58f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120489_3.log",
+      "bytes": 23802,
+      "sha256": "b5cb5191595f50bda5f8e8d935f97e6159cb7f6a368711c913183514013029c8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120490_0.log",
+      "bytes": 29404,
+      "sha256": "78ab253e4e09c4d33dab2ceadc3545d21ce6d674a1c1cf66e90b6b65757fc809"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120490_1.log",
+      "bytes": 28988,
+      "sha256": "7bc838cebfcf681884a3c143c0d7ff724b9d09a7bba7071e935e26bd1e81ba41"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120491_0.log",
+      "bytes": 23537,
+      "sha256": "24a70ccb4f00f58614f796b7c8ac41118bcbda22efa90f917a64001b7b5039ee"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120491_1.log",
+      "bytes": 23371,
+      "sha256": "9e62b133179bdb45aca0e5c5c4040a7a7aa6429469d1dcbad2705b54c74cedd3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120491_2.log",
+      "bytes": 23537,
+      "sha256": "4e490e1816bd513ac88729e78c05f60c956fdf368637fe6718feaa0274d2d0f5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120491_3.log",
+      "bytes": 23539,
+      "sha256": "513b6bf43a70598787b32890924fbce00057ab0677f13c97bc5a23084afaea89"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120502_0.log",
+      "bytes": 29701,
+      "sha256": "08e29ec541b62a57b192c1a8d544b0f5bc59efe63012a73fc06d7be3571af02a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120502_1.log",
+      "bytes": 29435,
+      "sha256": "6391e6871b95585436b1ed2285d016ba111b911aa39135c802f0d7336130b01a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120504_0.log",
+      "bytes": 29353,
+      "sha256": "4957e3d94cba8ffac4fb24dce116ad1edabbec074c5baa3f83033a5d71ad352c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120504_1.log",
+      "bytes": 29301,
+      "sha256": "b23c61a08ed4972b98e4317b158e2e78950d37e387c695ff2ed006b0eb2c3f73"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120505_0.log",
+      "bytes": 29801,
+      "sha256": "22f4fbf2e0e1aae89799e6fedb46e7a486f090b42748c37dd05d4721f6bd198b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120505_1.log",
+      "bytes": 29168,
+      "sha256": "34ef61127bd793fd7727a514c5f23b83e097bd61cbff872e0a3f0a7867bd08c2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120506_0.log",
+      "bytes": 29304,
+      "sha256": "18cc5b18a4e55a761e8bda890b7988af6ac7d8865904b45a7333bb51d49fb867"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120506_1.log",
+      "bytes": 29522,
+      "sha256": "ee2ea5bf36d6ea124b18b02210c5f82eb7a2ac8989cf953dd8766d9804ed38aa"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120511_0.log",
+      "bytes": 29258,
+      "sha256": "4a1b57bd79d02fcc225a61d80578dd6f4d9c974774c103e0e44a48cd241b29ee"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120511_1.log",
+      "bytes": 30050,
+      "sha256": "b63f580d36f5448927373815300f716da36cdc5f0cff2637fc42d3db9b0d4e0f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120521_0.log",
+      "bytes": 20836,
+      "sha256": "57f24cdd798390b86627506c03c3a73b73d5880fe8147388ec46bd7d0eab215b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120521_1.log",
+      "bytes": 20833,
+      "sha256": "0e4fb55444a88a298161ba1f53ed045e7cda94ce91bcb8168891d516757dbdf6"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120521_2.log",
+      "bytes": 20834,
+      "sha256": "9aba3f98029474e921c8bfdd15c5baa8e3fad2660f45121822629d8a6910b872"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120521_3.log",
+      "bytes": 20831,
+      "sha256": "0e758a291551718e27cec09eedb3ec49939f5e5c843d9b2db392bae0ab9fa022"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120522_0.log",
+      "bytes": 20834,
+      "sha256": "980a09950182e77dd80e07b7d105a11647327bd1f3e9cd70359dfd31267f361c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120522_1.log",
+      "bytes": 20879,
+      "sha256": "a8f7e1bd00631a68939976010bdbc725de6558eccff19958ebeffa97c7c85737"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120522_2.log",
+      "bytes": 20400,
+      "sha256": "39a9b20f0e5ae2ecb74353f7cb3e24723772273bfe2b75fa024dd33fd243dbe9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120522_3.log",
+      "bytes": 20566,
+      "sha256": "311e965731b35bb1577a73e8ce41e694334953c083066538749b2929f7ddb894"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120526_0.log",
+      "bytes": 20832,
+      "sha256": "5e5fb36d771161ad432e7d35083c78959332a4e4a338e121b7dda2b910be656d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120526_1.log",
+      "bytes": 20879,
+      "sha256": "b8511e7fb82bd67a014bc66956b9826b1c667924b6a3ef402e5355a2138a0119"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120526_2.log",
+      "bytes": 20713,
+      "sha256": "5fa2702192ef2e8291540727de504b1e252a62af4df327fea6940a300b4801af"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120526_3.log",
+      "bytes": 20879,
+      "sha256": "141b53120ae0c94a634e363b4ddf19665c76f3463c224f7841aca56c7139c305"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120566_0.log",
+      "bytes": 22914,
+      "sha256": "848cca549f087078f2e23f4f236ebaa608cfc63525ab88f38dc1c6991cdba1e1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120566_1.log",
+      "bytes": 23014,
+      "sha256": "0907b1ce23e7d220ab8ab65afa33139ea0d484530de5f2547d707ed3c20191d1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120566_2.log",
+      "bytes": 23130,
+      "sha256": "9bee707f4287695987b393797ede817fd3909c7f6faa3bca6ee8cef35bb978a4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120566_3.log",
+      "bytes": 23228,
+      "sha256": "d2249638878995f0d3f517ba8304066109accfc9272f1e42a8c081af1b8273ea"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120567_0.log",
+      "bytes": 23364,
+      "sha256": "b467161db31909168d2d9400aff173f29891a528370403d1077ef65841f23894"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120567_1.log",
+      "bytes": 23366,
+      "sha256": "9b0b4b991af5a6eb6aa32f36c96989b088c1aae350e04dabebd3db45ad269cdb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120567_2.log",
+      "bytes": 23200,
+      "sha256": "3a4453c046e774878209a6fcf6c456ebb84bfbd2c64cd2c500c565ac5241389f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120567_3.log",
+      "bytes": 23101,
+      "sha256": "f1898aa3cb62c4cbeed683f5184b84216dc9a42fc95f7660a55686741a54ad27"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120595_0.log",
+      "bytes": 28899,
+      "sha256": "f372dfa47328e8f58179b1482a2ef19a5e0dc95cb58e2473d1f2e7b5f983e035"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120595_1.log",
+      "bytes": 29481,
+      "sha256": "06cb03e4d13c92314bb6f4530007298e52f2d2910d09a02e6bc0375adba11754"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120607_0.log",
+      "bytes": 22650,
+      "sha256": "329c3ac71076ca6dfaac0e1a5b7543813fc90c1592cc7a88ce085089dc9ec816"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120607_1.log",
+      "bytes": 23180,
+      "sha256": "b5cb50f07c35c9d1da3d0badb9c1c5f7fa156af732694a8dd6bac0df65630e63"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120607_2.log",
+      "bytes": 22796,
+      "sha256": "3c1d5436ac9360a9896066b6389cc068ed2729ac3d49e2aca5170e7976c9c18f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120607_3.log",
+      "bytes": 22917,
+      "sha256": "3241ab850041af4164835fe62e5ff22006a26f88eb3b2c6a0ff8bc583cd381bd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120613_0.log",
+      "bytes": 22913,
+      "sha256": "883177b593ff814ac0ad47fefe63f5e375e316f3be8c5a5cf78b82cdb99880d3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120613_1.log",
+      "bytes": 22914,
+      "sha256": "5b93efdbcc146e53330c80495bc6f827ef8d536f407f3f60b9f02adc5be68f67"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120613_2.log",
+      "bytes": 22648,
+      "sha256": "ec42adac415d039c442449dd05c4af8f204ef3af4fde0d691f524257134b9cd1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120613_3.log",
+      "bytes": 22649,
+      "sha256": "29fc5b3bbe533493d85507f97440aac9bd55d4a47d4afd7803e92689f564cab1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120621_0.log",
+      "bytes": 20357,
+      "sha256": "cf1af17b5eac787ca47336e4db21eccb71cfd608c33ac3eac37b361fe469fbb2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120621_1.log",
+      "bytes": 20671,
+      "sha256": "162cbc9bb483f8ae61ff196195b56747a13d04e8d0a71497986feed54d7ee892"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120621_2.log",
+      "bytes": 20358,
+      "sha256": "c96a567c4e1914e3030b8f4917393bab7ab7a968cace4c560e1ab2ec5c4b5603"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120621_3.log",
+      "bytes": 20357,
+      "sha256": "15f9afc79d620e9f514a3af17a7abfb4aee6bb117229b11018b6a5ee3016bb6b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120622_0.log",
+      "bytes": 20405,
+      "sha256": "f058347207d0c386ae8fe674766103090b4a7c201d017ec521fe093eb791519e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120622_1.log",
+      "bytes": 20239,
+      "sha256": "adc6b72b1d0d35c23cf3321e8e32304267713383d2d562108ea366da2d026476"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120622_2.log",
+      "bytes": 20357,
+      "sha256": "159240db141195883e84bb6783807a656bc784a38ee799c349dfa8e3c848f56b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120622_3.log",
+      "bytes": 20141,
+      "sha256": "cf633e708594dcc7a14bd3e6859f40933c835e76a8dcc2d6d14fb3bf017f2231"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120623_0.log",
+      "bytes": 20334,
+      "sha256": "4fbaec311227178b919224c86018fcbfe8904166e3aa2490db16ee707b9379a9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120623_1.log",
+      "bytes": 19970,
+      "sha256": "3a51fec9296302b6c64bc535e9e50b533eb2e79b8d227b81bfda6cae525c598a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120623_2.log",
+      "bytes": 19969,
+      "sha256": "5312b48c271361bde785d8a67f61a26c42d43cf8ac079583386099d51662acac"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120623_3.log",
+      "bytes": 19969,
+      "sha256": "bca0e16168b3e6f784551ec1340db7ae8d248040dc621f953ee9f62eeb4f791a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120624_0.log",
+      "bytes": 20111,
+      "sha256": "1ba09a82ec8a3de6637bd71cb994226524f2b6e995dd5b66fc9c4676a8f21cef"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120624_1.log",
+      "bytes": 19943,
+      "sha256": "9222fe1224f1d5237125c4bef9705e62c74a13dead3328c3b9225bcc8553add7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120624_2.log",
+      "bytes": 20638,
+      "sha256": "6af09dab0e44c1505ceaadb4c203bbd1aefc2cc41a3baa5d9c8f6338bb26724a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120624_3.log",
+      "bytes": 20109,
+      "sha256": "97ab047837e08dae3def93a4c65f9cea5510fdd15b7cbbab70530d1c1e93972b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120632_0.log",
+      "bytes": 23052,
+      "sha256": "a7b599426a907ccadc6563cf4085570d49152ba840149c68d5f2e80188f5eae1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120632_1.log",
+      "bytes": 23366,
+      "sha256": "be777420ad09f7f542a0161ca698b761ecc1143dfcc186d2d798bfa90f92bfcb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120632_2.log",
+      "bytes": 23587,
+      "sha256": "90cfd0a01e5fee6ea948c8169518881972798a8b7d405d03e20c3d5df240ee36"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120632_3.log",
+      "bytes": 22887,
+      "sha256": "ed2f977cfaf30aa15605ea45f48ce72ac42757444c67b6f10edefa5759c5ade9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120671_0.log",
+      "bytes": 24190,
+      "sha256": "46c7fead6d1551cbfedc909c1efc8848548628374df243f00d80c81221766881"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120671_1.log",
+      "bytes": 23393,
+      "sha256": "92a45d6f07acc07d36ea5402a73e51e075ab2e6096b0ee3db3694fdb4b1ecbf8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120671_2.log",
+      "bytes": 24190,
+      "sha256": "ca082bccbfa6520e57578713ed9eeb0e1ab6b62f4f3b71631bceccd46f036323"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120671_3.log",
+      "bytes": 23176,
+      "sha256": "25f3b4796baf86b00501da21c4c0ba11c305b22cb2716039dce0efefe9a1dc42"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120672_0.log",
+      "bytes": 28873,
+      "sha256": "ed71d0392aa4dafeba6f5a33c20cc390537cdaa30400101446db256f29417287"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120672_1.log",
+      "bytes": 28460,
+      "sha256": "845df2fde6f8b811ce4dcabd66779053d4c57db57cc3d80e342604f3b9aa1e49"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120675_0.log",
+      "bytes": 20963,
+      "sha256": "4729c32921a3d226cf3a91a2f5402df9d7c89b27c1616deaf60dc0dad00e3a83"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120675_1.log",
+      "bytes": 21008,
+      "sha256": "586917f40a1750d451e1c219837f1a36c0e6df83ccce6108b94c0c5421f48dd5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120675_2.log",
+      "bytes": 20961,
+      "sha256": "678b33c81a6fdd729265c3614b0b32bcfe3a4a60c7405de85ffdeb1ab9f03e74"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120675_3.log",
+      "bytes": 20693,
+      "sha256": "000d3296a077cf508f9c90c9642b27bb1899adb3483197188993e85ba14fab55"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120676_0.log",
+      "bytes": 28869,
+      "sha256": "0d65a341f896220d4b843fef35b8de66bf55e13df4bb9e62a6b91b0a1ad37793"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120676_1.log",
+      "bytes": 29033,
+      "sha256": "fbc619f0c33556dc405aff1d6ff5bf9234646e8811a02253a2a4d9bf58f73275"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120677_0.log",
+      "bytes": 29567,
+      "sha256": "cdaae65959f786270cb7a5bbb4d6b90f8fb8f08fe3d8a785b66b2a347749d2ca"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120677_1.log",
+      "bytes": 28724,
+      "sha256": "f4cb2514818a1034863255addeae8b8fd84d5ab1a39e99ebc15c6664c67f16ab"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120678_0.log",
+      "bytes": 23708,
+      "sha256": "f5d8bab10135b85398e3d52432a6955b9b1c5596fb02655a13a00ece476e37d4"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120678_1.log",
+      "bytes": 23395,
+      "sha256": "da91b93fccf9a31cd8c753646b0cfdd484128363f0b4f4184da591a87689c882"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120678_2.log",
+      "bytes": 23493,
+      "sha256": "1208940b232b2554fd180aadf516deaa59bce73634af6bd9e6267ebd947448c8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120678_3.log",
+      "bytes": 23130,
+      "sha256": "1945be14b156d360007568306bc8176ba7291f74704cea16367559ff5bbb611c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120679_0.log",
+      "bytes": 21010,
+      "sha256": "d1ab2582d1bb824c832b46dd3b123d5fe26c01f23112006f98605ca4fe7d4bc0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120679_1.log",
+      "bytes": 21007,
+      "sha256": "dda28a27dad7981370465e40e62e17ecd129a1da525c79da39a8f193071f624f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120679_2.log",
+      "bytes": 20692,
+      "sha256": "ac6f6a8c6cb9c64ac14cbff5e77eddc29fa758ee657cbd57c0201f745de6dca3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120679_3.log",
+      "bytes": 20692,
+      "sha256": "704635976973eaac3998daa65df23e08a14996de0613429c805f9dcc83e2d1ea"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120694_0.log",
+      "bytes": 23396,
+      "sha256": "5f05d8aa4318b60f653bf3407018a89db0b269b87b1775a626ee06080f041fe2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120694_1.log",
+      "bytes": 23453,
+      "sha256": "08c15748e2c3034ad39c7bbd70245e857670a8198cfffa6bfd11106bef674052"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120694_2.log",
+      "bytes": 23661,
+      "sha256": "5262338475b7d6d9f80d2aad477b16446089bf6a290b7d513ae7320319aa38e5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120694_3.log",
+      "bytes": 23661,
+      "sha256": "e10d464ee1211dd78c860dcc77bcf95ece83cbe6f4bd025871358285ffab4fc5"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120695_0.log",
+      "bytes": 23536,
+      "sha256": "6992310b7de93ce0860b1c31d9b178a376b93647e309d6402014f487e82fc036"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120695_1.log",
+      "bytes": 23801,
+      "sha256": "f7f4c93de71e99cfe03a2cb4b71e08b28d5d460d93ff326b21d95c1f8a6e620a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120695_2.log",
+      "bytes": 23801,
+      "sha256": "e87fbd9bad670b8b59378f4577c3834e7a4a8abd494e5cab3e5a5fe424d73f77"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120695_3.log",
+      "bytes": 23420,
+      "sha256": "fac9d4edafc01841c4f503b11e8f94d57eca4d3ecc3f38b17b2ef8327183015f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120703_0.log",
+      "bytes": 20566,
+      "sha256": "95cf0b0b0febbc22bd72c8e4d33e69f122f15b714fde041e1bcfe121ead530ce"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120703_1.log",
+      "bytes": 20665,
+      "sha256": "8d4969c856e15f1a38fa74e596bc7134a2e947a06daff06aa65b8c7d16f61c58"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120703_2.log",
+      "bytes": 20830,
+      "sha256": "5b5dccc59c46b19da346c115f990336fcf4cf26c2d17a031bf80ce6ada3138e3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120703_3.log",
+      "bytes": 21096,
+      "sha256": "b8c5509dc7ad669142789ee321ad544345e53f00573d26658911bd8e0e6b36e2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120704_0.log",
+      "bytes": 29353,
+      "sha256": "691d4ec85921681c6adbec9b755cbff404866e9e19536c8b35b9e2c7fa0ee26c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120704_1.log",
+      "bytes": 29301,
+      "sha256": "8aa9e87e0ed1d094cd544bff164250a59a03ff07da1533fe05e5d70fd16442b9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120705_0.log",
+      "bytes": 29786,
+      "sha256": "dad1ccd0123d732c02edd5bfe20bc6bbe5b070b759d863984434f4f866678cdb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120705_1.log",
+      "bytes": 29037,
+      "sha256": "100e4678636f8601b84e51c8ca2462b9f68b311d5b1b7c913fe229b828092735"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120706_0.log",
+      "bytes": 30325,
+      "sha256": "9f4eb02718b9aff41085734edabe573eb160712f589467aa7c5d8b5b2ff95845"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120706_1.log",
+      "bytes": 29353,
+      "sha256": "6196b9fb48dde721041771f23c7132cd771d4bb63730127ad2f68c2bd0f10e49"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120707_0.log",
+      "bytes": 29268,
+      "sha256": "21d15c05d958d672e04c9689d1e2da26d628c12fe6db0e70c185e78b10d38dca"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120707_1.log",
+      "bytes": 29435,
+      "sha256": "3b39a752838e4d7f014edb26f25c7ff1ec9cfcad0de513865e5c860354e737fb"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120709_0.log",
+      "bytes": 29434,
+      "sha256": "6989f3873a8a1f0c748c793d5773d3124bd6f5b83e07513b987f48631c0cd868"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120709_1.log",
+      "bytes": 30065,
+      "sha256": "9f1d810b4058ce1321adccf06585e216a21f3b76ec982a11274e4db0c1eb4afd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120724_0.log",
+      "bytes": 23051,
+      "sha256": "4d0ff35e4e710fb87d71abb5e002129d87a6d46d53dd844aac18e1352d3559f7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120724_1.log",
+      "bytes": 23316,
+      "sha256": "a03776f764b3b30f1887630a7c21da47dfb519d223af99f98bf81f285bd6308c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120724_2.log",
+      "bytes": 23316,
+      "sha256": "904d414116a3105b4ad14a25dbbb5a054e26b0e87c42770ca6dd45e6efe48fa9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120724_3.log",
+      "bytes": 23150,
+      "sha256": "ddc167cab1a709cf3ec15bda0736027d4d46073e4eaa58f2bd598ce954875917"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120727_0.log",
+      "bytes": 22915,
+      "sha256": "9713de0e15e02fdf861ca829d52e4f7b494ef39cc9c40ca303f36723993d1e28"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120727_1.log",
+      "bytes": 22917,
+      "sha256": "7faa4ef62a4683dce649dd4715abfd4bf5cd1da0abbb7631b5ae6733a27401f3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120727_2.log",
+      "bytes": 23227,
+      "sha256": "d5e084449b859ae8f69979d50c41291ae2a01cb3835c8d045b71ac219ec18501"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120727_3.log",
+      "bytes": 22915,
+      "sha256": "e25eaa2eaf256a3cf4934901c8a3f2c70cc0d52954458de53bf1743946d8abf3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120735_0.log",
+      "bytes": 22649,
+      "sha256": "5eaa72525f99fb89724fc1e35312359f018de0259fd14081520e044b912c880e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120735_1.log",
+      "bytes": 23179,
+      "sha256": "7ac8abb4e67254244cffb6bf804e120a2b55810438ad69c8b03dae3f7f490ac7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120735_2.log",
+      "bytes": 22915,
+      "sha256": "ce84620270fe2d5d95813ef304f45419954fa0d5b2fc8cc8fa55e5bcffcce00e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120735_3.log",
+      "bytes": 22750,
+      "sha256": "75b98e400b349841688ba418f8fbacd29dcda3e376a4db6c190c306f919e2478"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120738_0.log",
+      "bytes": 28947,
+      "sha256": "5f3d55f2d4e3b1105c3d36132aa701605955282fa058af90ee0e92a2b04b2b32"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120738_1.log",
+      "bytes": 29433,
+      "sha256": "798bc8f331932cea4ab5a29b62345d8f9a7e5e49ae1e891de061c332cb2ca088"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120744_0.log",
+      "bytes": 22918,
+      "sha256": "ef472a17a6274c1318e56a2409c489e6042a5e2e0b8068d76250f13dd6f11e90"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120744_1.log",
+      "bytes": 22917,
+      "sha256": "8b2a9a0b387d090c6eabea330550bff8c9d7601f354ff3b54c95cdf87235ca31"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120744_2.log",
+      "bytes": 22653,
+      "sha256": "3cd6bb2d45e1fcffee022474b37b68f3fa899dbf4a520fbe5ec944743a98ac85"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120744_3.log",
+      "bytes": 22653,
+      "sha256": "f834d8bfe5dd5189a756aa10f6b7adf3b9d1fc43936dd0c9f6f1d251ee33fef1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120747_0.log",
+      "bytes": 20668,
+      "sha256": "ecf476d3d39278160cc1a0d11e5a90fc7cf82047412db8d0e8d279d102113b22"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120747_1.log",
+      "bytes": 21737,
+      "sha256": "970d1744e8ed31bd61dab88fc5abd50222d6bcc26e33077afc8d0183848bbe17"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120747_2.log",
+      "bytes": 20881,
+      "sha256": "8d9b2e2c7f84bfce3e153365fbe12b13ca84061840c2d8d4054593b28baf76ca"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120747_3.log",
+      "bytes": 20877,
+      "sha256": "4d18a52d90e4459e45cca19f8d6a90f9b7170806b20d1da744fa5895e7092edc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120748_0.log",
+      "bytes": 22917,
+      "sha256": "4403a43337f87abd9dca4c8a07badbe071eced4c6bc9be5eb2e834f97a967cbf"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120748_1.log",
+      "bytes": 23181,
+      "sha256": "07276c20dc23526db8e4cd632d8133a640afaa914818eba0f49d1fad2f9240df"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120748_2.log",
+      "bytes": 23449,
+      "sha256": "eba15a543bd2295ea04da34d90bf223ea0910b935af91b438cabe5704acb1b9e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120748_3.log",
+      "bytes": 22751,
+      "sha256": "6f62108947c6a953c37ff9bd0e130e596b5533176719d0c215454988a37f4758"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120749_0.log",
+      "bytes": 21012,
+      "sha256": "18c7ebc803c20f7537eeacd00174788ca91166eb12b152b83729c5d90f9995e2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120749_1.log",
+      "bytes": 20962,
+      "sha256": "d461390f4883217a2165fddc2c08554f4dcd85cd1f15f22ba6342cad277eaa28"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120749_2.log",
+      "bytes": 20577,
+      "sha256": "794ac3b1840a718169b73e4531dcc07093a63801b033bd97512678c25e970b03"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120749_3.log",
+      "bytes": 20695,
+      "sha256": "161ae70763a1e38554463655cbd37e1c8e7b6f821672b1cb14845e2c6eb491bd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120751_0.log",
+      "bytes": 20870,
+      "sha256": "1b12f96c16ac9434678fb9a991653a7de70a3c511e99c4f0ba80334cf6090591"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120751_1.log",
+      "bytes": 20752,
+      "sha256": "43eb60e3970e7aef166158588fc074f9c7a43d812cd5d39ab3f8a4917f02cc4f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120751_2.log",
+      "bytes": 20918,
+      "sha256": "0b6283d72d50e54728ccdb427178ef064e11f482db1327163cfe289f199343da"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120751_3.log",
+      "bytes": 21184,
+      "sha256": "c3d208ac02dc2690d146fbba5227bf92e75411a9f91a5a741b9031fb7972014b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120760_0.log",
+      "bytes": 28918,
+      "sha256": "56754b7674041197ca71f245afccb13ecccc554886a49c02bf9a205f92633352"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120760_1.log",
+      "bytes": 28552,
+      "sha256": "fdc5c65adfc0fdeb05e3d5d4e23c5f0292cea12f01c4386933488d03941b3d4c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120761_0.log",
+      "bytes": 23806,
+      "sha256": "71174048d9ccdfcfde44caeaba56735a8a3c2ff5cd1610914adfa0d8351cd9d9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120761_1.log",
+      "bytes": 23105,
+      "sha256": "d9a89d46fb8a33af4f31d125056878a09239496e0b83da5cc0372e7cb532c249"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120761_2.log",
+      "bytes": 24120,
+      "sha256": "14e1b83b6182c4e4bf59c322b91f11aa3e10aa77f6fee852a9809a545535c5e9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120761_3.log",
+      "bytes": 23006,
+      "sha256": "40f28f70b413bcfc8edfd81cd76b0d42bdaa8a478ad53198a4f67c1a226ddc53"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120767_0.log",
+      "bytes": 23441,
+      "sha256": "05a927074c1ae919ae936f6645bae194cb5f5af1e4acdcba7f455b3dc22c632d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120767_1.log",
+      "bytes": 23716,
+      "sha256": "2cec7649cae9d6b2d11e10fc416f606d439da05f689f6bb625bef6c9a5fb0f4c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120767_2.log",
+      "bytes": 23707,
+      "sha256": "e8b65879ae07ac742817db75ef40312cdfb6b3b62ae14935a19a7a1d5af28587"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120767_3.log",
+      "bytes": 23661,
+      "sha256": "37c07554d537369a128f46fff8ccb7e1e3e81780d56f06287d9df6db82b8afb8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120771_0.log",
+      "bytes": 29355,
+      "sha256": "c71beea7e262ee277c11d7f0efb0e7b8af27d9cdacacd4b89addd146e5480bff"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120771_1.log",
+      "bytes": 29258,
+      "sha256": "fd13cb7e468b3e5629e38ad63749a897b8ed5b11b2682689b765f1c0fdc6a1ac"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120776_0.log",
+      "bytes": 20235,
+      "sha256": "688461099f5197066aff4692abdfd8d643e912fa2086cbeca44c71a9641c9d64"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120776_1.log",
+      "bytes": 20234,
+      "sha256": "3f1d7a47b12038e2814a847cf8c46d42a39b88882af147412e7049968ed82b0d"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120776_2.log",
+      "bytes": 20282,
+      "sha256": "b07adb5d5a833fb9cd403d894787750076106c1ab8894c132589d6f5457a676f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120776_3.log",
+      "bytes": 20233,
+      "sha256": "aee193aefac49069e7ddf5af48a4d11683ecebd93fc480cf5cd7d3b7fa1651f8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120777_0.log",
+      "bytes": 20500,
+      "sha256": "93821901d1d4849fd4ac4a2ea72b77a390c0e6be2e8a73200b7bb340cf9ef8dd"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120777_1.log",
+      "bytes": 20016,
+      "sha256": "5e9bc8fc74a06f161c69e2a83554e1955a94a40ed2a37b258f20d7dd9a2ff292"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120777_2.log",
+      "bytes": 20234,
+      "sha256": "4121b1066659b1ea19b1f0a37cbce0bf64fd7bc262ead3f34fee63c44a8c452a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120777_3.log",
+      "bytes": 19804,
+      "sha256": "71108d39bec095028c391c0908f9e3e13d4982e5c01b6d8d0de06c3f4dd82654"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120778_0.log",
+      "bytes": 20193,
+      "sha256": "00ced86a5d94378d8dc3d32153d12190ee7f631bd6f333f0bd7a1adf3f9468f0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120778_1.log",
+      "bytes": 20357,
+      "sha256": "2206f7eb244534c4549ae796dc9980b386cb6d8c4a32438bd13e117da6bae1cc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120778_2.log",
+      "bytes": 20725,
+      "sha256": "0d939022c01eb1e99f78af9c66630821c3ec4d8cd033815c96369d7a6c570782"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120778_3.log",
+      "bytes": 20357,
+      "sha256": "247c53b3b7a0f870f998d2a1c2888cec299f78febbccae3d797aae3b52e59640"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120779_0.log",
+      "bytes": 20068,
+      "sha256": "061617b58cb416fff54be34dccd60fdc99d70b69db2c245d4ad5793f81384fbe"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120779_1.log",
+      "bytes": 20499,
+      "sha256": "ffed5d472a6c912d643b941c44df19c03b92794d65c1ed9a5d1baf8827672430"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120779_2.log",
+      "bytes": 20235,
+      "sha256": "7878b7d7db8f50dda2398234dffa6457758370f255dc15bff18e366017145010"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120779_3.log",
+      "bytes": 20234,
+      "sha256": "d346108317c5be7168240ba57cb956ec434dd12ed23535906ac9f663495626e8"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120781_0.log",
+      "bytes": 29257,
+      "sha256": "ff160db4a06a808e05f06222a67c106dad78b785e52fe1e322e697146a20ab52"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120781_1.log",
+      "bytes": 29930,
+      "sha256": "a9e2e2386bc887b40679f1e0c46373e6ec004096f9226036cdc043b3c68edc6c"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120789_0.log",
+      "bytes": 23318,
+      "sha256": "eafa1f7debd83f06faa60772c749e1970a73ccad846a54a270b556b9d92e1858"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120789_1.log",
+      "bytes": 23154,
+      "sha256": "1a7308406dab708bb05994a80c7a8398c11abf94a48ebe85f5c6da1df6c4adc3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120789_2.log",
+      "bytes": 23320,
+      "sha256": "efb6bfdb07c8f2c330a84d1094d2dcfd8d688755f42b0f15fa94d20ac0f90f9f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120789_3.log",
+      "bytes": 23055,
+      "sha256": "f80ea6ba3950238926aee3fceeb55ae9eb06d3a87964f93df5ae71018a16c101"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120792_0.log",
+      "bytes": 23053,
+      "sha256": "6fc3a80e43a1998f6aab435be79088b724a23cabf78fcce89f37482307873ba1"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120792_1.log",
+      "bytes": 23053,
+      "sha256": "d4775cd754130128d5529a1d019e26463812c34159962b324a1455decacd031f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120792_2.log",
+      "bytes": 24183,
+      "sha256": "c669c30681bd03c3dd012d6b4f8a8751634b77c11025c6444e95469bb43abaf3"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120792_3.log",
+      "bytes": 23270,
+      "sha256": "7e7a514bdcfa78c3d5028f71e7c95f926f48dd57c85e80d404f5a6d214cd136b"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120800_0.log",
+      "bytes": 28736,
+      "sha256": "c6311d6a3be0b90a78eef95b41470f7cfe036035da77481db95aa9f83e85b04e"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120800_1.log",
+      "bytes": 28905,
+      "sha256": "05039e6afe24c4430a9711b072874e54b1681da7dbf7cd6ff68c91cdc9a49447"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120815_0.log",
+      "bytes": 29698,
+      "sha256": "23c6b431329c23a1547e4b0d155c3d2aff29849e612a1646ce56661db762808f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120815_1.log",
+      "bytes": 29480,
+      "sha256": "f9cffe3ab68f77a6fe1644cc58486ee162510d45e191f30a96e9cc3ffae0ab46"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120844_0.log",
+      "bytes": 29534,
+      "sha256": "82da6c02a5f57cd5559c45c4f7befa7d8c9fdba82cd3348a2373345f31c58323"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120844_1.log",
+      "bytes": 29165,
+      "sha256": "ab9ee9950b6088910ece8752b8c870f45147840b9ddbd4f7d944c184afe71659"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120845_0.log",
+      "bytes": 23537,
+      "sha256": "e1251bde96fe69d051cc2525f73f3574667e6c770cba138ef94e0e2ec5901fb2"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120845_1.log",
+      "bytes": 23802,
+      "sha256": "6ec2ad9af9d3c79a3bb810701d7574fc5fae198bf68344d0a4cf5ef3bdf97d3f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120845_2.log",
+      "bytes": 23636,
+      "sha256": "68e79f9e1c6877d8059b8dac5bc78cdd17300ee06663819110fe16e8242a87e7"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120845_3.log",
+      "bytes": 23587,
+      "sha256": "b9e36440bf66056bfe7e8d07da70a02f3df131447796674b9377e8cf928ae894"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120851_0.log",
+      "bytes": 23802,
+      "sha256": "551fc02b03318988ef9a29ed8fe168134304aa79edb988384733111978d9731a"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120851_1.log",
+      "bytes": 24661,
+      "sha256": "16b00b612c445d03ca7abb891fff3e5ac7934e069e32a8c9c197531c78456972"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120851_2.log",
+      "bytes": 23799,
+      "sha256": "fe3fbac42e9e11124d47a1c29c561bf9ec04a9ed7ce9229b6fc40b056f570d99"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120851_3.log",
+      "bytes": 23102,
+      "sha256": "5b1bf7a424a527aabac5b76d2948e3dac297c5a19ebf2017a137876ee0ed17c0"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120852_0.log",
+      "bytes": 29968,
+      "sha256": "d9bb8f31356753169c01bf8b6edf3f4d643bd56a7fd8f4453792ca5b5fbf16c9"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120852_1.log",
+      "bytes": 29167,
+      "sha256": "1cfbc6eb0118e08843f28b7021f5898386c07a7210dde23aa8257ec4080193bc"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120853_0.log",
+      "bytes": 29257,
+      "sha256": "9eac6ef5ce9f555fb9f669782c45fd086a201e245459bca45aadcf0bb622f44f"
+    },
+    {
+      "path": "rag_baselines/experiments/b361_matched_all_method_timing/logs/server_6120853_1.log",
+      "bytes": 29403,
+      "sha256": "ec8ce32c7931cd0fd6d487928344893a9088039318b6fced30a9ef68a0bd9a40"
+    }
+  ]
+}

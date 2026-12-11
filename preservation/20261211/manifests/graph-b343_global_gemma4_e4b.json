@@ -1,0 +1,34 @@
+{
+  "group": "graph-b343_global_gemma4_e4b",
+  "compression": "zstd",
+  "tar_prefix": "rag_baselines",
+  "chunks": [
+    {
+      "path": "artifacts/graph-b343_global_gemma4_e4b.tar.zst.part0000",
+      "bytes": 273515904,
+      "sha256": "ddd8a78a5382af1e069e567455233e9382fcde7e5b25a93a2cd7d629c7c1f356"
+    }
+  ],
+  "members": [
+    {
+      "path": "rag_baselines/experiments/b343_global_gemma4_e4b/graph/3/COMPLETE.json",
+      "bytes": 443,
+      "sha256": "2466341cb77bf4802a703ca9f676518b223dabb9adfd538ae00077125f5ae12d"
+    },
+    {
+      "path": "rag_baselines/experiments/b343_global_gemma4_e4b/graph/3/embeddings.npy",
+      "bytes": 133094528,
+      "sha256": "c71fac0743675098849a5abafd6b5fbc355c01f4dcab9785230b3c3ccf561d98"
+    },
+    {
+      "path": "rag_baselines/experiments/b343_global_gemma4_e4b/graph/3/nodes.json",
+      "bytes": 261809939,
+      "sha256": "e5b9520a717d6531dc193a88d002008f7d77dc17c0b77f2402cc1298443873c2"
+    },
+    {
+      "path": "rag_baselines/experiments/b343_global_gemma4_e4b/graph/3/queries.npy",
+      "bytes": 133094528,
+      "sha256": "3e432acc23cc0e96e0f0b6e7816cb5a08ca6440fed566b2fde8c07f94338353f"
+    }
+  ]
+}
