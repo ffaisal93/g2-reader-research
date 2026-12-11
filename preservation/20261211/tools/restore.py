@@ -1,5 +1,5 @@
 """Verify archive chunks and extract the original tree without absolute-path writes."""
-import argparse,hashlib,json,os,subprocess,tarfile
+import argparse,hashlib,json,os,shutil,subprocess,tarfile
 from pathlib import Path
 HERE=Path(__file__).resolve().parents[1]
 def digest(p):
@@ -35,7 +35,9 @@ for path in sorted((HERE/'manifests').glob('*.json')):
      assert member.linkname in seen,member.linkname
      target.parent.mkdir(parents=True,exist_ok=True)
      if target.exists():target.unlink()
-     os.link(a.destination/member.linkname,target)
+     shutil.copyfile(a.destination/member.linkname,target)
+     os.chmod(target,member.mode)
+     os.utime(target,(member.mtime,member.mtime))
     else:tar.extract(member,path=a.destination)
     seen.add(member.name)
   t.join();assert proc.wait()==0
