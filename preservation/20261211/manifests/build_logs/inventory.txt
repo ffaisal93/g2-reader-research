@@ -1,0 +1,129 @@
+[2026-12-11T11:54:59.870] error: *** JOB 6157301 ON frontier10242 CANCELLED AT 2026-12-11T11:54:59 DUE to SIGNAL Terminated ***
+Root metadata copied
+Inventory b83_qwen35_2b_live_router
+Inventory b85_b82_qwen3_qwen35_comparison
+Inventory b102_full_visdombench_2271
+Inventory b109_visdom_b47_generic_2271
+Inventory b121_b116_component_matrix
+Inventory b132_gemma_solver_diagnosis
+Inventory b134_visdom_parser_fix
+Inventory b135_training_policy_pilot
+Inventory b288_full_reference_controls
+Inventory b292_trained_source_critic
+Inventory b293_late_source_comparison
+Inventory b297_expert_readout_repair
+Inventory b298_expanded_source_calibration
+Inventory b300_extractable_source_labels
+Inventory b302_consistent_source_repair
+Inventory b304_bounded_portfolio
+Inventory b309_all_expert_source_critic
+Inventory b311_all_expert_role_readouts
+Inventory b312_all_expert_difference_ranker
+Inventory b313_all_expert_adequacy_exit
+Inventory b317_shared_adaptive_serving
+Inventory b319_lazy_search_serving
+Inventory b323_drvt_completion
+Inventory b324_clean_global_options
+Inventory b327_full_information_policy
+Inventory b328_compiled_source_policy
+Inventory b329_split_vllm_critic
+Inventory b330_scope_deployment
+Inventory b331_matched_baselines
+Inventory b332_question_pool
+Inventory b333_g2_reader
+Inventory b334_bge7
+Inventory b336_qwen35_4b_baselines
+Inventory b337_g2_qwen3vl32b
+Inventory b338_g2_author_qwen3vl32b
+Inventory b339_complete_model_suite
+Inventory b340_global_content_graph
+Inventory b341_global_qwen3_2b
+Inventory b342_global_qwen35_2b
+Inventory b343_global_gemma4_e4b
+Inventory b346_matched_warm_timing
+Inventory b347_visual_text_confirmation
+Inventory b348_selected_draft_refinement
+Inventory b349_updated_refine_suite
+Inventory b354_gemma_original_plus_visual
+Inventory b355_joint_draft_baseline
+Inventory b356_gemma_adaptive_refine
+Inventory b357_original_matched
+Inventory b358_global_qwen35_4b
+Inventory b359_gemma_original_reproduction
+Inventory b360_answer_transition_audit
+Inventory b361_matched_all_method_timing
+Selected experiment inventory complete
+Training packet inventory complete
+Environment overlays inventory complete
+Graph/image inventory complete
+{
+  "total_files": 554461,
+  "total_GiB": 33.058284962549806,
+  "groups": {
+    "document-parses": {
+      "files": 1277,
+      "bytes": 100518332
+    },
+    "environment-overlays": {
+      "files": 9114,
+      "bytes": 189369160
+    },
+    "experiment-metadata": {
+      "files": 1771,
+      "bytes": 2225976550
+    },
+    "graph-and-evaluation-images": {
+      "files": 25271,
+      "bytes": 8916666211
+    },
+    "graph-b340_global_content_graph": {
+      "files": 4,
+      "bytes": 533894557
+    },
+    "graph-b341_global_qwen3_2b": {
+      "files": 4,
+      "bytes": 527417033
+    },
+    "graph-b342_global_qwen35_2b": {
+      "files": 4,
+      "bytes": 523172966
+    },
+    "graph-b343_global_gemma4_e4b": {
+      "files": 4,
+      "bytes": 527999438
+    },
+    "graph-b358_global_qwen35_4b": {
+      "files": 4,
+      "bytes": 526354921
+    },
+    "incomplete-timing-logs": {
+      "files": 747,
+      "bytes": 13748912
+    },
+    "learned-weights": {
+      "files": 371,
+      "bytes": 2052543247
+    },
+    "paper-history": {
+      "files": 154,
+      "bytes": 7417545
+    },
+    "retrieval-and-benchmark": {
+      "files": 1362,
+      "bytes": 322288871
+    },
+    "selected-experiments": {
+      "files": 507230,
+      "bytes": 14706672255
+    },
+    "source-documents": {
+      "files": 1419,
+      "bytes": 2057174429
+    },
+    "training-packet": {
+      "files": 5725,
+      "bytes": 2264848767
+    }
+  },
+  "missing_paths": 0
+}

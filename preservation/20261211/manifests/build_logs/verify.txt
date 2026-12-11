@@ -1,0 +1,60 @@
+Payload verified: document-parses 1277
+Payload verified: environment-overlays 9112
+Payload verified: graph-b340_global_content_graph 4
+Payload verified: graph-b341_global_qwen3_2b 4
+Payload verified: graph-b342_global_qwen35_2b 4
+Payload verified: graph-b343_global_gemma4_e4b 4
+Payload verified: incomplete-timing-logs 747
+Payload verified: experiment-metadata 1771
+Payload verified: original-tuning-evaluation 45529
+Payload verified: paper-history 154
+Payload verified: graph-b358_global_qwen35_4b 4
+Payload verified: runtime-tools 1
+Payload verified: retrieval-and-benchmark 1362
+Payload verified: learned-weights 371
+Payload verified: source-documents 1419
+Payload verified: training-packet 5725
+Payload verified: graph-and-evaluation-images 25271
+Payload verified: selected-experiments 507230
+Verified experiment-metadata
+Verified runtime-tools
+Verified selected-experiments
+Verified Qwen3-VL-2B
+Verified Qwen3.5-2B
+Verified Qwen3.5-4B
+Verified Gemma-4-E4B
+Verified Qwen3-VL-32B
+Exported 45 verified model-method cells.
+Withheld unmatched graph timing from main table while matched runs are pending.
+Traceback (most recent call last):
+  File "/tmp/rag-recovery-6158359/rag_baselines/papers/draft_refine_acl_20261030/scripts/export_main_comparison.py", line 120, in <module>
+    runpy.run_path(str(P/"scripts/refresh_matched_timing.py"),run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/rag-recovery-6158359/rag_baselines/papers/draft_refine_acl_20261030/scripts/refresh_matched_timing.py", line 80, in <module>
+    subprocess.run([str(R.parent/'tools/tectonic-0.17.0/tectonic'),'--keep-logs','--outdir','build',name+'.tex'],cwd=P,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
+  File "/opt/cray/pe/python/3.11.7/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/tmp/rag-recovery-6158359/tools/tectonic-0.17.0/tectonic', '--keep-logs', '--outdir', 'build', 'results_and_ablations_review.tex']' returned non-zero exit status 101.
+
+DR-V
+q3 gate 100.0 changed 2044 repairs/harms 270 123 strict/avg 6.473 7.192
+q35 gate 100.0 changed 2141 repairs/harms 187 137 strict/avg 2.202 3.126
+q35_4b gate 100.0 changed 1945 repairs/harms 277 146 strict/avg 5.768 4.535
+gemma4_e4b gate 100.0 changed 1098 repairs/harms 110 82 strict/avg 1.233 1.218
+q3vl_32b gate 100.0 changed 2093 repairs/harms 316 71 strict/avg 10.788 9.497
+Check-and-Refine
+q3 gate 43.64 changed 406 repairs/harms 71 24 strict/avg 2.07 1.805
+q35 gate 29.72 changed 285 repairs/harms 60 10 strict/avg 2.202 2.04
+q35_4b gate 0.0 changed 0 repairs/harms 0 0 strict/avg 0.0 0.0
+gemma4_e4b gate 12.9 changed 92 repairs/harms 15 5 strict/avg 0.44 0.338
+q3vl_32b gate 0.0 changed 0 repairs/harms 0 0 strict/avg 0.0 0.0
+Adaptive-Refine
+q3 gate 0.0 changed 0 repairs/harms 0 0 strict/avg 0.0 0.0
+q35 gate 0.79 changed 16 repairs/harms 4 3 strict/avg 0.044 0.029
+q35_4b gate 0.0 changed 0 repairs/harms 0 0 strict/avg 0.0 0.0
+gemma4_e4b gate 61.03 changed 1364 repairs/harms 245 146 strict/avg 4.359 3.449
+q3vl_32b gate 0.0 changed 0 repairs/harms 0 0 strict/avg 0.0 0.0
+
+

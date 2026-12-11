@@ -1,0 +1,72 @@
+Verified runtime-tools
+Verified tex-cache
+results_and_ablations_review 0 badness 1418) in paragraph at lines 45--46
+warning: results_and_ablations_review.tex:46: Underfull \hbox (badness 1603) in paragraph at lines 45--46
+warning: results_and_ablations_review.tex:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: results_and_ablations_review.tex:61: Underfull \hbox (badness 7649) in paragraph at lines 60--61
+warning: results_and_ablations_review.tex:61: Underfull \hbox (badness 1755) in paragraph at lines 60--61
+warning: results_and_ablations_review.tex:66: Underfull \hbox (badness 2460) in paragraph at lines 65--66
+warning: results_and_ablations_review.tex:66: Underfull \hbox (badness 1953) in paragraph at lines 65--66
+warning: results_and_ablations_review.tex:75: Underfull \hbox (badness 1546) in paragraph at lines 73--75
+warning: results_and_ablations_review.tex:75: Underfull \hbox (badness 1436) in paragraph at lines 73--75
+note: Rerunning TeX because "results_and_ablations_review.aux" changed ...
+warning: lineno.sty:296: Invalid UTF-8 byte or sequence at line 296 replaced by U+FFFD.
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: results_and_ablations_review.tex:25: Underfull \hbox (badness 2012) in paragraph at lines 24--25
+warning: results_and_ablations_review.tex:31: Underfull \hbox (badness 4886) in paragraph at lines 30--31
+warning: results_and_ablations_review.tex:33: Underfull \hbox (badness 2393) in paragraph at lines 32--33
+warning: results_and_ablations_review.tex:41: Underfull \hbox (badness 2689) in paragraph at lines 40--41
+warning: results_and_ablations_review.tex:46: Underfull \hbox (badness 1755) in paragraph at lines 45--46
+warning: results_and_ablations_review.tex:46: Underfull \hbox (badness 1418) in paragraph at lines 45--46
+warning: results_and_ablations_review.tex:46: Underfull \hbox (badness 1603) in paragraph at lines 45--46
+warning: results_and_ablations_review.tex:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: results_and_ablations_review.tex:61: Underfull \hbox (badness 7649) in paragraph at lines 60--61
+warning: results_and_ablations_review.tex:61: Underfull \hbox (badness 1755) in paragraph at lines 60--61
+warning: results_and_ablations_review.tex:66: Underfull \hbox (badness 2460) in paragraph at lines 65--66
+warning: results_and_ablations_review.tex:66: Underfull \hbox (badness 1953) in paragraph at lines 65--66
+warning: results_and_ablations_review.tex:75: Underfull \hbox (badness 1546) in paragraph at lines 73--75
+warning: results_and_ablations_review.tex:75: Underfull \hbox (badness 1436) in paragraph at lines 73--75
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `build/results_and_ablations_review.pdf` (62.1884765625 KiB)
+note: Writing `build/results_and_ablations_review.log` (27.2939453125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+
+results_review 0 paragraph at lines 30--31
+warning: results_review.tex:33: Underfull \hbox (badness 2393) in paragraph at lines 32--33
+warning: results_review.tex:41: Underfull \hbox (badness 2689) in paragraph at lines 40--41
+warning: results_review.tex:46: Underfull \hbox (badness 1755) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \hbox (badness 1418) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \hbox (badness 1603) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: results_review.tex:61: Underfull \hbox (badness 7649) in paragraph at lines 60--61
+warning: results_review.tex:61: Underfull \hbox (badness 1755) in paragraph at lines 60--61
+warning: results_review.tex:66: Underfull \hbox (badness 2460) in paragraph at lines 65--66
+warning: results_review.tex:66: Underfull \hbox (badness 1953) in paragraph at lines 65--66
+warning: results_review.tex:75: Underfull \hbox (badness 1546) in paragraph at lines 73--75
+warning: results_review.tex:75: Underfull \hbox (badness 1436) in paragraph at lines 73--75
+note: Rerunning TeX because "results_review.out" changed ...
+warning: lineno.sty:296: Invalid UTF-8 byte or sequence at line 296 replaced by U+FFFD.
+warning: algorithm.sty:11: 
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+warning: results_review.tex:25: Underfull \hbox (badness 2012) in paragraph at lines 24--25
+warning: results_review.tex:31: Underfull \hbox (badness 4886) in paragraph at lines 30--31
+warning: results_review.tex:33: Underfull \hbox (badness 2393) in paragraph at lines 32--33
+warning: results_review.tex:41: Underfull \hbox (badness 2689) in paragraph at lines 40--41
+warning: results_review.tex:46: Underfull \hbox (badness 1755) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \hbox (badness 1418) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \hbox (badness 1603) in paragraph at lines 45--46
+warning: results_review.tex:46: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: results_review.tex:61: Underfull \hbox (badness 7649) in paragraph at lines 60--61
+warning: results_review.tex:61: Underfull \hbox (badness 1755) in paragraph at lines 60--61
+warning: results_review.tex:66: Underfull \hbox (badness 2460) in paragraph at lines 65--66
+warning: results_review.tex:66: Underfull \hbox (badness 1953) in paragraph at lines 65--66
+warning: results_review.tex:75: Underfull \hbox (badness 1546) in paragraph at lines 73--75
+warning: results_review.tex:75: Underfull \hbox (badness 1436) in paragraph at lines 73--75
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `build/results_review.log` (27.169921875 KiB)
+note: Writing `build/results_review.pdf` (62.1884765625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+

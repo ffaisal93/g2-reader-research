@@ -1,0 +1,182 @@
+Added original tuning evaluation closure: 45529 files
+[2026-12-11T12:04:18.822] error: *** JOB 6157716 ON frontier10244 CANCELLED AT 2026-12-11T12:04:18 DUE to SIGNAL Terminated ***
+Credential scan 25000 / 603900
+Credential scan 50000 / 603900
+Credential scan 75000 / 603900
+Credential scan 100000 / 603900
+Credential scan 125000 / 603900
+Credential scan 150000 / 603900
+Credential scan 175000 / 603900
+Credential scan 200000 / 603900
+Credential scan 225000 / 603900
+Credential scan 250000 / 603900
+Credential scan 275000 / 603900
+Credential scan 300000 / 603900
+Credential scan 325000 / 603900
+Credential scan 350000 / 603900
+Credential scan 375000 / 603900
+Credential scan 400000 / 603900
+Credential scan 425000 / 603900
+Credential scan 450000 / 603900
+Credential scan 475000 / 603900
+Credential scan 500000 / 603900
+Credential scan 525000 / 603900
+Credential scan 550000 / 603900
+Credential scan 575000 / 603900
+Credential scan 600000 / 603900
+Scanned 603900 files; findings: 2
+/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b329_split_vllm_critic/deps/gemma_vllm_overlay/transformers/testing_utils.py 220 huggingface_token
+/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_replication_20261022/env/site-packages/transformers/testing_utils.py 223 huggingface_token
+experiment-metadata environment-overlays document-parses 0 0 0 graph-and-evaluation-images / / / 0 1771
+91121277/
+
+ 25271
+Completed document-parses 1277 files 22310128 compressed bytes
+graph-b340_global_content_graph 0 / 4
+environment-overlays 5000 / 9112
+Completed graph-b340_global_content_graph 4 files 274778014 compressed bytes
+Completed environment-overlays 9112 files 34583608 compressed bytes
+graph-b341_global_qwen3_2b 0 / 4
+graph-b342_global_qwen35_2b 0 / 4
+Completed graph-b342_global_qwen35_2b 4 files 251403420 compressed bytes
+graph-b343_global_gemma4_e4b 0 / 4
+Completed graph-b341_global_qwen3_2b 4 files 259949276 compressed bytes
+graph-b358_global_qwen35_4b 0 / 4
+Completed graph-b343_global_gemma4_e4b 4 files 273515904 compressed bytes
+Completed experiment-metadata 1771 files 376551845 compressed bytes
+Completed graph-b358_global_qwen35_4b 4 files 272074383 compressed bytes
+incomplete-timing-logs 0learned-weights  0/  /747
+ 371
+paper-history 0 / 154
+Completed paper-history 154 files 2761672 compressed bytes
+retrieval-and-benchmark 0 / 1362
+Completed incomplete-timing-logs 747 files 524429 compressed bytes
+selected-experiments 0 / 507230
+Completed retrieval-and-benchmark 1362 files 176663537 compressed bytes
+source-documents 0 / 1419
+Completed learned-weights 371 files 1470138713 compressed bytes
+training-packet 0 / 5725
+graph-and-evaluation-images 5000 / 25271
+Completed source-documents 1419 files 1563935491 compressed bytes
+original-tuning-evaluation 0 / 45529
+original-tuning-evaluation 5000 / 45529
+selected-experiments 5000 / 507230
+original-tuning-evaluation 10000 / 45529
+training-packet 5000 / 5725
+original-tuning-evaluation 15000 / 45529
+Completed training-packet 5725 files 2089992947 compressed bytes
+original-tuning-evaluation 20000 / 45529
+graph-and-evaluation-images 10000 / 25271
+original-tuning-evaluation 25000 / 45529
+original-tuning-evaluation 30000 / 45529
+original-tuning-evaluation 35000 / 45529
+graph-and-evaluation-images 15000 / 25271
+original-tuning-evaluation 40000 / 45529
+selected-experiments 10000 / 507230
+original-tuning-evaluation 45000 / 45529
+graph-and-evaluation-images 20000 / 25271
+Completed original-tuning-evaluation 45529 files 35419175 compressed bytes
+graph-and-evaluation-images 25000 / 25271
+selected-experiments 15000 / 507230
+Completed graph-and-evaluation-images 25271 files 8497352012 compressed bytes
+selected-experiments 20000 / 507230
+selected-experiments 25000 / 507230
+selected-experiments 30000 / 507230
+selected-experiments 35000 / 507230
+selected-experiments 40000 / 507230
+selected-experiments 45000 / 507230
+selected-experiments 50000 / 507230
+selected-experiments 55000 / 507230
+selected-experiments 60000 / 507230
+selected-experiments 65000 / 507230
+selected-experiments 70000 / 507230
+selected-experiments 75000 / 507230
+selected-experiments 80000 / 507230
+selected-experiments 85000 / 507230
+selected-experiments 90000 / 507230
+selected-experiments 95000 / 507230
+selected-experiments 100000 / 507230
+selected-experiments 105000 / 507230
+selected-experiments 110000 / 507230
+selected-experiments 115000 / 507230
+selected-experiments 120000 / 507230
+selected-experiments 125000 / 507230
+selected-experiments 130000 / 507230
+selected-experiments 135000 / 507230
+selected-experiments 140000 / 507230
+selected-experiments 145000 / 507230
+selected-experiments 150000 / 507230
+selected-experiments 155000 / 507230
+selected-experiments 160000 / 507230
+selected-experiments 165000 / 507230
+selected-experiments 170000 / 507230
+selected-experiments 175000 / 507230
+selected-experiments 180000 / 507230
+selected-experiments 185000 / 507230
+selected-experiments 190000 / 507230
+selected-experiments 195000 / 507230
+selected-experiments 200000 / 507230
+selected-experiments 205000 / 507230
+selected-experiments 210000 / 507230
+selected-experiments 215000 / 507230
+selected-experiments 220000 / 507230
+selected-experiments 225000 / 507230
+selected-experiments 230000 / 507230
+selected-experiments 235000 / 507230
+selected-experiments 240000 / 507230
+selected-experiments 245000 / 507230
+selected-experiments 250000 / 507230
+selected-experiments 255000 / 507230
+selected-experiments 260000 / 507230
+selected-experiments 265000 / 507230
+selected-experiments 270000 / 507230
+selected-experiments 275000 / 507230
+selected-experiments 280000 / 507230
+selected-experiments 285000 / 507230
+selected-experiments 290000 / 507230
+selected-experiments 295000 / 507230
+selected-experiments 300000 / 507230
+selected-experiments 305000 / 507230
+selected-experiments 310000 / 507230
+selected-experiments 315000 / 507230
+selected-experiments 320000 / 507230
+selected-experiments 325000 / 507230
+selected-experiments 330000 / 507230
+selected-experiments 335000 / 507230
+selected-experiments 340000 / 507230
+selected-experiments 345000 / 507230
+selected-experiments 350000 / 507230
+selected-experiments 355000 / 507230
+selected-experiments 360000 / 507230
+selected-experiments 365000 / 507230
+selected-experiments 370000 / 507230
+selected-experiments 375000 / 507230
+selected-experiments 380000 / 507230
+selected-experiments 385000 / 507230
+selected-experiments 390000 / 507230
+selected-experiments 395000 / 507230
+selected-experiments 400000 / 507230
+selected-experiments 405000 / 507230
+selected-experiments 410000 / 507230
+selected-experiments 415000 / 507230
+selected-experiments 420000 / 507230
+selected-experiments 425000 / 507230
+selected-experiments 430000 / 507230
+selected-experiments 435000 / 507230
+selected-experiments 440000 / 507230
+selected-experiments 445000 / 507230
+selected-experiments 450000 / 507230
+selected-experiments 455000 / 507230
+selected-experiments 460000 / 507230
+selected-experiments 465000 / 507230
+selected-experiments 470000 / 507230
+selected-experiments 475000 / 507230
+selected-experiments 480000 / 507230
+selected-experiments 485000 / 507230
+selected-experiments 490000 / 507230
+selected-experiments 495000 / 507230
+selected-experiments 500000 / 507230
+selected-experiments 505000 / 507230
+Completed selected-experiments 507230 files 10805184924 compressed bytes
+ALL ARCHIVES COMPLETE
+Recorded container packages: 306

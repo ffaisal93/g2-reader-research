@@ -1,0 +1,42 @@
+{
+  "status": "verified",
+  "date": "2026-12-11",
+  "verified_utc": "2026-12-11T17:32:47.615068+00:00",
+  "repository": "https://github.com/ffaisal93/g2-reader-research",
+  "branch": "archive/draft-refine-20261211",
+  "tag": "preservation-20261211",
+  "verified_artifact_commit": "480899c3e66368b7d93e2f4a7a71da9f725be17f",
+  "local_archive": "/autofs/nccs-svm1_home2/faisalf/research_backups/draft-refine-20261211/repository/preservation/20261211",
+  "coverage": {
+    "all_inventory_files_covered": true,
+    "inventory_files": 599988,
+    "auxiliary_files": 572,
+    "archived_files": 600560,
+    "groups": 19,
+    "archive_parts": 43,
+    "archive_bytes": 26428232845,
+    "raw_file_bytes": 35800388451,
+    "missing_inventory_paths": []
+  },
+  "remote_lfs_objects_verified": 45,
+  "main_comparison_cells_verified": 45,
+  "answer_transition_pairs_verified": 34065,
+  "preview_pdf_builds_passed": [
+    "results_and_ablations_review",
+    "results_review"
+  ],
+  "public_model_fingerprints": {
+    "public_models": 9,
+    "files": 134,
+    "bytes_fingerprinted": 166329192888,
+    "lfs_etags_verified_against_file_sha256": 39,
+    "all_have_cached_revisions": true
+  },
+  "selected_frozen_checkpoint_hashes_match": true,
+  "manuscript_matches_source": true,
+  "known_limitations": [
+    "Full manuscript source references missing figures/visual-rag.drawio.png; existing preview PDFs and their source are preserved.",
+    "B361 all-method matched timing is incomplete/failed; it is not archived as a completed result.",
+    "Public base weights and container binary are restored from pinned upstream identities rather than duplicated here."
+  ]
+}

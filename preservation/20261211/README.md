@@ -1,6 +1,6 @@
 # Draft-Refine study preservation — 2026-12-11
 
-Start with [recovery and reproduction instructions](docs/REPRODUCE.md).
+Start with [recovery and reproduction instructions](docs/REPRODUCE.md) and the [verification report](docs/VERIFICATION.md).
 
 - `snapshot/rag_baselines/`: readable source, manuscript, figure-generation code and compact experiment records.
 - `artifacts/`: checksummed Git LFS archives of experiment inputs, answers, judgments, learned parameters, graph snapshots, source documents and referenced images.
