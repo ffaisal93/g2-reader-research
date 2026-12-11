@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793495949.7412524,
+  "hypothesis": "Use a tiny FIT-trained source filter on already computed visual-prefill attention, rather than predict future answer quality or imitate malformed LOCATE responses.",
+  "features": "Attention and retrieved rank/score/document-equality metadata only; no target source ID as input.",
+  "selection": "High-confidence predicted retrieved source group; otherwise original direct LOCATE with tolerant parsing.",
+  "calibration": "Source-label cutoff accepts49/128 Q3 and50/128 Q35 cases with zero observed source mistakes. This is not a population risk guarantee.",
+  "implementation": "Fast validation replays cached prefill features. Actual streaming, cancellation overhead and costs must be measured before any promotion.",
+  "confirmation_used": false,
+  "online_teacher": false
+}

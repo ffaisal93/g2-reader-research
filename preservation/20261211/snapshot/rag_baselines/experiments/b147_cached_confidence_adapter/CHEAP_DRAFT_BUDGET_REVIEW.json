@@ -1,0 +1,29 @@
+{
+  "q3": {
+    "total": 86,
+    "mean_direct_tokens": 151.59302325581396,
+    "fully_correct_512": 28,
+    "fully_correct_finishing_before_128": 19,
+    "drafts_finishing_before_128": 42,
+    "direct_mean_gpu_seconds": 9.965337748682774,
+    "potential_experiment": "Bound speculative draft at128; never accept a token-capped draft; retain unchanged full pipeline and512-token final solver. No short-draft measurements yet."
+  },
+  "q35": {
+    "total": 86,
+    "mean_direct_tokens": 152.84883720930233,
+    "fully_correct_512": 35,
+    "fully_correct_finishing_before_128": 16,
+    "drafts_finishing_before_128": 37,
+    "direct_mean_gpu_seconds": 11.049563537597654,
+    "potential_experiment": "Bound speculative draft at128; never accept a token-capped draft; retain unchanged full pipeline and512-token final solver. No short-draft measurements yet."
+  },
+  "gemma4_e4b": {
+    "total": 86,
+    "mean_direct_tokens": 68.04651162790698,
+    "fully_correct_512": 24,
+    "fully_correct_finishing_before_128": 20,
+    "drafts_finishing_before_128": 75,
+    "direct_mean_gpu_seconds": 4.966370188158611,
+    "potential_experiment": "Bound speculative draft at128; never accept a token-capped draft; retain unchanged full pipeline and512-token final solver. No short-draft measurements yet."
+  }
+}

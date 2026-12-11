@@ -1,0 +1,12 @@
+{
+  "timestamp": 1793482008.241022,
+  "confirmation_quality_inspected": false,
+  "new_head_not_yet_fit": true,
+  "change": "Always-refine runs joint draft and SEARCH/LOCATE/GROUND concurrently on two replicas, then preserving SOLVE. Conditional refinement starts only after its joint-draft gate. Calibration uses the optimized parallel reference latency, not a serial reference.",
+  "reference_latency_forecast": "max(joint latency, search+locate+ground latency)+solve latency",
+  "quality_candidate_text_and_prompts_unchanged": true,
+  "code_sha256": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/runtime.py": "766862e5dd9da7c9993fd82a184b94bfd7b36e56580efda85dea2a4f3f8363cf",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/train.py": "4741fb50e91978c254773ddb38ad463e75f6075120371d69864f4c7ffdfa2448"
+  }
+}

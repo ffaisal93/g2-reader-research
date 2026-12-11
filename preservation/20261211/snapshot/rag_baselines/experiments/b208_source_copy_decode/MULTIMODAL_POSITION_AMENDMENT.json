@@ -1,0 +1,6 @@
+{
+  "reason": "Visual-role v1 had answer parity failures. V2 captures native prefill four-channel position_ids and extends each channel exactly as generate does. A singleton custom-decoding control distinguishes position/cache errors from block arithmetic.",
+  "prior_v1_records_preserved": true,
+  "v2_directory": "role_actual_v2",
+  "confirmation_used": false
+}

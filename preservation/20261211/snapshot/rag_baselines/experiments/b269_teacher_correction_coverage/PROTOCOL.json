@@ -1,0 +1,16 @@
+{
+  "fit_questions": 64,
+  "unique_source_papers": 64,
+  "human_prose": 32,
+  "public_synthetic_figure_or_table": 32,
+  "excludes_prior_128_question_supervision_panel": true,
+  "no_new_questions": true,
+  "no_evaluation_record_inputs": true,
+  "teacher_offline_only": true,
+  "target_requires_reference_and_source_checks": true,
+  "no_target_truncation": true,
+  "source_teacher_not_human_gold": true,
+  "reason": "B268 EDIT continuations failed quality; improve source-grounded correction supervision before another gate.",
+  "generation_system": "Create one concise, fully supported, complete document-QA training answer from the supplied original images and retrieved source passages. The supplied drafts can contain errors. Use the known TRAINING reference only to check every requested part; it is not a source for extra factual assertions. Bind numbers to their exact row, column, method, unit, date and condition. Avoid unnecessary numerical examples, background, or reasoning narration. Preserve every requested answer item. Do not invent an answer if the actual sources cannot establish it. Return JSON: source_answerable:boolean, answer:string, support:list of objects with source_id and a short exact source quotation (or a precise visible table/figure binding). Do not write a critique of the drafts.",
+  "source_system": "Grade anonymized document-QA TRAINING candidates against the actual supplied retrieved images and text. Check every factual assertion, including extra numerical details: a correct high-level conclusion does not make incorrect table values factual. Bind each number to its method, row, column, panel, unit, date and condition. The known training reference helps check what the question requests; it is not retrieved evidence and cannot establish extra facts. Judge candidates independently, not by majority or order. Return JSON candidates:list, each with id, label_valid:Boolean (can you confidently judge it using these sources?), correct:Boolean (requested answer correct), factually_correct:Boolean (all asserted facts correct), complete:Boolean (every requested part answered), errors:list of at most2 objects with span (an exact erroneous candidate substring) and source_id (an actual image/chunk exposing the error). If factually_correct is false and label_valid true, cite at least one exact erroneous span and source. Unsupported or unreadable is not automatically false: use label_valid:false when the sources cannot establish the judgment. No explanations outside JSON."
+}

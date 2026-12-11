@@ -1,0 +1,22 @@
+{
+  "models": {
+    "gemma4_e4b": {
+      "accepted": 4,
+      "feature_set": "policy_uncertainty",
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "risk_AUC": 0.7215909090909091,
+      "estimated_unstarted_work_gpu_reduction_percent": 0.8353161546583314,
+      "estimated_DAG_times_not_actual_execution": true,
+      "extra_policy_forward": true,
+      "partial_inflight_cancellation_not_credited": true,
+      "classifier_and_capture_overhead_still_require_actual_matched_measurement": true
+    }
+  },
+  "all_model_screen_promising": false,
+  "quality_cost_success_demonstrated": false,
+  "confirmation_used": false
+}

@@ -1,0 +1,31 @@
+{
+  "questions_per_family": 2271,
+  "families": [
+    "q3",
+    "q35"
+  ],
+  "base_checkpoints": {
+    "q3": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct",
+    "q35": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B"
+  },
+  "b47_checkpoints": {
+    "q3": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/models_deploy/b47",
+    "q35": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/raw_merged"
+  },
+  "arms": {
+    "b47draft_visual512": "B116 visual-only: B47 draft + base B82",
+    "b47draft_text512": "B116 + text: B47 draft + base B82",
+    "b47draft_aware512": "B116 + draft-aware text: B47 draft + base B82",
+    "b108_base512": "B108",
+    "b108_b47512": "B108 all-B47"
+  },
+  "text_tokens": 512,
+  "solver_tokens": 512,
+  "thinking": false,
+  "reference_used_by_generation": false,
+  "b116_roles": "Only the direct draft uses B47; SEARCH/LOCATE/visual GROUND/text GROUND/final SOLVE use base",
+  "b108_roles": "base512 uses base in every role; b47512 uses B47 in every role",
+  "upstream": "Frozen cached drafts, SEARCH/LOCATE/visual grounding and BM25 chunks; direct draft budget 256 and visual-ground budget 320 remain unchanged",
+  "cache_reuse": "Base ordinary text512 from B126 is draft-independent; B47-conditioned draft-aware text512 and all-B47 ordinary text512 are regenerated",
+  "unchanged_visdom": "VisDoM remains a released-budget reference; no relabeling of historical metrics"
+}

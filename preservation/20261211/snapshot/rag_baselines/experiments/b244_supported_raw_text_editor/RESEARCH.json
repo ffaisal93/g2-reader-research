@@ -1,0 +1,23 @@
+{
+  "created_unix": 1793497674.6420753,
+  "sources": [
+    {
+      "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+      "url": "https://arxiv.org/abs/2411.06037",
+      "relevance": "Separates inability to use available evidence from missing evidence. Our matched training audit checks this before adding more correction supervision."
+    },
+    {
+      "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+      "url": "https://arxiv.org/abs/2403.14403",
+      "relevance": "Outcome-derived routing supervision. Our action conditions on actual draft and evidence, not question taxonomy alone."
+    },
+    {
+      "title": "Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach",
+      "url": "https://arxiv.org/abs/2407.16833",
+      "relevance": "Cheap self-routing motivates a keep-or-revise action within the existing solver call, with actual costs charged."
+    }
+  ],
+  "hypothesis": "A question-only difficulty label cannot determine whether this specific draft has a source-supported correction. Distill correctability from training references plus existing observations into the solver first token, then decode a full correction only for EDIT.",
+  "novelty_not_established": true,
+  "student_quality_improvement_not_yet_tested": true
+}

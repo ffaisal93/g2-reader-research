@@ -1,0 +1,10 @@
+{
+  "time": 1793443157.515638,
+  "resolved": false,
+  "reason": "Agent will compare the small shared encoder with the three same-data LoRA controls on native calibration before committing one policy to the fresh confirmation. No user approval is requested.",
+  "fresh_test_model_answers": 0,
+  "component_comparison_complete": true,
+  "decision": "Neither current candidate has sufficient development coverage to claim savings. Do not submit the old full evaluation. Collect native continuation outcomes in B158 first.",
+  "comparison": "experiments/b157_shared_source_encoder/COMPONENT_COMPARISON.json",
+  "next_experiment": "experiments/b158_native_continuation_value"
+}

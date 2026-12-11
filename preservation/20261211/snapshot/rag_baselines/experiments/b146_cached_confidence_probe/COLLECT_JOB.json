@@ -1,0 +1,17 @@
+{
+  "job": "5805421",
+  "depends_on": "quoted smoke 5805410 completed successfully",
+  "questions": 470,
+  "families": 3,
+  "prefixes": [
+    "direct visual",
+    "text-only"
+  ],
+  "shards_per_family": 40,
+  "fit": 384,
+  "calibration": 86,
+  "evaluation_records_used": false,
+  "submitted_unix": 1793419880.1099365,
+  "jobs_before": 1,
+  "superseded_job": "5805411"
+}

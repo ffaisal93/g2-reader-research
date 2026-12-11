@@ -1,0 +1,108 @@
+{
+  "families": {
+    "q3": {
+      "cases": 32,
+      "all_runtime_checks": true,
+      "all_comparator_score_reproduction": true,
+      "all_cached_candidate_reproduction": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 17.77789917898178,
+          "controller_mean": 11.698121223688126,
+          "saving_percent": 34.19851746308458,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              29.698198545468635,
+              39.29660569523682
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              30.74301279638067,
+              38.62181576319919
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 13.644473554596516,
+          "controller_mean": 9.262816722521166,
+          "saving_percent": 32.113051592227016,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              24.143675571622197,
+              40.20381544886889
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              30.127078052202585,
+              34.271795597109566
+            ]
+          }
+        }
+      },
+      "passes_cost_criteria": true
+    },
+    "q35": {
+      "cases": 32,
+      "all_runtime_checks": true,
+      "all_comparator_score_reproduction": true,
+      "all_cached_candidate_reproduction": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 25.815572637557985,
+          "controller_mean": 21.11742941260338,
+          "saving_percent": 18.19887279246123,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              14.39443328819842,
+              22.418304014092246
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              13.056823697021812,
+              23.370195797643095
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 18.199954876603442,
+          "controller_mean": 14.79274295992218,
+          "saving_percent": 18.72099101224328,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              13.45224615118256,
+              24.488098252360285
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              13.39841560729256,
+              27.738491846469156
+            ]
+          }
+        }
+      },
+      "passes_cost_criteria": true
+    }
+  },
+  "confirmation_cohort": true,
+  "scope": "Summed generation CUDA-event intervals and warmed response latency, two resident replicas. Excludes cold load and allocation; not energy or continuous-batching throughput."
+}

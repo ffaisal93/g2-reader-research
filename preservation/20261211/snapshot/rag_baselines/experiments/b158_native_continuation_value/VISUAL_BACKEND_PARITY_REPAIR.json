@@ -1,0 +1,29 @@
+{
+  "time": 1793446878.818336,
+  "diagnostic_job": "5806755",
+  "cause": "Serving worker forced MIOPEN_FIND_MODE=FAST and MIOPEN_FIND_ENFORCE=NONE; native prefix workers used default. Identical tensors and sampled weights produce different greedy visual answers.",
+  "checks": {
+    "q3": {
+      "default_reader_matches_cache": true,
+      "literal_value_reader_matches_cache": true,
+      "fast_backend_changes_answer": true,
+      "sampled_parameters_equal": true,
+      "full_input_tensors_equal": true,
+      "case_id": "ne2_2637bf31bbce5074d31d3c89"
+    },
+    "q35": {
+      "default_reader_matches_cache": true,
+      "literal_value_reader_matches_cache": true,
+      "fast_backend_changes_answer": true,
+      "sampled_parameters_equal": true,
+      "full_input_tensors_equal": true,
+      "case_id": "ne2_2637bf31bbce5074d31d3c89"
+    }
+  },
+  "fix": "Unset both overrides in B156 measured-serving and B158 collection workers; retain native collection default.",
+  "cache_drafts_labels_and_student_weights_unchanged": true,
+  "partial_reference_outputs_archived": true,
+  "all_original_failures_retained": true,
+  "confirmation_model_answers": 0,
+  "remaining_validation": "Complete second-case diagnostic and require per-question cache parity throughout restarted collection."
+}

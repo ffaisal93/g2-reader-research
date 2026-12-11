@@ -1,0 +1,74 @@
+{
+  "hypothesis": "A source-supported correctness gate before evidence acquisition can preserve quality and save meaningful compute on native full-PDF inputs.",
+  "data": {
+    "new_native_fit": 512,
+    "native_calibration": 128,
+    "fresh_confirmation": 200,
+    "all_splits_figure_prose_balanced": true,
+    "fresh_confirmation_all_human_references": true,
+    "training_half_human_half_public_synthetic_references": true
+  },
+  "gate_input": "Question, completed reader answer, and raw retrieved passages: original textual-reader chunks for a text root; chunks restricted to visual top-five document IDs for a visual/direct root. No gold document, reference answer, future notes or future full answer.",
+  "gate_target": "KEEP only for complete correct source-supported answers; otherwise continue the unchanged graph.",
+  "generation_policy": "Check enabled answer-producing roots as they complete. Fusion has visual/text roots (at most2 classifier forwards); the planning graph has a direct root (at most1). No extra answer-generative deployment stage. Cancel/drain and charge unfinished work on KEEP.",
+  "no_online_27b": true,
+  "teacher_use": "Offline labels, source-support checks, and optional verified minimal wrong drafts from FIT only.",
+  "calibration_priority": "High-precision correct supported exits, rather than offsetting wrong exits with unrelated gains.",
+  "success_criterion_unchanged": "Each quality metric within1pp of reference; >=5% actual GPU saving with positive lower95%CI and positive latency-saving lower95%CI; separate paired sensitivity and cheap controls.",
+  "new_confirmation_selection": "Reserved before any new development model outcomes. First failed200 sources and all prior sources excluded.",
+  "reader_weights_updated": false,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "supervision": "Same512FIT questions, actual existing answer roots from all3 reference graphs: direct Qwen3.5, visual and text Qwen3/Gemma. Deduplicate exact question+answer+gate-context inputs and train every family head on the same pool.",
+  "policy_training": {
+    "epoch": 1,
+    "lora_rank": 4,
+    "lora_alpha": 8,
+    "learning_rate": 0.0001,
+    "targets": "Every decoder linear projection, including Qwen3.5 hybrid gates; vision and base reading weights frozen",
+    "loss": "A/B discriminative class-balanced CE; weights N_fit/(2*class_count)",
+    "seed": 155,
+    "policy_input_token_limit": 16384,
+    "input_truncation": "Never silently truncate support evidence",
+    "memory": "Non-reentrant gradient checkpointing during training only; no source truncation, one actual example/GPU."
+  },
+  "threshold_selection": "Native128 calibration questions only. Separate thresholds per existing answer root with zero observed unsafe KEEP. Select prompt-only/trained head by union of safe exits; ties: earlier accepted prefix, cheaper forward, then no adapter. Actual full-graph metrology must still pass before any fresh test.",
+  "cheap_controls": [
+    "Identical visual/direct prefix alone",
+    "Identical structured text prefix alone",
+    "Direct visual512",
+    "Global text512",
+    "Source-aligned text512",
+    "Full VisDoM fusion"
+  ],
+  "fixed_reference_profiles": {
+    "q3": "fusion, visual512/text512/fusion1000",
+    "q35": "preserving full route: direct256/search160/locate192/visual_ground320/text512/solve512",
+    "gemma4_e4b": "fusion, visual512/text512/fusion1000"
+  },
+  "cost_scope": "Actual active generation/classification GPU intervals; canceled overlap charged. CPU and switching included in response time. Common upstream visual retrieval and ingestion excluded. Two resident GPU replicas; no allocated-billing, energy, FLOPs, or shared-pool throughput claim.",
+  "choice_timestamp_unix": 1793434276.7684124,
+  "new_development_model_answers_exist": false,
+  "active_reservation": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/RESERVATION.json",
+  "source_identity_audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/FINAL_PRIOR_SOURCE_AUDIT.json",
+  "source_disjointness_scope": "Mutually paper-disjoint new FIT/calibration/test, excluding all known prior corpus and QA-source identities, canonical official evaluation distractor/target sources, decoded prior QASPER distractor IDs, and all known B39/B40/B47 training paper identities. Historical opaque image-parent provenance is explicitly limited; historical task adapters are not used.",
+  "metadata_only_reservation_revisions_before_any_new_QA_output": true,
+  "policy_score": "A/B logit margin rather than a saturated softmax probability",
+  "confirmation_job_time_limit_minutes": {
+    "q3": 15,
+    "q35": 20,
+    "gemma4_e4b": 30
+  },
+  "calibration_job_time_limit_minutes": {
+    "q3": 12,
+    "q35": 15,
+    "gemma4_e4b": 20
+  },
+  "modality_opportunity_selected_from_test": false,
+  "method_amendment": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/OPPORTUNISTIC_ROOT_POLICY_AMENDMENT.json",
+  "calibration_threshold_interval": "Midpoint between the highest unsafe score and the lowest admitted safe score; preserves the same empirical accepted set and avoids placing the threshold on a finite-precision score.",
+  "untrained_policy_control": "Uses literal original linear modules, matching deployment with no adapter; wrapper-only disabling is not relied upon."
+}

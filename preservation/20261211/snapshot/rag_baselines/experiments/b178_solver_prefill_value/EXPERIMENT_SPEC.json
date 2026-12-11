@@ -1,0 +1,14 @@
+{
+  "hypothesis": "Actual final-solver prefill states predict whether generating its answer improves the existing visual/direct draft.",
+  "mechanism": "Tiny CPU head evaluated after normal solver prefill and first sample; if accepted stop decoding and return existing draft. On rejection continue the same generate call without altered logits or re-prefill.",
+  "offline_collection": "One actual final-solver prompt token with frozen model, no images, no long-answer regeneration; cached before-solver facts only.",
+  "controls": "Same metadata and uncertainty versus actual solver-prefill hidden states; same FIT source-group CV learner grid and relative-quality labels.",
+  "observation_advantage": "All existing visual/planning/text evidence is available, unlike the earlier preliminary text-only gate.",
+  "online_teacher": false,
+  "new_teacher_calls": 0,
+  "confirmation_used": false,
+  "quality_cost_success": false,
+  "cost_screen": "Conservatively charge all collected1-token prefill costs and compare accepted final-solver generation intervals; actual integrated paired timing still required.",
+  "max_total_jobs": 20,
+  "state_pooling": "Last prompt token, mean prompt, mean last256 prompt tokens; fixed before first state record. No additional model forward."
+}

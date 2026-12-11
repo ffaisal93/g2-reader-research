@@ -1,0 +1,11 @@
+{
+  "time": 1793438832.700658,
+  "method_unchanged": true,
+  "description": "Prefetch exact anonymous offline labels for completed development drafts while slower readers finish. Final full manifest is prepared only after collection; prefetched exact question-answer/source identities are reused.",
+  "test_answers_included": false,
+  "extra_online_teacher_calls": false,
+  "teacher_jobs": 4,
+  "gpus_per_job": 8,
+  "max_user_jobs": 20,
+  "training_still_waits_for_complete_common_pool": true
+}

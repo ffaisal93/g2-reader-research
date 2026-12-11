@@ -1,0 +1,18 @@
+{
+  "created_unix": 1793485602.3889234,
+  "training_only": true,
+  "questions_per_family": 32,
+  "confirmation_loaded": false,
+  "unchanged_cached_joint_draft_and_search": true,
+  "arms": [
+    "Original source editor plus SEARCH",
+    "Drop LOCATE; original GROUND on all5; original preserving SOLVE",
+    "Drop LOCATE; SEARCH-guided GROUND on all5; original preserving SOLVE"
+  ],
+  "caps": {
+    "ground": 320,
+    "solver": 512
+  },
+  "cost_forecasts_not_a_claim": true,
+  "reason": "The source-clean heldout Q35 always-refine control beat the gate. Test cheaper stage fusion instead of trusting a weak skip predictor."
+}

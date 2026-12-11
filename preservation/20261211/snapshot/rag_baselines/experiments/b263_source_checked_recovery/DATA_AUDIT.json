@@ -1,0 +1,19 @@
+{
+  "families": {
+    "q3": {
+      "pairs": 26,
+      "accepted": 24,
+      "rejected": 2,
+      "any_repair": 16
+    },
+    "q35": {
+      "pairs": 14,
+      "accepted": 6,
+      "rejected": 8,
+      "any_repair": 2
+    }
+  },
+  "teacher_judgments_not_human_gold": true,
+  "main_eval_grader_unchanged": true,
+  "all_fallback_outputs_actually_generated": true
+}

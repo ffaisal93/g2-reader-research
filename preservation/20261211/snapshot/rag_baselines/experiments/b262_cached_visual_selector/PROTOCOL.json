@@ -1,0 +1,17 @@
+{
+  "technical_smoke_only": true,
+  "fit_cases_per_model": 4,
+  "original_joint_cap": 512,
+  "question_sources": "Fixed hash of FIT only",
+  "hypothesis": "LoRA on a new selector query can read the immutable base visual-draft cache, without re-encoding images or adapting the prefix. Higher capacity than previously failed cached16-soft-token experiment.",
+  "counterfactual_refined_answer_is_an_observed_candidate_not_gold": true,
+  "controls": [
+    "Zero-LoRA query logits equal disabled-adapter logits",
+    "Finite nonzero query-only LoRA gradients; base frozen",
+    "Recomputed original draft byte-exact after gradient; no optimizer step",
+    "No pixel inputs to query"
+  ],
+  "not_a_trained_policy": true,
+  "no_end_to_end_cost_claim": true,
+  "implementation_sha256": "231285ad8f68047d45d55d8c76020a230b6441671007e52d638dd1a9d52fb008"
+}

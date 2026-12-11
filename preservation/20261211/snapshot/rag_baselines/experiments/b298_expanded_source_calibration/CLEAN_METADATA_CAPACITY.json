@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "actual_check_source_overlap": 63,
+    "already_in_critic_fit_or_internal_validation": 235,
+    "actual_fit_source_overlap": 178,
+    "eligible_prose": 48,
+    "eligible_figure_or_table": 23,
+    "excluded_public_test_or_unknown_eval_source": 93
+  },
+  "questions": 71,
+  "source_documents": 101,
+  "metadata_only_no_answers_or_quality_examined": true,
+  "allowed": "SPIQA train; QASPER train/dev only"
+}

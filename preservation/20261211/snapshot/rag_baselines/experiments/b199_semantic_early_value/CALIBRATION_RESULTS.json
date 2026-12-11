@@ -1,0 +1,54 @@
+{
+  "q3": {
+    "threshold": 1e+30,
+    "continue_cases": 0,
+    "joint_quality_percent": [
+      23.4375,
+      38.28125,
+      42.1875
+    ],
+    "adaptive_quality_percent": [
+      23.4375,
+      38.28125,
+      42.1875
+    ],
+    "delta_vs_joint_counts": [
+      0,
+      0,
+      0
+    ],
+    "forecast_gpu_saving_vs_full_percent": 83.75299715058925,
+    "forecast_latency_saving_vs_full_percent": 73.14454059037678,
+    "encoder_forward_charged": true,
+    "mean_encoder_gpu_seconds": 0.033067109778523444,
+    "calibration_only": true,
+    "confirmation_used": false,
+    "forecast_only": true
+  },
+  "q35": {
+    "threshold": -0.13570149739583334,
+    "continue_cases": 27,
+    "joint_quality_percent": [
+      29.6875,
+      42.96875,
+      42.96875
+    ],
+    "adaptive_quality_percent": [
+      29.6875,
+      42.96875,
+      45.3125
+    ],
+    "delta_vs_joint_counts": [
+      0,
+      0,
+      3
+    ],
+    "forecast_gpu_saving_vs_full_percent": 45.272302418586285,
+    "forecast_latency_saving_vs_full_percent": 29.045162010201363,
+    "encoder_forward_charged": true,
+    "mean_encoder_gpu_seconds": 0.03312592770159245,
+    "calibration_only": true,
+    "confirmation_used": false,
+    "forecast_only": true
+  }
+}

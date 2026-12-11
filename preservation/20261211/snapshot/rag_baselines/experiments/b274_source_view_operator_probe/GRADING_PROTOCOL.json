@@ -1,0 +1,13 @@
+{
+  "unchanged_anonymous_reference_primary": true,
+  "text_source_judgments_use_only_actual_T_passages": true,
+  "independent_candidate_schema_validation": true,
+  "all64_FIT_questions_source_checked_not_selected_wins": true,
+  "individual_metric_oracles_distinct_from_single_answer_oracle": true,
+  "source_teacher_not_human_gold": true,
+  "files": {
+    "systems/b274_source_view_operator_probe/workflow.py": "26859a61641ec7e3ee18df7b04bf3a0ec502e19ab93ccb9f13941196f153f7d8",
+    "systems/b274_source_view_operator_probe/run.py": "968c04903f62a6caff0826c2f81ba612ab6f1ac838cd4a2499b0cd9d1a9953a4",
+    "systems/b274_source_view_operator_probe/grade.py": "3ae9bcbdba25c3e88a542912cc8f82c27f797ae1e264e99655f6b484a5f63b6b"
+  }
+}

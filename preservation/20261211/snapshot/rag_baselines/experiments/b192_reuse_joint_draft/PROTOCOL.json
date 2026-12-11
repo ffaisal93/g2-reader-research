@@ -1,0 +1,23 @@
+{
+  "timestamp": 1793478634.4073794,
+  "training_questions_each": 32,
+  "question_ids": "Exactly the prior B183 FIT32 panel; no confirmation questions",
+  "hypothesis": "Reuse the stronger joint draft as the input to existing SEARCH/LOCATE/GROUND/preserving SOLVE; do not generate another direct draft or textual answer.",
+  "models": [
+    "q3",
+    "q35"
+  ],
+  "generation_caps": {
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512
+  },
+  "all_frozen_base_weights": true,
+  "primary_screen": "Per-metric gain and harm counts versus joint alone, plus full-pipeline comparison. No serving-cost claim from cached-draft collection.",
+  "confirmation_quality_inspected": false,
+  "code_sha256": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b192_reuse_joint_draft/run.py": "473674175df2863679ab327bde71f1949865a57ab43f8c00093b35e03ffe05db",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b192_reuse_joint_draft/assess.py": "d0d984afefa3d4bafec50cf51c9e0ea5b84796fb38746ea3fbf18c2c60a44be2"
+  }
+}

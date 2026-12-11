@@ -1,0 +1,323 @@
+{
+  "phase": "calibration_forecast_not_all_promising",
+  "models": {
+    "q3": {
+      "selected": {
+        "prefix": "reference_prefix",
+        "calibration_accepted": 2,
+        "calibration_total": 86,
+        "observed_accepted_errors": 0,
+        "margin": 0.7875158599337055,
+        "gpu_saving_forecast_percent": 0.1783778972129446,
+        "calibration_delta_strict_factual_complete_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+        "calibration_brier": 0.1636242437254181,
+        "base_answer_identity_matches": 86,
+        "calibration_quality_is_not_population_guarantee": true,
+        "optimistic_nonprefix_saving_forecast_percent": 0.8728124698107242,
+        "native_timing_warranted": false,
+        "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+      },
+      "enabled": false,
+      "alternatives": [
+        {
+          "prefix": "direct",
+          "calibration_accepted": 1,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.770006733768021,
+          "gpu_saving_forecast_percent": -32.9178994391218,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.17887316260996258,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -32.9178994391218,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "brief",
+          "calibration_accepted": 1,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.7828827686577569,
+          "gpu_saving_forecast_percent": -7.781624092135875,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.14237981116525608,
+          "base_answer_identity_matches": 8,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -7.781624092135875,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "text",
+          "calibration_accepted": 4,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.7772731945078704,
+          "gpu_saving_forecast_percent": -9.917748626907263,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.1203070482924856,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -9.917748626907263,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "reference_prefix",
+          "calibration_accepted": 2,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.7875158599337055,
+          "gpu_saving_forecast_percent": 0.1783778972129446,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.1636242437254181,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": 0.8728124698107242,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        }
+      ]
+    },
+    "q35": {
+      "selected": {
+        "prefix": "reference_prefix",
+        "calibration_accepted": 0,
+        "calibration_total": 86,
+        "observed_accepted_errors": 0,
+        "margin": "inf",
+        "gpu_saving_forecast_percent": -0.5270267237489357,
+        "calibration_delta_strict_factual_complete_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+        "calibration_brier": 0.1929962817745077,
+        "base_answer_identity_matches": 86,
+        "calibration_quality_is_not_population_guarantee": true,
+        "optimistic_nonprefix_saving_forecast_percent": -0.5270267237489357,
+        "native_timing_warranted": false,
+        "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+      },
+      "enabled": false,
+      "alternatives": [
+        {
+          "prefix": "direct",
+          "calibration_accepted": 0,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": "inf",
+          "gpu_saving_forecast_percent": -49.427852367428436,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.2198119950488309,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -49.427852367428436,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "brief",
+          "calibration_accepted": 5,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.6919702335794753,
+          "gpu_saving_forecast_percent": -5.5569414013190155,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.16067072607334132,
+          "base_answer_identity_matches": 4,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -5.5569414013190155,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "text",
+          "calibration_accepted": 1,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.5150285934698662,
+          "gpu_saving_forecast_percent": -28.191074927852956,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.0808846308276997,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -28.191074927852956,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "reference_prefix",
+          "calibration_accepted": 0,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": "inf",
+          "gpu_saving_forecast_percent": -0.5270267237489357,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.1929962817745077,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -0.5270267237489357,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        }
+      ]
+    },
+    "gemma4_e4b": {
+      "selected": {
+        "prefix": "reference_prefix",
+        "calibration_accepted": 11,
+        "calibration_total": 86,
+        "observed_accepted_errors": 0,
+        "margin": 0.7057686295411543,
+        "gpu_saving_forecast_percent": 4.088982756282733,
+        "calibration_delta_strict_factual_complete_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+        "calibration_brier": 0.08456486199678664,
+        "base_answer_identity_matches": 86,
+        "calibration_quality_is_not_population_guarantee": true,
+        "optimistic_nonprefix_saving_forecast_percent": 8.344919297309595,
+        "native_timing_warranted": true,
+        "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+      },
+      "enabled": false,
+      "alternatives": [
+        {
+          "prefix": "direct",
+          "calibration_accepted": 6,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.5621647306599016,
+          "gpu_saving_forecast_percent": 1.3516463109224164,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.16078867689062024,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": 1.3516463109224164,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "brief",
+          "calibration_accepted": 6,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.4687653068828652,
+          "gpu_saving_forecast_percent": 3.1560731004317666,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.1482858179844711,
+          "base_answer_identity_matches": 14,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": 3.1560731004317666,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "text",
+          "calibration_accepted": 3,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.7974167418940965,
+          "gpu_saving_forecast_percent": -2.0698399196162898,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.08078941829735284,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": -2.0698399196162898,
+          "native_timing_warranted": false,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        },
+        {
+          "prefix": "reference_prefix",
+          "calibration_accepted": 11,
+          "calibration_total": 86,
+          "observed_accepted_errors": 0,
+          "margin": 0.7057686295411543,
+          "gpu_saving_forecast_percent": 4.088982756282733,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "score": "Full-vocabulary probability mass on A token variants, fixed before calibration",
+          "calibration_brier": 0.08456486199678664,
+          "base_answer_identity_matches": 86,
+          "calibration_quality_is_not_population_guarantee": true,
+          "optimistic_nonprefix_saving_forecast_percent": 8.344919297309595,
+          "native_timing_warranted": true,
+          "forecast_caveat": "Solver-only forecast omits possible cancellation savings; optimistic nonprefix bound includes already-running work and is only an admission screen, never realized savings."
+        }
+      ]
+    }
+  },
+  "quality_success_demonstrated": false,
+  "new_confirmation_untouched": true,
+  "updated_unix": 1793428069.5418475
+}

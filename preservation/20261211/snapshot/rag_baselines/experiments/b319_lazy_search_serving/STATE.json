@@ -1,0 +1,37 @@
+{
+  "smoke_jobs": [
+    "5817249"
+  ],
+  "full_jobs": [
+    "5817313"
+  ],
+  "phase": "fresh_execution_complete",
+  "expanded_limit": 20,
+  "all_smoke_parity_checks_pass": true,
+  "service_pending_repartition": {
+    "job": "5817313_0",
+    "partition": "service",
+    "qos": "develop",
+    "same_eight_minute_runtime": true
+  },
+  "fresh_execution_jobs": [
+    "5817383",
+    "5817407"
+  ],
+  "fresh_submitted_tasks": [
+    0,
+    4,
+    8,
+    1,
+    5,
+    9,
+    2,
+    3,
+    6,
+    7,
+    10,
+    11
+  ],
+  "all_144_fresh_cases_exact": true,
+  "unix": 1793538327.6999876
+}

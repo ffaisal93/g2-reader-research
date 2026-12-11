@@ -1,0 +1,27 @@
+{
+  "generated_from": "existing validated evaluation artifacts; no new model runs",
+  "questions": 2271,
+  "sources": [
+    {
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/CURRENT_FULL_EVAL_TABLE.md",
+      "sha256": "541a6f79f5e65e4e7da6475a9220a3fb46a1267645b3e27a988d5821d00e3054"
+    },
+    {
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/RESULTS.json",
+      "sha256": "ba0b168b43971f34e36c326e10f3cce9b00746db0798650d930f23858f5bc49e"
+    },
+    {
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b134_visdom_parser_fix/RESULTS.json",
+      "sha256": "cf32d1b43711d24499cb4fe3ffc2da2d93e3d8d180bbde74ebeb488f354d3bb7"
+    },
+    {
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b135_training_policy_pilot/RESULTS.json",
+      "sha256": "43a9c2c8dc429f8fce999343e4ac1e582e0ff3af8ece4bc6435544d818d0cf96"
+    },
+    {
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b128_matched_512/MANIFEST.json",
+      "sha256": "6f497395525756d8fa46a8de6a4e1ffb2f916c8823c068f2b6097912bc3fd96a"
+    }
+  ],
+  "metric_note": "Display means come from original aggregate means, not means recomputed from rounded per-metric percentages."
+}

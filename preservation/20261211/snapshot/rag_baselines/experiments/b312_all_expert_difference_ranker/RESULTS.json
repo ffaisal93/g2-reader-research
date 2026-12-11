@@ -1,0 +1,503 @@
+{
+  "models": {
+    "q3": {
+      "chosen": "adapted",
+      "calibration_profiles": {
+        "adapted": [
+          56,
+          72,
+          88
+        ],
+        "frozen": [
+          54,
+          69,
+          89
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            56,
+            72,
+            88
+          ],
+          "controls": {
+            "joint": [
+              45,
+              62,
+              82
+            ],
+            "text": [
+              32,
+              43,
+              82
+            ],
+            "refined": [
+              47,
+              60,
+              80
+            ],
+            "fusion": [
+              50,
+              63,
+              76
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            44,
+            38,
+            23,
+            29
+          ]
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            32,
+            38,
+            51
+          ],
+          "controls": {
+            "joint": [
+              30,
+              34,
+              48
+            ],
+            "text": [
+              16,
+              20,
+              41
+            ],
+            "refined": [
+              32,
+              37,
+              51
+            ],
+            "fusion": [
+              31,
+              38,
+              45
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            21,
+            11,
+            15,
+            17
+          ]
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            12,
+            18,
+            21
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              19
+            ],
+            "text": [
+              11,
+              14,
+              21
+            ],
+            "refined": [
+              13,
+              18,
+              22
+            ],
+            "fusion": [
+              9,
+              16,
+              15
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            9,
+            9,
+            7,
+            7
+          ]
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            20,
+            20,
+            30
+          ],
+          "controls": {
+            "joint": [
+              21,
+              21,
+              29
+            ],
+            "text": [
+              5,
+              6,
+              20
+            ],
+            "refined": [
+              19,
+              19,
+              29
+            ],
+            "fusion": [
+              22,
+              22,
+              30
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            12,
+            2,
+            8,
+            10
+          ]
+        }
+      }
+    },
+    "q35": {
+      "chosen": "adapted",
+      "calibration_profiles": {
+        "adapted": [
+          58,
+          72,
+          86
+        ],
+        "frozen": [
+          52,
+          65,
+          86
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            58,
+            72,
+            86
+          ],
+          "controls": {
+            "joint": [
+              57,
+              64,
+              88
+            ],
+            "text": [
+              33,
+              44,
+              71
+            ],
+            "refined": [
+              54,
+              63,
+              90
+            ],
+            "fusion": [
+              36,
+              51,
+              51
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            46,
+            28,
+            31,
+            29
+          ]
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            32,
+            39,
+            48
+          ],
+          "controls": {
+            "joint": [
+              31,
+              35,
+              49
+            ],
+            "text": [
+              17,
+              22,
+              41
+            ],
+            "refined": [
+              31,
+              35,
+              48
+            ],
+            "fusion": [
+              20,
+              24,
+              34
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            31,
+            11,
+            13,
+            9
+          ]
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            10,
+            17,
+            19
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              20
+            ],
+            "text": [
+              11,
+              15,
+              19
+            ],
+            "refined": [
+              10,
+              14,
+              20
+            ],
+            "fusion": [
+              7,
+              11,
+              16
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            8,
+            10,
+            8,
+            6
+          ]
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            22,
+            22,
+            29
+          ],
+          "controls": {
+            "joint": [
+              22,
+              22,
+              29
+            ],
+            "text": [
+              6,
+              7,
+              22
+            ],
+            "refined": [
+              21,
+              21,
+              28
+            ],
+            "fusion": [
+              13,
+              13,
+              18
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            23,
+            1,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "chosen": "adapted",
+      "calibration_profiles": {
+        "adapted": [
+          50,
+          77,
+          76
+        ],
+        "frozen": [
+          51,
+          74,
+          74
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            50,
+            77,
+            76
+          ],
+          "controls": {
+            "joint": [
+              41,
+              74,
+              66
+            ],
+            "text": [
+              32,
+              65,
+              54
+            ],
+            "refined": [
+              45,
+              73,
+              65
+            ],
+            "fusion": [
+              41,
+              53,
+              53
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            66,
+            36,
+            8,
+            24
+          ]
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            34,
+            40,
+            48
+          ],
+          "controls": {
+            "joint": [
+              27,
+              32,
+              46
+            ],
+            "text": [
+              18,
+              29,
+              25
+            ],
+            "refined": [
+              23,
+              30,
+              45
+            ],
+            "fusion": [
+              29,
+              33,
+              38
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            27,
+            17,
+            3,
+            17
+          ]
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            13,
+            19,
+            17
+          ],
+          "controls": {
+            "joint": [
+              11,
+              16,
+              18
+            ],
+            "text": [
+              11,
+              18,
+              16
+            ],
+            "refined": [
+              7,
+              13,
+              18
+            ],
+            "fusion": [
+              9,
+              12,
+              13
+            ]
+          },
+          "quality_floor": false,
+          "routes": [
+            7,
+            16,
+            2,
+            7
+          ]
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            21,
+            21,
+            31
+          ],
+          "controls": {
+            "joint": [
+              16,
+              16,
+              28
+            ],
+            "text": [
+              7,
+              11,
+              9
+            ],
+            "refined": [
+              16,
+              17,
+              27
+            ],
+            "fusion": [
+              20,
+              21,
+              25
+            ]
+          },
+          "quality_floor": true,
+          "routes": [
+            20,
+            1,
+            1,
+            10
+          ]
+        }
+      }
+    }
+  },
+  "all_four_actors_observed": true,
+  "no_cost_win_claim": true,
+  "previously_inspected_check_is_development": true,
+  "no_benchmark_or_held_source_weight_fitting": true
+}

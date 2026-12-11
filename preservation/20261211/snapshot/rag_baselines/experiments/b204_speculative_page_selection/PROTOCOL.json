@@ -1,0 +1,17 @@
+{
+  "created_unix": 1793486660.36675,
+  "training_questions": 512,
+  "calibration_questions": 128,
+  "teacher_action": "Actual frozen reader SEARCH+LOCATE selected page subset",
+  "learners": [
+    "ExtraTrees256_leaf3",
+    "RandomForest256_leaf3"
+  ],
+  "learner_selection": "FIT paper-grouped fivefold exact subset accuracy",
+  "acceptance": "Maximum CAL coverage with zero action mismatches; otherwise retain expert SEARCH/LOCATE.",
+  "online_inputs": "Original question, actual top5 visual retrieval scores and their page text; no draft, future answers, raw source IDs or target source metadata.",
+  "online_teacher": false,
+  "online_additional_LLM_calls": 0,
+  "confirmation_used": false,
+  "note": "Zero observed CAL action errors is not a population guarantee; independent action/answer parity and actual cost are required."
+}

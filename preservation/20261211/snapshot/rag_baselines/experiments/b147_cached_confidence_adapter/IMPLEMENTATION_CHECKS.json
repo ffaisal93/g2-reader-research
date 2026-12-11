@@ -1,0 +1,37 @@
+{
+  "training": {
+    "q3": {
+      "family": "q3",
+      "completed_steps": 46,
+      "epoch": 1,
+      "disabled_adapter_base_answer_unchanged": true,
+      "training_wall_seconds": 872.9260829486884,
+      "rank_logs": 8,
+      "success": true,
+      "training_scope": "confidence-only suffix; answer-generating base unchanged"
+    },
+    "q35": {
+      "family": "q35",
+      "completed_steps": 48,
+      "epoch": 1,
+      "disabled_adapter_base_answer_unchanged": true,
+      "training_wall_seconds": 964.89396080398,
+      "rank_logs": 8,
+      "success": true,
+      "training_scope": "confidence-only suffix; answer-generating base unchanged"
+    }
+  },
+  "qwen_serving_smoke": {
+    "cases": 8,
+    "passed": 8
+  },
+  "not_performance_success": true,
+  "brief_control": {
+    "cap": 128,
+    "hard_reject_at_cap": true,
+    "hard_reject_explicit_uncertain": true,
+    "original_full_pipeline_unchanged_on_rejection": true,
+    "full_solver_budget_unchanged": true,
+    "new_calibration_answers_offline_graded_before_thresholds": true
+  }
+}

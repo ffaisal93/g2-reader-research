@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-11-24T13:26:21.904747+00:00",
+  "result": "PASS",
+  "active_method_figures": 3,
+  "paper_figures": {
+    "1": "E2 Draft-Refine",
+    "2": "E3 Check-and-Refine",
+    "3": "E4 Answer-route policy adaptation"
+  },
+  "paper_pages": [
+    4,
+    5,
+    7
+  ],
+  "checks": [
+    "Automatic node and diamond text containment",
+    "Visual review of separate PNGs and compiled manuscript pages",
+    "All three figure references resolve; no overfull boxes or float-size errors",
+    "E3 checker reused for R and R score bypasses initial quality gate",
+    "E3 Edit explicitly revises J",
+    "E4 online routes may bypass E3; checker features trigger E3 then tree resumes",
+    "Five routes available online; generic feature-cutoff traversal selects the leaf action",
+    "ZIP contains matching drawing scripts, wrappers, PDFs and SVGs"
+  ],
+  "sha256": {
+    "main.tex": "f3ccb2314c171a9b2c68d44196cba918ea3932d7a4a238bd59a55357942b72db",
+    "Makefile": "b0ec6f2b41a1e0d7cdf71e2bb3848316a58bb4df05753fe5cd3fc8c617e7a7ab",
+    "scripts/draw_experiment_diagrams.py": "2284041d67f74ba5c939ed3bb3467307d78cc1497caceacbb84830bfaa554fa2",
+    "scripts/draw_compact_method_diagrams.py": "0b96f1ea947c9e48269a4334bf08dbfd124a1b2dc27b98602a1e70b309bf3650",
+    "scripts/draw_method_diagrams.py": "05dc6351e1102dbd94695941804f7e82ccc947f7f65042ec2cc58913bd611cb6",
+    "scripts/package_overleaf.py": "3ad0512350a41edce910c75dc08f1103f252798558de289c9901601b2fbdca48",
+    "figures/e2_draft_refine.tex": "c087631a10833b065d42ae0ced5f92b5664477f6cfb7708863c9f43567c5ae59",
+    "figures/e2_draft_refine.pdf": "dd3eabdcfa91c9de089488bcf64d665a3592be1fea88bbaa37c2927096b6589f",
+    "figures/e2_draft_refine.svg": "d588933ed0aa41b55886533544f0bbc9ac156b570cbb42fcb0eabb234fbad2c0",
+    "figures/e2_draft_refine.png": "21952e67eb279c802d5f11552bfb15007b637f045bcb53d8fb050b36c3615f60",
+    "figures/e3_check_refine.tex": "3d19a1a3e0971398b40f141404b2d145ec741af53960d3729cfff940917396ba",
+    "figures/e3_check_refine.pdf": "405a413b7c52f1a4038998baf6f0f0061503e004dc4774970d2136f9cf9e8c3d",
+    "figures/e3_check_refine.svg": "2c27f730acced4af6be1beb07ce394b5687fdf5c03d0102811962d2d9beb66b1",
+    "figures/e3_check_refine.png": "c0b7b870c1c1786b545c96a06e912f1b5cf3731ea9009b343727d9d526202da7",
+    "figures/e4_answer_route.tex": "8ca6949913871d1612d4856ae71ea1afbbea7faf1ff3c485e5d754497cf3a3cf",
+    "figures/e4_answer_route.pdf": "44c32ebe8046060ae0a82016b5ca3c7f5cc8e4c6496b2c592c9a696cca6be030",
+    "figures/e4_answer_route.svg": "d1c90294a28856f6005c672d6726dc46244809e5955129dd29a88566ded05357",
+    "figures/e4_answer_route.png": "baa279d791290a842551fa995fcb269491adc545343b855262ae98d2330e2e40"
+  }
+}

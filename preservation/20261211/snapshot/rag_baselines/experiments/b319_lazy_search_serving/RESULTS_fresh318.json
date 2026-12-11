@@ -1,0 +1,449 @@
+{
+  "models": {
+    "q3": {
+      "n": 48,
+      "all_qa_route_and_source_score_parity": true,
+      "quality": {
+        "joint": {
+          "counts": [
+            16,
+            21,
+            32
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "text": {
+          "counts": [
+            12,
+            17,
+            31
+          ],
+          "avg3_percent": 41.66666666666667
+        },
+        "refined": {
+          "counts": [
+            17,
+            20,
+            32
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "fusion": {
+          "counts": [
+            18,
+            24,
+            26
+          ],
+          "avg3_percent": 47.22222222222222
+        },
+        "adaptive": {
+          "counts": [
+            20,
+            26,
+            32
+          ],
+          "avg3_percent": 54.166666666666664
+        }
+      },
+      "best_fixed": "joint",
+      "timing": {
+        "wall_seconds": {
+          "means": {
+            "reference": 16.76206087730922,
+            "eager": 15.146623002082682,
+            "adaptive": 14.807703290253508
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 11.659411103209404,
+              "ci95_percent": [
+                -7.32018001415318,
+                17.659276894088592
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 11.659411103209404,
+              "ci95_percent": [
+                -2.911740272635255,
+                23.675776728858466
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 2.237592576131131,
+              "ci95_percent": [
+                -6.70514747113448,
+                8.125702030520193
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 2.237592576131131,
+              "ci95_percent": [
+                -5.26042777989415,
+                9.236465814946538
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "gpu_seconds": {
+          "means": {
+            "reference": 25.39811082585653,
+            "eager": 20.19459047571818,
+            "adaptive": 18.983371879577636
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 25.25675626136875,
+              "ci95_percent": [
+                15.112694111716669,
+                35.60311191276416
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 25.25675626136875,
+              "ci95_percent": [
+                14.283688079358182,
+                39.888878444907206
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 5.9977378476523295,
+              "ci95_percent": [
+                1.4998156052946314,
+                12.65328580539586
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 5.9977378476523295,
+              "ci95_percent": [
+                0.27398140291183815,
+                12.14986870446355
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "source_components": 17,
+      "hosts": 4
+    },
+    "q35": {
+      "n": 48,
+      "all_qa_route_and_source_score_parity": true,
+      "quality": {
+        "joint": {
+          "counts": [
+            16,
+            22,
+            31
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "text": {
+          "counts": [
+            10,
+            15,
+            26
+          ],
+          "avg3_percent": 35.41666666666667
+        },
+        "refined": {
+          "counts": [
+            17,
+            22,
+            31
+          ],
+          "avg3_percent": 48.61111111111111
+        },
+        "fusion": {
+          "counts": [
+            19,
+            25,
+            29
+          ],
+          "avg3_percent": 50.69444444444444
+        },
+        "adaptive": {
+          "counts": [
+            17,
+            24,
+            32
+          ],
+          "avg3_percent": 50.69444444444444
+        }
+      },
+      "best_fixed": "fusion",
+      "timing": {
+        "wall_seconds": {
+          "means": {
+            "reference": 20.497704789134634,
+            "eager": 16.045653520576405,
+            "adaptive": 13.342590616169522
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 34.90690419523398,
+              "ci95_percent": [
+                9.987054848325073,
+                48.628369930511724
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 34.90690419523398,
+              "ci95_percent": [
+                19.634942716758864,
+                49.98190624377796
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 16.846075486676604,
+              "ci95_percent": [
+                11.066230104139079,
+                40.75575149587923
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 16.846075486676604,
+              "ci95_percent": [
+                2.865726650689848,
+                30.25359351563186
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "gpu_seconds": {
+          "means": {
+            "reference": 30.17343300120036,
+            "eager": 23.192688076496125,
+            "adaptive": 17.28165935929616
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 42.725577965859365,
+              "ci95_percent": [
+                29.17183569646294,
+                56.07732794821284
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 42.725577965859365,
+              "ci95_percent": [
+                33.00405263020805,
+                52.89831036467796
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 25.486604647566935,
+              "ci95_percent": [
+                22.469911681917065,
+                50.60981953882813
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 25.486604647566935,
+              "ci95_percent": [
+                15.295519919057732,
+                35.018536444803615
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "source_components": 17,
+      "hosts": 4
+    },
+    "gemma4_e4b": {
+      "n": 48,
+      "all_qa_route_and_source_score_parity": true,
+      "quality": {
+        "joint": {
+          "counts": [
+            21,
+            31,
+            29
+          ],
+          "avg3_percent": 56.25
+        },
+        "text": {
+          "counts": [
+            12,
+            22,
+            18
+          ],
+          "avg3_percent": 36.11111111111111
+        },
+        "refined": {
+          "counts": [
+            18,
+            24,
+            27
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "fusion": {
+          "counts": [
+            15,
+            22,
+            19
+          ],
+          "avg3_percent": 38.88888888888889
+        },
+        "adaptive": {
+          "counts": [
+            21,
+            32,
+            28
+          ],
+          "avg3_percent": 56.25
+        }
+      },
+      "best_fixed": "joint",
+      "timing": {
+        "wall_seconds": {
+          "means": {
+            "reference": 13.944421664875941,
+            "eager": 11.483175189667236,
+            "adaptive": 10.879870502321864
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 21.976896828021598,
+              "ci95_percent": [
+                15.334611708879663,
+                43.37037070280778
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 21.976896828021598,
+              "ci95_percent": [
+                1.908364166337495,
+                44.555915832477844
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 5.253814187980299,
+              "ci95_percent": [
+                3.394754718241034,
+                14.52131065392229
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 5.253814187980299,
+              "ci95_percent": [
+                3.201520582254158,
+                9.776366185050033
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "gpu_seconds": {
+          "means": {
+            "reference": 19.455323934555054,
+            "eager": 18.391147857030234,
+            "adaptive": 16.78051916027069
+          },
+          "lazy_vs_reference": {
+            "source_components": {
+              "saving_percent": 13.748446354746013,
+              "ci95_percent": [
+                8.194563472503864,
+                44.929225443244434
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 13.748446354746013,
+              "ci95_percent": [
+                -8.46860088124668,
+                37.29295924618485
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "lazy_vs_eager": {
+            "source_components": {
+              "saving_percent": 8.757630079863999,
+              "ci95_percent": [
+                7.158437341004093,
+                22.519439350937557
+              ],
+              "clusters": 17,
+              "bootstrap_replicates": 5000
+            },
+            "hosts": {
+              "saving_percent": 8.757630079863999,
+              "ci95_percent": [
+                5.320651478704496,
+                14.935060434603697
+              ],
+              "clusters": 4,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "source_components": 17,
+      "hosts": 4
+    }
+  },
+  "same_frozen_adaptive_decision_rule": true,
+  "only_change": "J and T start in parallel; SEARCH executes only if the existing rule requests planning. T never consumed SEARCH output.",
+  "all_48_B318_members_included": true,
+  "no_fitting_thresholds_or_new_teacher_labels": true,
+  "not_a_second_independent_quality_test": true,
+  "initial_dataflow_change_preceded_B318_quality_inspection": true,
+  "actual_all_work_included": true,
+  "warm_service_only": true,
+  "no_graph_replay": true,
+  "no_energy_provisioned_GPU_hours_or_throughput_claim": true
+}

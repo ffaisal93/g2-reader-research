@@ -1,0 +1,38 @@
+{
+  "unix": 1793577447.415114,
+  "change": "Shorten only queued feature allocations to8 minutes; same fixed feature work, safe resumable records.",
+  "evidence": "Completed feature allocations range1m43 to2m56;8 minutes retains over twice observed runtime plus deadline buffer.",
+  "results": [
+    {
+      "job": "5823643_16",
+      "rc": 0,
+      "message": ""
+    },
+    {
+      "job": "5823682_13",
+      "rc": 0,
+      "message": ""
+    },
+    {
+      "job": "5823682_17",
+      "rc": 0,
+      "message": ""
+    },
+    {
+      "job": "5823695_14",
+      "rc": 0,
+      "message": ""
+    },
+    {
+      "job": "5823695_15",
+      "rc": 0,
+      "message": ""
+    }
+  ],
+  "last_pending_owner_update": {
+    "unix": 1793577624.970239,
+    "job": "5823695_15",
+    "minutes": 5,
+    "reason": "All four other Gemma feature owners completed below2 minutes. Five minutes leaves3m20 for work before the existing100-second stopping guard; incomplete records remain resumable."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "job": "5811986",
+  "previous_job": "5811983",
+  "change": "Precompute the original fixed512 relative-position tensor outside capture; restore original method after capture. Native fixed-shape control remains unchanged; exact probabilities/features required.",
+  "implementation_sha256": "d44e682f897bfbf66478fe722653be6d9b5270b7ce5e57ce3119fbac85778064"
+}

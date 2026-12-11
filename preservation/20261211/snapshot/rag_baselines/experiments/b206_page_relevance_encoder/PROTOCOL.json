@@ -1,0 +1,14 @@
+{
+  "created_unix": 1793488648.3467166,
+  "hypothesis": "Distill existing costly LOCATE choices into a shared question/page-text binary relevance encoder. Retain original independent visual GROUND and preserving SOLVE.",
+  "training": "512 FIT questions per family, 5 retrieved pages each; page masks from FIT model trajectories, never evaluation outcomes.",
+  "validation": "128 source-disjoint calibration questions per family; test mask accuracy, confidence coverage, source coverage, final answer quality, and actual cascade cost.",
+  "teacher_online": false,
+  "confirmation_used": false,
+  "parameters": 149000000,
+  "epochs": 1,
+  "baseline_controls": [
+    "original generative LOCATE",
+    "fixed calibrated page budget"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "solver_tokens": 512,
+  "text_tokens": 512,
+  "generation_job": "5777047",
+  "superseded_generation_job": "5777009 (startup port conflict; no predictions produced)",
+  "judge_job": "5777011",
+  "original_192_token_outputs_preserved": true,
+  "arms": ["original_visual", "visual_control", "text_supplement"],
+  "reason": "User requested a larger final solver budget. Original B116 solver is rerun at the same 512-token budget to distinguish budget effects from prompt and text effects.",
+  "cache_reuse": "Same original direct drafts, visual grounding notes and cached compact text outputs; only final solver calls rerun.",
+  "model_families": ["Qwen3-VL-2B-Instruct base", "Qwen3.5-2B base"]
+}

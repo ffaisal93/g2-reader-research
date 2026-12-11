@@ -1,0 +1,10 @@
+{
+  "phase": "FIT_paired_solver_pilot",
+  "records": {
+    "q3": 32,
+    "gemma4_e4b": 32
+  },
+  "expected_each": 32,
+  "confirmation_used": false,
+  "success": false
+}

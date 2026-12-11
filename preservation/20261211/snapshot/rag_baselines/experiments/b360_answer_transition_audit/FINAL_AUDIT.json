@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "questions_per_stage_model": 2271,
+  "stage_model_cells": 15,
+  "answer_pairs": 34065,
+  "unique_saved_answers": 34376,
+  "new_anonymous_judge_labels": 2046,
+  "existing_judge_prompt_audit": {
+    "mismatched_ids": [],
+    "missing_hash": 0,
+    "checked": 32330
+  },
+  "new_judge_prompt_mismatches": 0,
+  "all_final_totals_match_main_table": true,
+  "no_QA_generation_or_training": true,
+  "benchmark_scores_unchanged": true,
+  "adaptive_control_caveat": "18 Qwen3.5-2B bypass cases use independently generated Check-and-Refine controls; other switched cases use same-execution checked answer.",
+  "finetuning_caveat": "Current joint/DR-VT are contextual comparisons; matched tuned versions under current protocol not available.",
+  "sources_sha256": {
+    "main.tex": "d630c9e4bd5922cbd7fa0cb9a5d06561e867a2f6bff3b3d5f85153f52cd992d4",
+    "tables/answer_transitions.tex": "cbcf1073c622a426d997394fe68265fb2afc989adfe5761cd8daa3671b4a1f12",
+    "tables/transition_details.tex": "11658b08c99e57e45f531c8a9f3c5eb14713c98fdc3a57c7526287c33c88099f",
+    "tables/tuning_ablation.tex": "539cf593eed8e119b97aae804111b4748812c9f4268b5ea0dffaa1af8ff8d247",
+    "scripts/audit_answer_transitions.py": "0c21d9593eb53984e991b07cc20d519efb6b548d0074abf3bcdda4a89937375e",
+    "scripts/export_transition_results.py": "ee1cd0b20dc83f8220f719f39203af377ff545a5c530b4a81f87a26554f3f8e7",
+    "data/answer_transitions/RESULTS.json": "531e65cf4a4959e3f4356c13cef44e15e683c2fa890be2de002cc76ec1f9a707",
+    "data/FINETUNING_COMPARISON_AUDIT.json": "670cb61aaffa5c88de887751698fcb97593908ebbb1e040e5f14cba9dadf8a46",
+    "build/results_and_ablations_review.pdf": "ae07dab4b4a8e7379c01ed917c5e5ef68afecdebdb85f2bc3adcdf9fc8723ca5"
+  }
+}

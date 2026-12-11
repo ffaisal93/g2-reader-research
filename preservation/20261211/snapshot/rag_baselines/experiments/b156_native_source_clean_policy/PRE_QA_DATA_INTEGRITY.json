@@ -1,0 +1,25 @@
+{
+  "splits": {
+    "fit": {
+      "questions": 512,
+      "documents": 288,
+      "unresolved_reference_placeholder_answers": 0,
+      "source_sha256": "fdd4732ec0e16631e534c83f1e741619210e952f898ba980ddef1190d95e3d1d"
+    },
+    "calibration": {
+      "questions": 128,
+      "documents": 107,
+      "unresolved_reference_placeholder_answers": 0,
+      "source_sha256": "1066c3b8f1958c2223b3080620af7dfe7248abe1892a5cf506cab7651891fe73"
+    },
+    "confirmation": {
+      "questions": 200,
+      "documents": 200,
+      "unresolved_reference_placeholder_answers": 0,
+      "source_sha256": "96113fa256698634fcdef6f84ddcb873e5a9b4c90b13cf4269ec7c9b851d734a"
+    }
+  },
+  "known_prior_source_ids_excluded": 2002,
+  "new_QA_outputs_before_check": 0,
+  "all_current_split_source_groups_disjoint": true
+}

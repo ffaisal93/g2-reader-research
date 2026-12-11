@@ -1,0 +1,9 @@
+{
+  "timestamp": 1793480789.8311718,
+  "before_any_new_development_labels": true,
+  "confirmation_quality_inspected": false,
+  "reason": "The new continuation itself is a strong constant control; saving versus the weaker legacy route alone would not establish adaptive value.",
+  "calibration_rule": "Minimize measured-cost forecast while every quality component stays within1pp of BOTH joint-only and always-refine development scores; require at least5% GPU and latency saving versus always-refine. If infeasible retain always-refine and mark failure.",
+  "weights_and_group_CV_rule_unchanged": true,
+  "train_sha256": "d37a0622e15cbc03c70fee355a9da9b878319afaae7acd9c8940a225d3d72649"
+}

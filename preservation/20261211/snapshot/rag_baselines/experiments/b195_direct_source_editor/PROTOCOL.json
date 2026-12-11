@@ -1,0 +1,19 @@
+{
+  "timestamp": 1793482718.6597419,
+  "questions_each": 32,
+  "split": "FIT only; unchanged B183 pilot IDs",
+  "models": [
+    "q3",
+    "q35"
+  ],
+  "hypothesis": "Direct draft-conditioned verification against original pages and aligned raw text avoids lossy intermediate notes and removes SEARCH/LOCATE/GROUND calls. Test the same source editor with an explicit KEEP shortcut as a matched ablation.",
+  "pipeline": "Joint draft -> source-conditioned preserving editor; two calls total, same base model and five identical bitmaps.",
+  "max_tokens_both_roles": 512,
+  "online_teacher": false,
+  "confirmation_quality_inspected": false,
+  "not_a_cost_quality_success_claim": true,
+  "code_sha256": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b195_direct_source_editor/run.py": "5fa9d9debbf864879557ef3fb4401ba74f076436605470faeebf5d3d5cade6b3",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b195_direct_source_editor/assess.py": "98e97b116e15acb655d6a2642c9553902c97b58e28d37aaff5b2c2f67b85a4f2"
+  }
+}

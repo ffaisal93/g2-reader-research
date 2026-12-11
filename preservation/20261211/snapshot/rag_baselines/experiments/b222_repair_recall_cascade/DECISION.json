@@ -1,0 +1,7 @@
+{
+  "created_unix": 1793493184.8794048,
+  "decision": "Do not advance the recall-first cascade to fresh confirmation.",
+  "reason": "The same selection rule found no feasible Qwen3.5 CAL threshold preserving the late-selector quality with>=5% conservative serial GPU and latency savings. Q3 needed121/128 continuations to retain the useful late switches; compression rather than a strong early signal accounts for most forecast savings.",
+  "fresh_confirmation_opened": false,
+  "online_teacher": false
+}

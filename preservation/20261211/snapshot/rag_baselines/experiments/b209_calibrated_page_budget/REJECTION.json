@@ -1,0 +1,8 @@
+{
+  "reason": "Qwen3 dominated by cheap joint reader on all three calibration metrics; Qwen3.5 factual correctness -3.90625pp vs reference.",
+  "cost_smoke_savings_percent": {
+    "q3": 38.18007305096685,
+    "q35": 34.7772428201038
+  },
+  "not_promoted_to_fresh_confirmation": true
+}

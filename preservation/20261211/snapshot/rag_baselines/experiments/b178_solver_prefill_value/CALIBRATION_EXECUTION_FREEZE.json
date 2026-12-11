@@ -1,0 +1,30 @@
+{
+  "family": "q3",
+  "stage": "Full128 development integration after8-case mechanical smoke",
+  "head_sha256": "92a4a3d88fc4173afb1cf19d25fa7dde7fb76b25e687b2fcccbb6665fa901a77",
+  "code_sha256": {
+    "reader.py": "efde283fef85253af0df6454c0506b09169192e4103b810fbeee214452d4d68b",
+    "runtime.py": "5e955be509f2eb0624d5f01ffab1ddcd883f45ef35a2525534aa865dfd5fac9c",
+    "serve.py": "6518df1d1740fcc6b551b890a6e2545c30f2e13e84ad512d2d020b12f03c55f0",
+    "data.py": "068e215a9e300e0d333f1dffdf3e360d11550cbdc3fc725ff1d1ecf96ddc244c",
+    "train.py": "020436d8cce927f48b449c379bd4e4af5399b6367d35790fffa5ccdbbf3410b0"
+  },
+  "methods": [
+    "unchanged full program",
+    "learned solver-prefill stopping",
+    "one visual reader",
+    "one answer-boundary textual reader"
+  ],
+  "timing": "Same-query shape warmups for every method; independent randomized measured order;64 reference-first and64 adaptive-first primary pairs; primary pairs must share worker replica.",
+  "cost_scope": "Steady-state active-generation GPU intervals and response latency with two resident replicas. No loading/warmup billing or energy claim.",
+  "requirement": "Original per-metric1pp quality tolerance, >=5percent actualGPU saving with positive clustered95percent interval, positive latency saving, cheap-control comparison and blinded paired sensitivity; then untouched independent confirmation.",
+  "confirmation_used": false,
+  "quality_cost_success": false,
+  "scheduling_only_continuations": [
+    {
+      "reason": "Pack five remaining questions onto one node; same global64/64 primary order, per-question methods, warmups, model and head.",
+      "serve_sha256": "209633b5db75f1023ebcb6c9b1a90d3f80bd89d4f86775d6c3982e3bcd0ca284",
+      "pending": 5
+    }
+  ]
+}

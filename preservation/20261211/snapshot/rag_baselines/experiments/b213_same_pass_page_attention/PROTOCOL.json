@@ -1,0 +1,9 @@
+{
+  "created_unix": 1793489465.6684883,
+  "hypothesis": "Page-local last-query attention features from original joint-reader prefill may predict needed page masks better than a global last hidden state or OCR-only classifier. No additional online VLM forward.",
+  "smoke": "Four source-disjoint calibration questions per family, readonly hook and first-token parity; matched overhead before any FIT collection.",
+  "future_training": "If mechanics pass, FIT-only grouped readout against existing LOCATE actions; CAL confidence threshold; untouched confirmation required.",
+  "online_teacher": false,
+  "ground_truth_not_model_input": true,
+  "confirmation_used": false
+}

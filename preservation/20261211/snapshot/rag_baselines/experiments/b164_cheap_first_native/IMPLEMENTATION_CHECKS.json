@@ -1,0 +1,10 @@
+{
+  "accepted_cheap_starts_no_full_program": true,
+  "rejected_cheap_work_and_feature_gpu_charged": true,
+  "fallback_receives_unchanged_original_input": true,
+  "always_reference_skips_cheap_stage": true,
+  "original_text_retrieval_runs_once_per_method_and_is_inside_response_timer": true,
+  "feature_variants_dimensions_and_finiteness": true,
+  "gpu_serving_verified": false,
+  "scope": "CPU execution contracts; actual GPU answer/action parity remains required."
+}

@@ -1,0 +1,8 @@
+{
+  "unix": 1793526242.1736827,
+  "reason": "One Qwen3 case remains after the short-allocation checkpoint; combine it with the pending32 Qwen3.5 cases to use all8 GPUs.",
+  "workers": "One two-GPU pair finishes Qwen3; three two-GPU pairs collect missing Qwen3.5 cases. Existing completed records skipped before any model load.",
+  "changes": "Only work assignment and skip-before-loading; inference, counterbalanced order, warmup, policy and metric definitions unchanged.",
+  "cold_load_warmup_excluded_as_before": true,
+  "source_code_sha256": "25d8fce042914af6986d7256c95ce5bae1ae2a4c9b9ba898be07edbc690f97af"
+}

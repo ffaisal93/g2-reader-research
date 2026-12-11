@@ -1,0 +1,75 @@
+{
+  "unix": 1793545744.732412,
+  "frozen_experiment_sha256": "c9b823129089492bf2af6862dfca7f7fa1e5b2a4f4af000bd48a65c943c5443a",
+  "files": {
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct/generation_config.json": {
+      "bytes": 269,
+      "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct/model.safetensors": {
+      "bytes": 4255140312,
+      "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct/preprocessor_config.json": {
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct/config.json": {
+      "bytes": 1505,
+      "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct/tokenizer_config.json": {
+      "bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/tokenizer_config.json": {
+      "bytes": 16709,
+      "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/model.safetensors.index.json": {
+      "bytes": 64460,
+      "sha256": "aca8afed9da75b0f050b408d270766fd77627f1af401e240f61c3b47d0db02f9"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/chat_template.jinja": {
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/model.safetensors-00001-of-00001.safetensors": {
+      "bytes": 4548221488,
+      "sha256": "aa33250c4fc64891ddfaba3a314fd9542ea371843c387178b425fbcc5ed680b1"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/preprocessor_config.json": {
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B/config.json": {
+      "bytes": 2908,
+      "sha256": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/config.json": {
+      "bytes": 5145,
+      "sha256": "33b10c02df3c2e8536cf323d29d53262aaa2f4d11dbe19bc729373fbe90295d4"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/chat_template.jinja": {
+      "bytes": 18569,
+      "sha256": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/tokenizer_config.json": {
+      "bytes": 3082,
+      "sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/processor_config.json": {
+      "bytes": 1689,
+      "sha256": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/model.safetensors": {
+      "bytes": 15992595884,
+      "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503"
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/generation_config.json": {
+      "bytes": 208,
+      "sha256": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de"
+    }
+  },
+  "method": "Streamed SHA256; base model files read only, no checkpoint updates."
+}

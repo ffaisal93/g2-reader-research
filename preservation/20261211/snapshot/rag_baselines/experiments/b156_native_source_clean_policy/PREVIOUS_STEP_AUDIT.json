@@ -1,0 +1,33 @@
+{
+  "time": 1793435051.9227242,
+  "items_retained": [
+    "Same input pages and bitmap pixel cap within model comparisons; native processors may tokenize them differently.",
+    "Dataset-independent reader and solver instructions.",
+    "Text supplements or corroborates the visual draft; the gate never rewrites it.",
+    "All requested answer parts, numerical conditions, entity/unit/row bindings included in the gate target.",
+    "Question-only taxonomy routing is insufficient to establish actual draft correctness.",
+    "No online27B teacher; same-family small-model classification forward only.",
+    "Identical binary task and pooled native training examples for all policy families.",
+    "Actual parallel cancellation and rejected-gate cost charged; no inference from LLM call counts alone.",
+    "Cheap identical-prefix and source-aligned-text controls included.",
+    "Consumed failed confirmation excluded from all new data splits.",
+    "Fresh test remains untouched until actual measured calibration passes every model."
+  ],
+  "format_check": {
+    "source": "Old development raw prefixes in b139, not the consumed native test",
+    "per_family": 320,
+    "families": [
+      "q3",
+      "q35",
+      "gemma4_e4b"
+    ],
+    "explicit_final_answer_but_no_answer_heading_counts": [
+      0,
+      0,
+      0
+    ],
+    "parser_changed_for_new_gate": false
+  },
+  "causal_scope": "The new package changes native supervision, the absolute source-supported target, and placement together. Do not attribute any future gain to one factor without matched ablations.",
+  "cost_scope": "GPU reader/decision service time and returned response latency; shared upstream visual retrieval and offline ingestion excluded."
+}

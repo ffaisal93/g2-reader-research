@@ -1,0 +1,12 @@
+{
+  "development_rows": 470,
+  "fit": 384,
+  "calibration": 86,
+  "reserved_transfer": 73,
+  "fit_calibration_source_overlap": 0,
+  "fit_calibration_all_candidate_hash_overlap": 0,
+  "development_transfer_all_candidate_hash_overlap": 0,
+  "development_transfer_source_group_overlap": 0,
+  "reserved_metadata_sha256": "bfcc2adde6708502a6f12d6ac778c92df0b12595e5fc125a761bbada851880aa",
+  "test_outcomes_inspected": false
+}

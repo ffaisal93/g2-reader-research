@@ -1,0 +1,41 @@
+{
+  "scope": "Constraints and findings retained from the complete development history, not new results",
+  "quality": [
+    "Use strict correctness, factual correctness, and completeness separately; word F1 is not a gate objective.",
+    "Compare with actual single-call visual and textual RAG, not only the expensive reference.",
+    "Keep primary scoring and blinded paired sensitivity separate; reference-only teacher scores have source-audit inconsistencies.",
+    "No success claim from a good average that hides a regression in one metric."
+  ],
+  "grounding": [
+    "Keep visual pixels identical across methods for a given model; no gold regions/pages in generation.",
+    "Text is supplementary only when supported; visual-priority is a hypothesis, not a universal model-family truth.",
+    "Truncated textual/visual notes and incomplete requested answer items are known failure modes.",
+    "Preserving a good direct draft and replacing it from incomplete notes is an explicit risk."
+  ],
+  "routing": [
+    "Evaluation-informed B83/B88 rules cannot become training labels or a clean learned-router claim.",
+    "Question-only taxonomy does not observe whether a particular answer is correct.",
+    "Train a confidence gate on absolute fully-correct answers; wrong-but-tied candidates are not safe demonstrations.",
+    "Choose head form/regularization in grouped training folds before calibration.",
+    "Source-paper/image overlap matters in addition to exact question overlap.",
+    "Previously inspected 73/81 pilots are consumed; a new source-disjoint confirmation set is required."
+  ],
+  "cost": [
+    "Count every full-context generation, cached confidence forward, CPU head, rejected prefix, and canceled work.",
+    "Parallel call counts do not establish measured GPU savings or latency savings.",
+    "A cheap prefix can be useful only if its admission rate pays for its cost on all rejected requests.",
+    "Actual hardware/backend, loading/warmup, replica concurrency and token caps must be disclosed."
+  ],
+  "architecture": [
+    "No online 27B verifier; 27B is allowed offline for supervision.",
+    "Cached append is supported by the functional checks, but is not bitwise identical on all families.",
+    "Qwen3.5 hybrid recurrent state prevents assuming conventional rollback/speculative-decoding support.",
+    "Do not port Qwen3 attention-only LoRA targets blindly to Qwen3.5 DeltaNet gates if adapter training becomes necessary."
+  ],
+  "data_and_jobs": [
+    "All artifacts on scratch and node temporary storage; no home caches.",
+    "At most 20 total queued/running user jobs, expanded array elements counted; never cancel unrelated jobs.",
+    "The 200 native scientific-source pilot is distinct from the official full 2271-question benchmark.",
+    "Keep existing main result tables intact until a completed, properly scoped comparison exists."
+  ]
+}

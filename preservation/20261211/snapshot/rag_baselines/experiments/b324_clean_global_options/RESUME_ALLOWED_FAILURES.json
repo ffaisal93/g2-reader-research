@@ -1,0 +1,11 @@
+{
+  "allowed_task_ids": [
+    "5823688_1",
+    "5823688_[1]"
+  ],
+  "reason": {
+    "5823688_1": "Unused held grading copy: all46 disjoint tail requests completed and exact rubric/prompt hashes validated on existing teacher5823671 using one CPU-only overlapping step.",
+    "5823688_[1]": "Exact sacct compressed spelling of the same audited unused held singleton task5823688_1; no additional job failure exempted."
+  },
+  "singleton_sacct_alias_audit_unix": 1793577785.158626
+}

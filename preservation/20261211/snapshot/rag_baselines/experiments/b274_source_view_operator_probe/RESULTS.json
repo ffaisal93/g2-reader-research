@@ -1,0 +1,243 @@
+{
+  "families": {
+    "q3": {
+      "joint_visual_priority": {
+        "percent": [
+          6.25,
+          20.3125,
+          42.1875
+        ],
+        "repairs_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "safe_improvements_vs_joint": 0,
+        "hits512": 0,
+        "generated": 0
+      },
+      "joint_neutral": {
+        "percent": [
+          14.0625,
+          28.125,
+          42.1875
+        ],
+        "repairs_vs_original_joint": [
+          5,
+          6,
+          2
+        ],
+        "harms_vs_original_joint": [
+          0,
+          1,
+          2
+        ],
+        "safe_improvements_vs_joint": 7,
+        "hits512": 8,
+        "generated": 64
+      },
+      "text_neutral": {
+        "percent": [
+          20.3125,
+          28.125,
+          48.4375
+        ],
+        "repairs_vs_original_joint": [
+          10,
+          12,
+          11
+        ],
+        "harms_vs_original_joint": [
+          1,
+          7,
+          7
+        ],
+        "safe_improvements_vs_joint": 16,
+        "hits512": 3,
+        "generated": 64
+      },
+      "componentwise_oracle_ceiling_percent": [
+        29.6875,
+        48.4375,
+        59.375
+      ],
+      "single_answer_avg3_oracle_percent": [
+        29.6875,
+        48.4375,
+        56.25
+      ],
+      "strict_unique_text_repairs_over_both_joint_views": 10,
+      "text_source_audit": {
+        "valid_source_judgments": 53,
+        "all3_source_supported": 26,
+        "primary_and_source_all3": 9
+      }
+    },
+    "q35": {
+      "joint_visual_priority": {
+        "percent": [
+          15.625,
+          25.0,
+          50.0
+        ],
+        "repairs_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "safe_improvements_vs_joint": 0,
+        "hits512": 0,
+        "generated": 0
+      },
+      "joint_neutral": {
+        "percent": [
+          14.0625,
+          31.25,
+          50.0
+        ],
+        "repairs_vs_original_joint": [
+          2,
+          6,
+          4
+        ],
+        "harms_vs_original_joint": [
+          3,
+          2,
+          4
+        ],
+        "safe_improvements_vs_joint": 7,
+        "hits512": 2,
+        "generated": 64
+      },
+      "text_neutral": {
+        "percent": [
+          25.0,
+          39.0625,
+          54.6875
+        ],
+        "repairs_vs_original_joint": [
+          7,
+          11,
+          7
+        ],
+        "harms_vs_original_joint": [
+          1,
+          2,
+          4
+        ],
+        "safe_improvements_vs_joint": 15,
+        "hits512": 1,
+        "generated": 64
+      },
+      "componentwise_oracle_ceiling_percent": [
+        28.125,
+        46.875,
+        64.0625
+      ],
+      "single_answer_avg3_oracle_percent": [
+        28.125,
+        43.75,
+        62.5
+      ],
+      "strict_unique_text_repairs_over_both_joint_views": 6,
+      "text_source_audit": {
+        "valid_source_judgments": 49,
+        "all3_source_supported": 27,
+        "primary_and_source_all3": 8
+      }
+    },
+    "gemma4_e4b": {
+      "joint_visual_priority": {
+        "percent": [
+          17.1875,
+          50.0,
+          37.5
+        ],
+        "repairs_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_original_joint": [
+          0,
+          0,
+          0
+        ],
+        "safe_improvements_vs_joint": 0,
+        "hits512": 0,
+        "generated": 64
+      },
+      "joint_neutral": {
+        "percent": [
+          17.1875,
+          53.125,
+          32.8125
+        ],
+        "repairs_vs_original_joint": [
+          1,
+          3,
+          1
+        ],
+        "harms_vs_original_joint": [
+          1,
+          1,
+          4
+        ],
+        "safe_improvements_vs_joint": 3,
+        "hits512": 0,
+        "generated": 64
+      },
+      "text_neutral": {
+        "percent": [
+          14.0625,
+          48.4375,
+          29.6875
+        ],
+        "repairs_vs_original_joint": [
+          3,
+          7,
+          2
+        ],
+        "harms_vs_original_joint": [
+          5,
+          8,
+          7
+        ],
+        "safe_improvements_vs_joint": 6,
+        "hits512": 0,
+        "generated": 64
+      },
+      "componentwise_oracle_ceiling_percent": [
+        23.4375,
+        62.5,
+        42.1875
+      ],
+      "single_answer_avg3_oracle_percent": [
+        23.4375,
+        59.375,
+        40.625
+      ],
+      "strict_unique_text_repairs_over_both_joint_views": 3,
+      "text_source_audit": {
+        "valid_source_judgments": 58,
+        "all3_source_supported": 42,
+        "primary_and_source_all3": 8
+      }
+    }
+  },
+  "fit_questions": 64,
+  "source_teacher_not_human_gold": true,
+  "no_routing_performance_or_actual_cost_claim": true,
+  "oracle_is_not_a_deployable_selector": true,
+  "cohort_conditioned_on_qwen_training_errors": true
+}

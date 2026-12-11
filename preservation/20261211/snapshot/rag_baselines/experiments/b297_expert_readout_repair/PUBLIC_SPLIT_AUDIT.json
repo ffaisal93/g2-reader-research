@@ -1,0 +1,32 @@
+{
+  "parent_fitting_contexts": [
+    {
+      "curriculum": "native_fit",
+      "dataset": "qasper_native",
+      "public_split": "train",
+      "n": 44
+    },
+    {
+      "curriculum": "native_fit",
+      "dataset": "spiqa_native_train",
+      "public_split": null,
+      "n": 101
+    },
+    {
+      "curriculum": "native_fit",
+      "dataset": "qasper_native",
+      "public_split": "dev",
+      "n": 26
+    },
+    {
+      "curriculum": "human_chart_train",
+      "dataset": null,
+      "public_split": null,
+      "n": 64
+    }
+  ],
+  "no_public_test_questions_in_critic_weight_fit": true,
+  "custom_source_disjoint_fit_validation_split_not_official_train_only": true,
+  "new_readout_withholds_one_additional_fit_ambiguity": true,
+  "no_main_benchmark_record_used_in_weight_updates": "Source/normalized-question exclusion audits are separate; public-split metadata alone does not establish this."
+}

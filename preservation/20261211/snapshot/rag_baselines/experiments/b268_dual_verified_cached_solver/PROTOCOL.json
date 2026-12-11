@@ -1,0 +1,12 @@
+{
+  "parent": "B267 source-only target pilot was stopped before validation after FIT-only dual-label audit.",
+  "hypothesis": "Same fused cached KEEP/EDIT solver; accept correction targets only when source support and reference-based full-answer judgments agree.",
+  "target_acceptance": "Both graders label strict/correct, factual and complete. Targets fit total512 control+answer+EOS. Choose shortest accepted candidate, then closest to draft. Source/QA disagreements are not trusted positives.",
+  "same_frozen_reader": true,
+  "online_inputs": "Original visual/text draft cache plus existing grounding note; no future answer, trusted reference or teacher.",
+  "training": "Oneepoch rank8 lr5e-5, empirical class and EDIT normalization, same procedure both models. Frozen teacher-forced base history; gradients on new query/answer only.",
+  "validation": "Actual greedy base prefix, cap512, byte-checked against cached base answer. Calibration sharded over up to16 one-node eight-GPU jobs; global20-job limit.",
+  "evaluation": "Existing reference-only primary rubric unchanged. Source audit of selected changes only after thresholds frozen. New source-disjoint confirmation required before a success claim.",
+  "teacher_judgments_not_human_gold": true,
+  "no_test_record_weight_updates": true
+}

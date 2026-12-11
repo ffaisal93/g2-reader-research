@@ -1,0 +1,1922 @@
+[
+  {
+    "pre_threshold": 0,
+    "answer_threshold": 0,
+    "feasible": false,
+    "text_attempts": 78,
+    "text_exits": 62,
+    "forecast_gpu_seconds": 1628.9874763832688,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          19,
+          25,
+          39
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          36,
+          38,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0,
+    "answer_threshold": 0.25,
+    "feasible": false,
+    "text_attempts": 78,
+    "text_exits": 26,
+    "forecast_gpu_seconds": 2626.1325400200485,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          22,
+          29,
+          40
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0,
+    "answer_threshold": 0.5,
+    "feasible": false,
+    "text_attempts": 78,
+    "text_exits": 2,
+    "forecast_gpu_seconds": 3253.3510658379196,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          23,
+          31,
+          40
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0,
+    "answer_threshold": 0.75,
+    "feasible": false,
+    "text_attempts": 78,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 3303.612245784819,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0,
+    "answer_threshold": 1,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0,
+    "answer_threshold": Infinity,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": 0,
+    "feasible": false,
+    "text_attempts": 14,
+    "text_exits": 14,
+    "forecast_gpu_seconds": 2621.030946680069,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          29,
+          40
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": 0.25,
+    "feasible": false,
+    "text_attempts": 14,
+    "text_exits": 7,
+    "forecast_gpu_seconds": 2794.2395013980863,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          30,
+          39
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": 0.5,
+    "feasible": false,
+    "text_attempts": 14,
+    "text_exits": 1,
+    "forecast_gpu_seconds": 3022.29169426918,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          22,
+          31,
+          39
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": 0.75,
+    "feasible": false,
+    "text_attempts": 14,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 3058.6361218967436,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": 1,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.25,
+    "answer_threshold": Infinity,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": 0,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": 0.25,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": 0.5,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": 0.75,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": 1,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.5,
+    "answer_threshold": Infinity,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": 0,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": 0.25,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": 0.5,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": 0.75,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": 1,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 0.75,
+    "answer_threshold": Infinity,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": 0,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": 0.25,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": 0.5,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": 0.75,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": 1,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  },
+  {
+    "pre_threshold": 1,
+    "answer_threshold": Infinity,
+    "feasible": false,
+    "text_attempts": 0,
+    "text_exits": 0,
+    "forecast_gpu_seconds": 2973.6179925231936,
+    "domains": {
+      "native_fit": {
+        "policy_counts": [
+          21,
+          31,
+          38
+        ],
+        "target_counts": [
+          21,
+          31,
+          38
+        ],
+        "joint_counts": [
+          16,
+          24,
+          33
+        ],
+        "text_counts": [
+          19,
+          25,
+          38
+        ],
+        "full_counts": [
+          21,
+          31,
+          38
+        ]
+      },
+      "human_chart_train": {
+        "policy_counts": [
+          40,
+          42,
+          57
+        ],
+        "target_counts": [
+          40,
+          44,
+          57
+        ],
+        "joint_counts": [
+          40,
+          44,
+          57
+        ],
+        "text_counts": [
+          7,
+          10,
+          43
+        ],
+        "full_counts": [
+          40,
+          42,
+          57
+        ]
+      }
+    }
+  }
+]

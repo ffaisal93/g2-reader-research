@@ -1,0 +1,19 @@
+{
+  "completed_unix": 1793484659.8395176,
+  "questions": 8,
+  "all_checks_passed": true,
+  "checks": [
+    "action_parity",
+    "actual_feature_parity",
+    "adaptive_answer_is_exact_candidate",
+    "all_caps512",
+    "fallback_answer_parity",
+    "full_exact_cached_parity",
+    "joint_answer_parity",
+    "joint_exact_cached_parity",
+    "same_replica_all_methods",
+    "warmup_answer_parity"
+  ],
+  "q35_continue_cases": 2,
+  "benchmark_success_not_yet_established": true
+}

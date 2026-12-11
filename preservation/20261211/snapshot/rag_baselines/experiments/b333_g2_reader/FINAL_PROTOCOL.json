@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "code_and_provenance_sha256": {
+    "systems/b333_g2_reader/repair_images.py": "ccbb729daa99c87d826531dfd56e180b39735e1542eecabcfea22ad84db167c1",
+    "systems/b333_g2_reader/bootstrap.py": "31716b6360c8bb0a2714cf943a0c5cc71c4783cd4d222879ae1610f624fb2032",
+    "systems/b333_g2_reader/backend.py": "da032459e706834136512d4e1ea5872d6e767e04b3f7d2828ef9f7a039943882",
+    "systems/b333_g2_reader/fetch_parsed.py": "c534d8d9005ff557cf68fa30ee811c356ed1f4be722103ede7b8e0b34cc84f64",
+    "systems/b333_g2_reader/inventory.py": "278cd502960860cb1f1f8f32176593e12fd6faa1cfe3275d35650f87be63f130",
+    "systems/b333_g2_reader/prepare.py": "0a54ab858fdad8cde61e7a34ab027ceb70de8622af68c74e83fad29f99f55a86",
+    "systems/b333_g2_reader/grade.py": "5c6d0b100ba5a195a028731d3ba3692c8b854be0445f86686c9eca3e185bffdf",
+    "systems/b333_g2_reader/workflow.py": "819b4f49409d83b766c8f843c58795fd9ef2f16db2389998f3b7487050f66ee0",
+    "systems/b333_g2_reader/ports.py": "8c8a8d836c3af0845d7419b62f4747b87babef2fdac4f1203533f9025d216ddd",
+    "systems/b333_g2_reader/graph.py": "7f62e21f50bd5773a850664a7781c6c3eda40f4906e8a90144df082193f81119",
+    "systems/b333_g2_reader/pilot.py": "a07240175b6e4688f63fcd6116a03c40b0e81ecbe5c00aec4e4888a8a314ddf6",
+    "systems/b333_g2_reader/report.py": "5dd32d637abf15f5aea51cd129326827295e80ec530f3e56f762d454b4ead432",
+    "systems/b333_g2_reader/online.py": "d105036323eee47f797dcdfdbcf270a8c81257d4979f2e645cef58c382d34a7e",
+    "systems/b333_g2_reader/driver.py": "4d814789c22b8a4b243deab9d1a9bc69dde35d10624b232e29ca5cb3e1e0ada1",
+    "systems/b333_g2_reader/test_pipeline.py": "5f6b6e4b8c0741f3e85aa8a7541df050c86b706ec1b20c9b3e79776f71d40f5e",
+    "experiments/b333_g2_reader/frontier/server_env.sh": "074416e6ea917f28bd54e96540fa3707e4a1c6d3bfd87d8cc699cf3fa2e9da96",
+    "experiments/b333_g2_reader/frontier/probe.sbatch": "10b3caa7d2969f51269d3b8303ec6badcdae819069d30a9f635c51cfa09df177",
+    "experiments/b333_g2_reader/frontier/pilot.sbatch": "5d9e9db4121c3d1eb2bfa81b3e272fee4bc678130af1b83551eab7c716fd8ef7",
+    "experiments/b333_g2_reader/frontier/grade.sbatch": "563bf609fb9c64f16b73e5e56fbd06e21df90f2abd26355483e4073e26fa9b33",
+    "experiments/b333_g2_reader/frontier/graphs.sbatch": "5cd8fac16d63035a58fb38af9b53ffe99202e87f283db053774c3238f90cdab9",
+    "experiments/b333_g2_reader/frontier/full.sbatch": "c4fd892a9716728c519bdf56db5d65671dbf1bf31305a4fd5ffdc73083b05321",
+    "experiments/b333_g2_reader/frontier/worker.sh": "940cad69030d1aff1cae56ae1258b5182ba6bfe8d996485848e9e05704b45eae",
+    "experiments/b333_g2_reader/RUN_PROTOCOL.json": "9aa24f4aee86d86d037b0694238d06e039370b4f0587b6101cd4b2f8ac519f30",
+    "experiments/b333_g2_reader/PROTOCOL_AMENDMENTS.jsonl": "70201afbaf709f4c7493bbaf1ab108e86e81f2dfb554607de1cdc23a4cff08e1",
+    "experiments/b333_g2_reader/GRAPH_AUDIT.json": "2284512c093905ae7a3460f7cf18c6e08a9aa3ab1d64ba7d67f118c3a8bbc052",
+    "experiments/b333_g2_reader/FINAL_AUDIT.json": "a027b8de666982e53d6553a89c2c8841ba0bed1a204159ed99f2d6876ecc90b3"
+  },
+  "unix": 1793810627.696243
+}

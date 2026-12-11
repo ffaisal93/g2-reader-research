@@ -1,0 +1,110 @@
+{
+  "families": {
+    "q3": {
+      "exact_output_cases": 200,
+      "matched_parallel_cost_cases": 32,
+      "all_five_role_bytes_identical": true,
+      "answer_quality_identical_to_frozen_reference_by_output_identity": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 17.227864805698395,
+          "graph_mean": 16.182340299606324,
+          "saving_percent": 6.068799110533119,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              5.016533439169761,
+              7.166293559839677
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 5,
+            "saving_percentile95": [
+              5.096218042227074,
+              7.045747527458146
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 13.560441040135629,
+          "graph_mean": 12.71499610632236,
+          "saving_percent": 6.23464186239191,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              4.476065161903432,
+              7.841602857194893
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 5,
+            "saving_percentile95": [
+              4.526494162485262,
+              7.399676048606841
+            ]
+          }
+        }
+      },
+      "passes_cost": true,
+      "verified_cost_and_output_preservation": true
+    },
+    "q35": {
+      "exact_output_cases": 200,
+      "matched_parallel_cost_cases": 32,
+      "all_five_role_bytes_identical": true,
+      "answer_quality_identical_to_frozen_reference_by_output_identity": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 25.676308732032776,
+          "graph_mean": 16.22186075782776,
+          "saving_percent": 36.82167897603603,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              35.718442986447904,
+              37.974977829325795
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 8,
+            "saving_percentile95": [
+              35.24146726292359,
+              38.425419747218555
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 18.106732721442313,
+          "graph_mean": 11.429180210303457,
+          "saving_percent": 36.87883735772595,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 32,
+            "saving_percentile95": [
+              35.35085897429144,
+              38.455021482186126
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 8,
+            "saving_percentile95": [
+              34.3259165406959,
+              39.56048022130061
+            ]
+          }
+        }
+      },
+      "passes_cost": true,
+      "verified_cost_and_output_preservation": true
+    }
+  },
+  "verified_both_families": true,
+  "scope": "Native 2B five-role reference, 200 source-disjoint questions/model. Warm two-resident-replica latency and summed generation GPU intervals. Excludes graph capture/cold load, energy and continuous batching. Execution optimization; semantic router remains unverified. Full2271 benchmark not rerun."
+}

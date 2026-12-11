@@ -1,0 +1,35 @@
+{
+  "scope": "Manual source audit of calibration examples; no scores changed",
+  "cases": [
+    {
+      "id": "original_5562074e29027222d2fb48fd",
+      "source": "sft_1000_v2/assets/fetaqa/fetaqa__14437_0.jpg",
+      "source_counts_2011_through2015": [
+        9,
+        6,
+        6,
+        6,
+        3
+      ],
+      "candidate_counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_confirms_primary_rejection": true,
+      "learned_confidence_P_A": 0.9320441610482177
+    },
+    {
+      "id": "original_b46d95d7e0b647e6e4c877bf",
+      "source": "sft_1000_v2/assets/slidevqa/slidevqa__3969_1.jpg",
+      "source_slide_heading": "Incorrect layout",
+      "source_links_tiny_misalignment_to_heading": true,
+      "candidate": "Incorrect layout",
+      "reference": "Unreadable chaotic look",
+      "source_reference_inconsistency": true,
+      "primary_grades_unchanged": true
+    }
+  ]
+}

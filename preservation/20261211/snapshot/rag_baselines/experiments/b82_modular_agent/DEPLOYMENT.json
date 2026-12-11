@@ -1,0 +1,71 @@
+{
+  "status": "FULL_EVALUATED_NOT_BETTER_THAN_B47",
+  "selected_composition": "direct_holistic_selected",
+  "base_model": "b47",
+  "resident_adapters": [
+    "search",
+    "locate",
+    "ask",
+    "ground",
+    "solve"
+  ],
+  "active_route": [
+    "b47_direct_draft",
+    "search",
+    "locate",
+    "ground_original_question_on_selected_pages",
+    "solve_with_guarded_draft"
+  ],
+  "selection_reason": "Selected on the sealed 100-example pilot, but the advantage did not reproduce on complete1514.",
+  "sealed_evaluation": {
+    "records": 100,
+    "b47_semantic_correct": 0.4,
+    "selected_semantic_correct": 0.45,
+    "b47_factually_correct": 0.63,
+    "selected_factually_correct": 0.69,
+    "b47_complete": 0.59,
+    "selected_complete": 0.59,
+    "strict_gains": 7,
+    "strict_losses": 2,
+    "strict_ties": 91,
+    "exact_match": 0.14,
+    "mean_word_f1": 0.4654580908338373
+  },
+  "rejected_route": {
+    "name": "search_locate_ask_atomic_ground_solve",
+    "semantic_correct": 0.3,
+    "reason": "Ground adapter was trained on original questions, while this route queried it with atomic questions; evidence bundles became noisy and insufficient."
+  },
+  "artifacts": {
+    "runner": "systems/b82_modular_agent/run_selected_agent.py",
+    "server": "systems/b82_modular_agent/serve_modular_task.sh",
+    "recovery_summary": "experiments/b82_modular_agent/evaluation/recovery/SUMMARY.json",
+    "semantic_summary": "experiments/b82_modular_agent/evaluation/recovery_judge_qwen35_27b/SUMMARY.json",
+    "complete1514_comparison": "experiments/b82_modular_agent/evaluation/complete1514_selected/COMPARISON_WITH_B47.json"
+  },
+  "complete1514_evaluation": {
+    "records": 1514,
+    "judge": "Qwen3.5-27B",
+    "b47": {
+      "exact_match": 0.20541611624834874,
+      "mean_word_f1": 0.44023612717005756,
+      "semantic_correct": 0.44055482166446497,
+      "factually_correct": 0.5270805812417437,
+      "complete": 0.7212681638044914
+    },
+    "b82": {
+      "exact_match": 0.1856010568031704,
+      "mean_word_f1": 0.4058242651246862,
+      "semantic_correct": 0.40752972258916775,
+      "factually_correct": 0.5046235138705416,
+      "complete": 0.6677675033025099
+    },
+    "paired_semantic_correct": {
+      "b82_gains": 115,
+      "b82_losses": 165,
+      "ties": 1234,
+      "net": -50
+    },
+    "conclusion": "B82 selected guarded does not beat B47 on complete1514."
+  }
+}

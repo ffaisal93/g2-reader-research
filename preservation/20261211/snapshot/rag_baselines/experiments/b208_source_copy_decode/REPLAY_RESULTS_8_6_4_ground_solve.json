@@ -1,0 +1,139 @@
+{
+  "models": {
+    "q3": {
+      "8": {
+        "ground": {
+          "tokens": 12345,
+          "normal_decode_calls": 12217,
+          "target_calls": 9435,
+          "target_token_work": 24947,
+          "copied_tokens": 2802,
+          "proposal_blocks": 2061,
+          "rejected_blocks": 1961,
+          "recurrent_replays": 0,
+          "target_forward_call_reduction_percent": 22.77154784316936,
+          "target_token_work_per_normal_decode_call": 2.04199066874028,
+          "copied_fraction": 0.2269744835965978
+        },
+        "solve": {
+          "tokens": 5547,
+          "normal_decode_calls": 5419,
+          "target_calls": 2631,
+          "target_token_work": 8956,
+          "copied_tokens": 2865,
+          "proposal_blocks": 877,
+          "rejected_blocks": 579,
+          "recurrent_replays": 0,
+          "target_forward_call_reduction_percent": 51.44860675401366,
+          "target_token_work_per_normal_decode_call": 1.6527034508211846,
+          "copied_fraction": 0.5164954029204976
+        }
+      },
+      "16": {
+        "ground": {
+          "tokens": 12345,
+          "normal_decode_calls": 12217,
+          "target_calls": 9389,
+          "target_token_work": 38008,
+          "copied_tokens": 2848,
+          "proposal_blocks": 2015,
+          "rejected_blocks": 1986,
+          "recurrent_replays": 0,
+          "target_forward_call_reduction_percent": 23.14807235818941,
+          "target_token_work_per_normal_decode_call": 3.1110747319309158,
+          "copied_fraction": 0.23070068853786957
+        },
+        "solve": {
+          "tokens": 5547,
+          "normal_decode_calls": 5419,
+          "target_calls": 2502,
+          "target_token_work": 11890,
+          "copied_tokens": 3000,
+          "proposal_blocks": 748,
+          "rejected_blocks": 579,
+          "recurrent_replays": 0,
+          "target_forward_call_reduction_percent": 53.829119763794054,
+          "target_token_work_per_normal_decode_call": 2.194131758627053,
+          "copied_fraction": 0.5408328826392644
+        }
+      }
+    },
+    "q35": {
+      "8": {
+        "ground": {
+          "tokens": 16726,
+          "normal_decode_calls": 16598,
+          "target_calls": 13417,
+          "target_token_work": 37891,
+          "copied_tokens": 5698,
+          "proposal_blocks": 2762,
+          "rejected_blocks": 2489,
+          "recurrent_replays": 2489,
+          "target_forward_call_reduction_percent": 19.164959633690803,
+          "target_token_work_per_normal_decode_call": 2.2828654054705386,
+          "copied_fraction": 0.3406672246801387
+        },
+        "solve": {
+          "tokens": 7796,
+          "normal_decode_calls": 7668,
+          "target_calls": 5854,
+          "target_token_work": 15166,
+          "copied_tokens": 2744,
+          "proposal_blocks": 1084,
+          "rejected_blocks": 892,
+          "recurrent_replays": 892,
+          "target_forward_call_reduction_percent": 23.656755346896198,
+          "target_token_work_per_normal_decode_call": 1.977829942618675,
+          "copied_fraction": 0.35197537198563367
+        }
+      },
+      "16": {
+        "ground": {
+          "tokens": 16726,
+          "normal_decode_calls": 16598,
+          "target_calls": 13262,
+          "target_token_work": 55421,
+          "copied_tokens": 5881,
+          "proposal_blocks": 2582,
+          "rejected_blocks": 2514,
+          "recurrent_replays": 2514,
+          "target_forward_call_reduction_percent": 20.098807085190984,
+          "target_token_work_per_normal_decode_call": 3.3390167490059044,
+          "copied_fraction": 0.3516082745426282
+        },
+        "solve": {
+          "tokens": 7796,
+          "normal_decode_calls": 7668,
+          "target_calls": 5784,
+          "target_token_work": 21159,
+          "copied_tokens": 2834,
+          "proposal_blocks": 995,
+          "rejected_blocks": 911,
+          "recurrent_replays": 911,
+          "target_forward_call_reduction_percent": 24.56964006259781,
+          "target_token_work_per_normal_decode_call": 2.7593896713615025,
+          "copied_fraction": 0.36351975371985634
+        }
+      }
+    }
+  },
+  "anchors": [
+    8,
+    6,
+    4
+  ],
+  "roles": [
+    "ground",
+    "solve"
+  ],
+  "calibration_only": true,
+  "static_banks_from_FIT_only": true,
+  "proposal_choice_never_uses_future_target_tokens": true,
+  "future_tokens_used_only_for_offline_acceptance_replay": true,
+  "no_new_model_calls": true,
+  "no_hardware_speedup_claim": true,
+  "no_actual_quality_parity_test_yet": true,
+  "hybrid_replay_cost_counted_as_extra_target_pass": true,
+  "reconstructed_from_decoded_strings": true,
+  "eos_and_special_token_boundary_effects_not_modeled": true
+}

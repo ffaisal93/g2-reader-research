@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "family": "q3",
+      "mode": "direct",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "q3",
+      "mode": "text",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "q3",
+      "mode": "reference_prefix",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "q35",
+      "mode": "direct",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "q35",
+      "mode": "text",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "q35",
+      "mode": "reference_prefix",
+      "dimensions": 2068,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "gemma4_e4b",
+      "mode": "direct",
+      "dimensions": 2580,
+      "maximum_training_serving_feature_difference": 0.0
+    },
+    {
+      "family": "gemma4_e4b",
+      "mode": "text",
+      "dimensions": 2580,
+      "maximum_training_serving_feature_difference": 0.0
+    }
+  ],
+  "actual_collected_records": true,
+  "all_checked_exact": true
+}

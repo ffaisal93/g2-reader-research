@@ -1,0 +1,94 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "focused": {
+          "correct": 17.1875,
+          "factually_correct": 28.125,
+          "complete": 38.28125
+        },
+        "fallback": {
+          "correct": 17.1875,
+          "factually_correct": 27.34375,
+          "complete": 38.28125
+        },
+        "source_filter": {
+          "correct": 16.40625,
+          "factually_correct": 28.90625,
+          "complete": 38.28125
+        }
+      },
+      "delta_vs_fallback_counts": [
+        -1,
+        2,
+        0
+      ],
+      "delta_vs_focused_counts": [
+        -1,
+        1,
+        0
+      ],
+      "delta_vs_joint_counts": [
+        -9,
+        -12,
+        -5
+      ],
+      "point_quality_floor_vs_controls_1pp": false,
+      "dominated_by_joint": true,
+      "source_filter_used": 49,
+      "exact_g_s_reuse": 103
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 42.96875
+        },
+        "focused": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 45.3125
+        },
+        "fallback": {
+          "correct": 30.46875,
+          "factually_correct": 42.1875,
+          "complete": 43.75
+        },
+        "source_filter": {
+          "correct": 27.34375,
+          "factually_correct": 39.84375,
+          "complete": 44.53125
+        }
+      },
+      "delta_vs_fallback_counts": [
+        -4,
+        -3,
+        1
+      ],
+      "delta_vs_focused_counts": [
+        -3,
+        -4,
+        -1
+      ],
+      "delta_vs_joint_counts": [
+        -3,
+        -4,
+        2
+      ],
+      "point_quality_floor_vs_controls_1pp": false,
+      "dominated_by_joint": false,
+      "source_filter_used": 50,
+      "exact_g_s_reuse": 88
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "actual_streaming_and_cost_not_tested": true,
+  "verified_success": false
+}

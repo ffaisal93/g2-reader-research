@@ -1,0 +1,17 @@
+{
+  "q3": {
+    "total": 470,
+    "empty_candidates": 62,
+    "explicit_final_answer_under_empty_candidates": []
+  },
+  "q35": {
+    "total": 470,
+    "empty_candidates": 0,
+    "explicit_final_answer_under_empty_candidates": []
+  },
+  "gemma4_e4b": {
+    "total": 470,
+    "empty_candidates": 121,
+    "explicit_final_answer_under_empty_candidates": []
+  }
+}

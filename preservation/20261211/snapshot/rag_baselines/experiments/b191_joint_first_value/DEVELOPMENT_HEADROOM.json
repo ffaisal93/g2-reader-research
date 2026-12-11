@@ -1,0 +1,62 @@
+{
+  "fit::q3": {
+    "n": 512,
+    "full_helps": [
+      50,
+      70,
+      39
+    ],
+    "full_harms": [
+      56,
+      56,
+      67
+    ],
+    "joint_full_both_fail_strict": 286,
+    "strict_oracle_percent": 44.140625
+  },
+  "fit::q35": {
+    "n": 512,
+    "full_helps": [
+      62,
+      71,
+      40
+    ],
+    "full_harms": [
+      78,
+      83,
+      66
+    ],
+    "joint_full_both_fail_strict": 243,
+    "strict_oracle_percent": 52.5390625
+  },
+  "calibration::q3": {
+    "n": 128,
+    "full_helps": [
+      10,
+      12,
+      11
+    ],
+    "full_harms": [
+      16,
+      20,
+      20
+    ],
+    "joint_full_both_fail_strict": 88,
+    "strict_oracle_percent": 31.25
+  },
+  "calibration::q35": {
+    "n": 128,
+    "full_helps": [
+      5,
+      12,
+      11
+    ],
+    "full_harms": [
+      16,
+      23,
+      16
+    ],
+    "joint_full_both_fail_strict": 85,
+    "strict_oracle_percent": 33.59375
+  }
+}

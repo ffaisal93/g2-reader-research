@@ -1,0 +1,73 @@
+{
+  "complete": true,
+  "questions_per_reader": 2271,
+  "total_outputs": 6813,
+  "judge_shards": 25,
+  "models": {
+    "q3": {
+      "questions": 2271,
+      "quality_counts": [
+        592,
+        860,
+        859
+      ],
+      "percentages": [
+        26.067811536767945,
+        37.86878027300749,
+        37.82474680757375
+      ],
+      "online_model_format_failures": 117,
+      "dispatch": {
+        "balanced_locked_batch_v1": 1743,
+        "fixed_shard": 528
+      }
+    },
+    "q35": {
+      "questions": 2271,
+      "quality_counts": [
+        465,
+        758,
+        669
+      ],
+      "percentages": [
+        20.47556142668428,
+        33.37736679876706,
+        29.458388375165125
+      ],
+      "online_model_format_failures": 1,
+      "dispatch": {
+        "balanced_locked_batch_v1": 1857,
+        "fixed_shard": 414
+      }
+    },
+    "gemma4_e4b": {
+      "questions": 2271,
+      "quality_counts": [
+        1129,
+        1442,
+        1452
+      ],
+      "percentages": [
+        49.713782474680755,
+        63.49625715543813,
+        63.93659180977543
+      ],
+      "online_model_format_failures": 0,
+      "dispatch": {
+        "balanced_locked_batch_v1": 1816,
+        "fixed_shard": 455
+      }
+    }
+  },
+  "checks": [
+    "Complete unique question coverage",
+    "Original input hash unchanged",
+    "Allowed document pools preserved",
+    "Five candidates per retrieval query",
+    "Three planning rounds",
+    "Anonymous judge mapping complete",
+    "Boolean judge flags valid",
+    "Reported percentages recomputed exactly"
+  ],
+  "unix": 1793810627.66853
+}

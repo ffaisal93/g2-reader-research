@@ -1,0 +1,11 @@
+{
+  "timestamp": 1793480388.842561,
+  "hypothesis": "Whitespace-only case-sensitive BM25 may miss scientific terms with punctuation and capitalization. Change only tokenizer to Unicode word tokens with casefold; keep BM25 formula, corpus, raw chunk contents and top-five budgets fixed.",
+  "splits": [
+    "fit",
+    "calibration"
+  ],
+  "confirmation_used": false,
+  "no_model_or_policy_changes": true,
+  "not_an_answer_quality_or_cost_success_claim": true
+}

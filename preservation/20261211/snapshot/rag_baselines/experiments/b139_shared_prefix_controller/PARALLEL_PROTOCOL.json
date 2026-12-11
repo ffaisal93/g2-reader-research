@@ -1,0 +1,12 @@
+{
+  "created_unix": 1793409269.9206016,
+  "split": "calibration_only",
+  "purpose": "matched two-GPU parallel branches with cancellation; no policy retraining",
+  "heads": {
+    "q3": "f1b6a72b2874e1d55dcfea1c197f6aa1f13786eae65328f72189e3f48ff89168",
+    "q35": "6f42d74c11c2fb9903e35bde93952c978dfb8873ebdbd9caa1f0808a9748ba9a",
+    "gemma4_e4b": "2fa74f1a4846d8895cd17c8778e83774dbe6b6082fef4a66ad9d9949ead7322e"
+  },
+  "code_sha256": "5560a82d0216e5a9e8c080bb4bbedce4e228ec25c6fdd4d822ed48f2ea778191",
+  "serving_change_after_policy_freeze": true
+}

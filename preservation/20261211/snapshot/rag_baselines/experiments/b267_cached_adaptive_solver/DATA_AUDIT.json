@@ -1,0 +1,34 @@
+{
+  "families": {
+    "q3": {
+      "natural": 128,
+      "natural_edit": 28,
+      "intervention_edit": 24,
+      "matched_keep": 24,
+      "too_long_interventions_excluded": 0,
+      "conflicting_input_actions_excluded": 1,
+      "final_fit": 160,
+      "final_edits": 51,
+      "calibration": 128
+    },
+    "q35": {
+      "natural": 128,
+      "natural_edit": 16,
+      "intervention_edit": 6,
+      "matched_keep": 6,
+      "too_long_interventions_excluded": 0,
+      "conflicting_input_actions_excluded": 0,
+      "final_fit": 140,
+      "final_edits": 22,
+      "calibration": 128
+    }
+  },
+  "teacher_sources_not_human_gold": true,
+  "no_new_teacher_generation": true,
+  "offline_expert_distillation": true,
+  "no_refined_candidate_available_to_online_solver": true,
+  "target_cap_includes_control_token_and_eos": true,
+  "no_target_truncation": true,
+  "base_prefix_frozen": true,
+  "no_eval_records_in_weight_updates": true
+}

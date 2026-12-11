@@ -1,0 +1,26 @@
+{
+  "families": {
+    "q3": {
+      "fit": 512,
+      "calibration": 128,
+      "pareto_gain_before_source_veto": 84,
+      "fit_refine": 80,
+      "source_veto": 4
+    },
+    "q35": {
+      "fit": 512,
+      "calibration": 128,
+      "pareto_gain_before_source_veto": 62,
+      "fit_refine": 62,
+      "source_veto": 0
+    }
+  },
+  "no_new_teacher_generation": true,
+  "no_new_answer_generator": true,
+  "no_future_solver_answer_in_gate_inputs": true,
+  "operator": "Original base preserving SOLVE sees Q + draft + targeted visual note, as in frozen native baseline.",
+  "label": "REFINE only if the actually generated original solver improves at least one primary metric without harming any; veto known paired source regressions in FIT. Ties and tradeoffs KEEP.",
+  "training": "All512 native FIT questions, one epoch; no calibration weight updates.",
+  "calibration": "Actual greedy draft cache; select mode/threshold on one source-group half; check the other half.",
+  "no_quality_or_cost_claim": true
+}

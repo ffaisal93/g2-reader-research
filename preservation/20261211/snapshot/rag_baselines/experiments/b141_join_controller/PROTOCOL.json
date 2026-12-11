@@ -1,0 +1,37 @@
+{
+  "declared_unix": 1793411121.2700384,
+  "data": "same484 development-only questions and paired labels as B140; no further generation or teacher labels for training",
+  "reserved80_transfer_outcomes_inspected": false,
+  "early_gate": "unchanged B140 head and calibration",
+  "join_gate": "at existing evidence-branch join, predict whether first answer can replace final solver; no extra generative calls",
+  "features": "same first-reader uncertainty/state +24 generic lexical support, numeric variant, polarity, availability and coverage features from existing evidence outputs; no feature is a hard routing override",
+  "head_selection": "13 fixed model/regularization candidates, four-fold source grouped CV; new88 natural calibration; threshold rejects all observed any-metric harms on remaining calibration cases",
+  "policy": "if early gate accepts, return first; otherwise collect existing evidence; if join gate accepts return first; otherwise run original final solver",
+  "calls": "first1; join shortcut fixed_pipeline_calls-1; fallback same fixed pipeline call count",
+  "maximum_calls": "never exceed original fixed pipeline; no27B model deployed",
+  "selected_family_profiles": "data-selected prior development profiles; no manually assigned family-specific text/visual rules",
+  "source_hash": "345914dc97ad1887f94486518be176dc8bd86cef26b386c7425d5109b57c33a0",
+  "measured_latency": "response_seconds includes cancellation drain and corresponds to actual function return; answer_ready_seconds is separate and must not be substituted for returned-response latency",
+  "gpu_metric": "sum of CUDA generation elapsed intervals plus measured feature extraction intervals; not a FLOP count",
+  "calibration_cost_proxy": "completed logical stages; actual parallel GPU work, started calls and drain time are reported independently",
+  "parallel_resources": "two identical VLM replicas per query, identical for fixed reference and both adaptive controls",
+  "source_code_preconfirmation": {
+    "runtime.py": "730a647026b385e513ffc83e53b09a262519899251e25d4764e10f152ed9fd67",
+    "signals.py": "0d38e9d889844dcea124384cf1e02ae5e8492ce6596fd42681717af9bb99a2cf",
+    "learn.py": "5ec96df5c83ae160afa8cc373d2c5bbf8a4c3798215012bdfb4f72753701f7ed"
+  },
+  "native_serving_controls": [
+    "preselected strongest full pipeline",
+    "B140 early-only controller",
+    "two-checkpoint adaptive controller",
+    "direct visual RAG at512 tokens"
+  ],
+  "single_reader_control": "one active GPU, no head features, no text/search branch; same base weights, images, pixel cap and512 output budget",
+  "test_selection": "all80 reserved original questions; case order fixed by question hash; per-case mode order rotates by hash",
+  "predeclared_pilot_point_targets": {
+    "quality": "every primary metric within1 percentage point of the preselected full reference",
+    "gpu": "at least5% measured GPU-service reduction and positive lower95% source-bootstrap bound",
+    "latency": "returned-response mean improves and lower95% source-bootstrap reduction bound positive",
+    "scope": "pilot point targets; no population noninferiority claim"
+  }
+}

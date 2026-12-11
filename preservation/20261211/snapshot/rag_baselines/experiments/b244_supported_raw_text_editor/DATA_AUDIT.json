@@ -1,0 +1,17 @@
+{
+  "families": {
+    "q3": {
+      "keep": 367,
+      "edit": 145,
+      "unsupported": 191
+    },
+    "q35": {
+      "keep": 412,
+      "edit": 100,
+      "unsupported": 205
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "teacher_labels_not_student_accuracy": true
+}

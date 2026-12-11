@@ -1,0 +1,79 @@
+{
+  "families": {
+    "q3": {
+      "kind": "L2-normalized frozen final-query vector -> three linear expected metric gains; route score is mean gain.",
+      "alphas": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "chosen": {
+        "alpha": 0.1,
+        "source_group_oof_mse": 0.1699087325187226
+      },
+      "cv": [
+        {
+          "alpha": 0.01,
+          "source_group_oof_mse": 0.17751250976469723
+        },
+        {
+          "alpha": 0.1,
+          "source_group_oof_mse": 0.1699087325187226
+        },
+        {
+          "alpha": 1.0,
+          "source_group_oof_mse": 0.171631569740331
+        },
+        {
+          "alpha": 10.0,
+          "source_group_oof_mse": 0.17320297083579173
+        }
+      ],
+      "fit": 512,
+      "student_weight_updates": 0,
+      "source_group_cv": 5,
+      "head_file_bytes": 49688,
+      "calibration_not_used_for_head_or_alpha_fit": true,
+      "serialized_float64_weights_used_for_rowwise_calibration_scoring": true
+    },
+    "q35": {
+      "kind": "L2-normalized frozen final-query vector -> three linear expected metric gains; route score is mean gain.",
+      "alphas": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "chosen": {
+        "alpha": 10.0,
+        "source_group_oof_mse": 0.12100536861741762
+      },
+      "cv": [
+        {
+          "alpha": 0.01,
+          "source_group_oof_mse": 0.15843978937999392
+        },
+        {
+          "alpha": 0.1,
+          "source_group_oof_mse": 0.12874883858128275
+        },
+        {
+          "alpha": 1.0,
+          "source_group_oof_mse": 0.12205865986227515
+        },
+        {
+          "alpha": 10.0,
+          "source_group_oof_mse": 0.12100536861741762
+        }
+      ],
+      "fit": 512,
+      "student_weight_updates": 0,
+      "source_group_cv": 5,
+      "head_file_bytes": 49688,
+      "calibration_not_used_for_head_or_alpha_fit": true,
+      "serialized_float64_weights_used_for_rowwise_calibration_scoring": true
+    }
+  },
+  "no_quality_or_cost_success_claim": true
+}

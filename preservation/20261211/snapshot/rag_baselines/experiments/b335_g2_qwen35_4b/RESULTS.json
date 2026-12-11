@@ -1,0 +1,20 @@
+{
+  "models": {
+    "q35_4b": {
+      "n": 2271,
+      "graphs": 1277,
+      "mean_seconds": 197.50658276445137,
+      "mean_calls": 7.397622192866579,
+      "mean_generated_tokens": 5251.0761778952,
+      "online_model_format_failures": 0,
+      "percentages": [
+        50.55041831792162,
+        60.590048436811976,
+        64.06869220607662
+      ],
+      "avg3": 58.403052986936736
+    }
+  },
+  "all_quality_graded": true,
+  "unix": 1796254189.7539392
+}

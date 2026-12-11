@@ -1,0 +1,24 @@
+{
+  "historical_findings_retained": [
+    "Reader families have different visual/text error profiles; do not impose one model family's successful modality preference on all readers.",
+    "Correct facts are insufficient: requested items, conditions, units, comparison candidates and entity bindings must all be correct.",
+    "Text can cover documents absent from the visual top-five; a text answer must be checked against its actual textual retrieval context.",
+    "Formatting failures and cutoff outputs must be distinguished from semantic failures; preserve raw records and test parsers before training.",
+    "A taxonomy describes likely difficulty but cannot alone certify an individual answer.",
+    "Teacher labels and final references are offline supervision only; they never enter the deployed controller input.",
+    "Fewer logical calls do not establish lower measured cost, especially with parallel branches and checking overhead.",
+    "The failed B154 confirmation remains failed and consumed; it is not relabeled as success or reused for fitting."
+  ],
+  "current_pilot_scope": {
+    "data": "New source-disjoint native FIT/calibration/confirmation papers; not the full public VisDoM benchmark.",
+    "reference": "Matched frozen reader graphs with caps in EXPERIMENT_SPEC.json; not an unmeasured substitution for every historical full-benchmark row.",
+    "novelty_to_test": "A cheap source-supported stopping decision at existing answer roots, preserving the original continuation when rejected.",
+    "component_scores": "Development-only classifier comparisons, not QA success or end-to-end cost proof.",
+    "compute": "Active GPU service intervals and returned latency with drained canceled work. Not energy, allocated-node billing, FLOPs or shared-pool throughput.",
+    "generalization": "All three reader families must pass the frozen fresh confirmation separately. Historical opaque image-parent identities and pretrained-model contamination remain limited audit scopes.",
+    "statistics": "The stated quality tolerance is a finite-sample point criterion, not a population noninferiority guarantee."
+  },
+  "main_result_table_modified_by_this_pilot": false,
+  "paper_performance_claim_added": false,
+  "success_demonstrated": false
+}

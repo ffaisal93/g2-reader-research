@@ -1,0 +1,73 @@
+{
+  "collection_jobs": [
+    "5815190",
+    "5815332",
+    "5815418"
+  ],
+  "expanded_active_at_submission": 4,
+  "new_tasks": 12,
+  "limit": 20,
+  "phase": "actual_expert_outputs_complete_source_annotation_and_feature_checks_pending",
+  "counts": {
+    "0": {
+      "family": "q3",
+      "complete": 64,
+      "expected": 64
+    },
+    "1": {
+      "family": "q3",
+      "complete": 59,
+      "expected": 59
+    },
+    "2": {
+      "family": "q3",
+      "complete": 56,
+      "expected": 56
+    },
+    "3": {
+      "family": "q3",
+      "complete": 56,
+      "expected": 56
+    },
+    "4": {
+      "family": "q35",
+      "complete": 64,
+      "expected": 64
+    },
+    "5": {
+      "family": "q35",
+      "complete": 59,
+      "expected": 59
+    },
+    "6": {
+      "family": "q35",
+      "complete": 56,
+      "expected": 56
+    },
+    "7": {
+      "family": "q35",
+      "complete": 56,
+      "expected": 56
+    },
+    "8": {
+      "family": "gemma4_e4b",
+      "complete": 64,
+      "expected": 64
+    },
+    "9": {
+      "family": "gemma4_e4b",
+      "complete": 59,
+      "expected": 59
+    },
+    "10": {
+      "family": "gemma4_e4b",
+      "complete": 56,
+      "expected": 56
+    },
+    "11": {
+      "family": "gemma4_e4b",
+      "complete": 56,
+      "expected": 56
+    }
+  }
+}

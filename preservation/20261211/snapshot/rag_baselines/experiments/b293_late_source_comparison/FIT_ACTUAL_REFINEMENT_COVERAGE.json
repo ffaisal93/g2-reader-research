@@ -1,0 +1,31 @@
+{
+  "models": {
+    "q3": {
+      "contexts": 235,
+      "cached_full_planning_answers": 171,
+      "missing_native": 0,
+      "missing_chart": 64,
+      "existing_primary_labels": 171,
+      "planning_answers_equal_joint": 15
+    },
+    "q35": {
+      "contexts": 235,
+      "cached_full_planning_answers": 171,
+      "missing_native": 0,
+      "missing_chart": 64,
+      "existing_primary_labels": 171,
+      "planning_answers_equal_joint": 12
+    },
+    "gemma4_e4b": {
+      "contexts": 235,
+      "cached_full_planning_answers": 0,
+      "missing_native": 171,
+      "missing_chart": 64,
+      "existing_primary_labels": 0,
+      "planning_answers_equal_joint": 0
+    }
+  },
+  "no_outputs_or_labels_generated": true,
+  "no_validation_or_eval_in_weight_updates": true,
+  "candidate_training_extension_not_launched": true
+}

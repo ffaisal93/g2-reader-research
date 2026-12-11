@@ -1,0 +1,14 @@
+{
+  "hypothesis": "Generate only image IDs because the current GROUND call consumes selected images but not LOCATE region descriptions.",
+  "only_change": "IDs-only locator prompt with complete-valid-JSON stopping; same192 cap, same input pages/question/SEARCH request.",
+  "arms": [
+    "unchanged original cache",
+    "compact locator",
+    "compact locator plus independently tested evidence-footer stop"
+  ],
+  "no_new_reader_training": true,
+  "no_new_search_or_pixels": true,
+  "fixed_FIT_questions": 32,
+  "confirmation_used": false,
+  "quality_cost_success": false
+}

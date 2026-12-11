@@ -1,0 +1,12 @@
+{
+  "target": "Three signed primary-metric SOLVE-minus-draft outcomes.",
+  "fit_selection": "Paper-grouped5fold OOF: maximum avg3 with per-metric floor against both constants and forecast net GPU saving; tie lower MSE.",
+  "learners": "Ridge alpha1/10/100; shallow histogram boosting. Same grids both backbones.",
+  "features": "Native same-pass statistics plus observed grounding coverage; optional pretrained support/entailment of grounding against actual text and draft.",
+  "calibration": "First source-group-disjoint CAL half fixes one threshold; second half checks it without retuning.",
+  "cost": "Forecast only; actual warmed paired servicing and all classifier work required before deployment.",
+  "zero_case_harm_is_not_required": true,
+  "per_metric_losses_cannot_be_hidden_by_composite": true,
+  "reused_development_pool_not_untouched": true,
+  "implementation_sha256": "3dc8b73375f2cac4d3b8c73b762892869b35b95e17e20cc8871f1cfde6103afc"
+}

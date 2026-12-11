@@ -1,0 +1,380 @@
+{
+  "models": {
+    "q3": {
+      "full_calibration_thresholds": {
+        "text": -0.8858824069860108,
+        "visual": -0.4080360747228507
+      },
+      "full_calibration_delta_counts": [
+        1,
+        -1,
+        0
+      ],
+      "full_calibration_exits": 80,
+      "full_calibration_unstarted_gpu_forecast_seconds": 658.5575810546876,
+      "source_heldout_delta_counts": [
+        -2,
+        -5,
+        0
+      ],
+      "source_heldout_delta_pp": [
+        -1.5625,
+        -3.90625,
+        0.0
+      ],
+      "source_heldout_exits": 86,
+      "source_heldout_unstarted_gpu_forecast_seconds": 705.4165239257812,
+      "source_heldout_point_quality_target_met": false,
+      "folds": [
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": -0.5054359127472017,
+            "visual": -0.3618899195453632
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            1,
+            0,
+            1
+          ],
+          "heldout_exits": 14
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": -0.8607848778989174,
+            "visual": -0.39756093126145103
+          },
+          "train_delta_counts": [
+            1,
+            -1,
+            0
+          ],
+          "heldout_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "heldout_exits": 17
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": 1e+30,
+            "visual": -0.6695908698455602
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            0
+          ],
+          "heldout_delta_counts": [
+            0,
+            -3,
+            1
+          ],
+          "heldout_exits": 20
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "text": 1e+30,
+            "visual": -0.4080360747228507
+          },
+          "train_delta_counts": [
+            2,
+            -1,
+            3
+          ],
+          "heldout_delta_counts": [
+            -1,
+            0,
+            -1
+          ],
+          "heldout_exits": 15
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "text": -0.8858824069860108,
+            "visual": -0.5988222408898257
+          },
+          "train_delta_counts": [
+            3,
+            -1,
+            3
+          ],
+          "heldout_delta_counts": [
+            -2,
+            -2,
+            -1
+          ],
+          "heldout_exits": 20
+        }
+      ]
+    },
+    "q35": {
+      "full_calibration_thresholds": {
+        "direct": -0.4366451846605641
+      },
+      "full_calibration_delta_counts": [
+        1,
+        2,
+        -1
+      ],
+      "full_calibration_exits": 27,
+      "full_calibration_unstarted_gpu_forecast_seconds": 414.18982995605467,
+      "source_heldout_delta_counts": [
+        0,
+        1,
+        -3
+      ],
+      "source_heldout_delta_pp": [
+        0.0,
+        0.78125,
+        -2.34375
+      ],
+      "source_heldout_exits": 28,
+      "source_heldout_unstarted_gpu_forecast_seconds": 401.197037475586,
+      "source_heldout_point_quality_target_met": false,
+      "folds": [
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "direct": -0.45178464165071375
+          },
+          "train_delta_counts": [
+            -1,
+            0,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            1,
+            -2
+          ],
+          "heldout_exits": 8
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "direct": -0.43534031454720107
+          },
+          "train_delta_counts": [
+            1,
+            2,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "heldout_exits": 6
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "direct": -0.4366451846605641
+          },
+          "train_delta_counts": [
+            1,
+            2,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "heldout_exits": 3
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "direct": -0.45178464165071375
+          },
+          "train_delta_counts": [
+            -1,
+            1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            0,
+            -2
+          ],
+          "heldout_exits": 10
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "direct": -0.427344822657763
+          },
+          "train_delta_counts": [
+            1,
+            1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            0,
+            1
+          ],
+          "heldout_exits": 1
+        }
+      ]
+    },
+    "gemma4_e4b": {
+      "full_calibration_thresholds": {
+        "text": -0.40031047677674153,
+        "visual": -0.1972890587248452
+      },
+      "full_calibration_delta_counts": [
+        0,
+        -1,
+        -1
+      ],
+      "full_calibration_exits": 10,
+      "full_calibration_unstarted_gpu_forecast_seconds": 340.8600703125,
+      "source_heldout_delta_counts": [
+        -3,
+        0,
+        -4
+      ],
+      "source_heldout_delta_pp": [
+        -2.34375,
+        0.0,
+        -3.125
+      ],
+      "source_heldout_exits": 22,
+      "source_heldout_unstarted_gpu_forecast_seconds": 680.708701171875,
+      "source_heldout_point_quality_target_met": false,
+      "folds": [
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": -0.39579151562727105,
+            "visual": -0.31340076720421317
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_exits": 5
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": -0.3711392005694674,
+            "visual": -0.31340076720421317
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            -1,
+            0,
+            -1
+          ],
+          "heldout_exits": 4
+        },
+        {
+          "train_questions": 102,
+          "heldout_questions": 26,
+          "thresholds": {
+            "text": -0.5613645495236201,
+            "visual": -0.1972890587248452
+          },
+          "train_delta_counts": [
+            0,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            -1,
+            1,
+            -1
+          ],
+          "heldout_exits": 4
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "text": -0.39579151562727105,
+            "visual": -0.2016953471905498
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            -1,
+            0
+          ],
+          "heldout_exits": 4
+        },
+        {
+          "train_questions": 103,
+          "heldout_questions": 25,
+          "thresholds": {
+            "text": -0.5613645495236201,
+            "visual": -0.1972890587248452
+          },
+          "train_delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "heldout_delta_counts": [
+            0,
+            1,
+            -1
+          ],
+          "heldout_exits": 5
+        }
+      ]
+    }
+  },
+  "metric_order": [
+    "correct",
+    "factually_correct",
+    "complete"
+  ],
+  "quality_budget_pp": 1.0,
+  "no_weight_updates": true,
+  "no_new_answers_or_teacher_calls": true,
+  "serving_heads_unchanged": true,
+  "confirmation_used": false,
+  "actual_cost_or_success_demonstrated": false,
+  "scope": "Development-only threshold cross-validation. Fixed FIT-trained B159 metadata weights; each threshold fitted without its source-heldout questions. Retrieved contexts may overlap within development.",
+  "selection_rule": "Maximize strictly undispatched-work forecast subject to each aggregate primary metric remaining within the original1pp tolerance. Source-heldout quality is a screening check, not independent confirmation."
+}

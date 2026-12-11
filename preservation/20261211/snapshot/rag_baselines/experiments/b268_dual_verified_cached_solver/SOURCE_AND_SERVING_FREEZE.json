@@ -1,0 +1,11 @@
+{
+  "files": {
+    "systems/b268_dual_verified_cached_solver/source_audit.py": "60fc741cc35a9de412a3f10bcbafba48841208cdb0b6c2fba1f3eff3d57d4776",
+    "systems/b263_source_checked_recovery/run.py": "272be3eed8ef9b6b7a5eef8e0e13f5234128c0d9db6b9c0c04e9fc1d8afe78f8",
+    "systems/b268_dual_verified_cached_solver/serving.py": "7da6706b9202eb71eeeb96f0223c9262f6edd3ace76ce9a7b958af1b5767d697",
+    "systems/b268_dual_verified_cached_solver/serving_smoke.py": "d10f17f56f6a13bb261d0b5c7f4d7bc6d9896d61d72b643a94510a4fe05b81c7"
+  },
+  "primary_judgment_count": 0,
+  "source_checks_do_not_change_thresholds": true,
+  "conditional_serving_not_full_pipeline_cost": true
+}

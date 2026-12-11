@@ -1,0 +1,1041 @@
+{
+  "metadata_only": true,
+  "training_outputs_not_generated": true,
+  "known_sft_qasper_train_questions": 200,
+  "official_qasper_train_matches": 206,
+  "human_figure_questions": 27,
+  "human_figure_papers": 27,
+  "records": [
+    {
+      "document_id": "1705.09665",
+      "question_id": "bb97537a0a7c8f12a3f65eba73cefa6abcd2f2b2",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.06606",
+      "question_id": "85d1831c28d3c19c84472589a252e28e9884500f",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1805.02400",
+      "question_id": "bd9930a613dd36646e2fc016b6eb21ab34c77621",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1907.05664",
+      "question_id": "6e2ad9ad88cceabb6977222f5e090ece36aa84ea",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.09678",
+      "question_id": "8fc14714eb83817341ada708b9a0b6b4c6ab5023",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.00378",
+      "question_id": "591231d75ff492160958f8aa1e6bfcbbcd85a776",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.13072",
+      "question_id": "b99d100d17e2a121c3c8ff789971ce66d1d40a4d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.00137",
+      "question_id": "3b745f086fb5849e7ce7ce2c02ccbde7cfdedda5",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1910.03042",
+      "question_id": "71538776757a32eee930d297f6667cd0ec2e9231",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1707.00995",
+      "question_id": "f129c97a81d81d32633c94111018880a7ffe16d1",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.08402",
+      "question_id": "aeab5797b541850e692f11e79167928db80de1ea",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1810.05320",
+      "question_id": "cda4612b4bda3538d19f4b43dde7bc30c1eda4e5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1708.05873",
+      "question_id": "e4a19b91b57c006a9086ae07f2d6d6471a8cf0ce",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1709.00947",
+      "question_id": "7ce7edd06925a943e32b59f3e7b5159ccb7acaf6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.08419",
+      "question_id": "3c3cb51093b5fd163e87a773a857496a4ae71f03",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1703.05260",
+      "question_id": "18fbf9c08075e3b696237d22473c463237d153f5",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1808.05902",
+      "question_id": "330f2cdeab689670b68583fc4125f5c0b26615a8",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.07181",
+      "question_id": "32537fdf0d4f76f641086944b413b2f756097e5e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1905.11901",
+      "question_id": "9f3444c9fb2e144465d63abf58520cddd4165a01",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.03310",
+      "question_id": "6f8386ad64dce3a20bc75165c5c7591df8f419cf",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.09419",
+      "question_id": "9c9e90ceaba33242342a5ae7568e89fe660270d5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.09399",
+      "question_id": "e020677261d739c35c6f075cde6937d0098ace7f",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.05584",
+      "question_id": "323e100a6c92d3fe503f7a93b96d821408f92109",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1911.09886",
+      "question_id": "1898f999626f9a6da637bd8b4857e5eddf2fc729",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.05066",
+      "question_id": "14421b7ae4459b647033b3ccba635d4ba7bb114b",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.03891",
+      "question_id": "586b7470be91efe246c3507b05e30651ea6b9832",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.03339",
+      "question_id": "37e45a3439b048a80c762418099a183b05772e6a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.11769",
+      "question_id": "a4e66e842be1438e5cd8d7cb2a2c589f494aee27",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1903.03467",
+      "question_id": "da068b20988883bc324e55c073fb9c1a5c39be33",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.00912",
+      "question_id": "7c794fa0b2818d354ca666969107818a2ffdda0c",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1908.10449",
+      "question_id": "b2fab9ffbcf1d6ec6d18a05aeb6e3ab9a4dbf2ae",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.11750",
+      "question_id": "70797f66d96aa163a3bee2be30a328ba61c40a18",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.03894",
+      "question_id": "63723c6b398100bba5dc21754451f503cb91c9b8",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.03894",
+      "question_id": "5471766ca7c995dd7f0f449407902b32ac9db269",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1710.01492",
+      "question_id": "7997b9971f864a504014110a708f215c84815941",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1603.01417",
+      "question_id": "58b3b630a31fcb9bffb510390e1ec30efe87bfbf",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.03385",
+      "question_id": "83251fd4a641cea8b180b49027e74920bca2699a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1902.06843",
+      "question_id": "445e792ce7e699e960e2cb4fe217aeacdd88d392",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.06286",
+      "question_id": "6e962f1f23061f738f651177346b38fd440ff480",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1910.02789",
+      "question_id": "d79d897f94e666d5a6fcda3b0c7e807c8fad109e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.07209",
+      "question_id": "5fb6a21d10adf4e81482bb5c1ec1787dc9de260d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.00819",
+      "question_id": "dcd6f18922ac5c00c22cef33c53ff5ae08b42298",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1810.00663",
+      "question_id": "fbd47705262bfa0a2ba1440a2589152def64cbbd",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.05456",
+      "question_id": "74db8301d42c7e7936eb09b2171cd857744c52eb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.05154",
+      "question_id": "50f09a044f0c0795cc636c3e25a4f7c3231fb08d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.08386",
+      "question_id": "508580af51483b5fb0df2630e8ea726ff08d537b",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1806.02847",
+      "question_id": "05bb75a1e1202850efa9191d6901de0a34744af0",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.04571",
+      "question_id": "f7817b949605fb04b1e4fec9dd9ca8804fb92ae9",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.04625",
+      "question_id": "a1e07c7563ad038ee2a7de5093ea08efdd6077d4",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1807.05154",
+      "question_id": "bb570d4a1b814f508a07e74baac735bf6ca0f040",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.00652",
+      "question_id": "cc9f0ac8ead575a9b485a51ddc06b9ecb2e2a44d",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1909.00324",
+      "question_id": "1763a029daca7cab10f18634aba02a6bd1b6faa7",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.03034",
+      "question_id": "ca26cfcc755f9d0641db0e4d88b4109b903dbb26",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1606.05320",
+      "question_id": "5f7850254b723adf891930c6faced1058b99bd57",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1809.10644",
+      "question_id": "f37026f518ab56c859f6b80b646d7f19a7b684fa",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.11949",
+      "question_id": "1c85a25ec9d0c4f6622539f48346e23ff666cd5f",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.07816",
+      "question_id": "9cbea686732b5b85f77868ca47d2f93cf34516ed",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1808.00265",
+      "question_id": "17f5f4a5d943c91d46552fb75940b67a72144697",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1805.00760",
+      "question_id": "54be3541cfff6574dba067f1e581444537a417db",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.05358",
+      "question_id": "221e9189a9d2431902d8ea833f486a38a76cbd8e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.03744",
+      "question_id": "0c557b408183630d1c6c325b5fb9ff1573661290",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.09332",
+      "question_id": "cc680cb8f45aeece10823a3f8778cf215ccc8af0",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1604.00117",
+      "question_id": "3c378074111a6cc7319c0db0aced5752c30bfffb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.03338",
+      "question_id": "fb2593de1f5cc632724e39d92e4dd82477f06ea1",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.12579",
+      "question_id": "5b6aec1b88c9832075cd343f59158078a91f3597",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.02929",
+      "question_id": "3c34187a248d179856b766e9534075da1aa5d1cf",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1901.02534",
+      "question_id": "559c1307610a15427caeb8aff4d2c01ae5c9de20",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.10519",
+      "question_id": "9c4ed8ca59ba6d240f031393b01f634a9dc3615d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2003.05995",
+      "question_id": "bc26eee4ef1c8eff2ab8114a319901695d044edb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.02357",
+      "question_id": "f27502c3ece9ade265389d5ace90ca9ca42b46f3",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1706.07179",
+      "question_id": "60fd7ef7986a5752b31d3bd12bbc7da6843547a4",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.08824",
+      "question_id": "fb76e994e2e3fa129f1e94f1b043b274af8fb84c",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1709.05411",
+      "question_id": "65e6a1cc2590b139729e7e44dce6d9af5dd2c3b5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2003.05522",
+      "question_id": "86a93a2d1c19cd0cd21ad1608f2a336240725700",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.09713",
+      "question_id": "d5ff8fc4d3996db2c96cb8af5a6d215484991e62",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.02393",
+      "question_id": "022e5c996a72aeab890401a7fdb925ecd0570529",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.02635",
+      "question_id": "c515269b37cc186f6f82ab9ada5d9ca176335ded",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1811.08048",
+      "question_id": "a3c6acf900126bc9bd9c50ce99041ea00761da6a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1711.11221",
+      "question_id": "c1c611409b5659a1fd4a870b6cc41f042e2e9889",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1909.03526",
+      "question_id": "6e51af9088c390829703c6fa966e98c3a53114c1",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1809.09795",
+      "question_id": "46570c8faaeefecc8232cfc2faab0005faaba35f",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1910.04006",
+      "question_id": "345f65eaff1610deecb02ff785198aa531648e75",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1608.04917",
+      "question_id": "4170ed011b02663f5b1b1a3c1f0415b7abfaa85d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1711.02013",
+      "question_id": "3070d6d6a52aa070f0c0a7b4de8abddd3da4f056",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "2004.02083",
+      "question_id": "99760276cfd699e55b827ceeb653b31b043b9ceb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1707.02377",
+      "question_id": "bb5697cf352dd608edf119ca9b82a6b7e51c8d21",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.06191",
+      "question_id": "acda028a21a465c984036dcbb124b7f03c490b41",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1701.06538",
+      "question_id": "af073d84b8a7c968e5822c79bef34a28655886de",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.07481",
+      "question_id": "c1f4d632da78714308dc502fe4e7b16ea6f76f81",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1610.09516",
+      "question_id": "d491ee69db39ec65f0f6da9ec03450520389699a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.12535",
+      "question_id": "c8031c1629d270dedc3b0c16dcb7410524ff1bab",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.01060",
+      "question_id": "6adfa9eee76b96953a76c03356bf41d8a9378851",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1907.08937",
+      "question_id": "b9f2a30f5ef664ff845d860cf4bfc2afb0a46e5a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1705.07830",
+      "question_id": "33d2919f3400cd3c6fbb6960d74187ec80b41cd6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.05467",
+      "question_id": "4b8a0e99bf3f2f6c80c57c0e474c47a5ee842b2c",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1807.07961",
+      "question_id": "7ce213657f7ee792148988c5a3578b24cd2f9c62",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1704.00253",
+      "question_id": "e84e80067b3343d136fd75300691c8b3d3efbdac",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.11833",
+      "question_id": "4dad15fee1fe01c3eadce8f0914781ca0a6e3f23",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1804.00079",
+      "question_id": "50be9e6203c40ed3db48ed37103f967ef0ea946c",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1805.09959",
+      "question_id": "880a76678e92970791f7c1aad301b5adfc41704f",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.04519",
+      "question_id": "fbe149bd76863575b98fafb3679f411d3d21b4a3",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1902.10525",
+      "question_id": "097ab15f58cb1fce5b5ffb5082b8d7bbee720659",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "2003.00639",
+      "question_id": "f416c6818a7a8acb7ec4682ed424ecdbd7dd6df1",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1603.00968",
+      "question_id": "34dd0ee1374a3afd16cf8b0c803f4ef4c6fec8ac",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1911.03597",
+      "question_id": "b9c0049a7a5639c33efdb6178c2594b8efdefabb",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1808.08850",
+      "question_id": "d1747b1b56fddb05bb1225e98fd3c4c043d74592",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1705.07368",
+      "question_id": "f6380c60e2eb32cb3a9d3bca17cf4dc5ae584eca",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1808.03986",
+      "question_id": "88d9d32fb7a22943e1f4868263246731a1726e6e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1706.04815",
+      "question_id": "dd8f72cb3c0961b5ca1413697a00529ba60571fe",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1710.06700",
+      "question_id": "76ce9e02d97e2d77fe28c0fa78526809e7c195c6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1602.01595",
+      "question_id": "b0fd686183b056ea3f63a7ab494620df1d598c24",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1903.00058",
+      "question_id": "24d06808fa3b903140659ee5a471fdfa86279980",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1603.04513",
+      "question_id": "eddb18109495976123e10f9c6946a256a55074bd",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.01093",
+      "question_id": "d82ec1003a3db7370994c7522590f7e5151b1f33",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1901.03438",
+      "question_id": "fed0785d24375ebbde51fb0503b93f14da1d8583",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1802.00923",
+      "question_id": "082bc58e1a2a65fc1afec4064a51e4c785674fd7",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1809.01060",
+      "question_id": "6b7d76c1e1a2490beb69609ba5652476dde8831b",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.08899",
+      "question_id": "79ed71a3505cf6f5e8bf121fd7ec1518cab55cae",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1802.05574",
+      "question_id": "18e915b917c81056ceaaad5d6581781c0168dac9",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1907.06458",
+      "question_id": "f14ff780c28addab1d738f676c4ec0b4106356b6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1712.03547",
+      "question_id": "9ac923be6ada1ba2aa20ad62b0a3e593bb94e085",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.05017",
+      "question_id": "9e391c8325b48f6119ca4f3d428b1b2b037f5c13",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.07976",
+      "question_id": "10ddac87daf153cf674589cc1c64a795907d5d9a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.04453",
+      "question_id": "a035472a5c6cf238bed62b63d28100c546d40bd5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1902.00821",
+      "question_id": "3213529b6405339dfd0c1d2a0f15719cdff0fa93",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.08320",
+      "question_id": "208e667982160cfbce49ef49ad96f6ab094292ac",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.10383",
+      "question_id": "313087c69caeab2f58e7abd62664d3bd93618e4e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.06675",
+      "question_id": "3c0d66f9e55a89d13187da7b7128666df9a742ce",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.09137",
+      "question_id": "b53efdbb9e53a65cd3828a3eb485c70f782a06e5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1804.08782",
+      "question_id": "22c802872b556996dd7d09eb1e15989d003f30c0",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.08502",
+      "question_id": "871c34219eb623bde9ac3937aa0f28fc3ad69445",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1706.01450",
+      "question_id": "4ade72bfa28bd1f6b75cc7fa687fa634717782f2",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.02402",
+      "question_id": "f1bd66bb354e3dabf5dc4a71e6f08b17d472ecc9",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1704.05907",
+      "question_id": "a381ba83a08148ce0324b48b8ff35128e66f580a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1606.01433",
+      "question_id": "4519afe91b1042876d7c021487d98e2d72a09861",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2001.08051",
+      "question_id": "9ebb2adf92a0f8db99efddcade02a20a219ca7d9",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1611.03382",
+      "question_id": "81e8d42dad08a58fe27eea838f060ec8f314465e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1804.04225",
+      "question_id": "482b4cc7676cf13912e27899c718f4dc5d92846d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1612.07843",
+      "question_id": "03895bc75e4d01c359cd269a9eb3b6ea57039817",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1704.00939",
+      "question_id": "6dfad97356b6e82009ee442d7fd2b97b5dcabfe2",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1808.02113",
+      "question_id": "0a4e82dc3728be0bd0325bfe944e7e7de0b98b22",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.10806",
+      "question_id": "4d8ca3f7aa65dcb42eba72acf3584d37b416b19c",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.09708",
+      "question_id": "7182f6ed12fa990835317c57ad1ff486282594ee",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1901.11117",
+      "question_id": "2b5dc3595dfc3d52a1525783d943b3dd0cc62473",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.08772",
+      "question_id": "4688534a07a3cbd8afa738eea02cc6981a4fd285",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1707.07922",
+      "question_id": "182c7919329bc5678cf0c79687a66c0f7782577e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1710.02772",
+      "question_id": "0e9c08b635c1ebfd36472550d619095541bb5af1",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1812.02802",
+      "question_id": "cdc5a998cb73262594cdae1dda49576044da3d3d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.01840",
+      "question_id": "70f9358dc01fd2db01a6b165e0b4e83e4a9141a7",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1905.07464",
+      "question_id": "4a4616e1a9807f32cca9b92ab05e65b05c2a1bf5",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "2004.01894",
+      "question_id": "4d8b3928f89d73895a7655850a227fbac08cdae9",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2003.07758",
+      "question_id": "3a6559dc6eba7f5abddf3ac27376ba0b9643a908",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.03584",
+      "question_id": "0e510d918456f3d2b390b501a145d92c4f125835",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1701.08118",
+      "question_id": "21df76462c76d6e2d52fb7dce573ee5336627cb5",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.02451",
+      "question_id": "7994b4001925798dfb381f9aa5c0545cdbd77220",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1707.04662",
+      "question_id": "92cfac12d9583747bd9be8604275b4a9ddd8afe6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.11491",
+      "question_id": "c4b5cc2988a2b91534394a3a0665b0c769b598bb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.07822",
+      "question_id": "e1132564b0dd916a522e7690bc7719d2bba3fe68",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.01680",
+      "question_id": "71f135be79341e61c28c3150b1822d0c4d0ca8d6",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.05104",
+      "question_id": "649d6dc076251547aece6532f75d00fc99081d2b",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1604.00125",
+      "question_id": "03b939ad70593f6475c56e9be73ba409d33faa62",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1711.00331",
+      "question_id": "74cd51a5528c6c8e0b634f3ad7a9ce366dfa5706",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.09845",
+      "question_id": "4bdad5a20750c878d1a891ef255621f6172b6a79",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.07512",
+      "question_id": "c2432884287dca4af355698a543bc0db67a8c091",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1906.06442",
+      "question_id": "c431c142f5b82374746a2b2f18b40c6874f7131d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1602.01208",
+      "question_id": "21c104d14ba3db7fe2cd804a191f9e6258208235",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1901.00439",
+      "question_id": "fac052c4ad6b19a64d7db32fd08df38ad2e22118",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.08126",
+      "question_id": "86083a02cc9a80b31cac912c42c710de2ef4adfd",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.10422",
+      "question_id": "702e2d02c25a2f3f6b1be8ad3d448b502b8ced9c",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1710.00341",
+      "question_id": "29d917cc38a56a179395d0f3a2416fca41a01659",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1708.01776",
+      "question_id": "2ec97cf890b537e393c2ce4c2b3bd05dfe46f683",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.13215",
+      "question_id": "98eb245c727c0bd050d7686d133fa7cd9d25a0fb",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1809.02731",
+      "question_id": "dc5ff2adbe1a504122e3800c9ca1d348de391c94",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1703.02507",
+      "question_id": "03f4e5ac5a9010191098d6d66ed9bbdfafcbd013",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1810.05334",
+      "question_id": "aaec98481defc4c230f84a64cdcf793d89081a76",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1908.06379",
+      "question_id": "a6665074b067abb2676d5464f36b2cb07f6919d3",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1908.11365",
+      "question_id": "3288a50701a80303fd71c8c5ede81cbee14fa2c7",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1909.09779",
+      "question_id": "e8e00b4c0673af5ab02ec82563105e4157cc54bb",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1808.07625",
+      "question_id": "ad0a7fe75db5553652cd25555c6980f497e08113",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.01030",
+      "question_id": "144714fe0d5a2bb7e21a7bf50df39d790ff12916",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.09545",
+      "question_id": "b68d2549431c524a86a46c63960b3b283f61f445",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1910.12354",
+      "question_id": "d3341eefe4188ee8a68914a2e8c9047334997e84",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2002.03438",
+      "question_id": "53c8416f2983e07a7fa33bcb4c4281bbf49c8164",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1904.05527",
+      "question_id": "43d8057ff0d3f0c745a7164aed7ed146674630e0",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.08829",
+      "question_id": "5499527beadb7f5dd908bd659cad83d6a81119bd",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1609.01962",
+      "question_id": "fe6bb55b28f14ed8ac82c122681905397e31279d",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1706.01723",
+      "question_id": "fc54736e67f748f804e8f66b3aaaea7f5e55b209",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1912.01220",
+      "question_id": "ecb680d79e847beb7c1aa590d288a7313908d64a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1902.07285",
+      "question_id": "a458c649a793588911cef4c421f95117d0b9c472",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1602.03661",
+      "question_id": "4d60e9494a412d581bd5e85f4e78881914085afc",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2003.09520",
+      "question_id": "cf63a4f9fe0f71779cf5a014807ae4528279c25a",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1901.03866",
+      "question_id": "efe49829725cfe54de01405c76149a4fe4d18747",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1704.08424",
+      "question_id": "b686e10a725254695821e330a277c900792db69f",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1702.06700",
+      "question_id": "36383971a852d1542e720d3ea1f5adeae0dbff18",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.00100",
+      "question_id": "d2804ac0f068e9c498e33582af9c66906b26cac3",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1711.05568",
+      "question_id": "cafa6103e609acaf08274a2f6d8686475c6b8723",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1606.00189",
+      "question_id": "8f882f414d7ea12077930451ae77c6e5f093adbc",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "2004.03061",
+      "question_id": "cbbcafffda7107358fa5bf02409a01e17ee56bfd",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1909.00574",
+      "question_id": "94c5f5b1eb8414ad924c3568cedd81dc35f29c48",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1707.07048",
+      "question_id": "ba05a53f5563b9dd51cc2db241c6e9418bc00031",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1905.10247",
+      "question_id": "01123a39574bdc4684aafa59c52d956b532d2e53",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1911.08976",
+      "question_id": "dac2591f19f5bbac3d4a7fa038ff7aa09f6f0d96",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "2003.02639",
+      "question_id": "639c145f0bcb1dd12d08108bc7a02f9ec181552e",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1712.03556",
+      "question_id": "39a450ac15688199575798e72a2cc016ef4316b5",
+      "figure_or_table": true
+    },
+    {
+      "document_id": "1801.07537",
+      "question_id": "99cf494714c67723692ad1279132212db29295f3",
+      "figure_or_table": false
+    },
+    {
+      "document_id": "1612.09113",
+      "question_id": "c13fe4064df0cfebd0538f29cb13e917fc5c3be0",
+      "figure_or_table": true
+    }
+  ],
+  "not_a_leakage_clearance": true
+}

@@ -1,0 +1,58 @@
+{
+  "families": {
+    "q35": {
+      "cases": 32,
+      "all_reproduction_checks_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 26.579555120468136,
+          "controller_mean": 21.091697233200073,
+          "saving_percent": 20.646913999858583,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 29,
+            "saving_percentile95": [
+              14.330019881207678,
+              27.53835274792738
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              18.272899523966046,
+              23.160643808463
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 18.95577641242562,
+          "controller_mean": 14.677442094696744,
+          "saving_percent": 22.57008219892488,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 29,
+            "saving_percentile95": [
+              13.528244361374535,
+              31.62806716025127
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              19.684113181798534,
+              25.366662258996662
+            ]
+          }
+        }
+      },
+      "exceeds5percent_with_positive_both_bootstrap_lower_bounds": true
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "quality_not_retested_here": true,
+  "no_new_quality_claim": true,
+  "scope": "Active generation GPU seconds and warmed response latency with two resident replicas; not allocation/energy/cold-load/continuous-batching throughput."
+}

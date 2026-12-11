@@ -1,0 +1,161 @@
+{
+  "models": {
+    "q3": {
+      "joint_neutral": {
+        "percent": [
+          12.5,
+          12.5,
+          75.0
+        ],
+        "counts": [
+          1,
+          1,
+          6
+        ]
+      },
+      "text_neutral": {
+        "percent": [
+          50.0,
+          50.0,
+          62.5
+        ],
+        "counts": [
+          4,
+          4,
+          5
+        ]
+      },
+      "source_cached": {
+        "percent": [
+          25.0,
+          25.0,
+          62.5
+        ],
+        "counts": [
+          2,
+          2,
+          5
+        ]
+      },
+      "answer_only": {
+        "percent": [
+          25.0,
+          25.0,
+          62.5
+        ],
+        "counts": [
+          2,
+          2,
+          5
+        ]
+      }
+    },
+    "q35": {
+      "joint_neutral": {
+        "percent": [
+          25.0,
+          50.0,
+          62.5
+        ],
+        "counts": [
+          2,
+          4,
+          5
+        ]
+      },
+      "text_neutral": {
+        "percent": [
+          62.5,
+          75.0,
+          75.0
+        ],
+        "counts": [
+          5,
+          6,
+          6
+        ]
+      },
+      "source_cached": {
+        "percent": [
+          25.0,
+          37.5,
+          37.5
+        ],
+        "counts": [
+          2,
+          3,
+          3
+        ]
+      },
+      "answer_only": {
+        "percent": [
+          62.5,
+          87.5,
+          62.5
+        ],
+        "counts": [
+          5,
+          7,
+          5
+        ]
+      }
+    },
+    "gemma4_e4b": {
+      "joint_neutral": {
+        "percent": [
+          37.5,
+          62.5,
+          75.0
+        ],
+        "counts": [
+          3,
+          5,
+          6
+        ]
+      },
+      "text_neutral": {
+        "percent": [
+          25.0,
+          50.0,
+          62.5
+        ],
+        "counts": [
+          2,
+          4,
+          5
+        ]
+      },
+      "source_cached": {
+        "percent": [
+          37.5,
+          62.5,
+          75.0
+        ],
+        "counts": [
+          3,
+          5,
+          6
+        ]
+      },
+      "answer_only": {
+        "percent": [
+          37.5,
+          62.5,
+          75.0
+        ],
+        "counts": [
+          3,
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "questions": 8,
+  "balanced_4prose_4figure": true,
+  "fit_diagnostic_only": true,
+  "no_policy_or_warm_serving_claim": true,
+  "primary_and_source_judgments_separate": true,
+  "source_audit_records": "teacher/source",
+  "teacher_not_human_gold": true
+}

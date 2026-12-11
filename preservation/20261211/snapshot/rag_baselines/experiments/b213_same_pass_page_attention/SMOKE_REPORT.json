@@ -1,0 +1,18 @@
+{
+  "families": {
+    "q3": {
+      "cases": 8,
+      "all_first_token_parity": true,
+      "measured_prefill_gpu_overhead_percent": 0.40402435306226003
+    },
+    "q35": {
+      "cases": 8,
+      "all_first_token_parity": true,
+      "measured_prefill_gpu_overhead_percent": 0.08811841103950613
+    }
+  },
+  "calibration_mechanics_only": true,
+  "predictive_accuracy_not_measured": true,
+  "no_extra_model_call": true,
+  "confirmation_used": false
+}

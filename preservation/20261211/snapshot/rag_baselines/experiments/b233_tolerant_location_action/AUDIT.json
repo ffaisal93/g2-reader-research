@@ -1,0 +1,59 @@
+{
+  "created_unix": 1793494520.76206,
+  "families": {
+    "q3": {
+      "cases": 128,
+      "strict_no_ids": 118,
+      "tolerant_no_ids": 88,
+      "changed_selected_mask": 29,
+      "strict_empty_but_recovered": 30,
+      "examples": [
+        {
+          "id": "ne2_2fed6e0117a3b5fa80bb8bed",
+          "recovered_image_ids": [
+            1
+          ],
+          "raw_location_excerpt": "Based on the provided document, the performance of the model on the RACE dataset is detailed in Table 2, which is located on image 1.\n\nThe table presents the results for various models on the RACE test set. The model in question, the \"Our Models\" section, is evaluated using the \"DMN_base\" and \"DMN_large\" architectures. The performance metrics are listed in the \"Accuracy\" column.\n\nThe performance of the model on the RACE dataset is as follows:\n- T"
+        },
+        {
+          "id": "ne2_f8e711120f2e64a171351627",
+          "recovered_image_ids": [
+            3
+          ],
+          "raw_location_excerpt": "Based on the analysis of the provided document, the most effective bias mitigation method is identified in the \"Results & Discussion\" section of the paper.\n\n- The text on page 3 (image 3) states: \"To our surprise, the most effective method was applying both debiased embedding and gender swap to GRU, which reduced the equality differences by 98% & 89% while losing only 1.5% of the original performance.\"\n- This indicates that the combination of deb"
+        }
+      ]
+    },
+    "q35": {
+      "cases": 128,
+      "strict_no_ids": 36,
+      "tolerant_no_ids": 2,
+      "changed_selected_mask": 35,
+      "strict_empty_but_recovered": 34,
+      "examples": [
+        {
+          "id": "ne2_c367e1de6ea22df5ebb2d6fe",
+          "recovered_image_ids": [
+            1,
+            3
+          ],
+          "raw_location_excerpt": "Image 1 introduces the topic, stating that the paper discusses the potential of using natural language processing (NLP) to \"systematize analysis of qualitative data\". It then proceeds to describe various approaches, including supervised learning, unsupervised learning, and the use of NLP to augment human coding. Image 3 further elaborates on this, mentioning that NLP can \"automatically detect the newly created words in various languages\" and that"
+        },
+        {
+          "id": "ne2_5d4d48d2ac6cd6011a42545e",
+          "recovered_image_ids": [
+            1,
+            4
+          ],
+          "raw_location_excerpt": "Image 1, in the abstract, states the paper's goal is to \"find these frequent user utterances... and corresponding response automatically\". This indicates a study of frequent user responses to automate modeling. Image 4, in the conclusions, reiterates this: \"One of the first steps to automate the construction of conversational systems could be to identify the frequent user utterances and their corresponding system responses.\" Both sections confirm"
+        }
+      ]
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "historical_results_unchanged": true,
+  "problem": "Existing parser recognizes only image_1, while base readers often emit image 1. Missing parsed IDs defaults to all5 pages. High all5 action rates therefore include parse failures, not genuine selection.",
+  "candidate_fix": "Tolerate space/underscore/hyphen/# between image and supplied1..5 ID. Do not treat page numbers or figure numbers as retrieved image IDs.",
+  "new_grounding_and_solver_outputs_required_for_changed_masks": true
+}

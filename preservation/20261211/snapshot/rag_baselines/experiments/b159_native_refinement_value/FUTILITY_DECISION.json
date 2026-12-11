@@ -1,0 +1,15 @@
+{
+  "recorded_at": 1793464467.441862,
+  "old_matched_data_preserved": true,
+  "q3_actual_gpu_saving_percent": 12.0362,
+  "q3_actual_cluster95CI_percent": [
+    8.9412,
+    15.3166
+  ],
+  "q3_final_paired_and_cheap_control_audit_pending": true,
+  "gemma_optimistic_cross_run_screen_percent": 3.6540573,
+  "cost_target_percent": 5.0,
+  "strict_proof_or_success_claimed": false,
+  "new_primary_experiment": "b164_cheap_first_native",
+  "online_teacher": false
+}

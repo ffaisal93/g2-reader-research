@@ -1,0 +1,36 @@
+{
+  "jobs": [
+    "5808495",
+    "5808616"
+  ],
+  "initial_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "num_shards": 64,
+  "max_user_jobs": 20,
+  "scheduling_only_waves": [
+    {
+      "job": "5808616",
+      "pending": 6,
+      "nodes": 1,
+      "pending_ids_sha256": "671314bce4c5f2e32e35a4f13b8ef85a368fee10da02b67d1de8fdb5e4b7f4da",
+      "script_sha256": "24e5c1c257a0d7172a30cb42fe2f27da482e0eb8cf26946972c4d3f5f8bb8f2d",
+      "worker_sha256": "fc857e35938e1f107d532f87c8f39cdffdbb7567e8fae6a7b58cc3aabce89d3e"
+    }
+  ]
+}

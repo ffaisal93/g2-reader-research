@@ -1,0 +1,30 @@
+{
+  "fit": {
+    "q3": {
+      "identical_answers": 169,
+      "conflicting_grades": []
+    },
+    "q35": {
+      "identical_answers": 84,
+      "conflicting_grades": []
+    },
+    "gemma4_e4b": {
+      "identical_answers": 75,
+      "conflicting_grades": []
+    }
+  },
+  "calibration": {
+    "q3": {
+      "identical_answers": 41,
+      "conflicting_grades": []
+    },
+    "q35": {
+      "identical_answers": 15,
+      "conflicting_grades": []
+    },
+    "gemma4_e4b": {
+      "identical_answers": 21,
+      "conflicting_grades": []
+    }
+  }
+}

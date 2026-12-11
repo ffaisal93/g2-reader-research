@@ -1,0 +1,22 @@
+{
+  "created_unix": 1793495149.0681808,
+  "families": {
+    "q3": {
+      "cases": 8,
+      "before_valid": 8,
+      "after_valid": 8,
+      "before_mean_tokens": 15.25,
+      "after_mean_tokens": 7.0
+    },
+    "q35": {
+      "cases": 8,
+      "before_valid": 4,
+      "after_valid": 7,
+      "before_mean_tokens": 64.25,
+      "after_mean_tokens": 30.75
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "format_only_not_answer_quality": true
+}

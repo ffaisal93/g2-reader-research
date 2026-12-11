@@ -1,0 +1,8 @@
+{
+  "created_unix": 1793492752.752698,
+  "change": "Replace the SEARCH rewrite with the original question in the existing evidence-request field; all later role prompts, images and generation caps unchanged.",
+  "calibration_only": true,
+  "confirmation_used": false,
+  "online_teacher": false,
+  "purpose": "Check whether eliminating a planning rewrite call preserves downstream quality on a larger development panel. Exact GROUND/SOLVE cache reuse only for identical selected image sets."
+}

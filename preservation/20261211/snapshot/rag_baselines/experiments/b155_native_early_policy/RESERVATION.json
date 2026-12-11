@@ -1,0 +1,37 @@
+{
+  "splits": {
+    "fit": {
+      "questions": 512,
+      "documents": 293,
+      "figure_or_table": 256,
+      "prose": 256,
+      "human_references": 256,
+      "source_questions_sha256": "70cdbae93adfb0624b472f5d2b20c8c1e04ef13992c5c42fddfbe8961d4a1b3b"
+    },
+    "calibration": {
+      "questions": 128,
+      "documents": 107,
+      "figure_or_table": 64,
+      "prose": 64,
+      "human_references": 128,
+      "source_questions_sha256": "9f8312239f3903e18bd67094fd92a64c0baa4072bd00ded60ed38f30db34b64e"
+    },
+    "confirmation": {
+      "questions": 200,
+      "documents": 200,
+      "figure_or_table": 100,
+      "prose": 100,
+      "human_references": 200,
+      "source_questions_sha256": "df465d6652c63335e48fa49bfa37db0961db62c0982414bac67a9f3fdfd51d93"
+    }
+  },
+  "all_source_documents": 600,
+  "zero_document_overlap_between_splits_and_all_prior_data": true,
+  "zero_normalized_question_overlap": true,
+  "sampling": "Fixed hash order, per-document caps: FIT2, calibration/test figures3, calibration/test prose1. Every figure/prose split is balanced; multiple questions per figure paper require source-clustered reporting.",
+  "training_reference_mix": "Human QASPER prose and public SPIQA synthetic figure QA; calibration and confirmation references human.",
+  "new_model_answers_generated_or_inspected": false,
+  "failed_first_confirmation_used_for_training": false,
+  "consumed_confirmation_source_excluded": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b146_cached_confidence_probe/native_confirmation/source_questions.jsonl",
+  "original_arxiv_version_used_when_explicit_in_metadata": true
+}

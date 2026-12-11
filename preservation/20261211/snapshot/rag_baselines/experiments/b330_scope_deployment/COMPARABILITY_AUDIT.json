@@ -1,0 +1,13 @@
+{
+  "cases": 2271,
+  "question_ids_match": true,
+  "questions_match": true,
+  "visual_page_lists_match": true,
+  "original_question_text_chunks_match": true,
+  "baseline_scores_reused": true,
+  "same_generation_engine_family": "vLLM",
+  "identical_runtime_versions_not_claimed": true,
+  "visdom_source_serialization_differs": true,
+  "exact_control": "New full VisDoM control uses current SCOPE-C fallback formatting.",
+  "no_pilot_scores_in_full_table": true
+}

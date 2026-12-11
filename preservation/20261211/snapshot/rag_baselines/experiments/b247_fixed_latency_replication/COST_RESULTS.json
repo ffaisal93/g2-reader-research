@@ -1,0 +1,53 @@
+{
+  "family": "q35",
+  "cases": 128,
+  "independent_of_initial32": true,
+  "original32_not_pooled": true,
+  "all_reproduction_checks": true,
+  "cost": {
+    "gpu_seconds": {
+      "reference_mean": 23.873376586198805,
+      "controller_mean": 20.53269570350647,
+      "saving_percent": 13.993332156556281,
+      "source_bootstrap": {
+        "cluster": "source",
+        "clusters": 128,
+        "saving_percentile95": [
+          9.571626365863805,
+          18.154547046093413
+        ]
+      },
+      "host_bootstrap": {
+        "cluster": "host",
+        "clusters": 16,
+        "saving_percentile95": [
+          10.607324544424294,
+          16.837256732722015
+        ]
+      }
+    },
+    "response_seconds": {
+      "reference_mean": 17.467533242266654,
+      "controller_mean": 15.40544743215105,
+      "saving_percent": 11.805249095653192,
+      "source_bootstrap": {
+        "cluster": "source",
+        "clusters": 128,
+        "saving_percentile95": [
+          5.532115374117205,
+          17.57987892923419
+        ]
+      },
+      "host_bootstrap": {
+        "cluster": "host",
+        "clusters": 16,
+        "saving_percentile95": [
+          7.488984787306771,
+          15.768902723635502
+        ]
+      }
+    }
+  },
+  "passes_cost_criteria": true,
+  "one_replication_only": true
+}

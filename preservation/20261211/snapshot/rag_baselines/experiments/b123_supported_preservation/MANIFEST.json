@@ -1,0 +1,22 @@
+{
+  "n": 200,
+  "families": [
+    "q3",
+    "q35"
+  ],
+  "arms": [
+    "visual_control",
+    "text_supplement"
+  ],
+  "direct": "base",
+  "search_locate_ground": "cached original base B82; unchanged",
+  "text_retrieval": "cached original-question BM25 top-five; same chunks both families",
+  "text_tokens": 512,
+  "solver_tokens": 192,
+  "thinking": false,
+  "adapters": false,
+  "comparison": "q3 VisDoM base; q35 VisDoM B47 (best full-benchmark recorded VisDoM per family)",
+  "panel": "existing 200-question development panel; not an untouched test",
+  "generation_uses_reference": false,
+  "solver_sha256": "aea428ff1cfb57477cca95f0e5134627da3537e9f000747fdd50b2541b4e666f"
+}

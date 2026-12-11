@@ -1,0 +1,15 @@
+{
+  "families": {
+    "q3": {
+      "discrete_threshold": 1.3125,
+      "pages": 5
+    },
+    "q35": {
+      "discrete_threshold": -0.03125,
+      "pages": 2
+    }
+  },
+  "created_unix": 1793489799.4481497,
+  "thresholds_calibrated_only": true,
+  "fresh_confirmation_required": true
+}

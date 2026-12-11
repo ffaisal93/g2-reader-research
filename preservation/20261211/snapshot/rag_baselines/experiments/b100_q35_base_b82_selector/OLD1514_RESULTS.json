@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "family": "q35",
+  "evaluation": "original1514",
+  "training_or_calibration_on_original_eval": false,
+  "threshold_source": "balanced-training validation",
+  "evaluation_records": 1514,
+  "b82_routes": 389,
+  "base_routes": 1125,
+  "metrics": {
+    "correct": {
+      "count": 753,
+      "rate": 0.49735799207397624
+    },
+    "factually_correct": {
+      "count": 866,
+      "rate": 0.571994715984148
+    },
+    "complete": {
+      "count": 1084,
+      "rate": 0.7159841479524438
+    }
+  },
+  "base_strict": 0.40290620871862615,
+  "b82_strict": 0.5059445178335535,
+  "oracle_strict": 0.6096433289299867,
+  "sha256": "eef6d34b49a958bc66295301fba4f52376fd77972f43927e3343166c5647a29a"
+}

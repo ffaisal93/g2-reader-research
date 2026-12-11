@@ -1,0 +1,217 @@
+{
+  "family": "q35",
+  "questions": 128,
+  "source_clusters": 107,
+  "accepted": 32,
+  "all_parity_checks_pass": true,
+  "reference_first": 64,
+  "methods": {
+    "always_reference": {
+      "mean_gpu_seconds": 25.462368386745453,
+      "mean_response_seconds": 18.2362502789897,
+      "gpu_saving_percent": 0.0,
+      "gpu_saving_cluster95": [
+        0.0,
+        0.0
+      ],
+      "latency_saving_percent": 0.0,
+      "latency_saving_cluster95": [
+        0.0,
+        0.0
+      ],
+      "primary_percent": {
+        "correct": 21.09375,
+        "factually_correct": 34.375,
+        "complete": 39.0625
+      },
+      "primary_delta_pp": {
+        "correct": 0.0,
+        "factually_correct": 0.0,
+        "complete": 0.0
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          0.0,
+          0.0
+        ],
+        "factually_correct": [
+          0.0,
+          0.0
+        ],
+        "complete": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "mean_gpu_seconds": 22.00297163730115,
+      "mean_response_seconds": 15.206567181178798,
+      "gpu_saving_percent": 13.586311755842416,
+      "gpu_saving_cluster95": [
+        8.974865465281644,
+        18.53675313776273
+      ],
+      "latency_saving_percent": 16.613520057363186,
+      "latency_saving_cluster95": [
+        11.058034008902384,
+        22.620276513807024
+      ],
+      "primary_percent": {
+        "correct": 21.875,
+        "factually_correct": 36.71875,
+        "complete": 39.0625
+      },
+      "primary_delta_pp": {
+        "correct": 0.78125,
+        "factually_correct": 2.34375,
+        "complete": 0.0
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -1.6260162601626018,
+          3.3905548312327998
+        ],
+        "factually_correct": [
+          0.0,
+          5.46875
+        ],
+        "complete": [
+          -3.875968992248062,
+          3.968253968253968
+        ]
+      }
+    },
+    "root_only": {
+      "mean_gpu_seconds": 5.135974300384522,
+      "mean_response_seconds": 5.7371293229984985,
+      "gpu_saving_percent": 79.82915720024664,
+      "gpu_saving_cluster95": [
+        78.79357413015576,
+        80.84962214289996
+      ],
+      "latency_saving_percent": 68.53997266308444,
+      "latency_saving_cluster95": [
+        66.85055464143014,
+        70.21401972428195
+      ],
+      "primary_percent": {
+        "correct": 18.75,
+        "factually_correct": 39.84375,
+        "complete": 33.59375
+      },
+      "primary_delta_pp": {
+        "correct": -2.34375,
+        "factually_correct": 5.46875,
+        "complete": -5.46875
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -7.753174995876628,
+          3.2006451612903253
+        ],
+        "factually_correct": [
+          -0.7577203331020125,
+          11.811023622047244
+        ],
+        "complete": [
+          -12.213740458015266,
+          1.574803149606299
+        ]
+      }
+    },
+    "cheap_text": {
+      "mean_gpu_seconds": 4.911874356508255,
+      "mean_response_seconds": 4.921366447626497,
+      "gpu_saving_percent": 80.70927934942158,
+      "gpu_saving_cluster95": [
+        77.6765020801643,
+        83.29780217739942
+      ],
+      "latency_saving_percent": 73.01327645576082,
+      "latency_saving_cluster95": [
+        68.74942530316373,
+        76.65500241049148
+      ],
+      "primary_percent": {
+        "correct": 19.53125,
+        "factually_correct": 27.34375,
+        "complete": 36.71875
+      },
+      "primary_delta_pp": {
+        "correct": -1.5625,
+        "factually_correct": -7.03125,
+        "complete": -2.34375
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -8.089733115468409,
+          4.919048909361879
+        ],
+        "factually_correct": [
+          -14.728682170542637,
+          0.855263157894739
+        ],
+        "complete": [
+          -11.267870380175792,
+          6.781925216716272
+        ]
+      }
+    }
+  },
+  "unknown_control_grades": [],
+  "hardware_cluster_sensitivity": {
+    "hardware_hosts": 8,
+    "replicates": 4000,
+    "paired_saving_percent_cluster95": {
+      "always_reference": {
+        "gpu_seconds": [
+          0.0,
+          0.0
+        ],
+        "response_seconds": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive": {
+        "gpu_seconds": [
+          9.74821032328962,
+          17.69121276542382
+        ],
+        "response_seconds": [
+          12.212729618017757,
+          21.692298154718124
+        ]
+      },
+      "root_only": {
+        "gpu_seconds": [
+          78.49998599113766,
+          81.0764731832504
+        ],
+        "response_seconds": [
+          66.26742668639969,
+          70.57573527531541
+        ]
+      },
+      "cheap_text": {
+        "gpu_seconds": [
+          76.84778568430279,
+          84.03907183860437
+        ],
+        "response_seconds": [
+          67.43338543049975,
+          77.80686113200946
+        ]
+      }
+    }
+  },
+  "development_point_quality_cost_criterion_pass": true,
+  "population_quality_nondegradation_proven": false,
+  "blinded_paired_sensitivity_done": false,
+  "independent_confirmation_done": false,
+  "verified_cost_and_quality_success": false,
+  "timing_scope": "Warmed steady-state active generation GPU seconds and response latency, two resident replicas. Excludes load, warmup, billed idle GPU time, energy and throughput.",
+  "bootstrap_source_clusters": 4000,
+  "confirmation_used": false
+}

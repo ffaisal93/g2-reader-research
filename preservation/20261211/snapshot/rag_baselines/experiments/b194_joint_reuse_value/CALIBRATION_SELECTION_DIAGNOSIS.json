@@ -1,0 +1,96 @@
+{
+  "q3": {
+    "5": {
+      "questions": 121,
+      "delta_counts": [
+        -8,
+        -12,
+        -4
+      ],
+      "strict_gains": 5,
+      "strict_harms": 13
+    },
+    "1": {
+      "questions": 4,
+      "delta_counts": [
+        0,
+        0,
+        -1
+      ],
+      "strict_gains": 0,
+      "strict_harms": 0
+    },
+    "2": {
+      "questions": 2,
+      "delta_counts": [
+        0,
+        -1,
+        0
+      ],
+      "strict_gains": 0,
+      "strict_harms": 0
+    },
+    "3": {
+      "questions": 1,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "strict_gains": 0,
+      "strict_harms": 0
+    }
+  },
+  "q35": {
+    "1": {
+      "questions": 72,
+      "delta_counts": [
+        -2,
+        -2,
+        0
+      ],
+      "strict_gains": 1,
+      "strict_harms": 3
+    },
+    "5": {
+      "questions": 38,
+      "delta_counts": [
+        1,
+        1,
+        2
+      ],
+      "strict_gains": 3,
+      "strict_harms": 2
+    },
+    "2": {
+      "questions": 12,
+      "delta_counts": [
+        1,
+        1,
+        1
+      ],
+      "strict_gains": 1,
+      "strict_harms": 0
+    },
+    "3": {
+      "questions": 4,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "strict_gains": 0,
+      "strict_harms": 0
+    },
+    "4": {
+      "questions": 2,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "strict_gains": 0,
+      "strict_harms": 0
+    }
+  }
+}

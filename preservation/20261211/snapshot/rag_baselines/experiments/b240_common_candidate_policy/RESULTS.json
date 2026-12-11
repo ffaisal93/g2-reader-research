@@ -1,0 +1,292 @@
+{
+  "families": {
+    "q3": {
+      "joint_percent": {
+        "correct": 23.4375,
+        "factually_correct": 38.28125,
+        "complete": 42.1875
+      },
+      "reference_percent": {
+        "correct": 17.1875,
+        "factually_correct": 28.125,
+        "complete": 38.28125
+      },
+      "profiles": [
+        {
+          "profile": "fixed_scope",
+          "candidate_percent": {
+            "correct": 17.96875,
+            "factually_correct": 28.125,
+            "complete": 39.84375
+          },
+          "best_quality_qualified": {
+            "threshold": 1.3125,
+            "refinement_count": 18,
+            "percent": {
+              "correct": 25.0,
+              "factually_correct": 39.84375,
+              "complete": 42.96875
+            },
+            "counts": [
+              32,
+              51,
+              55
+            ],
+            "quality_qualified": true,
+            "mean_comparator_gpu_seconds": 0.17030507096648217,
+            "delta_vs_joint_counts": [
+              2,
+              2,
+              1
+            ],
+            "delta_vs_reference_counts": [
+              10,
+              15,
+              6
+            ]
+          },
+          "thresholds_tested": 71
+        },
+        {
+          "profile": "identity_focus",
+          "candidate_percent": {
+            "correct": 17.1875,
+            "factually_correct": 28.125,
+            "complete": 38.28125
+          },
+          "best_quality_qualified": {
+            "threshold": 1.3125,
+            "refinement_count": 18,
+            "percent": {
+              "correct": 24.21875,
+              "factually_correct": 39.0625,
+              "complete": 42.1875
+            },
+            "counts": [
+              31,
+              50,
+              54
+            ],
+            "quality_qualified": true,
+            "mean_comparator_gpu_seconds": 0.16569235870242122,
+            "delta_vs_joint_counts": [
+              1,
+              1,
+              0
+            ],
+            "delta_vs_reference_counts": [
+              9,
+              14,
+              5
+            ]
+          },
+          "thresholds_tested": 70
+        },
+        {
+          "profile": "compact_focus",
+          "candidate_percent": {
+            "correct": 20.3125,
+            "factually_correct": 30.46875,
+            "complete": 40.625
+          },
+          "best_quality_qualified": null,
+          "thresholds_tested": 67
+        }
+      ],
+      "development_candidate": {
+        "profile": "fixed_scope",
+        "candidate_percent": {
+          "correct": 17.96875,
+          "factually_correct": 28.125,
+          "complete": 39.84375
+        },
+        "best_quality_qualified": {
+          "threshold": 1.3125,
+          "refinement_count": 18,
+          "percent": {
+            "correct": 25.0,
+            "factually_correct": 39.84375,
+            "complete": 42.96875
+          },
+          "counts": [
+            32,
+            51,
+            55
+          ],
+          "quality_qualified": true,
+          "mean_comparator_gpu_seconds": 0.17030507096648217,
+          "delta_vs_joint_counts": [
+            2,
+            2,
+            1
+          ],
+          "delta_vs_reference_counts": [
+            10,
+            15,
+            6
+          ]
+        },
+        "thresholds_tested": 71
+      }
+    },
+    "q35": {
+      "joint_percent": {
+        "correct": 29.6875,
+        "factually_correct": 42.96875,
+        "complete": 42.96875
+      },
+      "reference_percent": {
+        "correct": 29.6875,
+        "factually_correct": 42.96875,
+        "complete": 45.3125
+      },
+      "profiles": [
+        {
+          "profile": "fixed_scope",
+          "candidate_percent": {
+            "correct": 29.6875,
+            "factually_correct": 39.0625,
+            "complete": 46.09375
+          },
+          "best_quality_qualified": {
+            "threshold": -0.03125,
+            "refinement_count": 14,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 43.75,
+              "complete": 44.53125
+            },
+            "counts": [
+              38,
+              56,
+              57
+            ],
+            "quality_qualified": true,
+            "mean_comparator_gpu_seconds": 0.4482832778096199,
+            "delta_vs_joint_counts": [
+              0,
+              1,
+              2
+            ],
+            "delta_vs_reference_counts": [
+              0,
+              1,
+              -1
+            ]
+          },
+          "thresholds_tested": 23
+        },
+        {
+          "profile": "identity_focus",
+          "candidate_percent": {
+            "correct": 32.03125,
+            "factually_correct": 43.75,
+            "complete": 46.09375
+          },
+          "best_quality_qualified": {
+            "threshold": -0.96875,
+            "refinement_count": 115,
+            "percent": {
+              "correct": 32.03125,
+              "factually_correct": 44.53125,
+              "complete": 46.09375
+            },
+            "counts": [
+              41,
+              57,
+              59
+            ],
+            "quality_qualified": true,
+            "mean_comparator_gpu_seconds": 0.4030245984196663,
+            "delta_vs_joint_counts": [
+              3,
+              2,
+              4
+            ],
+            "delta_vs_reference_counts": [
+              3,
+              2,
+              1
+            ]
+          },
+          "thresholds_tested": 22
+        },
+        {
+          "profile": "compact_focus",
+          "candidate_percent": {
+            "correct": 30.46875,
+            "factually_correct": 41.40625,
+            "complete": 45.3125
+          },
+          "best_quality_qualified": {
+            "threshold": -0.53125,
+            "refinement_count": 81,
+            "percent": {
+              "correct": 30.46875,
+              "factually_correct": 42.96875,
+              "complete": 45.3125
+            },
+            "counts": [
+              39,
+              55,
+              58
+            ],
+            "quality_qualified": true,
+            "mean_comparator_gpu_seconds": 0.3906824374198914,
+            "delta_vs_joint_counts": [
+              1,
+              0,
+              3
+            ],
+            "delta_vs_reference_counts": [
+              1,
+              0,
+              0
+            ]
+          },
+          "thresholds_tested": 22
+        }
+      ],
+      "development_candidate": {
+        "profile": "identity_focus",
+        "candidate_percent": {
+          "correct": 32.03125,
+          "factually_correct": 43.75,
+          "complete": 46.09375
+        },
+        "best_quality_qualified": {
+          "threshold": -0.96875,
+          "refinement_count": 115,
+          "percent": {
+            "correct": 32.03125,
+            "factually_correct": 44.53125,
+            "complete": 46.09375
+          },
+          "counts": [
+            41,
+            57,
+            59
+          ],
+          "quality_qualified": true,
+          "mean_comparator_gpu_seconds": 0.4030245984196663,
+          "delta_vs_joint_counts": [
+            3,
+            2,
+            4
+          ],
+          "delta_vs_reference_counts": [
+            3,
+            2,
+            1
+          ]
+        },
+        "thresholds_tested": 22
+      }
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "cost_not_validated_for_new_profiles": true,
+  "verified_success": false,
+  "selection": "Same profile/threshold search and three-metric quality constraints for both backbones. Constant policies compile away unused calls; finite thresholds require actual runtime costs. Development selection is not independent confirmation."
+}

@@ -1,0 +1,69 @@
+{
+  "jobs": [
+    "5815475"
+  ],
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_preflight": {
+    "passed": true,
+    "system_sha256": "75fddcd1aa6b44175d27d44ddf4c91eb8491afdb2176af912343d10848140f66",
+    "fixture_sha256": "0e83467b059c8506609845abbfeedd66da50b006f57e6401f8686ba8345c030f",
+    "both_orders_and_both_source_types": true,
+    "adversarial_wrong_references": true,
+    "no_fixture_weight_updates": true
+  },
+  "expanded_active_at_submission": 7,
+  "counts": {
+    "0": {
+      "mode": "source",
+      "done": 3,
+      "expected": 173
+    },
+    "1": {
+      "mode": "source",
+      "done": 5,
+      "expected": 192
+    },
+    "2": {
+      "mode": "source",
+      "done": 5,
+      "expected": 171
+    },
+    "3": {
+      "mode": "source",
+      "done": 6,
+      "expected": 168
+    },
+    "4": {
+      "mode": "primary",
+      "done": 602,
+      "expected": 602
+    },
+    "5": {
+      "mode": "primary",
+      "done": 675,
+      "expected": 675
+    },
+    "6": {
+      "mode": "primary",
+      "done": 592,
+      "expected": 592
+    },
+    "7": {
+      "mode": "primary",
+      "done": 567,
+      "expected": 567
+    }
+  },
+  "all_attempted": false,
+  "invalid_unknown_not_negative": true,
+  "no_automatic_fitting": true
+}

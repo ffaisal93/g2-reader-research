@@ -1,0 +1,60 @@
+{
+  "questions": 2271,
+  "arms": [
+    "q3_direct_base_b82_base",
+    "q3_direct_b47_b82_base",
+    "q3_direct_base_b82_trained",
+    "q3_direct_b47_b82_trained",
+    "q35_direct_base_b82_base",
+    "q35_direct_b47_b82_base",
+    "q35_direct_base_b82_trained",
+    "q35_direct_b47_b82_trained"
+  ],
+  "reused_arm": "q35_direct_base_b82_base",
+  "new_solver_calls": 15897,
+  "solver_prompt_sha256": "9506df61d0037cc9eea9914d8ab6bfb80447d9b2c2380ac50768188e4a18291c",
+  "max_tokens": 192,
+  "temperature": 0,
+  "thinking": false,
+  "visual_pixels_per_image": 1003520,
+  "textual_retrieval": false,
+  "trained_b82_definition": "cached trained SEARCH/LOCATE/GROUND; trained SOLVE checkpoint with the exact B116 preserving prompt",
+  "banks": {
+    "q3_base": {
+      "questions": 2271,
+      "evidence_sources": [
+        "experiments/b85_b82_qwen3_qwen35_comparison/evaluation/prompt_qwen3_b82/records",
+        "experiments/b102_full_visdombench_2271/evaluation/q3_prompt_b82/records"
+      ],
+      "solver_checkpoint": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct",
+      "solver_adapter": null
+    },
+    "q3_trained": {
+      "questions": 2271,
+      "evidence_sources": [
+        "experiments/b82_modular_agent/evaluation/complete1514_selected/records",
+        "experiments/b102_full_visdombench_2271/evaluation/q3_trained_b82/records"
+      ],
+      "solver_checkpoint": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/models_deploy/b47",
+      "solver_adapter": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b82_modular_agent/adapters/solve"
+    },
+    "q35_base": {
+      "questions": 2271,
+      "evidence_sources": [
+        "experiments/b85_b82_qwen3_qwen35_comparison/evaluation/prompt_qwen35_b82/records",
+        "experiments/b102_full_visdombench_2271/evaluation/q35_prompt_b82/records"
+      ],
+      "solver_checkpoint": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B",
+      "solver_adapter": null
+    },
+    "q35_trained": {
+      "questions": 2271,
+      "evidence_sources": [
+        "experiments/b83_qwen35_2b_live_router/evaluation/complete1514/lr5e5/b82/records",
+        "experiments/b102_full_visdombench_2271/evaluation/q35_trained_b82/records"
+      ],
+      "solver_checkpoint": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/merged_models/lr5e5/solve",
+      "solver_adapter": null
+    }
+  }
+}

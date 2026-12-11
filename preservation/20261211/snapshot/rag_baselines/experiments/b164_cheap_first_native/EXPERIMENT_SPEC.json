@@ -1,0 +1,42 @@
+{
+  "hypothesis": "Sequential cheap text answer and learned value gate before any visual reader starts, avoiding uncancelable vision prefill when refinement will not help.",
+  "promoted_by": {
+    "pilot": "experiments/b162_answer_boundary_pilot/RESULTS.json",
+    "sha256": "28ffe52db5819276de2a665c4dcbf196ac7b25192d4ec56ac3a27d5e86bf7fd1",
+    "per_case_quality_check": "experiments/b162_answer_boundary_pilot/BOUNDARY_VS_COMPLETED_PER_CASE.json"
+  },
+  "fit_questions": 512,
+  "calibration_questions": 128,
+  "fresh_confirmation_questions": 200,
+  "question_pool": "Exactly the existing B156 reservations; no new questions generated.",
+  "new_full_counterfactual_generations": 0,
+  "existing_full_outcomes": "B159 FIT and B158 development frozen reference programs",
+  "cheap_candidate": "Answer-first generic original-question BM25 top-five chunks; hard cap512, stop at evidence heading.",
+  "collector_same_pass_features": "Existing decoder-state and token-uncertainty capture, no second model forward; preflight checks answers against the 32-case pilot.",
+  "feature_options": [
+    "metadata",
+    "same-pass uncertainty plus metadata",
+    "same-pass state plus uncertainty and metadata"
+  ],
+  "classifier_selection": "Same FIT-only five-fold paper-grouped safe-coverage search for all three models; CAL only sets stop threshold.",
+  "calibration_or_confirmation_weight_updates": false,
+  "online_27b_or_extra_selector_model": false,
+  "fallback": "Unchanged frozen full program; rejected draft is not inserted into its prompts.",
+  "cv_corpus_scope": "Target-paper groups are separated inside FIT CV; retrieval contexts may overlap within FIT. FIT/CAL/confirmation corpora remain source-disjoint.",
+  "actual_cascade_cost_and_quality_not_yet_measured": true,
+  "success_demonstrated": false,
+  "maximum_global_user_jobs": 20,
+  "gpus_per_job": 8,
+  "actual_execution_prepared": true,
+  "matched_controls": [
+    "unchanged_full_program",
+    "cheap_answer_only_without_unnecessary_feature_capture",
+    "single_visual_reader_512"
+  ],
+  "all_rejected_cheap_work_and_cpu_latency_charged": true,
+  "measurement_timing": "Every method gets an excluded same-query warmup; timed reference/cascade precedence exactly balanced64/64. Active GPU-service and response latency, not allocation/energy/cold-start.",
+  "confirmation_launch_enabled": false,
+  "cpu_scheduler_contracts": "IMPLEMENTATION_CHECKS.json",
+  "new_pipeline_auto_progression": "Collect same-pass states, anonymously grade exact candidates, FIT-only source-groupCV heads, development thresholds, then actual serving only if every family has an eligible positive preliminary cost screen. No automatic fresh-test launch.",
+  "original_text_query_retrieval_charged_once_per_method": true
+}

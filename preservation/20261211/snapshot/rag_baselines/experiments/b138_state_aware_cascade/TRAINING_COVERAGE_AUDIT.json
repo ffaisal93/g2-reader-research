@@ -1,0 +1,14 @@
+{
+  "fit_cardinality": {
+    "multiple": 47,
+    "pair": 59,
+    "single": 54
+  },
+  "pool_cardinality": {
+    "pair": 500,
+    "multiple": 500,
+    "single": 500
+  },
+  "available_training_only_records_excluding_all_calibration_and_confirmation_sources": 932,
+  "available_training_only_documents": 317
+}

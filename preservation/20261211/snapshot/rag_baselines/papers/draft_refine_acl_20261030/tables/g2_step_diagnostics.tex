@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Generator & \shortstack{Plan\\failures} & \shortstack{Checker at\\cap (\%)} & \shortstack{Reasoner at\\cap (\%)} & \shortstack{Calls/\\question} & \shortstack{Empty\\answers}\\
+\midrule
+Qwen3-VL-2B & 108 & 1.51 & 19.73 & 7.57 & 108\\
+Qwen3.5-2B & 1 & 31.94 & 36.47 & 12.66 & 1\\
+Qwen3.5-4B & 0 & 7.29 & 23.46 & 7.42 & 0\\
+Gemma-4-E4B & 0 & 0.59 & 3.11 & 7.19 & 0\\
+Qwen3-VL-32B & 1 & 1.84 & 0.79 & 7.46 & 1\\
+\bottomrule\end{tabular}
+\caption{Deterministic diagnostics from the full-benchmark G$^2$-Reader runs supplying the quality scores in Table~\ref{tab:current}. Plan failures count questions with a recorded planning-format or topology exception; cap rates count calls ending with the recorded output-limit stop reason, divided by all calls in that role. Checker and reasoner caps are 216 and 2,048 tokens. These are execution indicators, not semantic-error labels. All 2,271 questions remain in each model\textquotesingle s denominator.}
+\label{tab:g2-step-diagnostics}
+\end{table*}

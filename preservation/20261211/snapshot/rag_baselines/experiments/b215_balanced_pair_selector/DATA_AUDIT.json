@@ -1,0 +1,23 @@
+{
+  "created_unix": 1793490070.3400366,
+  "families": {
+    "q3": {
+      "underlying_questions": 464,
+      "prefer_joint": 377,
+      "prefer_refinement": 87,
+      "display_orders": 2
+    },
+    "q35": {
+      "underlying_questions": 485,
+      "prefer_joint": 422,
+      "prefer_refinement": 63,
+      "display_orders": 2
+    }
+  },
+  "label_rule": "Lexicographic strict correctness, factual correctness, completeness; ties keep joint.",
+  "weight_rule": "N/(2*N_action), computed on FIT only; uniform control uses1.",
+  "epoch": 1,
+  "confirmation_used": false,
+  "gold_references_not_in_model_input": true,
+  "question_and_pdf_source_splits_disjoint": true
+}

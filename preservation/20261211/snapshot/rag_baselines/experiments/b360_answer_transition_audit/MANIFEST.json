@@ -1,0 +1,8 @@
+{
+  "n": 2046,
+  "shards": 8,
+  "model": "Qwen3.5-27B",
+  "same_primary_judge": true,
+  "no_new_answer_generation": true,
+  "source_sha256": "d651969275cab53a264639eebf4e1111cef3b00878c01b4681c861e4b564c260"
+}

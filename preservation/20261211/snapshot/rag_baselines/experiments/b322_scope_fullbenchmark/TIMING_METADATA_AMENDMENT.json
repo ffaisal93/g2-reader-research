@@ -1,0 +1,24 @@
+{
+  "unix": 1793546916.948791,
+  "code_sha256": {
+    "systems/b322_scope_fullbenchmark/collect.py": {
+      "old": "e6bc9532892c108fd24480098e15fad8c6ff119555fdf6650e206f9f87374ac1",
+      "new": "3d808817a3c3956ddc44faec7b482987a786e33acb613a4ee4adfc287650ca77"
+    },
+    "systems/b322_scope_fullbenchmark/report.py": {
+      "old": "cd4ad7c0283aec2994807e46bcb0ec979311f549fb83f78abbca10836e69a563",
+      "new": "7ca7a3295f92d3d1471869dbd74e567fc4ab9708f6ffee7e12a6d038fa576133"
+    },
+    "systems/b322_scope_fullbenchmark/workflow.py": {
+      "old": "192740f53b402d652921291fc2cff342cfe28d0bd1952156ff8b94daaf04b0ec",
+      "new": "c5dc2d17e827c9360815d627d66df4560a4d6d5f047370d1aeb0636881059863"
+    }
+  },
+  "reason": "Preserve host/job of completed paired timing windows when a different allocation finishes offline controls.",
+  "policy_weights_thresholds_prompts_sources_answer_texts_and_source_scores_unchanged": true,
+  "no_quality_values_used_to_make_change": true,
+  "legacy_records_upgraded_on_read_before_collector_metadata_changes": true,
+  "original_FROZEN_json_not_overwritten": true,
+  "small_legacy_metadata_control_passed": true,
+  "additional_scheduling_amendment": "Split only inactive legacy owners into four disjoint child owners; prioritize families with more incomplete questions. No change to inference, reference, labels, policy, prompts or token caps."
+}

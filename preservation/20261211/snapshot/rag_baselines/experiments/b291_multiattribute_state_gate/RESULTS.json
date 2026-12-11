@@ -1,0 +1,211 @@
+{
+  "models": {
+    "q3": {
+      "train": 174,
+      "validation": 64,
+      "joint_counts": [
+        16,
+        24,
+        33
+      ],
+      "full_counts": [
+        21,
+        31,
+        38
+      ],
+      "text_counts": [
+        19,
+        25,
+        38
+      ],
+      "profiles": [
+        {
+          "threshold": 0,
+          "exits": 64,
+          "counts": [
+            16,
+            24,
+            33
+          ],
+          "feasible": false,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 1747.5684497566224
+        },
+        {
+          "threshold": 0.25,
+          "exits": 49,
+          "counts": [
+            20,
+            27,
+            37
+          ],
+          "feasible": false,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 1775.5544528083801
+        },
+        {
+          "threshold": 0.5,
+          "exits": 24,
+          "counts": [
+            21,
+            29,
+            39
+          ],
+          "feasible": false,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 1814.1791060829162
+        },
+        {
+          "threshold": 0.75,
+          "exits": 3,
+          "counts": [
+            21,
+            30,
+            38
+          ],
+          "feasible": false,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 1849.1615488319399
+        },
+        {
+          "threshold": 1,
+          "exits": 0,
+          "counts": [
+            21,
+            31,
+            38
+          ],
+          "feasible": true,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 1848.3417290344237
+        },
+        {
+          "threshold": Infinity,
+          "exits": 0,
+          "counts": [
+            21,
+            31,
+            38
+          ],
+          "feasible": true,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 1848.3417290344237
+        }
+      ],
+      "chosen": null,
+      "requires_source_audit_and_actual_cost": true
+    },
+    "q35": {
+      "train": 174,
+      "validation": 64,
+      "joint_counts": [
+        21,
+        27,
+        41
+      ],
+      "full_counts": [
+        17,
+        23,
+        40
+      ],
+      "text_counts": [
+        19,
+        26,
+        34
+      ],
+      "profiles": [
+        {
+          "threshold": 0,
+          "exits": 63,
+          "counts": [
+            21,
+            27,
+            41
+          ],
+          "feasible": true,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 2241.34657925415
+        },
+        {
+          "threshold": 0.25,
+          "exits": 55,
+          "counts": [
+            22,
+            28,
+            41
+          ],
+          "feasible": true,
+          "joint_quality_dominates": false,
+          "forecast_gpu_seconds": 2260.891910095215
+        },
+        {
+          "threshold": 0.5,
+          "exits": 34,
+          "counts": [
+            21,
+            27,
+            41
+          ],
+          "feasible": true,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 2318.303322662354
+        },
+        {
+          "threshold": 0.75,
+          "exits": 4,
+          "counts": [
+            17,
+            23,
+            40
+          ],
+          "feasible": false,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 2419.5227144470214
+        },
+        {
+          "threshold": 1,
+          "exits": 0,
+          "counts": [
+            17,
+            23,
+            40
+          ],
+          "feasible": false,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 2412.054696899414
+        },
+        {
+          "threshold": Infinity,
+          "exits": 0,
+          "counts": [
+            17,
+            23,
+            40
+          ],
+          "feasible": false,
+          "joint_quality_dominates": true,
+          "forecast_gpu_seconds": 2412.054696899414
+        }
+      ],
+      "chosen": {
+        "threshold": 0.25,
+        "exits": 55,
+        "counts": [
+          22,
+          28,
+          41
+        ],
+        "feasible": true,
+        "joint_quality_dominates": false,
+        "forecast_gpu_seconds": 2260.891910095215
+      },
+      "requires_source_audit_and_actual_cost": true
+    }
+  },
+  "common_preliminary_profile_exists": false,
+  "primary_only_supervision": true,
+  "no_new_model_calls": true,
+  "shared_multiattribute_training_rule": true,
+  "root_hidden_observer_overhead_not_measured": true,
+  "not_a_fresh_or_quality_cost_success": true
+}

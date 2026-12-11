@@ -1,0 +1,6 @@
+{
+  "created_unix": 1793494592.1092324,
+  "decision": "Reject this source-coherence prompting change.",
+  "reason": "Strict, factual and complete scores all fell vs the original joint draft for both models on FIT32. Do not add the extra source-scope instructions to the deployed prompt.",
+  "confirmation_used": false
+}

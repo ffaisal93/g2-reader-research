@@ -1,0 +1,39 @@
+{
+  "training_and_calibration_only": true,
+  "confirmation_used": false,
+  "results": {
+    "fit": {
+      "questions": 512,
+      "chunks": 5863,
+      "target_document_coverage_counts": {
+        "raw_global": 290,
+        "normalized_global": 336,
+        "raw_scoped": 458,
+        "normalized_scoped": 456
+      },
+      "coverage_gains_losses": {
+        "global_gains": 56,
+        "global_losses": 10,
+        "scoped_gains": 3,
+        "scoped_losses": 5
+      }
+    },
+    "calibration": {
+      "questions": 128,
+      "chunks": 1954,
+      "target_document_coverage_counts": {
+        "raw_global": 56,
+        "normalized_global": 67,
+        "raw_scoped": 98,
+        "normalized_scoped": 99
+      },
+      "coverage_gains_losses": {
+        "global_gains": 13,
+        "global_losses": 2,
+        "scoped_gains": 5,
+        "scoped_losses": 4
+      }
+    }
+  },
+  "not_an_answer_quality_success_claim": true
+}

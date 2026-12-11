@@ -1,0 +1,9 @@
+{
+  "fresh_human_QA_source_papers_outside_all_benchmark_sft_and_reserved_confirmation": {
+    "new_papers": 497,
+    "new_with_visual_evidence": 27
+  },
+  "new_answers_generated": false,
+  "selection_outcomes_used": false,
+  "purpose": "Possible source-format training augmentation if the existing rendered-source confidence heads do not transfer; no evaluation labels will be recycled."
+}

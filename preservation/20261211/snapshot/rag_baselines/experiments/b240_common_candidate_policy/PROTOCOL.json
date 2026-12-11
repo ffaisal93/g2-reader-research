@@ -1,0 +1,23 @@
+{
+  "created_unix": 1793497288.2164998,
+  "profiles": [
+    "fixed_scope",
+    "identity_focus",
+    "compact_focus"
+  ],
+  "same_method_both_models": true,
+  "public_base_no_training": true,
+  "teacher_offline_only": true,
+  "calibration_only": true,
+  "confirmation_used": false,
+  "comparison": "Mean candidate-minus-draft next-token A/B logits under both display orders. No generated explanation; exact-identical answers bypass selection.",
+  "comparison_context": "Original question, both generated candidates, up to10 existing deduplicated supporting chunks with600characters each. No training/evaluation reference answer.",
+  "maximum_input_tokens": 8192,
+  "no_silent_prompt_truncation": true,
+  "thresholds": "All score midpoints plus always-draft and always-candidate, calibrated on128 development questions only.",
+  "compile_constant_policies": true,
+  "sha256": {
+    "systems/b240_common_candidate_policy/run.py": "1ad79951b684d8e2456f0dd61f49241fa0ca451bd44e5f761221af6c926bddde",
+    "systems/b240_common_candidate_policy/report.py": "c3830da852e8451d495a355f5d87731a9ce53742b9f105a20c893b181f8ae1b3"
+  }
+}

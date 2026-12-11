@@ -1,0 +1,6 @@
+{
+  "timestamp": 1793482369.7873356,
+  "reason": "The earlier training process had imported its code before the parallel-control edit. Its latency percentages reflected the old serial forecast. Recompute using the parallel baseline; preserve earlier results in serial_forecast_archive.",
+  "confirmation_quality_inspected": false,
+  "quality_targets_and_training_examples_unchanged": true
+}

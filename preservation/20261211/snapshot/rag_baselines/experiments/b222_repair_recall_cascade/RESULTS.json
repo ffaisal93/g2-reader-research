@@ -1,0 +1,425 @@
+{
+  "families": {
+    "q3": {
+      "selected_head": {
+        "kind": "uncertainty",
+        "learner": "logistic",
+        "strength": 0.1,
+        "fit_group_oof_average_precision": 0.31554581266192294
+      },
+      "trials": [
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.16885374576676335
+        },
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.16678395106418467
+        },
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.15650861266877902
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.14543020582442523
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.16585270082764353
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.1694183022618082
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.17878094620938345
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.19696623161985222
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.20522764022496842
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.2149959840556556
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.19755718352494248
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.19048389436871352
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.18310569651792663
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.18643443847115493
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.1840461500420074
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.18192328959361959
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.18190358032116874
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.1812554496520148
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.27729031255543696
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.2744130694585025
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.2591298588356543
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.2816309406350603
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.29509188016011356
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.31554581266192294
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.27852038810052193
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.28202662036843135
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.2559062009514606
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.27465083009916325
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.28881736251239337
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.2646944364162954
+        }
+      ],
+      "late_policy": "public_no_ground",
+      "late_threshold": 1.3125,
+      "late_quality_percent": {
+        "correct": 25.0,
+        "factually_correct": 39.84375,
+        "complete": 42.96875
+      },
+      "helpful_late_switches": 2,
+      "calibration": {
+        "threshold": 0.20158307149498725,
+        "continued": 121,
+        "revisions_accepted": 18,
+        "helpful_switch_recall": 1.0,
+        "delta_vs_joint_counts": [
+          2,
+          2,
+          1
+        ],
+        "quality_percent": {
+          "correct": 25.0,
+          "factually_correct": 39.84375,
+          "complete": 42.96875
+        },
+        "forecast_gpu_saving_percent": 38.359020453581294,
+        "forecast_response_saving_percent": 13.908775729916467,
+        "forecast_gpu_sum": 1527.653078484497
+      },
+      "actual_cost_not_measured": true
+    },
+    "q35": {
+      "selected_head": {
+        "kind": "state",
+        "learner": "ridge",
+        "strength": 10000.0,
+        "fit_group_oof_average_precision": 0.18420802083834872
+      },
+      "trials": [
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.140981679941364
+        },
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.12036397403462029
+        },
+        {
+          "kind": "attention",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.10987443731277785
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.10373999815577362
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.11239673641864285
+        },
+        {
+          "kind": "attention",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.1333647904080298
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.17063489929089404
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.1840492137722157
+        },
+        {
+          "kind": "state",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.18420802083834872
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.18040638084330646
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.16485435305221757
+        },
+        {
+          "kind": "state",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.15092192194521636
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.18228864166751885
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.17970035126932948
+        },
+        {
+          "kind": "combined",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.17127532595082057
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.16362165093953895
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.1554553934385335
+        },
+        {
+          "kind": "combined",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.15157621478699385
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.17212389954090865
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.1540757392189913
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.13000457821675174
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.14283470547445332
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.17185823980784465
+        },
+        {
+          "kind": "uncertainty",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.1764101892712819
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 100.0,
+          "fit_group_oof_average_precision": 0.14725410903774996
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 1000.0,
+          "fit_group_oof_average_precision": 0.12729256330507538
+        },
+        {
+          "kind": "support",
+          "learner": "ridge",
+          "strength": 10000.0,
+          "fit_group_oof_average_precision": 0.11639665475076064
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.001,
+          "fit_group_oof_average_precision": 0.12477384440795389
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.01,
+          "fit_group_oof_average_precision": 0.14021670891502874
+        },
+        {
+          "kind": "support",
+          "learner": "logistic",
+          "strength": 0.1,
+          "fit_group_oof_average_precision": 0.14794906321899232
+        }
+      ],
+      "late_policy": "uniform::adapter",
+      "late_threshold": -2.15625,
+      "late_quality_percent": {
+        "correct": 32.03125,
+        "factually_correct": 46.09375,
+        "complete": 46.09375
+      },
+      "helpful_late_switches": 7,
+      "calibration": null,
+      "actual_cost_not_measured": true
+    }
+  },
+  "confirmation_used": false,
+  "forecast_only": true,
+  "verified_success": false
+}

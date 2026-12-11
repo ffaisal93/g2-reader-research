@@ -1,0 +1,13 @@
+{
+  "unix": 1793546974.1262636,
+  "old_collection_minutes": 10,
+  "new_collection_minutes": 15,
+  "expanded_job_limit": 20,
+  "gpus_per_node": 8,
+  "nodes_per_job": 1,
+  "reason": "Observed model warmup plus the fixed per-request allocation guard consumes a substantial part of10-minute collection allocations. A15-minute allocation amortizes these costs while remaining short; the actual generation/cached-source decision code, caps and timing-window protocol are unchanged.",
+  "previous_script_sha256": "65180cfacaffdf06a01c5007dcb2317e0e0a86af3c96d54dd2b5c9a28285990f",
+  "updated_script_sha256": "13b91e9387201ce6cc373e4f4c296d2e3b5ff25cc14a31e631b38a4b42a61961",
+  "affects_future_collection_submissions_only": true,
+  "no_model_prompt_cap_threshold_or_policy_change": true
+}

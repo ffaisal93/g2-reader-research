@@ -1,0 +1,20 @@
+{
+  "q3": {
+    "best_fixed_mean": 64.84374999999999,
+    "policy_oracle_mean": 67.96875,
+    "available_gain_pp": 3.125000000000011,
+    "strict_disagreement_questions": 13
+  },
+  "q35": {
+    "best_fixed_mean": 67.70833333333331,
+    "policy_oracle_mean": 70.57291666666667,
+    "available_gain_pp": 2.8645833333333592,
+    "strict_disagreement_questions": 10
+  },
+  "gemma4_e4b": {
+    "best_fixed_mean": 60.156250000000014,
+    "policy_oracle_mean": 63.020833333333336,
+    "available_gain_pp": 2.864583333333326,
+    "strict_disagreement_questions": 6
+  }
+}

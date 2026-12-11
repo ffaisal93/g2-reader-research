@@ -1,0 +1,383 @@
+{
+  "models": {
+    "q3": {
+      "fit_native": {
+        "n": 31,
+        "percent": {
+          "joint": [
+            9.67741935483871,
+            25.806451612903224,
+            48.38709677419355
+          ],
+          "text": [
+            19.35483870967742,
+            29.03225806451613,
+            51.61290322580645
+          ],
+          "trained": [
+            6.451612903225806,
+            25.806451612903224,
+            48.38709677419355
+          ],
+          "public_order_balanced": [
+            6.451612903225806,
+            25.806451612903224,
+            48.38709677419355
+          ]
+        },
+        "avg3": {
+          "joint": 27.956989247311824,
+          "text": 33.33333333333333,
+          "trained": 26.881720430107524,
+          "public_order_balanced": 26.881720430107524
+        },
+        "text_choices": 18,
+        "repairs_vs_joint": [
+          1,
+          4,
+          2
+        ],
+        "harms_vs_joint": [
+          2,
+          4,
+          2
+        ],
+        "mean_query_gpu_seconds": 0.3438346503473097
+      },
+      "fit_human_chart": {
+        "n": 26,
+        "percent": {
+          "joint": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "text": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "trained": [
+            80.76923076923077,
+            80.76923076923077,
+            100.0
+          ]
+        },
+        "avg3": {
+          "joint": 100.0,
+          "text": 33.33333333333333,
+          "trained": 87.17948717948718
+        },
+        "text_choices": 5,
+        "repairs_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_joint": [
+          5,
+          5,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.15076331974909854
+      },
+      "check_native": {
+        "n": 32,
+        "percent": {
+          "joint": [
+            15.625,
+            28.125,
+            34.375
+          ],
+          "text": [
+            21.875,
+            28.125,
+            43.75
+          ],
+          "trained": [
+            21.875,
+            34.375,
+            43.75
+          ],
+          "public_order_balanced": [
+            21.875,
+            34.375,
+            43.75
+          ]
+        },
+        "avg3": {
+          "joint": 26.041666666666668,
+          "text": 31.25,
+          "trained": 33.33333333333333,
+          "public_order_balanced": 33.33333333333333
+        },
+        "text_choices": 17,
+        "repairs_vs_joint": [
+          4,
+          5,
+          5
+        ],
+        "harms_vs_joint": [
+          2,
+          3,
+          2
+        ],
+        "mean_query_gpu_seconds": 0.26522503948211673
+      }
+    },
+    "q35": {
+      "fit_native": {
+        "n": 31,
+        "percent": {
+          "joint": [
+            16.129032258064516,
+            25.806451612903224,
+            51.61290322580645
+          ],
+          "text": [
+            25.806451612903224,
+            38.70967741935484,
+            51.61290322580645
+          ],
+          "trained": [
+            22.58064516129032,
+            32.25806451612903,
+            51.61290322580645
+          ],
+          "public_order_balanced": [
+            22.58064516129032,
+            32.25806451612903,
+            54.83870967741935
+          ]
+        },
+        "avg3": {
+          "joint": 31.182795698924732,
+          "text": 38.70967741935484,
+          "trained": 35.483870967741936,
+          "public_order_balanced": 36.55913978494624
+        },
+        "text_choices": 8,
+        "repairs_vs_joint": [
+          2,
+          3,
+          0
+        ],
+        "harms_vs_joint": [
+          0,
+          1,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.25999012928624304
+      },
+      "fit_human_chart": {
+        "n": 26,
+        "percent": {
+          "joint": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "text": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "trained": [
+            92.3076923076923,
+            92.3076923076923,
+            100.0
+          ]
+        },
+        "avg3": {
+          "joint": 100.0,
+          "text": 33.33333333333333,
+          "trained": 94.87179487179486
+        },
+        "text_choices": 2,
+        "repairs_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_joint": [
+          2,
+          2,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.20188426267183746
+      },
+      "check_native": {
+        "n": 32,
+        "percent": {
+          "joint": [
+            12.5,
+            34.375,
+            50.0
+          ],
+          "text": [
+            25.0,
+            37.5,
+            59.375
+          ],
+          "trained": [
+            15.625,
+            34.375,
+            53.125
+          ],
+          "public_order_balanced": [
+            15.625,
+            34.375,
+            59.375
+          ]
+        },
+        "avg3": {
+          "joint": 32.29166666666667,
+          "text": 40.625,
+          "trained": 34.375,
+          "public_order_balanced": 36.45833333333333
+        },
+        "text_choices": 7,
+        "repairs_vs_joint": [
+          1,
+          0,
+          1
+        ],
+        "harms_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.2596097383499146
+      }
+    },
+    "gemma4_e4b": {
+      "fit_native": {
+        "n": 31,
+        "percent": {
+          "joint": [
+            22.58064516129032,
+            51.61290322580645,
+            45.16129032258064
+          ],
+          "text": [
+            16.129032258064516,
+            35.483870967741936,
+            41.935483870967744
+          ],
+          "trained": [
+            25.806451612903224,
+            51.61290322580645,
+            48.38709677419355
+          ],
+          "public_order_balanced": [
+            22.58064516129032,
+            48.38709677419355,
+            41.935483870967744
+          ]
+        },
+        "avg3": {
+          "joint": 39.784946236559136,
+          "text": 31.182795698924732,
+          "trained": 41.935483870967744,
+          "public_order_balanced": 37.634408602150536
+        },
+        "text_choices": 11,
+        "repairs_vs_joint": [
+          1,
+          0,
+          1
+        ],
+        "harms_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.3910941664172757
+      },
+      "fit_human_chart": {
+        "n": 26,
+        "percent": {
+          "joint": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "text": [
+            0.0,
+            0.0,
+            100.0
+          ],
+          "trained": [
+            92.3076923076923,
+            92.3076923076923,
+            100.0
+          ]
+        },
+        "avg3": {
+          "joint": 100.0,
+          "text": 33.33333333333333,
+          "trained": 94.87179487179486
+        },
+        "text_choices": 2,
+        "repairs_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_joint": [
+          2,
+          2,
+          0
+        ],
+        "mean_query_gpu_seconds": 0.28338741948054386
+      },
+      "check_native": {
+        "n": 32,
+        "percent": {
+          "joint": [
+            12.5,
+            56.25,
+            18.75
+          ],
+          "text": [
+            9.375,
+            59.375,
+            15.625
+          ],
+          "trained": [
+            12.5,
+            62.5,
+            21.875
+          ],
+          "public_order_balanced": [
+            12.5,
+            62.5,
+            21.875
+          ]
+        },
+        "avg3": {
+          "joint": 29.166666666666668,
+          "text": 28.125,
+          "trained": 32.29166666666667,
+          "public_order_balanced": 32.29166666666667
+        },
+        "text_choices": 23,
+        "repairs_vs_joint": [
+          1,
+          4,
+          2
+        ],
+        "harms_vs_joint": [
+          1,
+          2,
+          1
+        ],
+        "mean_query_gpu_seconds": 0.309956178188324
+      }
+    }
+  },
+  "native_check_held_out_from_weights": true,
+  "all_retrieved_source_document_ids_disjoint_between_native_fit_and_check": true,
+  "previous_zero_shot_cohort_already_observed_not_fresh_confirmation": true,
+  "no_actual_warm_serving_or_full_benchmark_claim": true
+}

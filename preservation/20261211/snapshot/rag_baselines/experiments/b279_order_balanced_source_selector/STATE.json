@@ -1,0 +1,15 @@
+{
+  "training": [
+    "5814370"
+  ],
+  "phase": "source_separated_small_training_check_complete",
+  "evaluation": [
+    "5814415",
+    "5814424"
+  ],
+  "training_done": {
+    "q3": true,
+    "q35": true,
+    "gemma4_e4b": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "train_image": "images/96980063004401.png",
+  "known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Courtney Ford/page_0003.png",
+  "review": "Viewed both original images. TRAIN image is an education spending line chart for Singapore. Nearest known image is a Courtney Ford Wikipedia external-links page; they are unrelated content. The small dHash distance is a blank-space/horizontal-line false match.",
+  "confirmed_duplicate": false,
+  "all_128_exact_byte_overlap_zero": true,
+  "cropped_chart_inside_other_page_and_pretraining_identity_not_proven": true
+}

@@ -1,0 +1,6 @@
+{
+  "next_experiment": "b139_shared_prefix_controller",
+  "reason": "Avoid discarded speculative draft when resuming VisDoM: its visual reader must itself be the first prefix; preserve planned pipeline direct-prefix sharing",
+  "confirmation_not_run": true,
+  "development_data_and_grades_retained": true
+}

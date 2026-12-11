@@ -1,0 +1,30 @@
+{
+  "advance": true,
+  "selected": {
+    "q3": {
+      "profile": "fixed_scope",
+      "pages": 5,
+      "policy": "public",
+      "threshold": 13.875,
+      "adapter": null,
+      "calibration_percent": {
+        "correct": 24.21875,
+        "factually_correct": 39.0625,
+        "complete": 43.75
+      }
+    },
+    "q35": {
+      "profile": "identity_focus",
+      "pages": 2,
+      "policy": "public",
+      "threshold": 3.0625,
+      "adapter": null,
+      "calibration_percent": {
+        "correct": 32.8125,
+        "factually_correct": 43.75,
+        "complete": 46.875
+      }
+    }
+  },
+  "actual_keep_stopping_cost_and_secondary_fresh_quality_not_yet_tested": true
+}

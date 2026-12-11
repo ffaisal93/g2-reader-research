@@ -1,0 +1,19 @@
+{
+  "unix": 1793572535.1433427,
+  "kind": "retrospective source-checked examples, not validation or prevalence",
+  "sample": "FUSION_ONLY_MANUAL_SAMPLE.json",
+  "confirmed": [
+    {
+      "id": "feta_tab_18137",
+      "source": "candidate image_5/page_0001.png",
+      "finding": "The provided image explicitly names both1996 Grammy awards. LOCATE chose image_1 and grounding omitted the award names; joint/text/R abstained. Structured visual reader had the answer before fusion."
+    },
+    {
+      "id": "scgqa_229",
+      "source": "candidate image_1/page_0008.png and selected image_2/page_0009.png",
+      "finding": "Figure11 with the decreasing packet-delivery trend is on image_1. LOCATE selected image_2, which instead shows Figures13-20, and grounding misidentified its caption. Structured all-page visual reader identified the right figure/trend."
+    }
+  ],
+  "other_cases": "SPIQA structured visual answer matches reference; paper-tab structured visual evidence includes the hyperparameter table but hits the cap before Answer; slidevqa example has an ambiguous third-company clause and needs caution.",
+  "implication": "Test the already-generated structured visual Answer as a cheap actual fallback, retaining full fusion for cases where that reader alone is inadequate. This is a hypothesis; no benchmark case or label enters gate fitting."
+}

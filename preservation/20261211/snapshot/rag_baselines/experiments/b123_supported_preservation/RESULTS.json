@@ -1,0 +1,143 @@
+{
+  "n": 200,
+  "scope": "development pilot",
+  "solver_tokens": 192,
+  "families": {
+    "q3": {
+      "b116": {
+        "correct": {
+          "count": 94,
+          "percent": 47.0
+        },
+        "factually_correct": {
+          "count": 110,
+          "percent": 55.0
+        },
+        "complete": {
+          "count": 144,
+          "percent": 72.0
+        },
+        "strict_repairs_vs_b116": 0,
+        "strict_harms_vs_b116": 0
+      },
+      "best_recorded_visdom": {
+        "correct": {
+          "count": 96,
+          "percent": 48.0
+        },
+        "factually_correct": {
+          "count": 123,
+          "percent": 61.5
+        },
+        "complete": {
+          "count": 131,
+          "percent": 65.5
+        },
+        "strict_repairs_vs_b116": 18,
+        "strict_harms_vs_b116": 16
+      },
+      "visual_control": {
+        "correct": {
+          "count": 95,
+          "percent": 47.5
+        },
+        "factually_correct": {
+          "count": 120,
+          "percent": 60.0
+        },
+        "complete": {
+          "count": 127,
+          "percent": 63.5
+        },
+        "strict_repairs_vs_b116": 10,
+        "strict_harms_vs_b116": 9,
+        "solver_length_finishes": 5
+      },
+      "text_supplement": {
+        "correct": {
+          "count": 95,
+          "percent": 47.5
+        },
+        "factually_correct": {
+          "count": 119,
+          "percent": 59.5
+        },
+        "complete": {
+          "count": 128,
+          "percent": 64.0
+        },
+        "strict_repairs_vs_b116": 16,
+        "strict_harms_vs_b116": 15,
+        "solver_length_finishes": 9
+      }
+    },
+    "q35": {
+      "b116": {
+        "correct": {
+          "count": 107,
+          "percent": 53.5
+        },
+        "factually_correct": {
+          "count": 115,
+          "percent": 57.5
+        },
+        "complete": {
+          "count": 151,
+          "percent": 75.5
+        },
+        "strict_repairs_vs_b116": 0,
+        "strict_harms_vs_b116": 0
+      },
+      "best_recorded_visdom": {
+        "correct": {
+          "count": 111,
+          "percent": 55.5
+        },
+        "factually_correct": {
+          "count": 124,
+          "percent": 62.0
+        },
+        "complete": {
+          "count": 144,
+          "percent": 72.0
+        },
+        "strict_repairs_vs_b116": 28,
+        "strict_harms_vs_b116": 24
+      },
+      "visual_control": {
+        "correct": {
+          "count": 103,
+          "percent": 51.5
+        },
+        "factually_correct": {
+          "count": 116,
+          "percent": 58.0
+        },
+        "complete": {
+          "count": 130,
+          "percent": 65.0
+        },
+        "strict_repairs_vs_b116": 9,
+        "strict_harms_vs_b116": 13,
+        "solver_length_finishes": 7
+      },
+      "text_supplement": {
+        "correct": {
+          "count": 77,
+          "percent": 38.5
+        },
+        "factually_correct": {
+          "count": 112,
+          "percent": 56.0
+        },
+        "complete": {
+          "count": 110,
+          "percent": 55.0
+        },
+        "strict_repairs_vs_b116": 14,
+        "strict_harms_vs_b116": 44,
+        "solver_length_finishes": 75
+      }
+    }
+  }
+}

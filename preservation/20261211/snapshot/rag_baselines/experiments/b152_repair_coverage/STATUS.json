@@ -1,0 +1,177 @@
+{
+  "phase": "calibration_complete",
+  "time": 1793429899.0833912,
+  "fresh_evaluation_answers_generated": false,
+  "quality_success_demonstrated": false,
+  "all_models_forecast_promising": false,
+  "selection": {
+    "q3": {
+      "selected": {
+        "variant": "base",
+        "accepted": 5,
+        "n": 86,
+        "calibration_any_metric_harms": 0,
+        "calibration_delta_strict_factual_complete_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solver_only_gpu_saving_forecast_percent": 1.3815946259108127,
+        "oracle_solver_saving_forecast_percent": 19.62936597695156,
+        "mean_classifier_gpu_seconds": 0.05711605360341626,
+        "roc_auc": 0.6291666666666667,
+        "margin": 0.7051186561584473,
+        "candidate_is_not_certified_intrinsically_correct": true
+      },
+      "alternatives": [
+        {
+          "variant": "base",
+          "accepted": 5,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_only_gpu_saving_forecast_percent": 1.3815946259108127,
+          "oracle_solver_saving_forecast_percent": 19.62936597695156,
+          "mean_classifier_gpu_seconds": 0.05711605360341626,
+          "roc_auc": 0.6291666666666667,
+          "margin": 0.7051186561584473,
+          "candidate_is_not_certified_intrinsically_correct": true
+        },
+        {
+          "variant": "trained",
+          "accepted": 4,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_only_gpu_saving_forecast_percent": 0.8872506173456736,
+          "oracle_solver_saving_forecast_percent": 19.50718950635529,
+          "mean_classifier_gpu_seconds": 0.10073279394105424,
+          "roc_auc": 0.5013888888888889,
+          "margin": 0.7877425849437714,
+          "candidate_is_not_certified_intrinsically_correct": true
+        }
+      ],
+      "forecast_promising": false
+    },
+    "q35": {
+      "selected": {
+        "variant": "trained",
+        "accepted": 10,
+        "n": 86,
+        "calibration_any_metric_harms": 0,
+        "calibration_delta_strict_factual_complete_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solver_only_gpu_saving_forecast_percent": 0.9429179606980191,
+        "oracle_solver_saving_forecast_percent": 9.07797649641836,
+        "mean_classifier_gpu_seconds": 0.1361880231458087,
+        "roc_auc": 0.7488262910798122,
+        "margin": 0.9647935628890991,
+        "candidate_is_not_certified_intrinsically_correct": true
+      },
+      "alternatives": [
+        {
+          "variant": "base",
+          "accepted": 0,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_only_gpu_saving_forecast_percent": -0.5302043809475989,
+          "oracle_solver_saving_forecast_percent": 9.07337817151332,
+          "mean_classifier_gpu_seconds": 0.1373794796965843,
+          "roc_auc": 0.4915492957746479,
+          "margin": "inf",
+          "candidate_is_not_certified_intrinsically_correct": true
+        },
+        {
+          "variant": "trained",
+          "accepted": 10,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "solver_only_gpu_saving_forecast_percent": 0.9429179606980191,
+          "oracle_solver_saving_forecast_percent": 9.07797649641836,
+          "mean_classifier_gpu_seconds": 0.1361880231458087,
+          "roc_auc": 0.7488262910798122,
+          "margin": 0.9647935628890991,
+          "candidate_is_not_certified_intrinsically_correct": true
+        }
+      ],
+      "forecast_promising": false
+    },
+    "gemma4_e4b": {
+      "selected": {
+        "variant": "trained",
+        "accepted": 43,
+        "n": 86,
+        "calibration_any_metric_harms": 0,
+        "calibration_delta_strict_factual_complete_pp": [
+          1.1627906976744187,
+          2.3255813953488373,
+          3.488372093023256
+        ],
+        "solver_only_gpu_saving_forecast_percent": 14.633755093965698,
+        "oracle_solver_saving_forecast_percent": 17.30053191841472,
+        "mean_classifier_gpu_seconds": 0.20091292731706487,
+        "roc_auc": 0.9521428571428572,
+        "margin": 0.07826490141451359,
+        "candidate_is_not_certified_intrinsically_correct": true
+      },
+      "alternatives": [
+        {
+          "variant": "base",
+          "accepted": 27,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            1.1627906976744187,
+            1.1627906976744187,
+            2.3255813953488373
+          ],
+          "solver_only_gpu_saving_forecast_percent": 9.571733533377156,
+          "oracle_solver_saving_forecast_percent": 17.38004546958655,
+          "mean_classifier_gpu_seconds": 0.12616711975807365,
+          "roc_auc": 0.7364285714285714,
+          "margin": 0.7303500175476074,
+          "candidate_is_not_certified_intrinsically_correct": true
+        },
+        {
+          "variant": "trained",
+          "accepted": 43,
+          "n": 86,
+          "calibration_any_metric_harms": 0,
+          "calibration_delta_strict_factual_complete_pp": [
+            1.1627906976744187,
+            2.3255813953488373,
+            3.488372093023256
+          ],
+          "solver_only_gpu_saving_forecast_percent": 14.633755093965698,
+          "oracle_solver_saving_forecast_percent": 17.30053191841472,
+          "mean_classifier_gpu_seconds": 0.20091292731706487,
+          "roc_auc": 0.9521428571428572,
+          "margin": 0.07826490141451359,
+          "candidate_is_not_certified_intrinsically_correct": true
+        }
+      ],
+      "forecast_promising": true
+    }
+  }
+}

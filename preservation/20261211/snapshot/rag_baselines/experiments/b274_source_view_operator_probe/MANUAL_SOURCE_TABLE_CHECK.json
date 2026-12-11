@@ -1,0 +1,27 @@
+{
+  "id": "ne2_6a81c826a4265b8e9898d79f",
+  "family": "q3",
+  "candidate": "The difference between the results of top-k sampling and beam search on the MNIST dataset is that top-k sampling with $k=32$ produces a higher PSNR score (24.2 dB) compared to beam search (23.74 dB). This is supported by the data in Table 3, which shows that top-k sampling with $k=32$ achieves a PSNR of 24.2 dB, while beam search achieves a PSNR of 23.74 dB.",
+  "original_primary": {
+    "correct": false,
+    "factually_correct": true,
+    "complete": false,
+    "rationale": "Candidate cites PSNR, missing reference's qualitative digit definition claim."
+  },
+  "source_image": {
+    "id": "image_1",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2301.08562/page_0005.png",
+    "sha256": "fde178782d1c6a25ef686812a41cd5d7cc15f564afa6e99564866f7fc2b22cd8",
+    "document_id": "2301.08562",
+    "page_index": 5
+  },
+  "visible_bindings": {
+    "Beam_Search_PSNR": "16.96 +/-5.78",
+    "Top_k16_PSNR": "23.74 +/-6.55",
+    "Top_k32_PSNR": "24.23 +/-6.23",
+    "SDR_column_dataset": "SLAKH, not MNIST"
+  },
+  "manual_conclusion": "The candidate assigns23.74 to Beam Search; it belongs to Top-k16. Therefore its factuality=True primary label is a verified false positive. This is a source spot check, not a prevalence estimate. Original scores and labels remain unchanged.",
+  "affects": "B280/B281 Qwen3 development factuality gain includes selecting this answer; it cannot be treated as fully source-verified improvement.",
+  "reference_cannot_verify_extra_values": true
+}

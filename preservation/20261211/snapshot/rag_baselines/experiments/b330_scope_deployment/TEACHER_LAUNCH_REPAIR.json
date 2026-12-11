@@ -1,0 +1,11 @@
+{
+  "reason": "Ray rejects Slurm ROCR_VISIBLE_DEVICES; normalize to HIP_VISIBLE_DEVICES inside the srun child before Apptainer.",
+  "failed_job": "5834079",
+  "frozen_inference_files_all_unchanged": true,
+  "grader_model_prompt_output_cap_and_sharding_unchanged": true,
+  "corrected_scripts": [
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b330_scope_deployment/frontier/grade_hip.sbatch",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b330_scope_deployment/frontier/full_grade_hip.sbatch",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b330_scope_deployment/frontier/concurrency_grade_hip.sbatch"
+  ]
+}

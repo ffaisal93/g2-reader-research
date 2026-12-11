@@ -1,0 +1,21 @@
+{
+  "created_unix": 1793484349.235216,
+  "model": "answerdotai/ModernBERT-base",
+  "online_teacher": false,
+  "fit_per_family": 512,
+  "reader_families": [
+    "q3",
+    "q35"
+  ],
+  "shared_encoder": true,
+  "epoch": 1,
+  "labels": "Signed actual candidate three-metric grade difference; frozen teacher grades against trusted FIT references",
+  "candidate_order_augmentation": true,
+  "calibration_only": true,
+  "confirmation_loaded": false,
+  "fresh_confirmation_required": true,
+  "reason": "CPU overlap comparison insufficient; learn semantic conditional answer preference using actual candidate text and retrieved passages",
+  "input_context": "First700 characters of each of up to10 deduplicated scoped+global retrieved chunks; no gold document filter",
+  "train_code_sha256": "fe085c52973f10bb65744ce3bead99b70fece9ded4836357fb2a4a09289e6241",
+  "code_freeze_unix": 1793484545.6550448
+}

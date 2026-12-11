@@ -1,0 +1,9 @@
+{
+  "records": 40,
+  "all_standalone_positive_features_match_original_bank": true,
+  "co_resident_graph_feature_differences_over_1e_4": 20,
+  "max_difference": 1.0,
+  "replacement": "Standalone original fixed-shape classifier, graphs disabled. Original student outputs and grade keys unchanged.",
+  "old_paired_support_diagnostics_quarantined": true,
+  "root_cause_not_yet_identified": true
+}

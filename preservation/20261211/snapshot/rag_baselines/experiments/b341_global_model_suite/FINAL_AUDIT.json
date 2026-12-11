@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "questions": 2271,
+  "repetitions": 1,
+  "small_model_experiments": [
+    "b341_global_qwen3_2b",
+    "b342_global_qwen35_2b",
+    "b343_global_gemma4_e4b"
+  ],
+  "model_specific_graphs": true,
+  "source_inventory_shared_only": true,
+  "graphs_per_model": 1,
+  "unix": 1796393283.7301364
+}

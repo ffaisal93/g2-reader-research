@@ -1,0 +1,19 @@
+{
+  "scope": "matched 200-question development pilot",
+  "families": ["q3", "q35"],
+  "checkpoints": "base only; no trained adapters",
+  "upstream_inputs": "Exact cached B108 direct visual drafts, base B82 SEARCH/LOCATE/GROUND visual notes, and shared-SEARCH BM25 textual grounding notes",
+  "changed_component": "Final solver system prompt only, within each family",
+  "arms": ["original", "preserving"],
+  "solver_tokens_both_arms": 512,
+  "thinking": false,
+  "baseline_budget_control": "Original B108 solver is rerun at 512 tokens; cached original 384-token score is reported separately",
+  "preserving_policy": "Same B116-style draft-preserving system prompt for both families, with supplementary text allowed for explicitly supported missing facts",
+  "generation_uses_reference": false,
+  "generation_job": "5777073",
+  "judge_job": "5777075",
+  "judge": "Frozen Qwen3.5-27B rubric, evaluation only",
+  "max_concurrent_jobs_authorized": 15,
+  "gpus_per_node": 8,
+  "notes": "Qwen3 and Qwen3.5 cached B108 implementations have different equivalent visual-priority solver prompt wording; each original prompt and user-message formatting is retained in its budget-control arm. Both arms within a family receive identical user messages. This is not an untouched test set."
+}

@@ -1,0 +1,16 @@
+{
+  "records": 16,
+  "models": {
+    "q35": {
+      "cases": 16,
+      "mechanics_pass": 16,
+      "gradient_pass": 16
+    }
+  },
+  "fit_only": true,
+  "optimizer_steps": 0,
+  "quality_cost_win": false,
+  "confirmation_used": false,
+  "scope": "Cache mechanics, 64-token draft replay, synthetic-target trainability only. Distinct earlier raw-logit guard retained.",
+  "caveat": "Qwen3.5 original in-place cache backward fails in B173; B174 fixes only training-copy cache state assignment and preserves zero-delta probabilities."
+}

@@ -1,0 +1,27 @@
+{
+  "families": {
+    "q3": {
+      "natural_fit": 128,
+      "source_checked_interventions": 24,
+      "calibration": 128,
+      "targets": {
+        "A": 115,
+        "B": 37
+      },
+      "paired_variants_grouped_by_source": true
+    },
+    "q35": {
+      "natural_fit": 128,
+      "source_checked_interventions": 6,
+      "calibration": 128,
+      "targets": {
+        "A": 115,
+        "B": 19
+      },
+      "paired_variants_grouped_by_source": true
+    }
+  },
+  "learning_curve_pilot": true,
+  "no_eval_records": true,
+  "source_checked_interventions_teacher_not_human_gold": true
+}

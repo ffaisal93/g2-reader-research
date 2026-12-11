@@ -1,0 +1,10 @@
+{
+  "reserved_per_model": 8,
+  "first_pilot_per_model": 4,
+  "first_pilot_workers_per_model": 4,
+  "questions_per_worker": 1,
+  "additional_reserved_questions_not_automatically_submitted": true,
+  "first_pilot_is_technical_not_statistical_noninferiority": true,
+  "remaining_decision": "Review complete quality/timing evidence before wider counterbalanced benchmark.",
+  "unix": 1793630127.145237
+}

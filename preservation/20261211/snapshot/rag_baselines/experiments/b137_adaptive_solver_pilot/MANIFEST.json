@@ -1,0 +1,40 @@
+{
+  "status": "prepared",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "development_questions": 128,
+  "fresh_confirmation_questions": 96,
+  "development_prior_use": "all128previouslyobserved; development only, never called fresh",
+  "confirmation_document_overlap": 0,
+  "confirmation_relevant_hash_overlap": 0,
+  "data_source": "balanced train1500 only; no benchmark outcomes used",
+  "fresh_confirmation_cells": {
+    "slidevqa::single_hop": 12,
+    "slidevqa::bridge": 12,
+    "slidevqa::parallel": 12,
+    "slidevqa::compositional": 12,
+    "spiqa_table_binding::single_hop": 12,
+    "spiqa_table_binding::bridge": 12,
+    "spiqa_table_binding::parallel": 12,
+    "spiqa_table_binding::compositional": 12
+  },
+  "corpus_images": 864,
+  "corpus_chunks": 1439,
+  "retrieval": "same expanded label-free OCR corpus for all train/confirmation; original request BM25 top5; no gold text/evidence",
+  "reuse": "cached visual stages only; text notes and all solver outputs regenerated",
+  "caps": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "visual_ground": 320,
+    "text_ground": 512,
+    "solver": 512
+  },
+  "primary_metric": "mean(strict,factual,complete); report strict separately",
+  "confirmation_rule": "freeze learners and operating points before reading confirmation judgments; one final audit",
+  "cost_accounting": "direct1call, fulladaptive6calls; earlygate expected1+5*escalation_rate plus lightweight feature/gate compute",
+  "questions_sha256": "7bbfd9637d4787e5505c2768785654f13ce001fd9065cd846bf67f36e34055f7"
+}

@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "q3": {
+      "direct": 224,
+      "preserve": 224,
+      "evidence_first": 224,
+      "conservative": 224,
+      "unanchored": 224,
+      "adaptive": 224
+    },
+    "q35": {
+      "direct": 224,
+      "preserve": 224,
+      "evidence_first": 224,
+      "conservative": 224,
+      "unanchored": 224,
+      "adaptive": 224
+    },
+    "gemma4_e4b": {
+      "direct": 224,
+      "preserve": 224,
+      "evidence_first": 224,
+      "conservative": 224,
+      "unanchored": 224,
+      "adaptive": 224
+    }
+  },
+  "embedding_shards": 8,
+  "updated": 1793394376.4003556
+}

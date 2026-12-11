@@ -1,0 +1,165 @@
+{
+  "status": "PASS",
+  "suite": "balanced1500_heldout",
+  "judge": "Qwen3.5-27B",
+  "systems": {
+    "q3_base": {
+      "records": 1500,
+      "exact_match": 0.046,
+      "word_f1": 0.2754290142004297,
+      "strict_count": 642,
+      "factual_count": 809,
+      "complete_count": 994
+    },
+    "q3_b47": {
+      "records": 1500,
+      "exact_match": 0.214,
+      "word_f1": 0.5523553104659874,
+      "strict_count": 679,
+      "factual_count": 752,
+      "complete_count": 1185
+    },
+    "q3_prompt_b82": {
+      "records": 1500,
+      "exact_match": 0.16066666666666668,
+      "word_f1": 0.3668185802051452,
+      "strict_count": 627,
+      "factual_count": 833,
+      "complete_count": 891
+    },
+    "q3_trained_b82": {
+      "records": 1500,
+      "exact_match": 0.22866666666666666,
+      "word_f1": 0.5497208528068953,
+      "strict_count": 731,
+      "factual_count": 831,
+      "complete_count": 1141
+    },
+    "q3_b98": {
+      "records": 1500,
+      "exact_match": 0.222,
+      "word_f1": 0.5593861969521404,
+      "strict_count": 700,
+      "factual_count": 774,
+      "complete_count": 1188,
+      "b82_routes": 95
+    },
+    "q3_taxonomy": {
+      "records": 1500,
+      "exact_match": 0.22733333333333333,
+      "word_f1": 0.5594113253907526,
+      "strict_count": 725,
+      "factual_count": 806,
+      "complete_count": 1186,
+      "b82_routes": 750
+    },
+    "q35_base": {
+      "records": 1500,
+      "exact_match": 0.006,
+      "word_f1": 0.24174164752456315,
+      "strict_count": 863,
+      "factual_count": 1009,
+      "complete_count": 1158
+    },
+    "q35_b47": {
+      "records": 1500,
+      "exact_match": 0.078,
+      "word_f1": 0.3792771272595526,
+      "strict_count": 810,
+      "factual_count": 920,
+      "complete_count": 1200
+    },
+    "q35_prompt_b82": {
+      "records": 1500,
+      "exact_match": 0.228,
+      "word_f1": 0.39518285818536675,
+      "strict_count": 644,
+      "factual_count": 919,
+      "complete_count": 791
+    },
+    "q35_trained_b82": {
+      "records": 1500,
+      "exact_match": 0.20066666666666666,
+      "word_f1": 0.5108585026672722,
+      "strict_count": 833,
+      "factual_count": 1001,
+      "complete_count": 1119
+    },
+    "q35_b98": {
+      "records": 1500,
+      "exact_match": 0.178,
+      "word_f1": 0.48984638635840316,
+      "strict_count": 844,
+      "factual_count": 1009,
+      "complete_count": 1133,
+      "b82_routes": 1415
+    },
+    "q35_taxonomy": {
+      "records": 1500,
+      "exact_match": 0.11733333333333333,
+      "word_f1": 0.4200776321323348,
+      "strict_count": 812,
+      "factual_count": 972,
+      "complete_count": 1139,
+      "b82_routes": 773
+    }
+  },
+  "taxonomy_evaluation_accuracy": {
+    "planning_structure": 0.6346666666666667,
+    "answer_cardinality": 0.8473333333333334,
+    "terminal_operation": 0.6186666666666667,
+    "question_form": 0.9433333333333334
+  },
+  "frozen_taxonomy_policy": {
+    "status": "FROZEN_BEFORE_EVALUATION",
+    "evaluation_outcomes_used": false,
+    "training_records": 1500,
+    "group_folds": 5,
+    "heads": {
+      "planning_structure": {
+        "training_grouped_oof_accuracy": 0.608,
+        "classes": [
+          "bridge",
+          "compositional",
+          "parallel",
+          "single_hop"
+        ]
+      },
+      "answer_cardinality": {
+        "training_grouped_oof_accuracy": 0.846,
+        "classes": [
+          "multiple",
+          "pair",
+          "single"
+        ]
+      },
+      "terminal_operation": {
+        "training_grouped_oof_accuracy": 0.636,
+        "classes": [
+          "arithmetic",
+          "comparison_selection",
+          "counting_aggregation",
+          "explanation",
+          "mixed",
+          "retrieval",
+          "verification"
+        ]
+      },
+      "question_form": {
+        "training_grouped_oof_accuracy": 0.956,
+        "classes": [
+          "declarative_request",
+          "wh_question",
+          "yes_no_question"
+        ]
+      }
+    },
+    "router_candidates": {
+      "direct_binary_oof_accuracy": 0.8026666666666666,
+      "derived_taxonomy_oof_accuracy": 0.8313333333333334
+    },
+    "selected_router": "derived_from_predicted_taxonomy",
+    "sha256": "2de563b34fcc60d50cc360bdd1dbc2b5a631f9453d5b7b6e18bd5107d81852fd"
+  },
+  "evaluation_used_for_training_or_calibration": false
+}

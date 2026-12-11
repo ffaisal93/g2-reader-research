@@ -1,0 +1,51 @@
+{
+  "models": {
+    "q3": {
+      "n": 2271,
+      "graphs": 1277,
+      "mean_seconds": 72.01201848156971,
+      "online_model_format_failures": 117,
+      "mean_generated_tokens": 3685.071774548657,
+      "mean_calls": 7.765301629238221,
+      "mean_retrieved_candidates": 21.162483487450462,
+      "percentages": [
+        26.067811536767945,
+        37.86878027300749,
+        37.82474680757375
+      ],
+      "avg3": 33.920446205783065
+    },
+    "q35": {
+      "n": 2271,
+      "graphs": 1277,
+      "mean_seconds": 313.11536214331954,
+      "online_model_format_failures": 1,
+      "mean_generated_tokens": 10972.016732716866,
+      "mean_calls": 13.087626596213122,
+      "mean_retrieved_candidates": 40.493174812857774,
+      "percentages": [
+        20.47556142668428,
+        33.37736679876706,
+        29.458388375165125
+      ],
+      "avg3": 27.770438866872155
+    },
+    "gemma4_e4b": {
+      "n": 2271,
+      "graphs": 1277,
+      "mean_seconds": 175.03357943600201,
+      "online_model_format_failures": 0,
+      "mean_generated_tokens": 4094.656538969617,
+      "mean_calls": 7.093350946719506,
+      "mean_retrieved_candidates": 20.76177895200352,
+      "percentages": [
+        49.713782474680755,
+        63.49625715543813,
+        63.93659180977543
+      ],
+      "avg3": 59.04887714663144
+    }
+  },
+  "all_quality_graded": true,
+  "unix": 1793808612.9761837
+}

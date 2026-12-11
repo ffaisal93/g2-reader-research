@@ -1,0 +1,12 @@
+{
+  "q3": {
+    "records": 512,
+    "max_tokens": 983,
+    "truncations": 0
+  },
+  "q35": {
+    "records": 512,
+    "max_tokens": 1091,
+    "truncations": 0
+  }
+}

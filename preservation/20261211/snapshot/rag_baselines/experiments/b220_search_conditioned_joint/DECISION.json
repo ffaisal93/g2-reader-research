@@ -1,0 +1,6 @@
+{
+  "created_unix": 1793493490.2286346,
+  "decision": "Reject direct SEARCH-conditioned joint-reader collapse from this FIT pilot.",
+  "reason": "Strict correctness fell vs original joint for both backbones and completeness fell sharply for Q35. A rewrite-conditioned joint read does not replace focused visual reading.",
+  "confirmation_used": false
+}

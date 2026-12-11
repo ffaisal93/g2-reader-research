@@ -1,0 +1,24 @@
+{
+  "method_code_sha256": {
+    "systems/b146_cached_confidence_probe/native.py": "e38bb2ded2957ac8490e0992c997b5e7ddd3d62bcd296e154611f70d302b5ef8",
+    "systems/b146_cached_confidence_probe/learn.py": "887ac909700187b4eff03a2e8abe3b20c61a3529739095ca89db6c2be49e7ff2",
+    "systems/b146_cached_confidence_probe/collect.py": "2dd829de20e3a439535e3d85a159848bdb2a839ed9d4ad43d3113e9285df1507",
+    "systems/b146_cached_confidence_probe/native_workflow.py": "c14f4d73a271b1d805bd204853f6a3d33f21d68660d231e98180e4c35f740a6d",
+    "systems/b146_cached_confidence_probe/grade.py": "1482fde4da176c4fb8ae6212154d0add4c2037cd6d9252154987efc593574ee0",
+    "systems/b146_cached_confidence_probe/download_native.py": "55f6f835ceb8164a1932215233f9efc072b2c5086bfe9ae72b57a4947aee2c4f",
+    "systems/b146_cached_confidence_probe/native_retrieve.py": "5b8635696f1978616eb870c18943573c8a9365a45ab41fb89af6430cfff187ec",
+    "systems/b146_cached_confidence_probe/reader.py": "15b991326df7190a578e3c0b51b3dd58d9175f250093e6cdd84d088e95f15e3a",
+    "systems/b146_cached_confidence_probe/runtime.py": "bd82d7169d1d5971bea21d743e37a329cbd9789a659b9740443e3c10e803c157",
+    "systems/b146_cached_confidence_probe/workflow.py": "5f6df7fe3699a735ff921bb88ebb97596a91321d5bc6e39d2a0fb035e7c9e789",
+    "systems/b146_cached_confidence_probe/smoke.py": "2cf5e6bd9e6084bd054f517ab3abce810cbbfa6d50b9b19c73fe0264ad920c76",
+    "systems/b146_cached_confidence_probe/report.py": "6d24d24c49afb07ad223e4ee429af52ea06f9cd89e95ce9039d03b2537af0b17",
+    "systems/b146_cached_confidence_probe/paired.py": "122fbea68ae076ce8b78bdf60f9193e031cd4d6ef9a98a7dc0a8655a7bb05cf1",
+    "systems/b146_cached_confidence_probe/reserve_native.py": "84323aacadc79cac86715775fd5479a519c8c0ae7587870258b05360b2b6d51c",
+    "systems/b146_cached_confidence_probe/labels.py": "fd655578045839887f7351cd9923cb0fed10f5e054debe4e776bcfa28654e046"
+  },
+  "cached_probe_prompt_frozen_since_functional_check": true,
+  "training_states_scope": "470 clean questions, each three frozen base models x three prefix candidates",
+  "fresh_native_cohort": 200,
+  "online_large_teacher": false,
+  "new_confirmation_answer_generation_started": false
+}

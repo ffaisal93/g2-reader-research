@@ -1,0 +1,11 @@
+{
+  "source_only_cached_pdfs": 568,
+  "reserved_documents": 595,
+  "pdf_version_mismatches_redownloaded_separately": [],
+  "new_QA_outputs_reused": 0,
+  "new_labels_reused": 0,
+  "new_directory_per_document_symlinks_for_exact_same_pdf_identifier_only": true,
+  "earlier_source_cache_may_have_used_different_unconsumed_metadata_split": "No earlier QA outputs or labels exist. Split roles are now reset to the stronger new reservation before any model QA.",
+  "source_cache_root": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b155_native_early_policy",
+  "completed_source_identity_audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/FINAL_PRIOR_SOURCE_AUDIT.json"
+}

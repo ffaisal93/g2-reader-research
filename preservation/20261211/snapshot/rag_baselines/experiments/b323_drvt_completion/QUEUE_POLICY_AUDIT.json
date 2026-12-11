@@ -1,0 +1,9 @@
+{
+  "unix": 1793572968.195272,
+  "develop_qos_max_running_jobs_per_user": 1,
+  "develop_max_wall": "02:00:00",
+  "normal_qos_max_jobs_unset": true,
+  "extended_nodes": 192,
+  "action": "Keep one active develop/service allocation. Return still-pending Gemma12 to the larger batch pool; no jobs added and no site limits bypassed.",
+  "qa_and_result_changes": false
+}

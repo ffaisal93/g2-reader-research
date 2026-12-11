@@ -1,0 +1,9 @@
+{
+  "scope": "FIT8 exact-feature and warm-cost microbenchmark; not answer quality or routing performance.",
+  "normal_control": "Same fixed8x512 padded classifier forward",
+  "precision": "FP32 unchanged",
+  "all_preflight_probabilities_and_all_features_must_match_exactly": true,
+  "teacher_online": false,
+  "no_new_QA_calls": true,
+  "implementation_sha256": "e4999a44c2b264065d9fb1bc502d213194ae07c0894d212dd9d4f2258af41f2d"
+}

@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "q3": {
+      "eligible_fit_contexts": 234,
+      "fit_contexts": 231,
+      "wholly_unknown_fit_contexts_not_fitted": [
+        "ne2_67952622d9021d3834027917",
+        "ne2_f9126357176c1ee29e1e8fbd",
+        "ne2_424c2f460e07aa1de84506ed"
+      ],
+      "unique_proposal_supervision": {
+        "joint": 225,
+        "text": 215,
+        "refined": 193,
+        "fusion": 190
+      },
+      "read_only_feature_contexts": 432
+    },
+    "q35": {
+      "eligible_fit_contexts": 234,
+      "fit_contexts": 233,
+      "wholly_unknown_fit_contexts_not_fitted": [
+        "ne2_5a101abefebbe2fa69f4bb3d"
+      ],
+      "unique_proposal_supervision": {
+        "joint": 215,
+        "text": 211,
+        "refined": 187,
+        "fusion": 211
+      },
+      "read_only_feature_contexts": 432
+    },
+    "gemma4_e4b": {
+      "eligible_fit_contexts": 234,
+      "fit_contexts": 234,
+      "wholly_unknown_fit_contexts_not_fitted": [],
+      "unique_proposal_supervision": {
+        "joint": 226,
+        "text": 218,
+        "refined": 91,
+        "fusion": 220
+      },
+      "read_only_feature_contexts": 432
+    }
+  },
+  "recipe": "Fresh source-only r8 alpha16 adapter, all language Linear modules, four epochs, same optimizer and base as B292. Actual J/T/R/F unique valid proposals, repaired labels, equal context/metric weight. No future proposal at an early query.",
+  "teacher_labels_sha256": "07bcfb254c8e6dbf0548baea637fdbc4223fda2c97c8187745896c64c8e36cde",
+  "no_new_questions": true,
+  "no_qa_weight_updates": true,
+  "no_public_test_weight_fitting": true,
+  "no_online_teacher": true,
+  "no_main_table_change": true
+}

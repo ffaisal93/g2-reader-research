@@ -1,0 +1,11 @@
+{
+  "phase": "paired_training",
+  "counts": {
+    "q3": 86,
+    "q35": 86,
+    "gemma4_e4b": 86
+  },
+  "new_evaluation_used": false,
+  "success_demonstrated": false,
+  "time": 1793429988.4518251
+}

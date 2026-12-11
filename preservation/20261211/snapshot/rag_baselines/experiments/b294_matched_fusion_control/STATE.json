@@ -1,0 +1,58 @@
+{
+  "unix": 1793524881.9102309,
+  "collection_jobs": [
+    "5815135",
+    "5815142",
+    "5815158",
+    "5815196",
+    "5815346"
+  ],
+  "phase": "offline_fusion_grading",
+  "expanded_active_at_submission": 2,
+  "new_tasks": 6,
+  "limit": 20,
+  "no_offline_labels_yet": true,
+  "cancelled_legacy_jobs": [
+    "5815135"
+  ],
+  "all_caps512": true,
+  "counts": {
+    "0": {
+      "family": "q3",
+      "complete": 64,
+      "expected": 64
+    },
+    "1": {
+      "family": "q3",
+      "complete": 64,
+      "expected": 64
+    },
+    "2": {
+      "family": "q35",
+      "complete": 64,
+      "expected": 64
+    },
+    "3": {
+      "family": "q35",
+      "complete": 64,
+      "expected": 64
+    },
+    "4": {
+      "family": "gemma4_e4b",
+      "complete": 64,
+      "expected": 64
+    },
+    "5": {
+      "family": "gemma4_e4b",
+      "complete": 64,
+      "expected": 64
+    }
+  },
+  "primary": {
+    "done": 52,
+    "expected": 349
+  },
+  "grading_jobs": [
+    "5815394"
+  ]
+}

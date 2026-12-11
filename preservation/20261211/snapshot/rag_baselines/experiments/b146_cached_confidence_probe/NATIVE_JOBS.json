@@ -1,0 +1,18 @@
+{
+  "index_array": "5805458",
+  "index_nodes": 4,
+  "retrieval_job": "5805459",
+  "retrieval_nodes": 1,
+  "purpose": "source-only ingestion and visual retrieval, no student answer generation or scoring",
+  "submitted_unix": 1793420725.172269,
+  "resumed_index_arrays": [
+    {
+      "job": "5805496",
+      "tasks": [
+        3
+      ],
+      "reason": "PyPDF2 UTF-16 surrogate font text could not be encoded as UTF-8; normalize source Unicode only, reuse other extraction/render files",
+      "time": 1793421045.7143724
+    }
+  ]
+}

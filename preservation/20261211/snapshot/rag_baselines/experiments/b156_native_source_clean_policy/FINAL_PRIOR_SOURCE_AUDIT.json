@@ -1,0 +1,10 @@
+{
+  "prior_known_source_ids_total": 2002,
+  "full_training_records_scanned": 3000,
+  "full_training_image_references_scanned": 15000,
+  "training_question_strings_extracted": 1715,
+  "new_QA_outputs_before_reservation_repair": 0,
+  "opaque_hashed_training_page_assets": 3469,
+  "opaque_parent_provenance_limit": "Some old training-only full-page asset filenames encode image hashes, not recoverable parent PDF IDs. We exclude every known prior target/corpus source, all canonical evaluation target+distractor sources, and decoded QASPER distractor sources; do not claim complete parent-source reconstruction for opaque historical training assets. Active readers are frozen base models and no historical task adapters are used. New FIT/calibration/test paper separation is enforced independently.",
+  "unmapped_b82_teacher_ids": 0
+}

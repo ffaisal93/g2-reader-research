@@ -1,0 +1,16 @@
+{
+  "estimate_hours": [
+    4,
+    6
+  ],
+  "queue_time_excluded": true,
+  "qa_and_grading_excluded": true,
+  "conditional_on_maximum_available_gpu_nodes": 25,
+  "gpus_per_node": 8,
+  "nodes": 43325,
+  "initialization_calls": 43325,
+  "evolution_calls": 129975,
+  "source": "B337 completed 32B graph traces; 41996 initialization calls averaged 29.15s and 127669 evolution calls averaged 40.78s. Traces exclude some earlier cached attempts; these are request latencies, not GPU busy times.",
+  "uncertainty": "New corpus-wide evolution and stage barriers; revise from first production stage throughput.",
+  "unix": 1796324631.521133
+}

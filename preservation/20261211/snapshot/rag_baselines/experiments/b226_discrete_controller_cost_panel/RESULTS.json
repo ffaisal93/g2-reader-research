@@ -1,0 +1,107 @@
+{
+  "families": {
+    "q3": {
+      "cases": 32,
+      "all_reproduction_checks_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 13.634084008216858,
+          "controller_mean": 8.39306054866314,
+          "saving_percent": 38.44059825650999,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 30,
+            "saving_percentile95": [
+              34.170210938558114,
+              43.53586136981287
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              37.150352932573696,
+              40.05242627643856
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 10.994570173381362,
+          "controller_mean": 6.921422963037912,
+          "saving_percent": 37.04689811526084,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 30,
+            "saving_percentile95": [
+              29.54074007914093,
+              44.98085234582445
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 4,
+            "saving_percentile95": [
+              34.61557802797698,
+              40.01046591838182
+            ]
+          }
+        }
+      },
+      "exceeds5percent_with_positive_both_bootstrap_lower_bounds": true
+    },
+    "q35": {
+      "cases": 32,
+      "all_reproduction_checks_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 24.110198019027706,
+          "controller_mean": 15.6242469124794,
+          "saving_percent": 35.196521819734606,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 30,
+            "saving_percentile95": [
+              28.277523519103372,
+              41.806548103317475
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 6,
+            "saving_percentile95": [
+              28.437619651389422,
+              41.52897395411452
+            ]
+          }
+        },
+        "response_seconds": {
+          "reference_mean": 17.54653183096889,
+          "controller_mean": 11.70637403514047,
+          "saving_percent": 33.28382983080898,
+          "source_bootstrap": {
+            "cluster": "source",
+            "clusters": 30,
+            "saving_percentile95": [
+              24.57272689840034,
+              41.58152800206971
+            ]
+          },
+          "host_bootstrap": {
+            "cluster": "host",
+            "clusters": 6,
+            "saving_percentile95": [
+              21.747733705785585,
+              40.61449644340255
+            ]
+          }
+        }
+      },
+      "exceeds5percent_with_positive_both_bootstrap_lower_bounds": true
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "quality_not_retested_here": true,
+  "no_new_quality_claim": true,
+  "scope": "Active generation GPU seconds and warmed response latency with two resident replicas; not allocation/energy/cold-load/continuous-batching throughput."
+}

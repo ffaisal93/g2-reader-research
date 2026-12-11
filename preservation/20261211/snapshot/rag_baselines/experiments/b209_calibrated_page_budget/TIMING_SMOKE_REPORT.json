@@ -1,0 +1,59 @@
+{
+  "families": {
+    "q3": {
+      "cases": 4,
+      "all_parity_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 10.61791395187378,
+          "new_mean": 6.56398664855957,
+          "saving_percent": 38.18007305096685,
+          "tiny_panel_pair_bootstrap95": [
+            20.597054697999617,
+            62.67970937409416
+          ]
+        },
+        "response_seconds": {
+          "reference_mean": 9.049867890309542,
+          "new_mean": 5.996262557921,
+          "saving_percent": 33.741987942810695,
+          "tiny_panel_pair_bootstrap95": [
+            0.7345859738033256,
+            68.49363410440468
+          ]
+        }
+      },
+      "new_answer_identical_to_reference_cases": 4
+    },
+    "q35": {
+      "cases": 4,
+      "all_parity_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 20.15247160339355,
+          "new_mean": 13.143997619628909,
+          "saving_percent": 34.7772428201038,
+          "tiny_panel_pair_bootstrap95": [
+            23.413649295852622,
+            46.00826947910296
+          ]
+        },
+        "response_seconds": {
+          "reference_mean": 14.62816118891351,
+          "new_mean": 10.778991337749176,
+          "saving_percent": 26.31342245586936,
+          "tiny_panel_pair_bootstrap95": [
+            6.933656700877178,
+            47.285776767499286
+          ]
+        }
+      },
+      "new_answer_identical_to_reference_cases": 2
+    }
+  },
+  "calibration_only": true,
+  "not_confirmatory": true,
+  "scope": "Tiny matched warmed cost-mechanics panel, two resident replicas; not full study cost, billed allocation, energy, or throughput.",
+  "quality_grade_separate": true,
+  "parity_checks_scope": "Reference reproduction and repeated-run consistency; new page-budget answers may differ and require separate quality grading."
+}

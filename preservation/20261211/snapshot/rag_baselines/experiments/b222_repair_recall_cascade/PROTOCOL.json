@@ -1,0 +1,8 @@
+{
+  "created_unix": 1793492815.1776893,
+  "training_targets": "Potential positive per-metric benefit of actual generated refinement: max(refinement_grade-joint_grade,0). Gold and grades are offline targets only.",
+  "features": "Same-pass first-prefill attention/state/retrieval; or uncertainty/support from completed joint draft. No extra language-model call.",
+  "selection": "FIT paper-grouped average precision for any potential repair selects early head. CAL fixes late-selector policy and threshold, then early threshold to retain at least90% of helpful late switches while preserving each metric within1pp and no loss vs joint. Cost forecasts are conservative serial continuation, not hardware measurements.",
+  "confirmation_used": false,
+  "online_teacher": false
+}

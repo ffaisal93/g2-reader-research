@@ -1,0 +1,78 @@
+{
+  "models": {
+    "q3": {
+      "choice": null,
+      "held_source_check": null,
+      "preliminary_eligible": false,
+      "not_actual_serving": true
+    },
+    "q35": {
+      "choice": {
+        "key": "0/0/0",
+        "joint_threshold": 0,
+        "try_text": false,
+        "text_threshold": 0,
+        "kind": "compiled_joint",
+        "counts": [
+          34,
+          38,
+          50
+        ],
+        "selection_feasible": true,
+        "selection_dominated_by_fixed": false,
+        "forecast_gpu_seconds": 574.8714703979492,
+        "refinements": 0
+      },
+      "held_source_check": {
+        "n": 64,
+        "counts": [
+          31,
+          35,
+          49
+        ],
+        "joint_counts": [
+          31,
+          35,
+          49
+        ],
+        "text_counts": [
+          17,
+          22,
+          41
+        ],
+        "full_counts": [
+          31,
+          35,
+          48
+        ],
+        "quality_floor": false,
+        "routes": [
+          64,
+          0,
+          0
+        ],
+        "refinements": 0,
+        "forecast_gpu_seconds": 457.6223569641113,
+        "reference_forecast_gpu_seconds": 1647.789736755371,
+        "extra_r_query_reused_only_for_actual_duplicate": true
+      },
+      "preliminary_eligible": false,
+      "not_actual_serving": true
+    },
+    "gemma4_e4b": {
+      "choice": null,
+      "held_source_check": null,
+      "preliminary_eligible": false,
+      "not_actual_serving": true
+    }
+  },
+  "offline_source_format_guards": true,
+  "no_online_format_labels": true,
+  "new_development_screen_not_confirmation": true,
+  "common_eligible": false,
+  "same_frozen_critic_and_same_selection_check_sources": true,
+  "selection_only_calibration": true,
+  "late_refined_actor_not_in_critic_weight_fit": true,
+  "existing_development_not_fresh_evaluation": true,
+  "no_success_claim": true
+}

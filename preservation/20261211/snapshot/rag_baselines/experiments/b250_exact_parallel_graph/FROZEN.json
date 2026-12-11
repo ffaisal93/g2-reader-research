@@ -1,0 +1,63 @@
+{
+  "frozen_code": {
+    "systems/b249_component_graph_decode/graphs.py": "5203563b8c8c8dc97a860d4370a18a09d2dc0780dd9f684a86fc73ce01a54259",
+    "systems/b249_component_graph_decode/run.py": "bc6193f9ece97830c4249406ef8d5ddc91215e881e4814d765265c855f65150f",
+    "systems/b250_exact_parallel_graph/runtime.py": "9d41e75f2aa2cb783f7f9455189c3c71f8e851b00748ece077b37d0d71bf5944",
+    "systems/b250_exact_parallel_graph/collect.py": "dc7e15149a56cff3ee065cef1668d1bf5d52451501ca62e59ae212695302a3f3",
+    "systems/b250_exact_parallel_graph/cost.py": "98db8c24ff105522db4ac7142c8b1ee9a8bf4664499b47da29411a8605a70a12",
+    "systems/b194_joint_reuse_value/runtime.py": "766862e5dd9da7c9993fd82a184b94bfd7b36e56580efda85dea2a4f3f8363cf",
+    "systems/b138_state_aware_cascade/runner.py": "e4d1bdabae955d61516459297e821df9fdb4228386293472ff7b97406ad0991a"
+  },
+  "families": [
+    "q3",
+    "q35"
+  ],
+  "quality": "Every five-role raw output must exactly match the existing frozen native controls on all 200 source-disjoint questions per family. No labels, thresholds, prompts, weights or budgets change.",
+  "cost": "Fixed hash-ranked32/family; two resident GPU replicas; actual J parallel SEARCH, then LOCATE, GROUND, SOLVE; warm plus measured in counterbalanced order; >=5% GPU and response mean savings, source and host bootstrap lower bounds >0. Cold capture/load excluded; not energy or continuous-batching throughput.",
+  "claim_scope": "Execution optimization only; does not validate automatic semantic routing.",
+  "calibration_probe": {
+    "families": {
+      "q3": {
+        "cases": 8,
+        "all_answer_parity": true,
+        "measured": {
+          "gpu_seconds": {
+            "normal_mean": 15.723256940841674,
+            "graph_mean": 14.683431560516357,
+            "saving_percent": 6.613295096795979
+          },
+          "sequential_response_seconds": {
+            "normal_mean": 17.50468554724648,
+            "graph_mean": 16.466992507732357,
+            "saving_percent": 5.928087292475559
+          }
+        }
+      },
+      "q35": {
+        "cases": 8,
+        "all_answer_parity": true,
+        "measured": {
+          "gpu_seconds": {
+            "normal_mean": 23.76595226669312,
+            "graph_mean": 15.441151405334473,
+            "saving_percent": 35.02826551168946
+          },
+          "sequential_response_seconds": {
+            "normal_mean": 25.30033033338259,
+            "graph_mean": 16.984150185002363,
+            "saving_percent": 32.86984809604411
+          }
+        }
+      }
+    },
+    "calibration_only": true,
+    "actual_parallel_deployment_not_tested": true
+  },
+  "measurement_checker_amendments": [
+    {
+      "reason": "Compare independently finishing parallel roles by stage name, not arrival order; persist warm traces. No model, runtime, timing cohort, acceptance threshold or prompts changed.",
+      "old_sha256": "520f5934792d57691aba6bf3faf5ef2acdf1fe9d7012de5589483017f1e04dd9",
+      "new_sha256": "98db8c24ff105522db4ac7142c8b1ee9a8bf4664499b47da29411a8605a70a12"
+    }
+  ]
+}

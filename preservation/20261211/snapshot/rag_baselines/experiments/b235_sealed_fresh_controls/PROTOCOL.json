@@ -1,0 +1,22 @@
+{
+  "created_unix": 1793495059.6522143,
+  "purpose": "Collect frozen cheap-joint and original strong-planner controls on the reserved200 new-paper questions per backbone, without grading or using their quality for development.",
+  "generation_input_sha256": "0197cf554d5658aff749579eb1a16e1dc30436b16e2b0847e41f2b28dd4858ec",
+  "reader_source_sha256": "e4d1bdabae955d61516459297e821df9fdb4228386293472ff7b97406ad0991a",
+  "control_prompt_sha256": "61020034375b4647c5505fddd3bbd5766ba508105b8228be8e4e07b8ca32e7ec",
+  "control_caps": {
+    "joint": 512,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512
+  },
+  "quality_feedback_permitted": false,
+  "unblinding_rule": "Do not grade, inspect quality or select policies from these outputs until candidate policies for both models are frozen on FIT/CAL. Metadata/completion/parity checks are permitted.",
+  "cost_scope": "Sequential single-replica collection for answer controls only; not matched parallel inference-cost evidence.",
+  "no_reference_answers_or_gold_document_id_in_generation": true,
+  "source_group_id_is_output_metadata_only": true,
+  "online_teacher": false,
+  "source": "b197_fresh_native_reserve",
+  "same_images_and_pixels_as_existing_native_protocol": true
+}

@@ -1,0 +1,11 @@
+{
+  "attempts": [],
+  "phase": "no_exit_for_some_models_review_before_full_measurement",
+  "models_without_exits": [
+    "q35",
+    "gemma4_e4b"
+  ],
+  "fresh_confirmation_used": false,
+  "success_demonstrated": false,
+  "reason": "At least one family has no safe exit or a nonpositive preliminary cost screen. Inspect coverage before a full measurement matrix. Forecasts are not actual savings."
+}

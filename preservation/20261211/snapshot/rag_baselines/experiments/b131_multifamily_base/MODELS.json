@@ -1,0 +1,38 @@
+{
+  "smolvlm2_22b": {
+    "repo": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+    "revision": "482adb537c021c86670beed01cd58990d01e72e4",
+    "label": "SmolVLM2-2.2B",
+    "backend": "vllm",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/HuggingFaceTB-SmolVLM2-2.2B-Instruct"
+  },
+  "ministral3_3b": {
+    "repo": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+    "revision": "b6d637bef2393152b3da2b2fde72eecdee30557e",
+    "label": "Ministral-3-3B",
+    "backend": "vllm",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/mistralai-Ministral-3-3B-Instruct-2512-BF16"
+  },
+  "gemma3_4b": {
+    "repo": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "label": "Gemma-3-4B",
+    "backend": "vllm",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-3-4b-it"
+  },
+  "internvl35_4b": {
+    "repo": "OpenGVLab/InternVL3_5-4B-HF",
+    "revision": "6bd4487402110ef9889ba50eb7aefeb302526fed",
+    "label": "InternVL3.5-4B",
+    "backend": "vllm",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/OpenGVLab-InternVL3_5-4B-HF"
+  },
+  "gemma4_e4b": {
+    "repo": "google/gemma-4-E4B-it",
+    "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "label": "Gemma-4-E4B",
+    "backend": "vllm",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it",
+    "size_note": "4.5B effective, approximately 8B including embeddings"
+  }
+}

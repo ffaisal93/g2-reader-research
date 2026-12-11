@@ -1,0 +1,331 @@
+{
+  "status": "complete",
+  "questions_per_model": 2271,
+  "models": {
+    "gemma3_4b": {
+      "label": "Gemma-3-4B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 637,
+          "percent": 28.049317481285776
+        },
+        "factually_correct": {
+          "count": 932,
+          "percent": 41.03918978423602
+        },
+        "complete": {
+          "count": 1118,
+          "percent": 49.22941435490973
+        },
+        "average": 39.439307206810504
+      },
+      "empty_answers": 0,
+      "finish_length": 36,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/gemma3_4b"
+    },
+    "gemma4_e4b": {
+      "label": "Gemma-4-E4B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 790,
+          "percent": 34.78643769264641
+        },
+        "factually_correct": {
+          "count": 1366,
+          "percent": 60.14971378247468
+        },
+        "complete": {
+          "count": 1062,
+          "percent": 46.763540290620874
+        },
+        "average": 47.23323058858065
+      },
+      "empty_answers": 0,
+      "finish_length": 100,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/gemma4_e4b"
+    },
+    "internvl35_4b": {
+      "label": "InternVL3.5-4B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 61,
+          "percent": 2.6860413914575076
+        },
+        "factually_correct": {
+          "count": 241,
+          "percent": 10.612065169528842
+        },
+        "complete": {
+          "count": 79,
+          "percent": 3.4786437692646413
+        },
+        "average": 5.592250110083664
+      },
+      "empty_answers": 0,
+      "finish_length": 2271,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/internvl35_4b"
+    },
+    "ministral3_3b": {
+      "label": "Ministral-3-3B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 898,
+          "percent": 39.542051959489214
+        },
+        "factually_correct": {
+          "count": 1086,
+          "percent": 47.82034346103038
+        },
+        "complete": {
+          "count": 1430,
+          "percent": 62.967855570233375
+        },
+        "average": 50.11008366358433
+      },
+      "empty_answers": 0,
+      "finish_length": 95,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/ministral3_3b"
+    },
+    "q25_3b": {
+      "label": "Qwen2.5-VL-3B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 745,
+          "percent": 32.80493174812858
+        },
+        "factually_correct": {
+          "count": 1063,
+          "percent": 46.8075737560546
+        },
+        "complete": {
+          "count": 1246,
+          "percent": 54.865697930427125
+        },
+        "average": 44.826067811536774
+      },
+      "empty_answers": 0,
+      "finish_length": 60,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q25_3b"
+    },
+    "q3": {
+      "label": "Qwen3-VL-2B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 763,
+          "percent": 33.59753412593571
+        },
+        "factually_correct": {
+          "count": 963,
+          "percent": 42.40422721268164
+        },
+        "complete": {
+          "count": 1280,
+          "percent": 56.36283575517393
+        },
+        "average": 44.121532364597094
+      },
+      "empty_answers": 0,
+      "finish_length": 438,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q3"
+    },
+    "q35": {
+      "label": "Qwen3.5-2B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 657,
+          "percent": 28.92998678996037
+        },
+        "factually_correct": {
+          "count": 925,
+          "percent": 40.730955526199914
+        },
+        "complete": {
+          "count": 1120,
+          "percent": 49.31748128577719
+        },
+        "average": 39.65947453397916
+      },
+      "empty_answers": 0,
+      "finish_length": 650,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q35"
+    },
+    "q35_08b": {
+      "label": "Qwen3.5-0.8B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 459,
+          "percent": 20.211360634081903
+        },
+        "factually_correct": {
+          "count": 685,
+          "percent": 30.1629238221048
+        },
+        "complete": {
+          "count": 898,
+          "percent": 39.542051959489214
+        },
+        "average": 29.97211213855864
+      },
+      "empty_answers": 0,
+      "finish_length": 905,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q35_08b"
+    },
+    "q35_4b": {
+      "label": "Qwen3.5-4B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 878,
+          "percent": 38.661382650814616
+        },
+        "factually_correct": {
+          "count": 1218,
+          "percent": 53.6327608982827
+        },
+        "complete": {
+          "count": 1279,
+          "percent": 56.318802289740205
+        },
+        "average": 49.53764861294584
+      },
+      "empty_answers": 0,
+      "finish_length": 364,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q35_4b"
+    },
+    "q35_9b": {
+      "label": "Qwen3.5-9B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 987,
+          "percent": 43.46103038309115
+        },
+        "factually_correct": {
+          "count": 1353,
+          "percent": 59.577278731836195
+        },
+        "complete": {
+          "count": 1409,
+          "percent": 62.04315279612506
+        },
+        "average": 55.0271539703508
+      },
+      "empty_answers": 0,
+      "finish_length": 78,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q35_9b"
+    },
+    "q35_b47": {
+      "label": "Qwen3.5-2B (B47 trained)",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 792,
+          "percent": 34.87450462351387
+        },
+        "factually_correct": {
+          "count": 1015,
+          "percent": 44.693967415235576
+        },
+        "complete": {
+          "count": 1409,
+          "percent": 62.04315279612506
+        },
+        "average": 47.203874944958166
+      },
+      "empty_answers": 0,
+      "finish_length": 50,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q35_b47"
+    },
+    "q3_4b": {
+      "label": "Qwen3-VL-4B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 1010,
+          "percent": 44.47380008806693
+        },
+        "factually_correct": {
+          "count": 1197,
+          "percent": 52.70805812417437
+        },
+        "complete": {
+          "count": 1460,
+          "percent": 64.28885953324527
+        },
+        "average": 53.82357258182886
+      },
+      "empty_answers": 0,
+      "finish_length": 122,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q3_4b"
+    },
+    "q3_b47": {
+      "label": "Qwen3-VL-2B (B47 trained)",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 851,
+          "percent": 37.47247908410392
+        },
+        "factually_correct": {
+          "count": 1028,
+          "percent": 45.266402465874066
+        },
+        "complete": {
+          "count": 1411,
+          "percent": 62.13121972699251
+        },
+        "average": 48.29003375899017
+      },
+      "empty_answers": 0,
+      "finish_length": 153,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/q3_b47"
+    },
+    "smolvlm2_22b": {
+      "label": "SmolVLM2-2.2B",
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 2
+        },
+        "correct": {
+          "count": 71,
+          "percent": 3.126376045794804
+        },
+        "factually_correct": {
+          "count": 472,
+          "percent": 20.78379568472039
+        },
+        "complete": {
+          "count": 156,
+          "percent": 6.869220607661823
+        },
+        "average": 10.259797446059006
+      },
+      "empty_answers": 2,
+      "finish_length": 811,
+      "sources": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b136_text_only_rag/evaluation/smolvlm2_22b"
+    }
+  },
+  "answer_tokens": 256
+}

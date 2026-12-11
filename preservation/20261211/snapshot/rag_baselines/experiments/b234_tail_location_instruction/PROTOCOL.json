@@ -1,0 +1,9 @@
+{
+  "created_unix": 1793494885.866924,
+  "training_questions_each": 8,
+  "hypothesis": "System tool instructions may be weakened across long image prefixes. Repeat the existing output-only task instruction after the images/question, without changing the task, system instruction or cap.",
+  "no_answer_quality_claim": true,
+  "format_probe_only": true,
+  "confirmation_used": false,
+  "online_teacher": false
+}

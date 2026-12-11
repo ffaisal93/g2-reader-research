@@ -1,0 +1,150 @@
+{
+  "unix": 1793535493.159117,
+  "models": {
+    "q3": {
+      "threshold": 0.23677458825955366,
+      "feature": "adapted",
+      "development": {
+        "n": 64,
+        "counts": [
+          32,
+          37,
+          51
+        ],
+        "controls": {
+          "joint": [
+            30,
+            34,
+            48
+          ],
+          "text": [
+            16,
+            20,
+            41
+          ],
+          "refined": [
+            32,
+            37,
+            51
+          ],
+          "fusion": [
+            31,
+            38,
+            45
+          ]
+        },
+        "avg3_floor": true,
+        "every_metric_floor": false,
+        "expansions": 21,
+        "routes": [
+          36,
+          18,
+          10,
+          0
+        ],
+        "generated_tokens": 23200,
+        "reference_generated_tokens": 28304,
+        "generation_calls": 255,
+        "cached_source_passes": 147
+      }
+    },
+    "q35": {
+      "threshold": 0.00381235655264559,
+      "feature": "adapted",
+      "development": {
+        "n": 64,
+        "counts": [
+          32,
+          38,
+          49
+        ],
+        "controls": {
+          "joint": [
+            31,
+            35,
+            49
+          ],
+          "text": [
+            17,
+            22,
+            41
+          ],
+          "refined": [
+            31,
+            35,
+            48
+          ],
+          "fusion": [
+            20,
+            24,
+            34
+          ]
+        },
+        "avg3_floor": true,
+        "every_metric_floor": true,
+        "expansions": 8,
+        "routes": [
+          46,
+          14,
+          4,
+          0
+        ],
+        "generated_tokens": 26831,
+        "reference_generated_tokens": 30794,
+        "generation_calls": 216,
+        "cached_source_passes": 135
+      }
+    },
+    "gemma4_e4b": {
+      "threshold": 0.0008212703617047674,
+      "feature": "adapted",
+      "development": {
+        "n": 64,
+        "counts": [
+          31,
+          38,
+          46
+        ],
+        "controls": {
+          "joint": [
+            27,
+            32,
+            46
+          ],
+          "text": [
+            18,
+            29,
+            25
+          ],
+          "refined": [
+            23,
+            30,
+            45
+          ],
+          "fusion": [
+            29,
+            33,
+            38
+          ]
+        },
+        "avg3_floor": true,
+        "every_metric_floor": true,
+        "expansions": 6,
+        "routes": [
+          39,
+          23,
+          2,
+          0
+        ],
+        "generated_tokens": 9821,
+        "reference_generated_tokens": 12663,
+        "generation_calls": 210,
+        "cached_source_passes": 132
+      }
+    }
+  },
+  "policy": "One common learned source-aware cascade, B313, no family-specific prompt priorities.",
+  "timing": "Warm two resident replicas. Joint-only, full parallel reference and adaptive, six counterbalanced orders; all executed QA outputs and actual decisions must match frozen outputs. No graph replay in initial measurement.",
+  "no_actual_cost_claim_yet": true,
+  "no_main_table_change": true
+}

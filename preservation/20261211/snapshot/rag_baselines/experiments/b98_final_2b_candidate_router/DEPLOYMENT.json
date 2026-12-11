@@ -1,0 +1,51 @@
+{
+  "status": "DEPLOYABLE_SUCCESS",
+  "runtime_models": "2B only",
+  "offline_teacher": "Qwen3.5-27B used only to label training-side comparisons",
+  "evaluation_records_used_for_training": false,
+  "router_input": [
+    "question",
+    "predicted taxonomy",
+    "B47 answer",
+    "B82 answer",
+    "B82 evidence note",
+    "B82 location note"
+  ],
+  "families": {
+    "qwen3": {
+      "selector_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b94_2b_candidate_selector/merged/qwen3",
+      "threshold": 0.9416541626630937,
+      "default_route": "B47",
+      "alternate_route": "B82"
+    },
+    "qwen35": {
+      "selector_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b96_balanced_2b_selector/merged/qwen35",
+      "threshold": 0.007011796960461977,
+      "default_route": "B82",
+      "alternate_route": "B47"
+    }
+  },
+  "results": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b98_final_2b_candidate_router/evaluation/RESULTS.json",
+  "frozen_policy": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b98_final_2b_candidate_router/frozen/SELECTOR_THRESHOLDS.json",
+  "runtime_sequence": [
+    "run B47 direct candidate and B82 planned candidate",
+    "predict taxonomy with the family B88 classifiers",
+    "run the family 2B selector on question, candidates, evidence, and location note",
+    "select B82 when probability_planned is at least the frozen threshold; otherwise select B47"
+  ],
+  "inference_script": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b94_2b_candidate_selector/infer_selector.py",
+  "taxonomy_models": {
+    "qwen3": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b88_taxonomy_router/results/qwen3/models",
+    "qwen35": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b88_taxonomy_router/results/qwen35/models"
+  },
+  "candidate_systems": {
+    "qwen3": {
+      "B47": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/models_deploy/b47",
+      "B82": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b82_modular_agent/DEPLOYMENT.json"
+    },
+    "qwen35": {
+      "B47": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/raw_merged",
+      "B82": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b85_b82_qwen3_qwen35_comparison"
+    }
+  }
+}

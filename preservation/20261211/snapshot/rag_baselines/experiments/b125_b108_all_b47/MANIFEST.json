@@ -1,0 +1,32 @@
+{
+  "questions_per_family": 2271,
+  "families": {
+    "q3": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/models_deploy/b47",
+    "q35": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/raw_merged"
+  },
+  "roles": "direct, SEARCH, LOCATE, visual GROUND, text GROUND, SOLVE all use B47; no B82 adapters",
+  "cached_direct": "exact B47 draft from the validated B121 bank; original 256-token prompt",
+  "pixels": 1003520,
+  "visual_pages": 5,
+  "text_chunks": 5,
+  "text_retrieval": "original B108 shared SEARCH query, frozen VisDoM BM25 index",
+  "tokens": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "visual_ground": 320,
+    "text_ground": 384,
+    "solve": 384
+  },
+  "thinking": false,
+  "reference_used_by_generation": false,
+  "generic_dataset_independent_prompts": true,
+  "prompt_hashes": {
+    "search": "80875d1b33d64f184444beb70b65b64c583d7e06463300374f631357e378cffe",
+    "locate": "e0dc4802ef32285efaf3738d460f9c285fd4515a51b8af1d27c94fb011f665c3",
+    "visual_ground": "94da14a3a6d39331197d90486cba393b22da03432a21f5b2f3098a0551a9050b",
+    "text_ground": "6e62514bdb3f82374866f01ede56ee555f1fd3b98c765ae31cb630c0de66066f",
+    "q3_solve": "88afe8a02c6cf72bad42ef7277fd70ab6ddb9a4ed7f69962dea719d67fdc011e",
+    "q35_solve": "6a114aed4df1ece4f15c8fe143450ffeb387ca097808926aa82f82151ae92a03"
+  }
+}

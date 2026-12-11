@@ -1,0 +1,22 @@
+{
+  "questions": 2271,
+  "all_visual_pages_in_pool": true,
+  "all_new_chunks_in_pool": true,
+  "changed": 2270,
+  "old_questions_with_outside_chunks": 0,
+  "retriever": "BAAI/bge-base-en-v1.5",
+  "top_k": 7,
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "pooling": "normalized CLS",
+  "max_length": 512,
+  "dtype": "float32",
+  "same_extracted_chunks_and_question_pools": true,
+  "model_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+  "embedding_sha256": {
+    "experiments/b334_bge7/embeddings/feta_tab.npy": "36c53bc3d81e38fced30e25e821685d58f41332d501fb3ad77313070eed7d835",
+    "experiments/b334_bge7/embeddings/paper_tab.npy": "401b6cb111d069f84097952b4c07244fe407bc0cda6e1cd5097ccaa95fd54e12",
+    "experiments/b334_bge7/embeddings/scigraphqa.npy": "2a5fabbf75fbd4beb989ae0efa2573d5dd38f87c18cf47ee140b8fb1732ace20",
+    "experiments/b334_bge7/embeddings/slidevqa.npy": "a2603ba835f596bae391bff13f8aafdc5a9329a1e2273268bff46672dc4fe4c8",
+    "experiments/b334_bge7/embeddings/spiqa.npy": "f55ad00f617f502f16e09a9403fd772928d95f342108fd6195bc3157669b8311"
+  }
+}

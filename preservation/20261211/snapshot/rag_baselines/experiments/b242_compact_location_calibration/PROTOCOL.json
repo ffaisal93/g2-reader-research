@@ -1,0 +1,16 @@
+{
+  "created_unix": 1793496702.0497925,
+  "change": "Question-direct LOCATE with task instruction repeated after images/question, IDs-only output contract, tolerant ID parsing. Original GROUND and preserving SOLVE unchanged.",
+  "pilot": "FIT32: Q3 gained2 strict and3 factual cases vs original focused control with unchanged completeness; Q35 matched strict, lost1 factual and gained1 complete case. LOCATE outputs averaged8.5/13.8 tokens.",
+  "cases_each": 128,
+  "models": "Public Qwen3-VL-2B and Qwen3.5-2B, no task adapters",
+  "caps": {
+    "joint": 512,
+    "locate": 192,
+    "ground": 320,
+    "solver": 512
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "online_teacher": false
+}

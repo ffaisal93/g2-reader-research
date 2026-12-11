@@ -1,0 +1,5 @@
+{
+  "reason": "Overlap offline teacher startup with final calibration generation after both immutable one-epoch checkpoints exist; judge waits for final PREPARATION.json. No inputs, answers, budgets, rubric or selection rule changed.",
+  "expanded_global_job_limit": 20,
+  "workflow_sha256": "78d5449adb73b6fc43cb506cb4e42903c287a9d0f865e8947108f84f3260a27e"
+}

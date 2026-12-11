@@ -1,0 +1,797 @@
+{
+  "families": {
+    "q3": {
+      "uniform::full": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 18.75,
+              "factually_correct": 28.90625,
+              "complete": 37.5
+            },
+            "delta_vs_joint_counts": [
+              -6,
+              -12,
+              -6
+            ],
+            "delta_vs_strong_reference_counts": [
+              2,
+              1,
+              -1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 5,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 11,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 7.6875,
+            "choose_refinement": 5,
+            "percent": {
+              "correct": 24.21875,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              1,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              9,
+              13,
+              5
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.17697404941916464
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": {
+            "threshold": 1e+30,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.16502283248305322
+        }
+      },
+      "uniform::cheap": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 19.53125,
+              "factually_correct": 28.90625,
+              "complete": 39.0625
+            },
+            "delta_vs_joint_counts": [
+              -5,
+              -12,
+              -4
+            ],
+            "delta_vs_strong_reference_counts": [
+              3,
+              1,
+              1
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 6,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 11,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 7.4375,
+            "choose_refinement": 4,
+            "percent": {
+              "correct": 24.21875,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              1,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              9,
+              13,
+              5
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.1370174103677273
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": {
+            "threshold": 1e+30,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.14595614448189737
+        }
+      },
+      "balanced::full": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 18.75,
+              "factually_correct": 28.90625,
+              "complete": 37.5
+            },
+            "delta_vs_joint_counts": [
+              -6,
+              -12,
+              -6
+            ],
+            "delta_vs_strong_reference_counts": [
+              2,
+              1,
+              -1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 5,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 11,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 7.6875,
+            "choose_refinement": 5,
+            "percent": {
+              "correct": 24.21875,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              1,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              9,
+              13,
+              5
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.17597744262218476
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 12,
+            "percent": {
+              "correct": 21.875,
+              "factually_correct": 36.71875,
+              "complete": 40.625
+            },
+            "delta_vs_joint_counts": [
+              -2,
+              -2,
+              -2
+            ],
+            "delta_vs_strong_reference_counts": [
+              6,
+              11,
+              3
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 3,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 1e+30,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.16467198371887207
+        }
+      },
+      "balanced::cheap": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 19.53125,
+              "factually_correct": 28.90625,
+              "complete": 39.0625
+            },
+            "delta_vs_joint_counts": [
+              -5,
+              -12,
+              -4
+            ],
+            "delta_vs_strong_reference_counts": [
+              3,
+              1,
+              1
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 6,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 11,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 7.4375,
+            "choose_refinement": 4,
+            "percent": {
+              "correct": 24.21875,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              1,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              9,
+              13,
+              5
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.13641089203953743
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 10,
+            "percent": {
+              "correct": 21.875,
+              "factually_correct": 36.71875,
+              "complete": 40.625
+            },
+            "delta_vs_joint_counts": [
+              -2,
+              -2,
+              -2
+            ],
+            "delta_vs_strong_reference_counts": [
+              6,
+              11,
+              3
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 3,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": 1e+30,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "strict_repairs_available": 6,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 13,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.14566516855359077
+        }
+      }
+    },
+    "q35": {
+      "uniform::full": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 35,
+            "percent": {
+              "correct": 28.125,
+              "factually_correct": 42.1875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              -2,
+              -1,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              -2,
+              -1,
+              -3
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 3,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": -0.21875,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 30.46875,
+              "factually_correct": 44.53125,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              1,
+              2,
+              2
+            ],
+            "delta_vs_strong_reference_counts": [
+              1,
+              2,
+              -1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 5,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 4,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.676092192709446
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 42.96875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              0,
+              0,
+              -3
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": {
+            "threshold": -2.15625,
+            "choose_refinement": 35,
+            "percent": {
+              "correct": 32.03125,
+              "factually_correct": 46.09375,
+              "complete": 46.09375
+            },
+            "delta_vs_joint_counts": [
+              3,
+              4,
+              4
+            ],
+            "delta_vs_strong_reference_counts": [
+              3,
+              4,
+              1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 4,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 1,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.279179623067379
+        }
+      },
+      "uniform::cheap": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 33,
+            "percent": {
+              "correct": 28.90625,
+              "factually_correct": 41.40625,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              -1,
+              -2,
+              2
+            ],
+            "delta_vs_strong_reference_counts": [
+              -1,
+              -2,
+              -1
+            ],
+            "strict_repairs_available": 3,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 3,
+            "strict_harms_accepted": 1,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": null,
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.375710616350174
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 42.96875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              0,
+              0,
+              -3
+            ],
+            "strict_repairs_available": 3,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 3,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": null,
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.28523522323369976
+        }
+      },
+      "balanced::full": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 35,
+            "percent": {
+              "correct": 28.125,
+              "factually_correct": 42.1875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              -2,
+              -1,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              -2,
+              -1,
+              -3
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 1,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 3,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": {
+            "threshold": -0.21875,
+            "choose_refinement": 101,
+            "percent": {
+              "correct": 30.46875,
+              "factually_correct": 44.53125,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              1,
+              2,
+              2
+            ],
+            "delta_vs_strong_reference_counts": [
+              1,
+              2,
+              -1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 5,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 4,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.6767327387928963
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 42.96875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              0,
+              0,
+              -3
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": {
+            "threshold": -0.46875,
+            "choose_refinement": 43,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 44.53125,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              0,
+              2,
+              2
+            ],
+            "delta_vs_strong_reference_counts": [
+              0,
+              2,
+              -1
+            ],
+            "strict_repairs_available": 5,
+            "strict_repairs_retained": 4,
+            "strict_harms_available": 5,
+            "strict_harms_accepted": 4,
+            "passes_quality_floor": true,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.27794756174087526
+        }
+      },
+      "balanced::cheap": {
+        "public": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 33,
+            "percent": {
+              "correct": 28.90625,
+              "factually_correct": 41.40625,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              -1,
+              -2,
+              2
+            ],
+            "delta_vs_strong_reference_counts": [
+              -1,
+              -2,
+              -1
+            ],
+            "strict_repairs_available": 3,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 3,
+            "strict_harms_accepted": 1,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": false
+          },
+          "calibrated": null,
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.37457260155677796
+        },
+        "adapter": {
+          "default": {
+            "threshold": 0.0,
+            "choose_refinement": 0,
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 42.96875,
+              "complete": 42.96875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_strong_reference_counts": [
+              0,
+              0,
+              -3
+            ],
+            "strict_repairs_available": 3,
+            "strict_repairs_retained": 0,
+            "strict_harms_available": 3,
+            "strict_harms_accepted": 0,
+            "passes_quality_floor": false,
+            "no_metric_loss_vs_joint": true
+          },
+          "calibrated": null,
+          "calibration_selected_thresholds_optimistic_development_only": true,
+          "mean_collection_gpu_seconds": 0.2839837584495544
+        }
+      }
+    }
+  },
+  "confirmation_used": false,
+  "online_teacher": false,
+  "calibration_only": true,
+  "actual_pipeline_cost_not_measured": true,
+  "not_verified_success": true
+}

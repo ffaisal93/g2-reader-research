@@ -1,0 +1,21 @@
+{
+  "stage": "technical8/model passed; extend unchanged to64FIT/model",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "no_eval_records": true,
+  "source": "B274 diagnostic cohort conditioned on Qwen errors",
+  "root": "B274 neutral joint image/text draft, same512cap/greedy/bitmaps/passages",
+  "candidate": "independent text-only answer with same passages",
+  "intervention": "Capture actual source-prefill cache before any assistant draft, versus retained cache after draft; identical candidate query in both. Both candidates explicitly observed. No future outcome prediction.",
+  "primary_policy": "source_only joint_first probability_B>0.5; fixed before outputs, copies existing answer",
+  "position_ablation": "Also reverse candidate order. Diagnostic only; not choose best order after check.",
+  "training": "No weight updates",
+  "cost": "Snapshot/cache copy charged in timings; no end-to-end warm serving claim",
+  "attribution": "Cache reuse follows existing intrinsics / activated-LoRA serving ideas, not new cache mechanism",
+  "eligibility": "Diagnostic only; any promising policy requires source-separated calibration and prospective confirmation, actual warm serving, source audit",
+  "secondary_order_balanced_rule": "For each cache view, choose text if (logitB-logitA in joint_first) minus (logitB-logitA in text_first)>0. This analytically cancels a constant A/B position preference; actual quality must be tested.",
+  "secondary_registration_timing": "After24 technical root cases and some decision logits inspected, before computing their quality metrics or collecting remaining56/model. Not an untouched preregistration."
+}

@@ -1,0 +1,16 @@
+{
+  "created_unix": 1793484395.6704333,
+  "questions": 200,
+  "papers": 200,
+  "human_reference_questions": 200,
+  "figure_or_table": 100,
+  "prose": 100,
+  "all_old_native_fit_calibration_confirmation_papers_excluded": true,
+  "known_historical_papers_excluded": true,
+  "normalized_historical_questions_excluded": true,
+  "foundation_pretraining_overlap_unknown": true,
+  "source_questions_sha256": "58d22de9f103b90a30e67ba4442de5a5ca124b0a8c363c7254902f6a420e0acd",
+  "no_new_student_answers_generated_or_scored": true,
+  "sampling": "Fixed salted hash; one question per paper; figures first, then prose from remaining papers.",
+  "purpose": "One fresh confirmation after a single new adaptive procedure is frozen. Corpus/download preparation may proceed before freezing."
+}

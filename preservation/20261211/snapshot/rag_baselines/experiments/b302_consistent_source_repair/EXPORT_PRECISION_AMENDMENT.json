@@ -1,0 +1,9 @@
+{
+  "unix": 1793531529.7990127,
+  "reason": "FP32 folding failed the predeclared1e-5 probability-equivalence check before any repaired policy evaluation. Keep the learned tiny linear readout in FP64 rather than relaxing equivalence or silently changing its output.",
+  "no_qa_model_precision_change": true,
+  "all_repaired_readouts_same_dtype": true,
+  "original_fp32_models_preserved": true,
+  "not_a_quality_or_hyperparameter_tuning_decision": true,
+  "matched_fp64_original_readout_control_required_before_attributing_data_effect": true
+}

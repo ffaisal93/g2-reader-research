@@ -1,0 +1,26 @@
+{
+  "hypothesis": "Paired verified corrections teach continuation value better than the rare naturally recoverable errors alone.",
+  "families": {
+    "q3": {
+      "eligible_verified_full_answers": 195,
+      "parents": 64
+    },
+    "q35": {
+      "eligible_verified_full_answers": 192,
+      "parents": 64
+    },
+    "gemma4_e4b": {
+      "eligible_verified_full_answers": 221,
+      "parents": 64
+    }
+  },
+  "parent_selection": "Fixed hash order, at most64 FIT questions with all3 full-answer primary metrics true per family.",
+  "teacher": "Offline Qwen3.5-27B only; two minimal plausible draft mistakes per parent.",
+  "label_filter": "CONTINUE only if unchanged final solver repairs variant to all3 correct; primary rubric unchanged. KEEP synthetic corrected drafts use verified full answer as draft, explicitly not an independent base prediction.",
+  "calibration_questions_in_generation": false,
+  "evaluation_questions_in_generation": false,
+  "parents_sha256": "bb91a49d73b9fa114bd9933a497a3711740b8fd75773ccc6c60ba654b39d9022",
+  "final_solver_prompt_and_budget_changed": false,
+  "online_teacher_required": false,
+  "normalization": "Raw teacher outputs retained unchanged. Reject excessively longer drafts by max(2*corrected words,corrected words+8); literal binary flips add same-length counterfactuals. All still require successful solver repair and identical primary grading."
+}

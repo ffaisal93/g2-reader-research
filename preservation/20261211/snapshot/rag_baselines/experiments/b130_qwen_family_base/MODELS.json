@@ -1,0 +1,20 @@
+{
+  "q3_4b": {
+    "repo": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "label": "Qwen3-VL-4B",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-4B-Instruct"
+  },
+  "q35_08b": {
+    "repo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "label": "Qwen3.5-0.8B",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-0.8B"
+  },
+  "q25_3b": {
+    "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "label": "Qwen2.5-VL-3B",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen2.5-VL-3B-Instruct"
+  }
+}

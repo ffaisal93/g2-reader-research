@@ -1,0 +1,26 @@
+{
+  "unix": 1793771458.6013212,
+  "readers": {
+    "q3": {
+      "technical_cases_completed": 8,
+      "nonempty_answers": 6,
+      "model_failures": [
+        "g2_technical_2",
+        "g2_technical_0"
+      ]
+    },
+    "q35": {
+      "technical_cases_completed": 8,
+      "nonempty_answers": 8,
+      "model_failures": []
+    },
+    "gemma4_e4b": {
+      "technical_cases_completed": 8,
+      "nonempty_answers": 8,
+      "model_failures": []
+    }
+  },
+  "technical_questions_only": true,
+  "not_benchmark_quality_scores": true,
+  "native_planner_temperature_verified_on_q35_case4": true
+}

@@ -1,0 +1,18 @@
+{
+  "unix": 1793573318.9255507,
+  "old_code_sha256": {
+    "systems/b323_drvt_completion/report.py": "64a6cb34fd965de17f5d8ad55182acf3c8282ccd0c48cb1cdc13359e80b7a9bd",
+    "systems/b323_drvt_completion/workflow.py": "7115f7a6de8e260a5c15ede5571bb381441c7dcf697a19ce94ab90a6767967f2",
+    "systems/b323_drvt_completion/run.py": "dee8a4aa769509652f07291986b5c58f81cf3c45ef2e2545adeab8d370ae628b",
+    "systems/b323_drvt_completion/primary.py": "1790ee34c80e7e3034d150f912d9a21ec1492ca107212fbc97d1617e3d778916"
+  },
+  "new_code_sha256": {
+    "systems/b323_drvt_completion/report.py": "64a6cb34fd965de17f5d8ad55182acf3c8282ccd0c48cb1cdc13359e80b7a9bd",
+    "systems/b323_drvt_completion/workflow.py": "2462d44f3889ea439c475099e7d737a3c668b2a6670fe9428d99af842d8f04b9",
+    "systems/b323_drvt_completion/run.py": "dee8a4aa769509652f07291986b5c58f81cf3c45ef2e2545adeab8d370ae628b",
+    "systems/b323_drvt_completion/primary.py": "81dc69b5d1b29d4a48f9b6986edead691e3b4c224f00d852f3d37360c64ee47e"
+  },
+  "scheduling_and_deadline_only": true,
+  "model_weights_prompts_token_limits_grading_rubric_unchanged": true,
+  "reason": "Do not hold GPU allocations waiting for the coordinator lock. Stop grader batches early enough for server shutdown and metadata handoff."
+}

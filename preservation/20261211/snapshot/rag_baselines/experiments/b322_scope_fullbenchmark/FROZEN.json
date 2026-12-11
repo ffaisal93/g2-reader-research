@@ -1,0 +1,147 @@
+{
+  "unix": 1793545658.904436,
+  "name": "SCOPE",
+  "formal_name": "Source-Conditioned Optional Planning and Exit",
+  "questions": 2271,
+  "datasets": {
+    "spiqa": 586,
+    "paper_tab": 377,
+    "slidevqa": 551,
+    "feta_tab": 350,
+    "scigraphqa": 407
+  },
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "arms": {
+    "visual_rag": "Visual RAG",
+    "text_rag": "Text RAG",
+    "joint": "Joint image-text draft",
+    "text": "Text proposal (512)",
+    "refined": "Always planned joint-draft reference",
+    "b116_visual": "Draft-Refine visual (B116)",
+    "fusion": "VisDoM matched fusion (512)",
+    "fusion1000": "VisDoM matched fusion (1000)",
+    "scope": "SCOPE"
+  },
+  "inputs_sha256": "3bf7fe6e6bd98a6cc9287254daafb2d9f69a8d4abf3fe256e0cbb5dd96a6e0e4",
+  "source_manifest_sha256": "0edfd73d74a3ac5b02479e5332d524ca0c45c13eafeceba55093584c77cc84e4",
+  "diagnostic_manifest_sha256": "4c566e5f72e73a1a4285e943087882d4881cdc97cd6dbbdd6f1448d3bf920e5b",
+  "policy_configs": {
+    "q3": {
+      "original_config_sha256": "fd949df1fd04d55aa33e44c2fd1ea779b863a7a65a612b93cb5b0b01fa033666",
+      "threshold": 0.23677458825955366,
+      "feature": "adapted"
+    },
+    "q35": {
+      "original_config_sha256": "e44f6626bf35303413edc55a5a2ab72c0ec011ddbea0d0a012466422066a0f8d",
+      "threshold": 0.00381235655264559,
+      "feature": "adapted"
+    },
+    "gemma4_e4b": {
+      "original_config_sha256": "9bc733bb072b623a3839731fe89822031e45a52b1c96eace56ab5921e5a60976",
+      "threshold": 0.0008212703617047674,
+      "feature": "adapted"
+    }
+  },
+  "code_sha256": {
+    "systems/b322_scope_fullbenchmark/report.py": "cd4ad7c0283aec2994807e46bcb0ec979311f549fb83f78abbca10836e69a563",
+    "systems/b322_scope_fullbenchmark/workflow.py": "192740f53b402d652921291fc2cff342cfe28d0bd1952156ff8b94daaf04b0ec",
+    "systems/b322_scope_fullbenchmark/primary.py": "4652602347d37681c99f06ab641d4d5fcccf839ff18509907f7e50d9aa73fef7",
+    "systems/b322_scope_fullbenchmark/collect.py": "e6bc9532892c108fd24480098e15fad8c6ff119555fdf6650e206f9f87374ac1",
+    "systems/b322_scope_fullbenchmark/data.py": "3aa25e0a8b8fe63785f0a650648a30d33586fe74125ff4c6feacd0439c5e2648",
+    "systems/b319_lazy_search_serving/report_fresh.py": "adcdea2ebbb3520fbe4f9dd442e9e5e622b41f76c26ed22c56c04d2a2be7b5f2",
+    "systems/b319_lazy_search_serving/serve.py": "e8e89eb2e2c8cb5b1d71c1e10acb0b820769b809931088448c33d9bd48db9252",
+    "systems/b319_lazy_search_serving/fresh.py": "a0457c133e7f17bc9044a387f967cd57f93f2b040b5f5054eba14bca36f972f4",
+    "systems/b317_shared_adaptive_serving/prepare.py": "1c696703cd50ad9cfa16b5a80420da47190befedbf68e3e0706f33dcbd050abb",
+    "systems/b317_shared_adaptive_serving/report.py": "03bf2beeae81dd880d5d7133374e3cdc5d40d3d71ba57021add4a324db2af3a5",
+    "systems/b317_shared_adaptive_serving/serve.py": "fb31a7faef875347d0dff56541e8407541c86f1873c1c9dca5fc90b76cbb5db1",
+    "systems/b292_trained_source_critic/evaluate.py": "b78d7ae27c11d9a23b40aacd3b6f7f86b863151fecc109474aaa3edb91ccd8b1",
+    "systems/b292_trained_source_critic/data.py": "1ad2938a79631575dfcda30542875e338216f33daad842034e838447577a8a76",
+    "systems/b292_trained_source_critic/core.py": "44d73350a6c5a6dc53b05ef80249ff30003078cdf58697568f3c5e6aa450e265",
+    "systems/b292_trained_source_critic/workflow.py": "7aff153c93d740f0065dc09a082200ac7353bd501aae73af136f3bf6b70fbd5b",
+    "systems/b292_trained_source_critic/train.py": "99a2189305979746a88a41828a08ae440311e38562c7d8772cb6f0d93a1da882",
+    "systems/b292_trained_source_critic/calibration_split.py": "e43a3cc3210606575b77f626e158a1511f2129e187562c59e74639519b158c4d",
+    "systems/b292_trained_source_critic/policy.py": "91c417ef4883c42f7cb2e30c5f1b06b50b85fc17aceff5dd9ad47cfac2707e65",
+    "systems/b276_unanchored_cached_choice/run.py": "b2fdf6defdfc7b28141827d09de47bec140f4b9b2fe3f2c7c32bb0c6e374317a",
+    "systems/b276_unanchored_cached_choice/workflow.py": "dec1636b5168665bf7de8cd9a2431104ee8bfa6eaec21b87022081e533e7193d",
+    "systems/b276_unanchored_cached_choice/report.py": "ef37855a5c91ca3c634090567808c3fcc23b99a60a6845e37c402aea39fa6d3c",
+    "systems/b277_cached_source_fusion/workflow.py": "dccd9c933aa7551afbe549895ce0de5b1b0a7648ad6c2a6368b332e480ef56e4",
+    "systems/b277_cached_source_fusion/run.py": "1079a4c253ce902b9bd5bdde11d8388a2a96449adbf2562b5dc43ab249494b85",
+    "systems/b277_cached_source_fusion/grade.py": "e56d12ca12701dcdb29ad20cbea1e300d93287d25ba7c033e9b26109359017e4",
+    "systems/b138_state_aware_cascade/runner.py": "e4d1bdabae955d61516459297e821df9fdb4228386293472ff7b97406ad0991a",
+    "systems/b138_state_aware_cascade/benchmark.py": "5252fd6ccade0e695d5a72bcb2db8332d3a0918cb6f557ced754f9b0fabbf213",
+    "systems/b138_state_aware_cascade/group_sources.py": "40ce8d194b722869cf0cc44d97fece1a06dc2850438e8a025c648a8772785904",
+    "systems/b138_state_aware_cascade/rollout.py": "e78d618db8656fa8243b5895e969678ff135e612433a40c898ca02b60ac5801c",
+    "systems/b138_state_aware_cascade/prepare.py": "e600aec1894908ed995fa80f169b1264db5a584b1f48a033cfadd6aa22cf236e",
+    "systems/b138_state_aware_cascade/signals.py": "61a98437ceb85e1574de824f846a4a57243e3e304b0613b3226564e7abfd9717",
+    "systems/b138_state_aware_cascade/canonical.py": "8a305dbaec46428dccc739523c52f62d33de386edbd5f4a433ad3c286c704e31",
+    "systems/b138_state_aware_cascade/workflow.py": "cea2fc520161078ec8554c083850bfd6648ab2c03c15c4a9a94b6b193d6c5a8f",
+    "systems/b138_state_aware_cascade/learn.py": "446bc6a68228549c3de985bd8f7af340cd63231ebb84845e83dd3dde82e117e4",
+    "systems/b138_state_aware_cascade/report.py": "080ac4cbab7540c3f12037254c817f27522723dedfd8da1c2cb02e4234cfeb9b",
+    "systems/b139_shared_prefix_controller/workflow.py": "4653b061d07a0165fee9b40f069b5a94d351506d413eada9c12fa6f701935123",
+    "systems/b139_shared_prefix_controller/natural_corpus.py": "03e8a61a8d64fe9c177aaf1442bdb472b962ae388ab8f101cbc6894d0cb234d8",
+    "systems/b139_shared_prefix_controller/parallel.py": "889aaedf08e6b25ba1018d644b690d6bd53e5ed1fb1db5cb7f25321568a357a9",
+    "systems/b139_shared_prefix_controller/reserve_natural.py": "3fa12a5696136588722db297a4fd7acad1a1d2d158023688963b5e8ed6e71e9b",
+    "systems/b139_shared_prefix_controller/learn.py": "5eef32c44d2ae62ac8657f07dd37349d14e9e7d93c2ee194932fbd76619952af",
+    "systems/b139_shared_prefix_controller/paired_audit.py": "fa22df9f5d33a5b3ea609fb149f2709c3baadf85839df2fd1d8c4496b59fad47",
+    "systems/b139_shared_prefix_controller/transfer.py": "5760ff5c89d33ab2c41077f1c1839d672ecf40fb49ea31bec60d1b70718c035f",
+    "systems/b139_shared_prefix_controller/grade.py": "49e3091b30671351333d6750cb70ed01b5f83413e69ff69a21b2e33564ca8a15",
+    "systems/b139_shared_prefix_controller/run.py": "6b89b3611cfecb7908b838d4cffb6649744baf26fa430988502e59413b38e444",
+    "systems/b139_shared_prefix_controller/benchmark.py": "3263ca99685e36746fdd695ae2f904f5a1d8c2c1e9e32ae5dd568c49afe5c7ec",
+    "systems/b139_shared_prefix_controller/report.py": "adea82bf7617f30c8ec2d1aed34def9c4ebadc4412f252b93c445295593bec66",
+    "systems/b139_shared_prefix_controller/transfer_grade.py": "89c2ea8e52e7247ead9f97c56ab0555285ff597fe439656ce1ab9e323e752329",
+    "systems/b183_joint_cheap_control/grade.py": "1ccd6527f127c519e6ad3178626055c457afb9692cd8c853fe37d3f03dc1df99",
+    "systems/b183_joint_cheap_control/run.py": "662746ba0589dee50a2b33d4a4ce77b9b3221d3d920ec5aa13f1e44161ac0f3f",
+    "systems/b104_visdom_reader/summarize.py": "3eff86a279387e5752f9ac47e3ee13fbbbdc27f5d43290115481e6d2536d5426",
+    "systems/b104_visdom_reader/run_visdom.py": "393ef6ec1bd6042b7c97f8f792ef7c41601e51ed3f0821428dd7793cd894745b",
+    "systems/b104_visdom_reader/prepare_full.py": "7375415b79b649a637f2c5f1351ad7e8ee48a25397ec65a33d00a08295442161",
+    "systems/b104_visdom_reader/build_bm25.py": "5492d082d8199e3c9a16f449902004a498d5460c1b107dae6d00f3eb62158653"
+  },
+  "fit_question_audit": {
+    "q3": {
+      "training_contexts": 231,
+      "normalized_question_string_matches": [],
+      "note": "Question-string matches alone are not source/example identity; no full-benchmark labels or records are fitted here."
+    },
+    "q35": {
+      "training_contexts": 233,
+      "normalized_question_string_matches": [],
+      "note": "Question-string matches alone are not source/example identity; no full-benchmark labels or records are fitted here."
+    },
+    "gemma4_e4b": {
+      "training_contexts": 234,
+      "normalized_question_string_matches": [],
+      "note": "Question-string matches alone are not source/example identity; no full-benchmark labels or records are fitted here."
+    }
+  },
+  "controller_unchanged_from_verified_pilot": true,
+  "retrieval": "Historical original-question BM25 top5 global textual chunks and the same frozen visual top5 pages for every matched actor. No gold-source filtering.",
+  "transfer_shift": "Pilot trained/calibrated on visual-source-scoped text. Global benchmark text is a frozen deployment shift, not silently claimed identical.",
+  "decoding": {
+    "backend": "native HF BF16 SDPA",
+    "greedy": true,
+    "thinking": false,
+    "pixel_cap": 1003520
+  },
+  "budgets": {
+    "visual_rag": 256,
+    "text_rag": 256,
+    "joint": 512,
+    "text": 512,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512,
+    "fusion_readers": 512,
+    "fusion": 512,
+    "fusion1000": 1000
+  },
+  "cost": "Actual adaptive execution on all rows; paired reference and joint timing on fixed100 panel. Quality-only counterfactuals reuse identical actor outputs, not replayed latency.",
+  "history": "This established benchmark has previously been inspected; call this frozen full-suite transfer, not a new untouched benchmark. No fitting, calibration, threshold or family selection uses its outcomes.",
+  "improvement_rule": "Keep this reference immutable. Subsequent fitting/selection uses separate FIT/CAL only; new variants must disclose which results are exploratory.",
+  "no_online_teacher": true,
+  "reference_available_only_to_offline_grader": true
+}

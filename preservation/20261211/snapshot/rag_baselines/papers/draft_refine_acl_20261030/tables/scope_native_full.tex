@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{DR-V} & \multicolumn{2}{c}{DR-VT} & \multicolumn{2}{c}{Fusion} & \multicolumn{2}{c}{Draft checking}\\
+Checkpoint & Strict & Avg3 & Strict & Avg3 & Strict & Avg3 & Strict & Avg3\\
+\midrule
+Qwen3-VL-2B & 42.71 & 54.65 & 46.01 & 58.21 & 44.69 & 55.17 & \textbf{47.64} & \textbf{59.11} \\
+Qwen3.5-2B & \textbf{51.48} & \textbf{61.97} & 50.95 & 61.47 & 45.75 & 54.07 & 50.15 & 61.43 \\
+Gemma4-E4B & 31.18 & 44.93 & 40.20 & 52.39 & \textbf{51.56} & \textbf{62.01} & 46.85 & 58.65 \\
+\bottomrule
+\end{tabular}
+\caption{Frozen native-runtime transfer on all 2,271 questions per checkpoint. Fusion is the matched VisDoM adaptation with 512-token readers and 1,000-token fusion; DR-VT retains the original missing-only text-grounding and preserving-solver prompts, both capped at 512. QA weights remain untrained base weights; the inner procedure additionally uses a trained source-verification adapter and readouts. These native-HF BF16/SDPA runs are separate from the historical vLLM results in Table~\ref{tab:main}; text-baseline wording and fusion source formatting also differ. Best displayed strict and Avg3 values are bold per checkpoint.}
+\label{tab:scope-native-full}
+\end{table*}

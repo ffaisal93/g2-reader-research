@@ -1,0 +1,323 @@
+{
+  "models": {
+    "q3": {
+      "scores": {
+        "original": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 59.375
+        },
+        "direct_visual_512": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 50.0
+        },
+        "joint_global_visual_priority": {
+          "strict": 25.0,
+          "factual": 37.5,
+          "complete": 46.875
+        },
+        "joint_aligned_visual_priority": {
+          "strict": 28.125,
+          "factual": 37.5,
+          "complete": 56.25
+        },
+        "joint_global_balanced": {
+          "strict": 25.0,
+          "factual": 34.375,
+          "complete": 46.875
+        }
+      },
+      "paired_quality": {
+        "direct_visual_512": {
+          "delta_counts": [
+            0,
+            2,
+            -3
+          ],
+          "gains": [
+            3,
+            6,
+            1
+          ],
+          "harms": [
+            3,
+            4,
+            4
+          ]
+        },
+        "joint_global_visual_priority": {
+          "delta_counts": [
+            -2,
+            -1,
+            -4
+          ],
+          "gains": [
+            2,
+            4,
+            1
+          ],
+          "harms": [
+            4,
+            5,
+            5
+          ]
+        },
+        "joint_aligned_visual_priority": {
+          "delta_counts": [
+            -1,
+            -1,
+            -1
+          ],
+          "gains": [
+            2,
+            5,
+            2
+          ],
+          "harms": [
+            3,
+            6,
+            3
+          ]
+        },
+        "joint_global_balanced": {
+          "delta_counts": [
+            -2,
+            -2,
+            -4
+          ],
+          "gains": [
+            2,
+            4,
+            1
+          ],
+          "harms": [
+            4,
+            6,
+            5
+          ]
+        }
+      },
+      "single_call_mean_gpu_seconds": {
+        "direct_visual_512": 2.805596700668335,
+        "joint_global_visual_priority": 5.865625638961792,
+        "joint_aligned_visual_priority": 5.8955841064453125,
+        "joint_global_balanced": 6.468564771652222
+      }
+    },
+    "q35": {
+      "scores": {
+        "original": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 46.875
+        },
+        "direct_visual_512": {
+          "strict": 37.5,
+          "factual": 40.625,
+          "complete": 50.0
+        },
+        "joint_global_visual_priority": {
+          "strict": 28.125,
+          "factual": 34.375,
+          "complete": 50.0
+        },
+        "joint_aligned_visual_priority": {
+          "strict": 37.5,
+          "factual": 40.625,
+          "complete": 65.625
+        },
+        "joint_global_balanced": {
+          "strict": 28.125,
+          "factual": 34.375,
+          "complete": 56.25
+        }
+      },
+      "paired_quality": {
+        "direct_visual_512": {
+          "delta_counts": [
+            3,
+            0,
+            1
+          ],
+          "gains": [
+            3,
+            2,
+            3
+          ],
+          "harms": [
+            0,
+            2,
+            2
+          ]
+        },
+        "joint_global_visual_priority": {
+          "delta_counts": [
+            0,
+            -2,
+            1
+          ],
+          "gains": [
+            4,
+            4,
+            3
+          ],
+          "harms": [
+            4,
+            6,
+            2
+          ]
+        },
+        "joint_aligned_visual_priority": {
+          "delta_counts": [
+            3,
+            0,
+            6
+          ],
+          "gains": [
+            5,
+            5,
+            6
+          ],
+          "harms": [
+            2,
+            5,
+            0
+          ]
+        },
+        "joint_global_balanced": {
+          "delta_counts": [
+            0,
+            -2,
+            3
+          ],
+          "gains": [
+            3,
+            4,
+            4
+          ],
+          "harms": [
+            3,
+            6,
+            1
+          ]
+        }
+      },
+      "single_call_mean_gpu_seconds": {
+        "direct_visual_512": 5.476577812194824,
+        "joint_global_visual_priority": 8.652133186340333,
+        "joint_aligned_visual_priority": 7.6201556739807135,
+        "joint_global_balanced": 11.737992664337156
+      }
+    },
+    "gemma4_e4b": {
+      "scores": {
+        "original": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 40.625
+        },
+        "direct_visual_512": {
+          "strict": 25.0,
+          "factual": 46.875,
+          "complete": 46.875
+        },
+        "joint_global_visual_priority": {
+          "strict": 34.375,
+          "factual": 50.0,
+          "complete": 46.875
+        },
+        "joint_aligned_visual_priority": {
+          "strict": 37.5,
+          "factual": 53.125,
+          "complete": 50.0
+        },
+        "joint_global_balanced": {
+          "strict": 34.375,
+          "factual": 50.0,
+          "complete": 46.875
+        }
+      },
+      "paired_quality": {
+        "direct_visual_512": {
+          "delta_counts": [
+            -2,
+            0,
+            2
+          ],
+          "gains": [
+            1,
+            6,
+            3
+          ],
+          "harms": [
+            3,
+            6,
+            1
+          ]
+        },
+        "joint_global_visual_priority": {
+          "delta_counts": [
+            1,
+            1,
+            2
+          ],
+          "gains": [
+            4,
+            6,
+            5
+          ],
+          "harms": [
+            3,
+            5,
+            3
+          ]
+        },
+        "joint_aligned_visual_priority": {
+          "delta_counts": [
+            2,
+            2,
+            3
+          ],
+          "gains": [
+            5,
+            7,
+            5
+          ],
+          "harms": [
+            3,
+            5,
+            2
+          ]
+        },
+        "joint_global_balanced": {
+          "delta_counts": [
+            1,
+            1,
+            2
+          ],
+          "gains": [
+            4,
+            6,
+            5
+          ],
+          "harms": [
+            3,
+            5,
+            3
+          ]
+        }
+      },
+      "single_call_mean_gpu_seconds": {
+        "direct_visual_512": 2.8410708656311034,
+        "joint_global_visual_priority": 7.0391328887939455,
+        "joint_aligned_visual_priority": 8.077642959594726,
+        "joint_global_balanced": 7.96232580947876
+      }
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "whole_program_confirmation_still_required": true,
+  "verified_cost_and_quality_success": false
+}

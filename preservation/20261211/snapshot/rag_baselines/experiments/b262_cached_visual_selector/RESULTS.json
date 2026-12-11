@@ -1,0 +1,27 @@
+{
+  "families": {
+    "q3": {
+      "cases": 4,
+      "all_zero_delta_logits_exact": true,
+      "all_drafts_exact": true,
+      "all_gradients_finite_nonzero": true,
+      "mean_query_forward_gpu_seconds": 0.42728975677490233,
+      "mean_query_tokens": 163.0,
+      "no_image_inputs": true,
+      "no_optimizer_steps": true
+    },
+    "q35": {
+      "cases": 4,
+      "all_zero_delta_logits_exact": true,
+      "all_drafts_exact": true,
+      "all_gradients_finite_nonzero": true,
+      "mean_query_forward_gpu_seconds": 0.10921577262878418,
+      "mean_query_tokens": 188.0,
+      "no_image_inputs": true,
+      "no_optimizer_steps": true
+    }
+  },
+  "technical_feasibility_only": true,
+  "no_QA_quality_gain_claim": true,
+  "no_end_to_end_serving_cost_claim": true
+}

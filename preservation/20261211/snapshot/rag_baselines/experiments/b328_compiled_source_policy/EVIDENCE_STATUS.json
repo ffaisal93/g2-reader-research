@@ -1,0 +1,13 @@
+{
+  "unix": 1793584115.7990825,
+  "full_suite_avg3_above_visdom_all3": true,
+  "gemma_fixed_independent_work_replication_supported": true,
+  "not_dominance_on_every_quality_metric": true,
+  "qwen35_strict_below_DR_V": true,
+  "qwen3_policy_unchanged_from_scope": true,
+  "no_online_teacher": true,
+  "no_test_feedback_to_policy_fitting": true,
+  "historical_suite_not_untouched": true,
+  "source_held_quality_sample_small": true,
+  "no_population_noninferiority_or_energy_or_throughput_claim": true
+}

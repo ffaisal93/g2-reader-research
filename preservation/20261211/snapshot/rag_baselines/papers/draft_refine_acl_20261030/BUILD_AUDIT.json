@@ -1,0 +1,57 @@
+{
+  "checked_utc": "2026-11-18T20:10:37.325112+00:00",
+  "result": "PASS_WITH_MANUSCRIPT_REFERENCE_WARNINGS",
+  "pdf_pages": 16,
+  "primary_rows": 18,
+  "questions_per_primary_row": 2271,
+  "component_arms": 8,
+  "source_hashes_verified": 34,
+  "raw_experiment_sources_unchanged": true,
+  "all_section_prose_in_main": true,
+  "missing_references": 3,
+  "overfull_boxes": 0,
+  "archive_sources_and_dependencies_verified": true,
+  "claims": {
+    "q3": {
+      "drvt_minus_visdom_avg3_pp": 1.3943930720681053,
+      "scope_minus_visdom_avg3_pp": 4.021723176280645,
+      "scope_mean_time_reduction_percent": 13.244725667735302
+    },
+    "q35": {
+      "drvt_minus_visdom_avg3_pp": 3.97768971084691,
+      "scope_minus_visdom_avg3_pp": 5.783061793629827,
+      "scope_mean_time_reduction_percent": 53.603156034287004
+    },
+    "gemma4_e4b": {
+      "drvt_minus_visdom_avg3_pp": -9.790107148099217,
+      "scope_minus_visdom_avg3_pp": 1.7906942609716765,
+      "scope_mean_time_reduction_percent": 20.00196647198713
+    }
+  },
+  "outline_backup": "backups/outline_revision_20261116_162155/main.tex",
+  "visual_checks": [
+    "pipeline diagrams",
+    "primary comparison table",
+    "quality/time plot",
+    "retrieval sensitivity table",
+    "direct tuning table"
+  ],
+  "sha256": {
+    "main.tex": "f99924201de80ae286b36067abfdc19a73f9fe05b6f1bd3b8547382357d756cc",
+    "build/main.pdf": "632e46bd4ea0db8c0383d7a38a001024631e14c9abc9d9f0098103dfdd06e74d",
+    "draft_refine_acl_overleaf.zip": "177251869243ae821817900bdb6597240675f0fb978fe959f2c67bcf4a02ac96",
+    "data/study_evidence.json": "265276ac8b817023aef0b7a523cf07603bd0db764dd896102d766678919f2c03",
+    "references.bib": "991fda305633295b81d29ac628d8e870f5a2793d7f24f1aef17538152a2e1250"
+  },
+  "editorial_update": "Replaced both full-width method figures with the compact side-by-side figure in the manuscript, added references to panels (a)/(b), and matched both boxed input bands. Original full-width figure files retained. Rebuilt and visually checked paper page 5 and updated Overleaf ZIP.",
+  "undefined_citations": 1,
+  "manuscript_reference_warnings": [
+    "Package natbib Warning: Citation `jeong-etal-2024-adaptive' on page 1 undefined",
+    "LaTeX Warning: Reference `sec:baselines' on page 8 undefined on input line 342.",
+    "LaTeX Warning: Reference `sec:rq4' on page 8 undefined on input line 355.",
+    "LaTeX Warning: Reference `tab:current' on page 12 undefined on input line 406."
+  ],
+  "figure_audit": "figures/METHOD_DIAGRAM_AUDIT.json",
+  "compact_figure_audit": "figures/COMPACT_METHOD_DIAGRAM_AUDIT.json",
+  "last_artifact_update_utc": "2026-11-18T20:05:36.715717+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "generation_array": "5777580",
+  "tasks": 20,
+  "task_mapping": "0-9: Qwen3 base; 10-19: Qwen3.5 base",
+  "nodes_per_job": 1,
+  "gpus_per_node": 8,
+  "maximum_queued_or_running_jobs": 20,
+  "questions_per_family": 2271,
+  "requested_arms": ["cached_text384", "regenerated_text512"],
+  "budget_matched_control": "visual_only_512",
+  "output_tokens": {"new_text_ground": 512, "solver": 512},
+  "generation_complete": true,
+  "judging_complete": true,
+  "status": "complete",
+  "judge_q3_array": "5777743",
+  "judge_q35_array": "5777757",
+  "judge_submission": "Combined with B127 after its generation frees slots; preserve 20-job total limit"
+}

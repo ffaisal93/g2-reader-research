@@ -1,0 +1,26 @@
+\section{Experimental Setup}
+\label{sec:setup}
+\paragraph{Benchmark and evidence.}
+We use the complete 2,271-question VisDoMBench evaluation \citep{suri-etal-2025-visdom}: PaperTab (377), FeTaTab (350), SciGraphQA (407), SPIQA (586), and SlideVQA (551). Visual systems share the same top-five page images from the frozen ColQwen2 retrieval path and the same source JPEG cap of 1,003,520 pixels per image. Native vision tokenization is retained, so equal source pixels do not imply equal visual-token counts across architectures. Retrieval is performed within each benchmark dataset's corpus, not across one combined cross-dataset collection. Text uses the existing OCR/PDF-extraction corpus and BM25 index; we do not use gold evidence locations to select input pages or chunks.
+
+\paragraph{Backbones.}
+The main study contains twelve base checkpoints: seven Qwen variants spanning 0.8B--9B, plus SmolVLM2-2.2B, Ministral-3-3B, Gemma-3-4B, Gemma-4-E4B, and InternVL3.5-4B. Model names denote their released size labels. Gemma E4B is an effective-size label, not a claim that total parameters equal four billion. Each main-table system uses the corresponding untrained checkpoint in all its roles; no B82 task adapters or teacher model is used for answer generation. Inference uses vLLM on Frontier, with native model-specific processing and thinking disabled. Exact model identifiers, revisions where recorded, dtypes, and context settings are maintained in the artifact manifests.
+
+\paragraph{Comparisons.}
+\emph{Visual RAG} directly answers from the five retrieved images. \emph{Text RAG} answers from five BM25 chunks retrieved using the original question. Their direct-answer instructions differ only in modality terminology. \emph{Fusion} uses independent visual and textual readers followed by the VisDoM fusion prompt. We replace dataset-specific answer instructions with one shared instruction and use the same frozen visual inputs as the other systems. Thus this is a controlled adaptation of VisDoM, not a reproduction of its published model scores. \drv{} and \drvt{} use the procedure in Section~\ref{sec:method}.
+
+\paragraph{Budgets.}
+Direct visual and textual readers have a maximum of 256 output tokens. Draft-Refine budgets are 160 for the request, 192 for localization, 320 for visual grounding, and 512 each for text grounding and final solving. Fusion retains 512-token readers and a 1,000-token fusion call. All use temperature zero. Context and output budgets differ across system types; our comparison therefore measures complete pipeline behavior and cannot isolate compute efficiency. Parallelizing calls does not make their total cost equal.
+
+\paragraph{Reference-conditioned evaluation.}
+A frozen Qwen3.5-27B judge compares each delivered answer with the question and reference. It returns three Boolean judgments: \emph{strict correctness} requires semantic correctness and completeness; \emph{factuality} asks whether the answer contains a material false claim; and \emph{completeness} asks whether every requested part is answered. These are reference-conditioned assessments, not independent source-document verification or token-level evidence-attribution scores. We report each metric as a percentage over all questions. For compact cross-model comparison we also report their arithmetic mean,
+\begin{equation}
+ A=\frac{1}{3N}\sum_{i=1}^{N}(s_i+f_i+c_i)\times100.
+\end{equation}
+The composite is not a new benchmark-standard metric and can hide disagreement among its components. Individual metrics remain necessary.
+
+\paragraph{Output validation.}
+An empty delivered answer counts as a failure on all three metrics, irrespective of a judge response that might otherwise infer an answer from the reference. Markdown section parsing accepts formatting variation and preserves available reader sections even when a later heading is absent. The Ministral fusion result in Table~\ref{tab:main} uses corrected parsing and regenerated fusion from its exact cached readers; failed-format historical outputs are retained separately. We do not score an extracted answer that the pipeline did not deliver.
+
+\paragraph{Development disclosure.}
+Earlier benchmark diagnostics informed prompt changes, including the preserving solver and textual supplementation policy. The complete benchmark used here is therefore \emph{not} an untouched test set. Tables report measured, reproducible exploratory results. The training-source pilot in Section~\ref{sec:policy} excludes benchmark outcomes from its selection rule, but does not erase prior benchmark-informed policy design. Untouched-test replication, human judge calibration, paired uncertainty estimates, and budget-matched controls remain submission requirements rather than completed results.

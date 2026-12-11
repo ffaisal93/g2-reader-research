@@ -1,0 +1,28 @@
+{
+  "created_unix": 1793498051.976637,
+  "primary_B243_quality_not_unblinded": true,
+  "predeclared_secondary_experiment": true,
+  "secondary_may_use_same_unseen_confirmation_with_no_feedback_to_training": true,
+  "training": "Same512 FIT questions per backbone. One fixed1epoch,rank16,lr5e-5,seed228,vision frozen,all112/114 language targets, KEEP-EOS ignored, EDIT continuation normalized N/N_EDIT. Labels are fixed training-reference support audits; no fresh examples.",
+  "calibration": "One public-with-raw-text and one supported-target LoRA solver per family. Exhaustive score-midpoint plus constant first-token thresholds on128 CAL questions only. Enforce all metrics>=max(J,R-1pp), no metric below J and at least one above J; maximize strict then three-metric sum then fewer EDITs. Choose highest-quality eligible solver with this same rule for both backbones; report whether public or trained won.",
+  "fresh": "At most one selected solver per family, with checkpoint/prompt/threshold frozen before any fresh scoring of that solver. No prompt, loss, seed, targets, training mixture or threshold changes based on B243 or secondary fresh results.",
+  "cost": "Actual first-token KEEP stopping and full EDIT generation, same two resident replicas.32 hash-selected cases each, warm matched original-R baseline,>=5% GPU-event and response savings and positive clustered lower bounds; complete answer and score reproduction.",
+  "quality": "200 fresh questions each, all three counts>=max(J,R-2cases), at least one>J. Both paired judge orders no metric degradation>1pp. Report all failed attempts; this is a pilot point criterion, not a population guarantee.",
+  "online_teacher": false,
+  "hashes": {
+    "systems/b244_supported_raw_text_editor/audit.py": "f85c2b0310646aae05712bfec396e8b9a0492d96600a4364cda8ab53e89a3536",
+    "systems/b244_supported_raw_text_editor/data.py": "10f6ce8e5997f9ff8034c307350976a8b8de8dc04a86bf2732a2903e7b025ca7",
+    "systems/b244_supported_raw_text_editor/token_audit.py": "89b0c544045fcd03770a5c272da74feb0688e2b75b866d69309e945706426f4e",
+    "systems/b244_supported_raw_text_editor/evaluate.py": "59cc786af488acc175077e414dadc31c242ae300bc269cb67b9cbd389bf26862",
+    "systems/b244_supported_raw_text_editor/assess.py": "81034c5a578284c045122406f6bfa0d6a2eff695e2b74b9029da675750f0eff5",
+    "systems/b244_supported_raw_text_editor/train_workflow.py": "f47277bfde28882c0a7fc288440cfd8ae0a2daf271eaeb789ad380d6d4dfbe4b",
+    "systems/b230_masked_keep_edit_solver/train.py": "94c6cf1dff0942d6fdcb353345ca83b374058544e3566606e9053db7b1c56fd7",
+    "experiments/b244_supported_raw_text_editor/PROTOCOL.json": "8e79121cade785ad07fd1a16dd1c20b5710e9c72feb6609a0ddb242d5518ea6b",
+    "experiments/b244_supported_raw_text_editor/MODEL_INPUT_POLICY.json": "1abb688f00d0dd6101ccdfa4588c13ff39594780bb213238e1069c24c5ffd7c6",
+    "experiments/b244_supported_raw_text_editor/INPUTS.jsonl": "49628a92cde8f92ee19ce8ce0dc20ed007bcc769280c9fbe21238bcf397d9c08",
+    "experiments/b244_supported_raw_text_editor/EXAMPLES.jsonl": "be1e9595292057093d31959f810197a4ed961ba26e05835fbf39e5dc3b76b7cd",
+    "experiments/b244_supported_raw_text_editor/frontier/train.sbatch": "8d9bd66cbad4090aaba3fd0bcba15cbab6836d4c6ae81770f72e3056b78bf85c",
+    "experiments/b244_supported_raw_text_editor/frontier/eval.sbatch": "2ddc9c2157251db0c56a18607c67425fedd31e06674691a51d05593593fb2122",
+    "experiments/b244_supported_raw_text_editor/frontier/eval_worker.sh": "601b93534ba03010877d5e17dd3a7ed21b73ace0c85c41485af53cf45730bb1a"
+  }
+}

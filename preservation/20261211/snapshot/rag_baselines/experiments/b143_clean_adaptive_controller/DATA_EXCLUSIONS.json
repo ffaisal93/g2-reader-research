@@ -1,0 +1,33 @@
+{
+  "excluded_development_ids": [
+    "original_1a43c625ae1476adfd50f357",
+    "original_3ba511de9c560033779937e6",
+    "original_54ba8ce9f9a5f9f4cbb55658",
+    "original_565a9e02bc6b9a0549c0e843",
+    "original_63a2294fcacf8577bfe4c1c5",
+    "original_6b6c2fe6689fa7fba2ef2b94",
+    "original_76d02889d04cebe1f219b98a",
+    "original_9b6a0c3a32210381a37e3d2d",
+    "original_aab5af47b441c066f5fa1fe5",
+    "original_b7cfad139c77aaae5b135760",
+    "original_c44792709f33f837d054d616",
+    "original_d19a7bf452a14a4e8d6644ea",
+    "original_d9a64787f2aea6e5cb200d9c",
+    "original_effa9ddfc1cd64923f9f208e"
+  ],
+  "excluded_transfer_ids": [
+    "natural_4affb6e2bfd1218748dbde12",
+    "natural_6024e641a882e2d1218544bc",
+    "natural_95821ce13428954aa4c069d1",
+    "natural_970316edc26a307b88d3cb8d",
+    "natural_c2dfbb8619f7fcfdb1b39079",
+    "natural_cc26048b2d4ed4217ecd85a4",
+    "natural_d90fc723edd729bab975ea12"
+  ],
+  "reason": "Exclude every target-document overlap with official2271 using source metadata only, before fitting and test scoring. Shared raw unlabeled RAG corpus is unchanged.",
+  "fit": 384,
+  "calibration": 86,
+  "clean_development_sha256": "c216f7e259bf05df09aa1b4296f19cc134c6acbc63257e2c19ebbaa33dda35d7",
+  "test_outcomes_used": false,
+  "declared_unix": 1793414549.685083
+}

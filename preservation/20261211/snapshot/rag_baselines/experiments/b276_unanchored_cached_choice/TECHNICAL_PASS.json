@@ -1,0 +1,20 @@
+{
+  "families": {
+    "q3": {
+      "cases": 8,
+      "root_byte_exact": true,
+      "no_query_image_reencoding": true
+    },
+    "q35": {
+      "cases": 8,
+      "root_byte_exact": true,
+      "no_query_image_reencoding": true
+    },
+    "gemma4_e4b": {
+      "cases": 8,
+      "root_byte_exact": true,
+      "no_query_image_reencoding": true
+    }
+  },
+  "not_a_quality_or_end_to_end_cost_claim": true
+}

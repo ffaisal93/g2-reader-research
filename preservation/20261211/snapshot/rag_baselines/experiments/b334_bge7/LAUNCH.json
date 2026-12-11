@@ -1,0 +1,1 @@
+{"pid": 725494, "gpu_jobs_max": 25, "gpus_per_job": 8, "methods": ["text_rag", "visdom", "dr_vt", "compiled"], "pipeline": "embedding -> smoke -> full2271x3x4 -> judgment -> report", "baseline": "B332 question-pool BM25@5; preserved"}

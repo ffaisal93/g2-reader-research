@@ -1,0 +1,14 @@
+{
+  "questions": 128,
+  "internal_training_validation_only": true,
+  "no_calibration_or_eval_records": true,
+  "purpose": "Do not mistake beating a one-call actor for maintaining full planning quality. Measure the unchanged reference on the same internal validation inputs.",
+  "native_qwen_full_controls_reused_exact": true,
+  "caps": {
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512
+  },
+  "no_reference_in_reader_calls": true
+}

@@ -1,0 +1,41 @@
+{
+  "families": {
+    "q3": {
+      "cases": 4,
+      "all_exact_parity": true,
+      "measured": {
+        "generation_gpu_seconds": {
+          "normal_mean": 1.8103217086791994,
+          "copy_mean": 0.49428501892089843,
+          "saving_percent": 72.69628836956686
+        },
+        "wall_seconds": {
+          "normal_mean": 1.8126150873722509,
+          "copy_mean": 0.49662534904200584,
+          "saving_percent": 72.60172043685435
+        }
+      }
+    },
+    "q35": {
+      "cases": 4,
+      "all_exact_parity": true,
+      "measured": {
+        "generation_gpu_seconds": {
+          "normal_mean": 2.3709700622558594,
+          "copy_mean": 2.104322235107422,
+          "saving_percent": 11.246359934833405
+        },
+        "wall_seconds": {
+          "normal_mean": 2.3735287549206987,
+          "copy_mean": 2.1071112602949142,
+          "saving_percent": 11.224532000021448
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "confirmed_universal_end_to_end_cost_quality_win": false,
+  "scope": "Warmed standalone solver role, actual source-copy verification with recurrent rollback. Runtime proposal index construction outside these stage measurements; must include it in pipeline evaluation.",
+  "online_auxiliary_llm": false,
+  "static_bank_fit_only": true
+}

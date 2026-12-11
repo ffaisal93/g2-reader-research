@@ -1,0 +1,84 @@
+{
+  "collection_jobs": [
+    "5815745",
+    "5815852"
+  ],
+  "cancelled_mixed_pool_job": "5815673",
+  "n": 70,
+  "no_weight_updates": true,
+  "expanded_active_at_submission": 0,
+  "grading_jobs": [
+    "5815768"
+  ],
+  "counts": {
+    "0": {
+      "family": "q3",
+      "done": 22,
+      "expected": 22
+    },
+    "1": {
+      "family": "q3",
+      "done": 16,
+      "expected": 16
+    },
+    "2": {
+      "family": "q3",
+      "done": 16,
+      "expected": 16
+    },
+    "3": {
+      "family": "q3",
+      "done": 16,
+      "expected": 16
+    },
+    "4": {
+      "family": "q35",
+      "done": 22,
+      "expected": 22
+    },
+    "5": {
+      "family": "q35",
+      "done": 16,
+      "expected": 16
+    },
+    "6": {
+      "family": "q35",
+      "done": 16,
+      "expected": 16
+    },
+    "7": {
+      "family": "q35",
+      "done": 16,
+      "expected": 16
+    },
+    "8": {
+      "family": "gemma4_e4b",
+      "done": 22,
+      "expected": 22
+    },
+    "9": {
+      "family": "gemma4_e4b",
+      "done": 16,
+      "expected": 16
+    },
+    "10": {
+      "family": "gemma4_e4b",
+      "done": 16,
+      "expected": 16
+    },
+    "11": {
+      "family": "gemma4_e4b",
+      "done": 16,
+      "expected": 16
+    }
+  },
+  "phase": "ready_for_frozen_readout_calibration",
+  "external_grading_tasks": [
+    "5815872_0"
+  ],
+  "external_grading_reason": "Reuse loaded offline sentence-repair teacher for three late Gemma control cases; avoid a separate27B startup.",
+  "primary": {
+    "done": 782,
+    "expected": 782
+  }
+}

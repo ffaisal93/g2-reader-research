@@ -1,0 +1,67 @@
+{
+  "families": {
+    "q3": {
+      "public": {
+        "delta_vs_joint_counts": [
+          2,
+          1,
+          2
+        ],
+        "counts": [
+          32,
+          50,
+          56
+        ],
+        "full_choices": 38,
+        "mean_gpu_seconds": 0.2912059068083764
+      },
+      "adapter": {
+        "delta_vs_joint_counts": [
+          0,
+          0,
+          0
+        ],
+        "counts": [
+          30,
+          49,
+          54
+        ],
+        "full_choices": 0,
+        "mean_gpu_seconds": 0.2913829697966575
+      }
+    },
+    "q35": {
+      "public": {
+        "delta_vs_joint_counts": [
+          1,
+          1,
+          1
+        ],
+        "counts": [
+          39,
+          56,
+          56
+        ],
+        "full_choices": 5,
+        "mean_gpu_seconds": 0.9441716223955159
+      },
+      "adapter": {
+        "delta_vs_joint_counts": [
+          0,
+          0,
+          0
+        ],
+        "counts": [
+          38,
+          55,
+          55
+        ],
+        "full_choices": 0,
+        "mean_gpu_seconds": 0.46599890434741964
+      }
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "not_end_to_end_cost_proof": true
+}

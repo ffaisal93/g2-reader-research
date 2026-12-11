@@ -1,0 +1,30 @@
+{
+  "time": 1793440238.2648342,
+  "reason": "Do not suppress complementary textual retrieval by restricting a text-reader check to visual retrieval documents.",
+  "visual_or_direct_context": "BM25 question chunks masked to actual visual top-five document IDs",
+  "text_context": "Same original BM25 chunks read by the textual reader",
+  "teacher_labels_at_change": 0,
+  "trained_heads_at_change": 0,
+  "calibration_forwards_at_change": 0,
+  "fresh_test_model_answers_at_change": 0,
+  "development_drafts_already_exist": true,
+  "no_model_performance_grades_inspected": true,
+  "cached_reader_outputs_and_baseline_programs_unchanged": true,
+  "legacy_prefix_record_policy_chunks_metadata_not_used_for_text_gate": true,
+  "same_pooled_fit_examples_for_all_families": true,
+  "old_prefetch_jobs_retired": [
+    "5806619_0",
+    "5806619_1",
+    "5806619_2",
+    "5806619_3"
+  ],
+  "retrieval_only_structural_check": {
+    "split": "FIT_only",
+    "questions": 512,
+    "text_passages": 2560,
+    "text_passages_from_documents_not_in_visual_top5": 1702,
+    "questions_with_at_least_one_complementary_text_document": 447,
+    "questions_with_all_text_sources_outside_visual_documents": 212,
+    "no_model_answer_correctness_used": true
+  }
+}

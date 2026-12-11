@@ -1,0 +1,7 @@
+{
+  "unix": 1793570500.4890633,
+  "old_sha256": "06056cbd42cd648a7f26fd9f7a805e4215323182849cdf439aa0c0247fbd69e8",
+  "new_sha256": "d277ec2d581851035a06946dbee6c2d0e20df10653fde50ecc87bdeda5d62ccc",
+  "reason": "Do not propagate technical-smoke flag into full production continuations.",
+  "qa_prompts_and_scores_unchanged": true
+}

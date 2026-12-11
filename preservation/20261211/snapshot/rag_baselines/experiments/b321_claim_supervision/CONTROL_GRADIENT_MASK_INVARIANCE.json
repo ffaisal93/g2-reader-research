@@ -1,0 +1,5 @@
+{
+  "all_families_and_candidates_identical": true,
+  "reason": "Control derivative is global_BCE/2 iff auxiliary mask is nonempty, otherwise global_BCE. Detached auxiliary values and positions have zero parameter derivatives.",
+  "no_optimizer_or_question_change": true
+}

@@ -1,0 +1,10 @@
+{
+  "job": null,
+  "depends_on": "5805421",
+  "shards": 4,
+  "purpose": "training candidates only, primary frozen rubric, no evaluation labels",
+  "jobs_before": 10,
+  "submitted_unix": 1793419948.2957847,
+  "superseded_job": "5805422",
+  "reason": "Some early workers already imported the two-prefix collector. Resume missing third-prefix states before label preparation; coordinator submits grading only after every file exists."
+}

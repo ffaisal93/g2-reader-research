@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793495698.4442556,
+  "training_questions_each": 32,
+  "change": "Append the same short output-only location instruction after the question/images, rather than relying on the distant system instruction alone.",
+  "trigger": "FIT8 format adherence improved from4/8 to7/8 on Q35; Q3 remained8/8 with shorter outputs. This was a format result, so this separate test checks final answer quality.",
+  "original_system_question_images_and_caps_unchanged": true,
+  "other_ground_and_solver_prompts_unchanged": true,
+  "confirmation_used": false,
+  "no_teacher_online": true
+}

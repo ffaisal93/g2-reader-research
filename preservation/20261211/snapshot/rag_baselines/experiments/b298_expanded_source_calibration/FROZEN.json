@@ -1,0 +1,33 @@
+{
+  "unix": 1793529689.7241938,
+  "weight_files": {
+    "experiments/b297_expert_readout_repair/training/q3/affine_source_head.pt": "53a6788b4fbeffb2f545d467c4524dccccb6099b6e028855ebe581fefab07c52",
+    "experiments/b297_expert_readout_repair/training/q3/frozen_source_head.pt": "0aaced70153f06eb879746f058b6e8d08dd8e44b5961130f7b04225a2b83048a",
+    "experiments/b297_expert_readout_repair/training/q3/adapted_source_head.pt": "aedf6a73c82cff0245d39bc23525c4442104676ede0a9e9ca29443285ca3f4f5",
+    "experiments/b297_expert_readout_repair/training/q3/adapted_primary_head.pt": "85f1037c4c6bdb0cedd7600db6f5d12eed8cbfcddc599709cdb3d4d1d3907e26",
+    "experiments/b292_trained_source_critic/training/q3/quality_head.pt": "1fd459060c089d3dc54d205f95492bb92ca560bb8f462b0acf1b7ed38b48114f",
+    "experiments/b292_trained_source_critic/training/q3/adapter/adapter_model.safetensors": "7a51bdcd272bc186dbf2420a22b12b3152137e6ec18c9b0f35d255e67902378d",
+    "experiments/b297_expert_readout_repair/training/q35/affine_source_head.pt": "4eced0d749bcd8f0436d5c01296a1bbbfe0c1dfe6d4776aabb78864a7329d9c0",
+    "experiments/b297_expert_readout_repair/training/q35/frozen_source_head.pt": "a7695e64c8765b3af912e2798941adc941ffae0efdabb7a8db2cd29e35d0d66b",
+    "experiments/b297_expert_readout_repair/training/q35/adapted_source_head.pt": "f1fc3b759d113fa748df874592c3625f7918936c262bc145e7691415720232c6",
+    "experiments/b297_expert_readout_repair/training/q35/adapted_primary_head.pt": "fca44be29e6ca447da5a9c8f49d268cdea13e4768fb015cf72e59bb9f438dbf8",
+    "experiments/b292_trained_source_critic/training/q35/quality_head.pt": "b0b807e8df766429d13a9744dd02de9b9ee5b59b64fc8b26f897ad445da793a2",
+    "experiments/b292_trained_source_critic/training/q35/adapter/adapter_model.safetensors": "8a82f81eaff7889cc9f063eab3a807d0bb1fb489c2941e23649e1382d388dd6e",
+    "experiments/b297_expert_readout_repair/training/gemma4_e4b/adapted_primary_head.pt": "cb0416ee7d8abfdb0ff26d04e6fdab9f62b0c7018508522589177cedd1bb5c48",
+    "experiments/b297_expert_readout_repair/training/gemma4_e4b/adapted_source_head.pt": "a569487c4109a5e1efeff27658a5039fb417835101419643f048f98915ead913",
+    "experiments/b297_expert_readout_repair/training/gemma4_e4b/frozen_source_head.pt": "350cb4c85b3c9071af7b13dcc5d493abf8b4be0dd125c31c47027cac230e5036",
+    "experiments/b297_expert_readout_repair/training/gemma4_e4b/affine_source_head.pt": "69fbd1bc2b78381f9ffa8c646b8bc84d148c882e9d3143fb9e7873571fba9154",
+    "experiments/b292_trained_source_critic/training/gemma4_e4b/quality_head.pt": "369b69c6600c32f9b92fcced841ee7f8582ff06841befddb263fc0f683363ef5",
+    "experiments/b292_trained_source_critic/training/gemma4_e4b/adapter/adapter_model.safetensors": "0108f3974a20733374f783f3c9efcd0d00104740a8dfbfe975fcb619ea6d7fc4"
+  },
+  "run_code_sha256": "d4ef1054417a4743828d3529f7b007e14facb7985e43459e536d5beecad4db14",
+  "no_further_head_fitting_on_this_pool": true,
+  "selection_rule": "Same6 repaired-source readout/reduction candidates, equal Avg3 then strict then fixed-name tie break, calibrated on original64 SELECT plus70 metadata-eligible public train/dev questions only. Existing64 CHECK never chooses a configuration. No new weight updates; no public-test or unknown-evaluation-source selection. Per-metric/source-format floors remain visible; full-actor ranking is not a cost-saving deployment.",
+  "n_clean_extra": 70,
+  "n_total_selection": 134,
+  "weights_frozen_before_original_mixed_pool_collection": true,
+  "new_clean_allocation_freeze": true,
+  "eligible_pre_fence_stage_reuse_allowed_after_exact_source_check": true,
+  "no_new_calibration_quality_labels_seen": true,
+  "selection_rule_frozen_before_quality_grading": true
+}

@@ -1,0 +1,571 @@
+{
+  "models": {
+    "q3": {
+      "n": 48,
+      "quality": {
+        "joint": {
+          "counts": [
+            16,
+            21,
+            32
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "text": {
+          "counts": [
+            12,
+            17,
+            31
+          ],
+          "avg3_percent": 41.66666666666667
+        },
+        "refined": {
+          "counts": [
+            17,
+            20,
+            32
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "fusion": {
+          "counts": [
+            18,
+            24,
+            26
+          ],
+          "avg3_percent": 47.22222222222222
+        },
+        "adaptive": {
+          "counts": [
+            20,
+            26,
+            32
+          ],
+          "avg3_percent": 54.166666666666664
+        }
+      },
+      "best_fixed_by_avg3": "joint",
+      "adaptive_avg3_delta_pp": 6.249999999999993,
+      "adaptive_matches_best_fixed_avg3": true,
+      "strata": {
+        "prose": {
+          "joint": [
+            5,
+            7,
+            7
+          ],
+          "text": [
+            5,
+            6,
+            7
+          ],
+          "refined": [
+            5,
+            6,
+            7
+          ],
+          "fusion": [
+            3,
+            5,
+            5
+          ],
+          "adaptive": [
+            5,
+            7,
+            7
+          ]
+        },
+        "figure_or_table": {
+          "joint": [
+            2,
+            4,
+            11
+          ],
+          "text": [
+            6,
+            9,
+            12
+          ],
+          "refined": [
+            2,
+            3,
+            11
+          ],
+          "fusion": [
+            6,
+            9,
+            8
+          ],
+          "adaptive": [
+            5,
+            8,
+            11
+          ]
+        },
+        "chart": {
+          "joint": [
+            9,
+            10,
+            14
+          ],
+          "text": [
+            1,
+            2,
+            12
+          ],
+          "refined": [
+            10,
+            11,
+            14
+          ],
+          "fusion": [
+            9,
+            10,
+            13
+          ],
+          "adaptive": [
+            10,
+            11,
+            14
+          ]
+        }
+      },
+      "actual_timing": {
+        "wall_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 5.912776582864431,
+            "ci95_percent": [
+              -7.867042755214543,
+              14.579812747910491
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 5.912776582864431,
+            "ci95_percent": [
+              -3.8760928469989686,
+              17.385144649166218
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 16.56459574823384,
+          "reference_mean": 17.605574005297967
+        },
+        "gpu_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 20.835364519607545,
+            "ci95_percent": [
+              10.833951801165142,
+              31.144651326503155
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 20.835364519607545,
+            "ci95_percent": [
+              14.183231959064424,
+              28.330959616734972
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 21.52195502646764,
+          "reference_mean": 27.18632492383321
+        }
+      },
+      "expansions": 20,
+      "routes": {
+        "1": 15,
+        "0": 25,
+        "2": 8
+      },
+      "source_components": 17,
+      "hosts": 4,
+      "allocation_interrupted_acquisition_attempts": 0
+    },
+    "q35": {
+      "n": 48,
+      "quality": {
+        "joint": {
+          "counts": [
+            16,
+            22,
+            31
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "text": {
+          "counts": [
+            10,
+            15,
+            26
+          ],
+          "avg3_percent": 35.41666666666667
+        },
+        "refined": {
+          "counts": [
+            17,
+            22,
+            31
+          ],
+          "avg3_percent": 48.61111111111111
+        },
+        "fusion": {
+          "counts": [
+            19,
+            25,
+            29
+          ],
+          "avg3_percent": 50.69444444444444
+        },
+        "adaptive": {
+          "counts": [
+            17,
+            24,
+            32
+          ],
+          "avg3_percent": 50.69444444444444
+        }
+      },
+      "best_fixed_by_avg3": "fusion",
+      "adaptive_avg3_delta_pp": 0.0,
+      "adaptive_matches_best_fixed_avg3": true,
+      "strata": {
+        "prose": {
+          "joint": [
+            4,
+            7,
+            7
+          ],
+          "text": [
+            5,
+            6,
+            7
+          ],
+          "refined": [
+            4,
+            5,
+            7
+          ],
+          "fusion": [
+            5,
+            7,
+            8
+          ],
+          "adaptive": [
+            5,
+            7,
+            8
+          ]
+        },
+        "figure_or_table": {
+          "joint": [
+            5,
+            7,
+            9
+          ],
+          "text": [
+            4,
+            7,
+            11
+          ],
+          "refined": [
+            6,
+            8,
+            10
+          ],
+          "fusion": [
+            4,
+            8,
+            8
+          ],
+          "adaptive": [
+            5,
+            8,
+            10
+          ]
+        },
+        "chart": {
+          "joint": [
+            7,
+            8,
+            15
+          ],
+          "text": [
+            1,
+            2,
+            8
+          ],
+          "refined": [
+            7,
+            9,
+            14
+          ],
+          "fusion": [
+            10,
+            10,
+            13
+          ],
+          "adaptive": [
+            7,
+            9,
+            14
+          ]
+        }
+      },
+      "actual_timing": {
+        "wall_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 23.49231896262125,
+            "ci95_percent": [
+              -6.344199996553053,
+              26.44920111259735
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 23.49231896262125,
+            "ci95_percent": [
+              17.626838268167756,
+              29.6989349362074
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 16.695339544639864,
+          "reference_mean": 21.821782229268138
+        },
+        "gpu_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 24.958567637942874,
+            "ci95_percent": [
+              -4.425702083816414,
+              27.87501066186777
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 24.958567637942874,
+            "ci95_percent": [
+              18.9488345813161,
+              31.671407356208057
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 24.218198245048523,
+          "reference_mean": 32.273102315266925
+        }
+      },
+      "expansions": 12,
+      "routes": {
+        "0": 32,
+        "1": 12,
+        "2": 4
+      },
+      "source_components": 17,
+      "hosts": 4,
+      "allocation_interrupted_acquisition_attempts": 0
+    },
+    "gemma4_e4b": {
+      "n": 48,
+      "quality": {
+        "joint": {
+          "counts": [
+            21,
+            31,
+            29
+          ],
+          "avg3_percent": 56.25
+        },
+        "text": {
+          "counts": [
+            12,
+            22,
+            18
+          ],
+          "avg3_percent": 36.11111111111111
+        },
+        "refined": {
+          "counts": [
+            18,
+            24,
+            27
+          ],
+          "avg3_percent": 47.91666666666667
+        },
+        "fusion": {
+          "counts": [
+            15,
+            22,
+            19
+          ],
+          "avg3_percent": 38.88888888888889
+        },
+        "adaptive": {
+          "counts": [
+            21,
+            32,
+            28
+          ],
+          "avg3_percent": 56.25
+        }
+      },
+      "best_fixed_by_avg3": "joint",
+      "adaptive_avg3_delta_pp": 0.0,
+      "adaptive_matches_best_fixed_avg3": true,
+      "strata": {
+        "prose": {
+          "joint": [
+            5,
+            9,
+            6
+          ],
+          "text": [
+            5,
+            7,
+            7
+          ],
+          "refined": [
+            5,
+            7,
+            6
+          ],
+          "fusion": [
+            4,
+            6,
+            5
+          ],
+          "adaptive": [
+            5,
+            8,
+            6
+          ]
+        },
+        "figure_or_table": {
+          "joint": [
+            6,
+            11,
+            9
+          ],
+          "text": [
+            6,
+            12,
+            8
+          ],
+          "refined": [
+            4,
+            7,
+            7
+          ],
+          "fusion": [
+            4,
+            8,
+            5
+          ],
+          "adaptive": [
+            6,
+            13,
+            8
+          ]
+        },
+        "chart": {
+          "joint": [
+            10,
+            11,
+            14
+          ],
+          "text": [
+            1,
+            3,
+            3
+          ],
+          "refined": [
+            9,
+            10,
+            14
+          ],
+          "fusion": [
+            7,
+            8,
+            9
+          ],
+          "adaptive": [
+            10,
+            11,
+            14
+          ]
+        }
+      },
+      "actual_timing": {
+        "wall_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 18.144261970169616,
+            "ci95_percent": [
+              11.229638835609787,
+              35.03525289091244
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 18.144261970169616,
+            "ci95_percent": [
+              13.510879441905654,
+              23.414141877228666
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 11.322461997847617,
+          "reference_mean": 13.832215395482004
+        },
+        "gpu_seconds": {
+          "actual_source_component_bootstrap": {
+            "saving_percent": 6.065993860272401,
+            "ci95_percent": [
+              1.7189356411867938,
+              30.533062743050614
+            ],
+            "clusters": 17,
+            "bootstrap_replicates": 5000
+          },
+          "host_bootstrap": {
+            "saving_percent": 6.065993860272401,
+            "ci95_percent": [
+              -3.933660631545921,
+              15.826088885519452
+            ],
+            "clusters": 4,
+            "bootstrap_replicates": 5000
+          },
+          "adaptive_mean": 18.084807804425555,
+          "reference_mean": 19.252673816045128
+        }
+      },
+      "expansions": 6,
+      "routes": {
+        "0": 33,
+        "1": 13,
+        "2": 2
+      },
+      "source_components": 17,
+      "hosts": 4,
+      "allocation_interrupted_acquisition_attempts": 0
+    }
+  },
+  "independent_frozen_policy_confirmation": true,
+  "policy_never_selected_or_adjusted_using_these_outcomes": true,
+  "sample_size": 48,
+  "source_design": "16 native prose papers,16 native figure/table papers,16 original human TRAIN charts. Same actual top5/scoped BM25 protocol. Human charts are known region, not retrieval.",
+  "not_full_visdom_benchmark": true,
+  "observed_common_quality_and_mean_cost_win": true,
+  "population_noninferiority_not_established": true,
+  "small_cohort_and_source_cluster_limitations": true,
+  "no_final_benchmark_table_change": true
+}

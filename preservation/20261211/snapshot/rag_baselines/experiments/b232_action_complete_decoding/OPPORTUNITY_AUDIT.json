@@ -1,0 +1,24 @@
+{
+  "created_unix": 1793494472.9613032,
+  "families": {
+    "q3": {
+      "cases": 128,
+      "saturated_action_cases": 0,
+      "mean_retained_character_fraction_on_saturated": null,
+      "mean_removed_character_fraction_all_cases": 0.0,
+      "examples": []
+    },
+    "q35": {
+      "cases": 128,
+      "saturated_action_cases": 0,
+      "mean_retained_character_fraction_on_saturated": null,
+      "mean_removed_character_fraction_all_cases": 0.0,
+      "examples": []
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "no_hardware_cost_claim": true,
+  "rule": "Stop LOCATE only after all5 valid image IDs have been emitted with an already emitted nonword delimiter. parse_page_ids is monotonic union; the complete action cannot change thereafter. Region prose is unused by GROUND/SOLVE.",
+  "not_question_type_or_quality_based": true
+}

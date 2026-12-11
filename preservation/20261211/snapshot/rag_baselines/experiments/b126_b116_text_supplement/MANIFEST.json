@@ -1,0 +1,24 @@
+{
+  "questions": 2271,
+  "families": {
+    "q3": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct",
+    "q35": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B"
+  },
+  "arms": [
+    "visual_only_512",
+    "cached_text384",
+    "regenerated_text512"
+  ],
+  "solver_tokens": 512,
+  "regenerated_text_tokens": 512,
+  "cached_text_tokens": 384,
+  "text_prompt": "exact original B108 TEXT_SYSTEM; only output cap changes",
+  "solver_policy": "B116 visual corrections unchanged; text fills missing requested items only, never overwrites existing visual answers",
+  "visual_only_control": "original B116 prompt at 512, reusing 200 matched cached pilot outputs per family",
+  "upstream_reused": "direct draft, SEARCH, LOCATE selection, visual GROUND, shared-SEARCH BM25 top-five chunks",
+  "all_roles": "base; no B47 and no trained B82 adapters",
+  "thinking": false,
+  "reference_used_by_generation": false,
+  "solver_prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+  "text_prompt_sha256": "6e62514bdb3f82374866f01ede56ee555f1fd3b98c765ae31cb630c0de66066f"
+}

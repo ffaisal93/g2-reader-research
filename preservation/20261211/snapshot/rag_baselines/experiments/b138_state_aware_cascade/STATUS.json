@@ -1,0 +1,32 @@
+{
+  "updated_unix": 1793407028.2675555,
+  "judgments": {
+    "q3": {
+      "direct": 224,
+      "text_repair": 224,
+      "full": 224,
+      "fusion": 224,
+      "b116_visual": 224,
+      "b108_priority": 224
+    },
+    "q35": {
+      "direct": 224,
+      "text_repair": 224,
+      "full": 224,
+      "fusion": 224,
+      "b116_visual": 224,
+      "b108_priority": 224
+    },
+    "gemma4_e4b": {
+      "direct": 224,
+      "text_repair": 224,
+      "full": 224,
+      "fusion": 224,
+      "b116_visual": 224,
+      "b108_priority": 224
+    }
+  },
+  "elapsed_seconds": 509.51624631881714,
+  "confirmed_success": false,
+  "phase": "development_needs_training_improvement_before_confirmation"
+}

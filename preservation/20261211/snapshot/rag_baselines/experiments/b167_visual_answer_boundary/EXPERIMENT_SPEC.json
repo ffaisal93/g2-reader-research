@@ -1,0 +1,23 @@
+{
+  "hypothesis": "Answer-last formatting may also waste the visual-reader budget. Test the same answer-first ordering and evidence-heading stop against the original visual reader before investing in more complex routing.",
+  "questions": 32,
+  "source": "Same fixed FIT-only panel as B160/B162; no new question selection.",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "arms": [
+    "original_visual_512",
+    "answer_first_visual_512",
+    "answer_boundary_visual_512"
+  ],
+  "pixels_identical_across_arms": true,
+  "training_or_calibration_weight_updates": false,
+  "fresh_confirmation_used": false,
+  "offline_teacher_only": true,
+  "no_pipeline_change_from_pilot": true,
+  "warmup_and_measured_each_arm": true,
+  "cap": 512,
+  "max_total_jobs": 20
+}

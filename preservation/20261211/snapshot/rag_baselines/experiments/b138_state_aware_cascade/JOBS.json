@@ -1,0 +1,16 @@
+{
+  "development_array": "5803147",
+  "judge_array": "5803855",
+  "individual_jobs": 15,
+  "max_total_jobs": 20,
+  "development_retries": [
+    "5803413"
+  ],
+  "route_identified_judge_array": "5803414",
+  "canonical_development_judge": "5803577",
+  "additional_controls_array": "5803558",
+  "canonical_preparation_failure": "5803542: expanded controls were not ready; no model loading occurred",
+  "canonical_development_retries": [
+    "5803855"
+  ]
+}

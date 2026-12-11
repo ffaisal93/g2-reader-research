@@ -1,0 +1,68 @@
+{
+  "rule_sha256": "072bb1a562f2b36bb88c3ea5f6040941621d4eb8996ab9f1f011398fb98d2d07",
+  "CAL_only": true,
+  "comparisons": {
+    "q3": {
+      "baseline_counts": [
+        55,
+        72,
+        94
+      ],
+      "primary_counts": [
+        54,
+        71,
+        93
+      ],
+      "matched_control_counts": [
+        55,
+        73,
+        92
+      ],
+      "preserves_every_baseline_CAL_metric": false,
+      "strict_gain": false,
+      "token_budget": true
+    },
+    "q35": {
+      "baseline_counts": [
+        58,
+        72,
+        86
+      ],
+      "primary_counts": [
+        58,
+        70,
+        89
+      ],
+      "matched_control_counts": [
+        59,
+        72,
+        89
+      ],
+      "preserves_every_baseline_CAL_metric": false,
+      "strict_gain": false,
+      "token_budget": true
+    },
+    "gemma4_e4b": {
+      "baseline_counts": [
+        46,
+        75,
+        71
+      ],
+      "primary_counts": [
+        46,
+        72,
+        71
+      ],
+      "matched_control_counts": [
+        47,
+        72,
+        72
+      ],
+      "preserves_every_baseline_CAL_metric": false,
+      "strict_gain": false,
+      "token_budget": true
+    }
+  },
+  "eligible_for_new_independent_confirmation": false,
+  "not_a_new_quality_or_serving_cost_claim": true
+}

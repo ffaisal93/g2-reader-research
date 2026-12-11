@@ -1,0 +1,87 @@
+{
+  "models": {
+    "q3": {
+      "n": 128,
+      "counts": {
+        "joint": [
+          56,
+          68,
+          90
+        ],
+        "text": [
+          26,
+          35,
+          81
+        ],
+        "full_reference": [
+          61,
+          73,
+          95
+        ]
+      },
+      "chosen": null,
+      "feasible_profiles": 0,
+      "oracle_copy_portfolio_feasible": false,
+      "oracle_status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "forecast_full_gpu_seconds": 2973.6179925231936,
+      "nontrivial_forecast_promising": false
+    },
+    "q35": {
+      "n": 128,
+      "counts": {
+        "joint": [
+          65,
+          73,
+          99
+        ],
+        "text": [
+          31,
+          40,
+          77
+        ],
+        "full_reference": [
+          59,
+          66,
+          96
+        ]
+      },
+      "chosen": null,
+      "feasible_profiles": 0,
+      "oracle_copy_portfolio_feasible": false,
+      "oracle_status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "forecast_full_gpu_seconds": 3599.1497959594726,
+      "nontrivial_forecast_promising": false
+    },
+    "gemma4_e4b": {
+      "n": 128,
+      "counts": {
+        "joint": [
+          47,
+          58,
+          84
+        ],
+        "text": [
+          28,
+          52,
+          47
+        ],
+        "full_reference": [
+          48,
+          62,
+          84
+        ]
+      },
+      "chosen": null,
+      "feasible_profiles": 0,
+      "oracle_copy_portfolio_feasible": true,
+      "oracle_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "forecast_full_gpu_seconds": 1841.8909541168214,
+      "nontrivial_forecast_promising": false
+    }
+  },
+  "all_models_forecast_promising": false,
+  "threshold_calibration_only_on_internal_training_validation": true,
+  "quality_oracle_uses_labels_for_diagnosis_only_not_online_routing": true,
+  "actual_parallel_serving_not_measured": true,
+  "not_a_fresh_or_benchmark_success": true
+}

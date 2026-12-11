@@ -1,0 +1,144 @@
+{
+  "training_only": true,
+  "confirmation_used": false,
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "four_role": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "all5_ground": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "direct_locate": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        }
+      },
+      "delta_vs_four_role_counts": {
+        "joint": [
+          -1,
+          -1,
+          -2
+        ],
+        "four_role": [
+          0,
+          0,
+          0
+        ],
+        "all5_ground": [
+          0,
+          0,
+          0
+        ],
+        "direct_locate": [
+          0,
+          0,
+          0
+        ]
+      },
+      "delta_vs_joint_counts": {
+        "joint": [
+          0,
+          0,
+          0
+        ],
+        "four_role": [
+          1,
+          1,
+          2
+        ],
+        "all5_ground": [
+          1,
+          1,
+          2
+        ],
+        "direct_locate": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "four_role": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        },
+        "all5_ground": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 53.125
+        },
+        "direct_locate": {
+          "correct": 37.5,
+          "factually_correct": 53.125,
+          "complete": 62.5
+        }
+      },
+      "delta_vs_four_role_counts": {
+        "joint": [
+          -1,
+          -5,
+          1
+        ],
+        "four_role": [
+          0,
+          0,
+          0
+        ],
+        "all5_ground": [
+          -3,
+          -5,
+          -3
+        ],
+        "direct_locate": [
+          -1,
+          -1,
+          0
+        ]
+      },
+      "delta_vs_joint_counts": {
+        "joint": [
+          0,
+          0,
+          0
+        ],
+        "four_role": [
+          1,
+          5,
+          -1
+        ],
+        "all5_ground": [
+          -2,
+          0,
+          -4
+        ],
+        "direct_locate": [
+          0,
+          4,
+          -1
+        ]
+      }
+    }
+  },
+  "pilot_panel_reused_for_multiple_development_tests": true,
+  "not_a_measured_cost_quality_success_claim": true
+}

@@ -1,0 +1,15 @@
+{
+  "hypothesis": "Optimize classifier selection for the low-harm acceptance tail; allow nonlinear metadata interactions.",
+  "same_fit_question_pool": 512,
+  "same_observable_metadata_dimensions": 11,
+  "new_generations": 0,
+  "new_teacher_labels": 0,
+  "online_model_forwards": 0,
+  "candidates": 26,
+  "folds": "5-fold target-paper-grouped FIT only",
+  "selection": "Highest question-level safe-exit coverage before the first harmful validation score, per root; ties use log loss then linear simplicity.",
+  "validation_fold_thresholds_used_only_to_score_hyperparameters": true,
+  "calibration_not_used_for_weight_updates_or_estimator_selection": true,
+  "fresh_confirmation_used": false,
+  "success_demonstrated": false
+}

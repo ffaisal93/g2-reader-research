@@ -1,0 +1,8 @@
+{
+  "primary_scores_preserved": true,
+  "all_changed_pairs_included": true,
+  "new_policy_training": false,
+  "rationale": "manual source inspection confirmed inconsistent completeness judgments for semantically equivalent outputs",
+  "natural_transfer_outcomes_inspected": false,
+  "teacher_server_reused_after_primary_transfer_grading": true
+}

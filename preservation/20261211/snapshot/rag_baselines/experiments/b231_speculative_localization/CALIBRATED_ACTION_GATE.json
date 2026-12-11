@@ -1,0 +1,30 @@
+{
+  "created_unix": 1793494430.5681303,
+  "families": {
+    "q3": {
+      "calibration_cases": 128,
+      "threshold": 0.911042525160315,
+      "accepted": 23,
+      "exact_mask_errors": 0,
+      "overall_exact_mask_accuracy": 0.90625,
+      "predictions_accepted_all_five": 23,
+      "training_labels": "Existing FIT-only original LOCATE actions; cutoff independently recalibrated against new identity-LOCATE actions on CAL.",
+      "early_signal": "Readonly attention features already computed during joint-prefill; no new generative call.",
+      "old_model_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b213_same_pass_page_attention/readouts/q3/page.joblib"
+    },
+    "q35": {
+      "calibration_cases": 128,
+      "threshold": 0.970176960340225,
+      "accepted": 1,
+      "exact_mask_errors": 0,
+      "overall_exact_mask_accuracy": 0.2734375,
+      "predictions_accepted_all_five": 0,
+      "training_labels": "Existing FIT-only original LOCATE actions; cutoff independently recalibrated against new identity-LOCATE actions on CAL.",
+      "early_signal": "Readonly attention features already computed during joint-prefill; no new generative call.",
+      "old_model_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b213_same_pass_page_attention/readouts/q35/page.joblib"
+    }
+  },
+  "confirmation_used": false,
+  "not_a_quality_or_cost_claim": true,
+  "objective": "Predict and bypass a deterministic intermediate action when confident; fallback executes that action. No prediction of future answer correctness."
+}

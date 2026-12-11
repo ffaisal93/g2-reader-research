@@ -1,0 +1,6 @@
+{
+  "extensions_accepted": false,
+  "reason": "Scheduler denied extension; canceled only owned initial jobs before timeout and restarted with short checkpointable allocations. No trained CAL outcomes inspected or training algorithm changed.",
+  "original_job": "5811713",
+  "lost_in_memory_updates_not_reused": true
+}

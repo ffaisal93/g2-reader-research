@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "questions": 2271,
+  "graphs": 1277,
+  "model": "Qwen3-VL-32B-Instruct",
+  "reference_free_online": true,
+  "graph_pool_source_checked": true,
+  "code_sha256": {
+    "systems/b337_g2_qwen3vl32b/smoke.py": "ccbbf7d45e4e83c6b1ba0c3c95eb7efc4d1e2e05071bd6fed8c031d3052e7f4b",
+    "systems/b337_g2_qwen3vl32b/ports.py": "8c8a8d836c3af0845d7419b62f4747b87babef2fdac4f1203533f9025d216ddd",
+    "systems/b337_g2_qwen3vl32b/graph.py": "75da79c4c4b32e4ce0d181e1a6e108c94e8a8ec0f4f46bd203a3014e45797577",
+    "systems/b337_g2_qwen3vl32b/workflow.py": "ae01ae88098f292dbbf0089e8f577d1e620041c96ff6451ca04fd3cf641103ad",
+    "systems/b337_g2_qwen3vl32b/backend.py": "bf3c1557e89a3cae85254a0be6a535a47db2192e109a0c8ffc8e378a045d64ad",
+    "systems/b337_g2_qwen3vl32b/grade.py": "f4543a10bc3bcd1c56678152086728cbe77926cec989a6983c38a42623a81106",
+    "systems/b337_g2_qwen3vl32b/bootstrap.py": "6cb35c1bb2c98c856ce8ad0df55de8ebe95572ac3afddbecb6a93822d808d6eb",
+    "systems/b337_g2_qwen3vl32b/audit.py": "e319a9a0d8129e0b611ccdd21eb54f8296ac0749f429ae67ea2e74df2fc20710",
+    "systems/b337_g2_qwen3vl32b/repair_images.py": "363d50405b6da662e149b1af182c27cfc82c598d73384041ff3d5f5b36c4acfa",
+    "systems/b337_g2_qwen3vl32b/report.py": "da2eaf2958e0a3cac54cc454e1193c78582974ea031490d948a520f3aa009a8c",
+    "systems/b337_g2_qwen3vl32b/online.py": "b0bf8971924f5310b57fefc4e059aa4faaffe2c3bd6796d6f67f8dd37f44b73f",
+    "systems/b337_g2_qwen3vl32b/driver.py": "e61e41ae3a41bc7400ac032a61e466de4d491cc2c532f4c31a38443e048d31fa",
+    "systems/b337_g2_qwen3vl32b/download.py": "f74340794a3a2e463ef9c0a6304f24c5c51a2e64f0aef95b3ae9e71f36af9916"
+  },
+  "unix": 1796284818.7393005
+}

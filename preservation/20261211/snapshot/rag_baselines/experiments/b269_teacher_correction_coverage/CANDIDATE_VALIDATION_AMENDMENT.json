@@ -1,0 +1,13 @@
+{
+  "reason": "Independent candidate judgments should be validated independently. A malformed erroneous-span annotation for one student draft must not discard a separate well-formed target judgment. JSON identity/uniqueness, own candidate Boolean/schema requirements, source-supported factuality, and primary all-three requirements remain enforced.",
+  "old_targets_not_used_for_training": true,
+  "no_new_teacher_generation": true,
+  "no_evaluation_metrics_or_thresholds_changed": true,
+  "validation_checks_passed": [
+    "unrelated bad span does not invalidate clean target",
+    "valid erroneous span accepted",
+    "duplicate candidate identity rejects all",
+    "truncated JSON rejects all"
+  ],
+  "helper_sha256": "3d691372e64fc58d0903c6d7bd0210285344cc9339f81048223d5a02257db1ab"
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "source_only_target_pilot_stopped_before_validation",
+  "reason": "FIT target audit found14/51 Q3 and8/22 Q35 correction targets failed the reference-based perfect-answer criterion. Source-only validity was insufficient; require agreement of both validators.",
+  "canceled_owned_jobs": [
+    "5812795"
+  ],
+  "weights_not_used_for_selection": true,
+  "calibration_records_present": 0,
+  "new_data_recipe": "Dual-validated shortest complete correction targets; unchanged-source paired controls.",
+  "no_calibration_outcomes_read_for_target_revision": true
+}

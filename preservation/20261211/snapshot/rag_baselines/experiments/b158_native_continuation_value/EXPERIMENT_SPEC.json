@@ -1,0 +1,23 @@
+{
+  "time": 1793446352.6701322,
+  "phase": "development_only",
+  "data": "Exact existing128 native calibration questions, inputs, pages, chunks, prompts and token caps; no new questions or changed document scope.",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "primary_change": "Collect counterfactual unchanged full answers before judging whether continuation is beneficial. Compare zero observed relative quality harm with the earlier absolute source-supported-correctness gate.",
+  "why": "An imperfect draft is not evidence that the unchanged expensive continuation will repair it. Current absolute gates have inadequate safe-exit coverage.",
+  "frozen_readers": true,
+  "no_online_teacher": true,
+  "no_confirmation_access": true,
+  "no_new_performance_claim": true,
+  "max_jobs": 20,
+  "gpus_per_job": 8,
+  "cached_prefix_bitwise_parity_required": true,
+  "original_failed_results_retained": true,
+  "calibration_rule": "At each existing answer root, fit a score threshold with no observed worsening in any primary metric relative to the unchanged full answer. This is empirical development calibration, not a correctness or population guarantee.",
+  "ranking_functions": "Existing native-FIT source-correctness probes: untrained reader, same-reader LoRA, and shared encoder. No native calibration outcomes enter weight updates.",
+  "cost_forecast": "Credit only final solve and trace-identified undispatched dependency stages; ignore unfinished in-flight savings. Actual matched execution is still required."
+}

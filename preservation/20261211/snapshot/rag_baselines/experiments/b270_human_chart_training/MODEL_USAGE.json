@@ -1,0 +1,27 @@
+{
+  "first_use": "B279 order-balanced selection training; B280 frozen-representation collection",
+  "official_human_train_charts_used": 26,
+  "original_auxiliary_pool": 128,
+  "model_inputs": "Known chart bitmap plus its actual OCR passages and question. Underlying CSV tables withheld.",
+  "labels": "Official scalar answer versus a different visible same-column numeric value, with style-preserving formatting. No newly invented questions.",
+  "only_selection_adapter_weights_trained": true,
+  "base_reader_weights_unchanged": true,
+  "earlier_no_new_model_outputs_yet_field_described_preparation_time": true,
+  "subsequent_actual_rollouts": {
+    "experiment": "b283_human_chart_expert_rollouts",
+    "human_train_charts": 128,
+    "readers": [
+      "q3",
+      "q35",
+      "gemma4_e4b"
+    ],
+    "actors": [
+      "visual",
+      "text",
+      "joint"
+    ],
+    "all_actual_answers_and_primary_labels_complete": true,
+    "no_reader_weight_updates": true,
+    "no_eval_records": true
+  }
+}

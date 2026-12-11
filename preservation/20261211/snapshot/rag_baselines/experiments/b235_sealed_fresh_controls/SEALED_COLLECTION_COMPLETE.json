@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "q3": 200,
+    "q35": 200
+  },
+  "quality_not_graded": true,
+  "quality_not_unblinded": true,
+  "jobs": [
+    {
+      "job": "5810374",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "complete_counts_before": {
+        "q3": 0,
+        "q35": 0
+      }
+    }
+  ]
+}

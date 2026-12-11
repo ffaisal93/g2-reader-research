@@ -1,0 +1,24 @@
+{
+  "n": 2271,
+  "format_failures": 0,
+  "stages": {
+    "Planner": {
+      "calls": 3448,
+      "at_length": 1,
+      "percent_length": 0.029002320185614848
+    },
+    "Reasoner": {
+      "calls": 10066,
+      "at_length": 71,
+      "percent_length": 0.705344724816213
+    },
+    "Checker": {
+      "calls": 3446,
+      "at_length": 71,
+      "percent_length": 2.0603598374927454
+    }
+  },
+  "deterministic_saved_trace_counts": true,
+  "no_model_judgments_for_diagnostics": true,
+  "unix": 1796284818.7291162
+}

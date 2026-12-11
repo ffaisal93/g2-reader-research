@@ -1,0 +1,145 @@
+{
+  "families": {
+    "q3": {
+      "public": {
+        "development_check": {
+          "threshold": 0.042376378551125526,
+          "check_cases": 64,
+          "check_refined": 6,
+          "legacy_percent": [
+            15.625,
+            21.875,
+            42.1875
+          ],
+          "legacy_joint": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "legacy_full": [
+            12.5,
+            15.625,
+            39.0625
+          ],
+          "paired_source_check_cases": 46,
+          "source_percent": [
+            47.82608695652174,
+            47.82608695652174,
+            82.6086956521739
+          ],
+          "source_joint": [
+            52.17391304347826,
+            52.17391304347826,
+            82.6086956521739
+          ],
+          "source_full": [
+            45.65217391304348,
+            45.65217391304348,
+            78.26086956521739
+          ],
+          "preserves_both_protocols": false,
+          "promising": false
+        },
+        "target_B_legacy_auc": 0.565014367816092,
+        "mean_query_forward_gpu_seconds": 0.10310609793663025
+      },
+      "trained": {
+        "development_check": {
+          "threshold": 1e+30,
+          "check_cases": 64,
+          "check_refined": 0,
+          "legacy_percent": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "legacy_joint": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "legacy_full": [
+            12.5,
+            15.625,
+            39.0625
+          ],
+          "paired_source_check_cases": 46,
+          "source_percent": [
+            52.17391304347826,
+            52.17391304347826,
+            82.6086956521739
+          ],
+          "source_joint": [
+            52.17391304347826,
+            52.17391304347826,
+            82.6086956521739
+          ],
+          "source_full": [
+            45.65217391304348,
+            45.65217391304348,
+            78.26086956521739
+          ],
+          "preserves_both_protocols": true,
+          "promising": false
+        },
+        "target_B_legacy_auc": 0.4497126436781609,
+        "mean_query_forward_gpu_seconds": 0.11199682998657226
+      }
+    },
+    "q35": {
+      "public": {
+        "development_check": {
+          "threshold": 0.4533070772886276,
+          "check_cases": 64,
+          "check_refined": 6,
+          "legacy_percent": [
+            26.5625,
+            37.5,
+            40.625
+          ],
+          "legacy_joint": [
+            26.5625,
+            37.5,
+            40.625
+          ],
+          "legacy_full": [
+            25.0,
+            34.375,
+            43.75
+          ],
+          "paired_source_check_cases": 46,
+          "source_percent": [
+            67.3913043478261,
+            67.3913043478261,
+            84.78260869565217
+          ],
+          "source_joint": [
+            67.3913043478261,
+            67.3913043478261,
+            84.78260869565217
+          ],
+          "source_full": [
+            73.91304347826086,
+            71.73913043478261,
+            89.13043478260869
+          ],
+          "preserves_both_protocols": false,
+          "promising": false
+        },
+        "target_B_legacy_auc": 0.4965034965034965,
+        "mean_query_forward_gpu_seconds": 0.1373096440434456
+      },
+      "trained": {
+        "development_check": null,
+        "target_B_legacy_auc": 0.3908313908313908,
+        "mean_query_forward_gpu_seconds": 0.12576410901546478
+      }
+    }
+  },
+  "common_method_promising": false,
+  "legacy_full_validation_population_preserved": true,
+  "source_unknown_not_dropped_from_legacy_scores": true,
+  "source_coverage_explicit": true,
+  "not_untouched_evaluation": true,
+  "no_end_to_end_cost_claim": true
+}

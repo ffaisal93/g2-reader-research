@@ -1,0 +1,26 @@
+{
+  "updated_unix": 1793485153.1756306,
+  "records": [
+    {
+      "document_id": "1911.03353",
+      "pdf_identifier": "1911.03353v1",
+      "split": "confirmation",
+      "url": "https://arxiv.org/pdf/1911.03353v1",
+      "sha256": "d7f0223749333df7e7b34f7e76644389120cf1da7d006a95e338d423407ccd80",
+      "bytes": 238801,
+      "version_recovery": "Latest endpoint404; original version1 explicitly recorded."
+    },
+    {
+      "document_id": "2003.00864",
+      "pdf_identifier": "2003.00864v1",
+      "split": "confirmation",
+      "url": "https://arxiv.org/pdf/2003.00864v1",
+      "sha256": "530021d8c867fa5c1519803b0b081fbf57962c203bd1e93e2e9d86d89c3502d5",
+      "bytes": 177802,
+      "version_recovery": "Latest endpoint404; original version1 explicitly recorded."
+    }
+  ],
+  "questions_replaced": 0,
+  "model_outputs_inspected": false,
+  "reason": "Unversioned arxiv PDF404; original version1 PDF recovered with explicit provenance."
+}

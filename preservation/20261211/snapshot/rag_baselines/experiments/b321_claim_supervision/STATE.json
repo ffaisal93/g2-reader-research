@@ -1,0 +1,44 @@
+{
+  "train_jobs": [
+    "5817764",
+    "5817844",
+    "5817910"
+  ],
+  "read_only_jobs": [],
+  "phase": "matched_experiment_complete_review_results",
+  "primary": "span",
+  "expanded_limit": 20,
+  "primary_version": 2,
+  "known_cancelled_tasks": [
+    "5817764_0",
+    "5817764_1",
+    "5817764_2"
+  ],
+  "counts": {
+    "span::q3": {
+      "training_complete": true,
+      "feature_records": 432
+    },
+    "span::q35": {
+      "training_complete": true,
+      "feature_records": 432
+    },
+    "span::gemma4_e4b": {
+      "training_complete": true,
+      "feature_records": 432
+    },
+    "matched_control::q3": {
+      "training_complete": true,
+      "feature_records": 432
+    },
+    "matched_control::q35": {
+      "training_complete": true,
+      "feature_records": 432
+    },
+    "matched_control::gemma4_e4b": {
+      "training_complete": true,
+      "feature_records": 432
+    }
+  },
+  "unix": 1793540578.9045923
+}

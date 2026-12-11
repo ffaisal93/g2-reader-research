@@ -1,0 +1,18 @@
+{
+  "same_questions_for_all_three_policy_fits": true,
+  "policy_fit_input_sha256": "73c6715230c5b62bb1c0ebc050c80e1377d5a3a9ad31d5313f0c03af752bfe11",
+  "tree_training_protocol": "experiments/b327_full_information_policy/PROTOCOL.json",
+  "frozen_policy_sha256": "aab4ec8e8d512a8b34998276c5f23190fa9a00d357ad7f812f7ed582ce8f0e56",
+  "QA_weights_updated_for_new_policy": false,
+  "online_27B": false,
+  "FIT_actor_outcomes": "Actually executed; no hypothetical future-answer rewards.",
+  "CAL_selection": "Only separate source-held CAL; no target benchmark outcomes.",
+  "source_verifier": "Existing trained B309 adapter and B311/B312 readouts; not a training-free system.",
+  "historical_suite": "Previously inspected; frozen transfer, not untouched test.",
+  "policy_dataset_question_records": 368,
+  "split_counts": {
+    "fit": 234,
+    "cal": 134
+  },
+  "FIT_vs_CAL_target_groups_disjoint": true
+}

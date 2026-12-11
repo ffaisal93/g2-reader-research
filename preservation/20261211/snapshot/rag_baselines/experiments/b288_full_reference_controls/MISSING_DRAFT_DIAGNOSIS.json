@@ -1,0 +1,69 @@
+{
+  "models": {
+    "q3": {
+      "joint_unique_wins_over_both_text_and_refinement": [
+        3,
+        7,
+        2
+      ],
+      "global_target_counts": [
+        61,
+        73,
+        95
+      ],
+      "text_refine_union_upper_bound": [
+        74,
+        85,
+        104
+      ],
+      "global_metric_feasible": true,
+      "registered_per_domain_feasible": false
+    },
+    "q35": {
+      "joint_unique_wins_over_both_text_and_refinement": [
+        5,
+        6,
+        5
+      ],
+      "global_target_counts": [
+        65,
+        73,
+        99
+      ],
+      "text_refine_union_upper_bound": [
+        67,
+        77,
+        99
+      ],
+      "global_metric_feasible": true,
+      "registered_per_domain_feasible": false
+    },
+    "gemma4_e4b": {
+      "joint_unique_wins_over_both_text_and_refinement": [
+        3,
+        1,
+        3
+      ],
+      "global_target_counts": [
+        48,
+        62,
+        84
+      ],
+      "text_refine_union_upper_bound": [
+        57,
+        81,
+        90
+      ],
+      "global_metric_feasible": true,
+      "registered_per_domain_feasible": true
+    }
+  },
+  "metrics": [
+    "strict",
+    "factual",
+    "complete"
+  ],
+  "training_validation_only": true,
+  "no_router_can_exceed_componentwise_union_ceiling": true,
+  "primary_grading_limitations_remain": true
+}

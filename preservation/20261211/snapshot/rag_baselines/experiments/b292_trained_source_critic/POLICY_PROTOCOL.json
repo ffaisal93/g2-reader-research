@@ -1,0 +1,24 @@
+{
+  "rule": "Verify the observed J answer against retained original sources. If all three predicted qualities clear its threshold, return J; else optionally try independent T, verify T, and return it if adequate; otherwise use the unchanged full refinement.",
+  "thresholds": [
+    0,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    1
+  ],
+  "try_text": [
+    false,
+    true
+  ],
+  "bounds": "J threshold0 compiles to pure J. J threshold1 with no useful T compiles to ordinary full reference. T threshold0 after no J acceptance can compile to pure T. Impossible/unneeded verifier calls are removed.",
+  "same_selection_procedure_all_readers": true,
+  "selection": "Choose on metadata-selected64 only: all three global metrics at least each fixed J/T/refinement control; among profiles forecast cheaper than full reference and not quality-dominated by cheaper J/T, maximize equal Avg3 then minimize forecast GPU cost. Static controls explicitly reported, not adaptive wins.",
+  "check": "Freeze thresholds/program choice, then report the source-disjoint64-check half without refitting. Per-source-domain scores remain visible; no subgroup guarantee implied by global floors.",
+  "cost": "Counterfactual stage sums only for screening. Parallel J and SEARCH; planning stages gated until decisions. Prefix snapshot and cached suffix costs included. Matched actual warm conditional execution and independent-source confirmation still required.",
+  "no_online_teacher": true,
+  "no_eval_records": true,
+  "no_oracle_in_online_features": true,
+  "late_refined_answer_scoring": "Diagnostic only in the first primary policy; R is not an early input or a training actor."
+}

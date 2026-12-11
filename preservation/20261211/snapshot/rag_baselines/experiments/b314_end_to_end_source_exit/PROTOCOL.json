@@ -1,0 +1,16 @@
+{
+  "unix": 1793533956.924537,
+  "primary_rule": "Choose estimator and exit threshold together on134 clean CAL questions, for the actual J/T -> optionalR cascade. No source/model label enters online routing.",
+  "estimators": [
+    "direct trained source head, mean quality for ranking/minimum for adequacy",
+    "adapted difference ranker with same-feature absolute adequacy",
+    "frozen-base difference ranker with same-feature absolute adequacy"
+  ],
+  "quality_constraints": "Avg3 no lower than best fixed actor globally and in each training-only source stratum: native prose, native figure/table, human training charts. No gains-defined groups.",
+  "selection": "Macro-stratum Avg3, then fewer generated tokens, subject to generated-token budget <= always planning; no qualifying policy if infeasible. Token proxy does not include source-forward compute.",
+  "why": "Calibrating an all-four-candidate ranking component can choose a different representation from calibrating the actually deployed partial cascade. Enlarged CAL also changes stratum proportions. Robust constraints avoid silently trading one training stratum for another.",
+  "old_check_is_development_only": true,
+  "new_source_role_qwen_fit_still_running": true,
+  "independent_reserve_not_consumed": true,
+  "source_code_sha256": "d456f1e0a0b4003fce8b5ca442026639c0c5a3439b33cc2104c50d5020fbaf32"
+}

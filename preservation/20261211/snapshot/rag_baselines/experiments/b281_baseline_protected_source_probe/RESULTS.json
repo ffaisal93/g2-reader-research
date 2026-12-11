@@ -1,0 +1,215 @@
+{
+  "models": {
+    "q3": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          15.625,
+          28.125,
+          34.375
+        ],
+        "text": [
+          21.875,
+          28.125,
+          43.75
+        ],
+        "training_default": [
+          21.875,
+          28.125,
+          43.75
+        ],
+        "guarded_probe": [
+          28.125,
+          40.625,
+          46.875
+        ]
+      },
+      "avg3": {
+        "joint": 26.041666666666668,
+        "text": 31.25,
+        "training_default": 31.25,
+        "guarded_probe": 38.54166666666667
+      },
+      "default": "text",
+      "threshold": 0.0,
+      "compiled_static_default": false,
+      "check_overrides": 8,
+      "nested_fit_folds": [
+        {
+          "alpha": 1.0,
+          "default": "text"
+        },
+        {
+          "alpha": 0.1,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        }
+      ],
+      "cv_baseline_counts": [
+        6,
+        9,
+        16
+      ],
+      "cv_selected_counts": [
+        6,
+        10,
+        18
+      ],
+      "cv_selected_overrides": 12,
+      "no_check_parameter_selection": true
+    },
+    "q35": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          12.5,
+          34.375,
+          50.0
+        ],
+        "text": [
+          25.0,
+          37.5,
+          59.375
+        ],
+        "training_default": [
+          25.0,
+          37.5,
+          59.375
+        ],
+        "guarded_probe": [
+          25.0,
+          37.5,
+          59.375
+        ]
+      },
+      "avg3": {
+        "joint": 32.29166666666667,
+        "text": 40.625,
+        "training_default": 40.625,
+        "guarded_probe": 40.625
+      },
+      "default": "text",
+      "threshold": null,
+      "compiled_static_default": true,
+      "check_overrides": 0,
+      "nested_fit_folds": [
+        {
+          "alpha": 0.1,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        },
+        {
+          "alpha": 0.01,
+          "default": "text"
+        },
+        {
+          "alpha": 1.0,
+          "default": "text"
+        }
+      ],
+      "cv_baseline_counts": [
+        8,
+        12,
+        16
+      ],
+      "cv_selected_counts": [
+        8,
+        12,
+        16
+      ],
+      "cv_selected_overrides": 0,
+      "no_check_parameter_selection": true
+    },
+    "gemma4_e4b": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          12.5,
+          56.25,
+          18.75
+        ],
+        "text": [
+          9.375,
+          59.375,
+          15.625
+        ],
+        "training_default": [
+          12.5,
+          56.25,
+          18.75
+        ],
+        "guarded_probe": [
+          12.5,
+          56.25,
+          21.875
+        ]
+      },
+      "avg3": {
+        "joint": 29.166666666666668,
+        "text": 28.125,
+        "training_default": 29.166666666666668,
+        "guarded_probe": 30.208333333333332
+      },
+      "default": "joint",
+      "threshold": 0.07551204925280328,
+      "compiled_static_default": false,
+      "check_overrides": 6,
+      "nested_fit_folds": [
+        {
+          "alpha": 1.0,
+          "default": "joint"
+        },
+        {
+          "alpha": 1.0,
+          "default": "joint"
+        },
+        {
+          "alpha": 1.0,
+          "default": "joint"
+        },
+        {
+          "alpha": 1.0,
+          "default": "joint"
+        },
+        {
+          "alpha": 1.0,
+          "default": "joint"
+        }
+      ],
+      "cv_baseline_counts": [
+        7,
+        16,
+        14
+      ],
+      "cv_selected_counts": [
+        8,
+        17,
+        14
+      ],
+      "cv_selected_overrides": 5,
+      "no_check_parameter_selection": true
+    }
+  },
+  "development_hypothesis_after_B280_check": true,
+  "not_fresh_confirmation": true,
+  "no_actual_serving_or_quality_guarantee": true,
+  "baseline_protection_is_empirical_training_constraint_not_RL_theorem": true
+}

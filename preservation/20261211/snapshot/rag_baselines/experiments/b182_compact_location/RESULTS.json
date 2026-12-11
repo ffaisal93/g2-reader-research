@@ -1,0 +1,69 @@
+{
+  "models": {
+    "q35": {
+      "scores": {
+        "original": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 46.875
+        },
+        "compact": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 46.875
+        },
+        "compact_and_evidence_boundary": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 46.875
+        }
+      },
+      "paired_quality": {
+        "compact": {
+          "delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "harms": [
+            0,
+            0,
+            0
+          ]
+        },
+        "compact_and_evidence_boundary": {
+          "delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            1,
+            0
+          ],
+          "harms": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "identical_selected_page_sets": 15,
+      "paired_locator_mean_gpu_seconds": {
+        "original": 3.5665825328826903,
+        "compact": 5.598020921707153
+      },
+      "locator_gpu_saving_percent": -56.95756007593502
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "whole_program_confirmation_still_required": true,
+  "verified_cost_and_quality_success": false
+}

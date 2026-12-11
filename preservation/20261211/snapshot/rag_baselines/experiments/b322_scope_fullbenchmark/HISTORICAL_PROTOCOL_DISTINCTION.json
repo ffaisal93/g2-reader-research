@@ -1,0 +1,28 @@
+{
+  "unix": 1793569893.1784222,
+  "reporting_correction_only": true,
+  "historical_results_unchanged": true,
+  "native_frozen_measurements_unchanged": true,
+  "old_q3_avg3": {
+    "visual": 47.69,
+    "text": 44.12,
+    "fusion": 54.95,
+    "dr_visual": 56.03,
+    "dr_visual_text": 57.76
+  },
+  "new_q3_avg3": {
+    "visual": 48.06,
+    "text": 47.44,
+    "fusion1000": 55.17,
+    "dr_visual": 54.65,
+    "dr_visual_text": null,
+    "scope": 59.11
+  },
+  "verified_differences": [
+    "Historical vLLM/FP16 Qwen execution versus native HF/BF16/SDPA rerun.",
+    "Text baseline changed from modality-adjusted historical direct prompt to B183 BASE prompt and different chunk formatting.",
+    "Matched VisDoM adds image IDs and ranked document/chunk fields; historical VisDoM uses bare images and raw text passages.",
+    "Original B116+text missing-only supplement is not an arm in B322."
+  ],
+  "causal_limit": "No controlled ablation isolates the contribution of backend, dtype, formatting or regrading. Same2271 questions and named checkpoints do not imply identical execution."
+}

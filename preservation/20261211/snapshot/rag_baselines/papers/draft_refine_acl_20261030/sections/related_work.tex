@@ -1,0 +1,31 @@
+\section{Related Work}
+\paragraph{Retrieval over visually rich documents.}
+Retrieval-augmented generation conditions an answer generator on external evidence \citep{lewis2020rag}. Visual document retrieval additionally preserves layout and non-text elements. ColPali demonstrates page-image retrieval with vision--language representations and late interaction \citep{faysse2025colpali}. Our experiments reuse a frozen ColQwen2 retrieval path rather than proposing a new retriever. VisDoM combines a visual reader, textual reader, and fusion stage \citep{suri-etal-2025-visdom}. It is the principal comparison because it addresses the same multimodal evidence problem. Our baseline is an adaptation with shared dataset-independent instructions and small open checkpoints; its scores must not be presented as the original paper's reported results.
+
+\paragraph{Refinement and deciding when to revise.}
+Self-Refine generates feedback and iteratively revises an initial output \citep{madaan2023selfrefine}. ART explicitly studies whether a model should refine an answer and whether to trust the refinement \citep{shridhar-etal-2024-art}. These works make a broad claim of novelty for draft revision inappropriate. Our focus is narrower: revision from retrieved document pages and text chunks, where localization, visual bindings, and completeness interact. The draft is not critiqued solely through introspection: a separate grounding call rereads selected images, while textual retrieval can expose supplementary facts.
+
+\paragraph{Confidence and selective computation.}
+Language-model cascades study deferral using token uncertainty and internal
+representations \citep{gupta2024cascades}. Self-REF learns confidence tokens
+from error feedback for downstream routing \citep{chuang2025selfref}.
+These results motivate answer-conditioned continuation decisions rather than
+assuming that question complexity alone determines when more computation
+helps. Learning a head over a frozen reader's states differs from training
+confidence-token behavior in the reader itself. Both approaches require
+measured controller overhead and a strong full-computation reference.
+
+\paragraph{Learning restricted action policies.}
+Offline multi-action policy learning studies budget-constrained decisions
+within restricted classes such as small trees \citep{zhou2018offlinepolicy}.
+This motivates learning the action rule directly rather than selecting
+actions through independently fitted outcome predictors. Our FIT collection
+actually executes every candidate actor, providing full feedback under the
+fixed offline judge. We therefore optimize realized quality--cost utility
+directly and do not need a propensity model for missing actor outcomes.
+The source-aware inference state, conditional execution graph, and measured
+document-QA tradeoffs are our application; a small policy tree itself is
+not a novel contribution.
+
+\paragraph{Small-model evaluation.}
+Qwen3-VL provides a family of multimodal checkpoints at several parameter scales \citep{bai2025qwen3vl}. We use model families as controlled backbones, not as interchangeable readers with guaranteed relative strength. The cross-family results explicitly include weak and unstable cases. More complete comparisons to recent visual-document agents and compute-matched refinement baselines remain necessary before a strong submission-level novelty or efficiency claim can be established.

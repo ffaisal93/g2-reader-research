@@ -1,0 +1,139 @@
+{
+  "status": "complete",
+  "generation_arrays": [
+    {
+      "id": "5778231",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "generation_attempts": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1
+  },
+  "judge_arrays": [
+    {
+      "id": "5778317",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "judge_attempts": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 1
+  },
+  "job_limit": 20,
+  "scope": "five configurations x two model families x 2271 questions",
+  "final_tables": "four selected model-specific comparisons, short method names, shared 512-token text/solver limits",
+  "updated_unix": 1793137504.5379455,
+  "predictions": {
+    "q3": {
+      "b47draft_visual512": 2271,
+      "b47draft_text512": 2271,
+      "b47draft_aware512": 2271,
+      "b108_base512": 2271,
+      "b108_b47512": 2271
+    },
+    "q35": {
+      "b47draft_visual512": 2271,
+      "b47draft_text512": 2271,
+      "b47draft_aware512": 2271,
+      "b108_base512": 2271,
+      "b108_b47512": 2271
+    }
+  },
+  "judgments": {
+    "q3": {
+      "b47draft_visual512": 2271,
+      "b47draft_text512": 2271,
+      "b47draft_aware512": 2271,
+      "b108_base512": 2271,
+      "b108_b47512": 2271
+    },
+    "q35": {
+      "b47draft_visual512": 2271,
+      "b47draft_text512": 2271,
+      "b47draft_aware512": 2271,
+      "b108_base512": 2271,
+      "b108_b47512": 2271
+    }
+  },
+  "active_user_jobs": 18,
+  "completed_unix": 1793137504.5379438
+}

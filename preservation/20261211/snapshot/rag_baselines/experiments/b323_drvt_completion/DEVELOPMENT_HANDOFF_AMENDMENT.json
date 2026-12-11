@@ -1,0 +1,9 @@
+{
+  "unix": 1793571849.802337,
+  "old_sha256": "d277ec2d581851035a06946dbee6c2d0e20df10653fde50ecc87bdeda5d62ccc",
+  "new_sha256": "7115f7a6de8e260a5c15ede5571bb381441c7dcf697a19ce94ab90a6767967f2",
+  "scheduling_only": true,
+  "all_QA_and_grading_prompts_unchanged": true,
+  "action": "After complete DR-VT report, allocation-end callback starts already-audited clean-development preflight. This survives frontend daemon exit.",
+  "max_expanded_jobs": 20
+}

@@ -1,0 +1,32 @@
+{
+  "paper_tab": {
+    "csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/question_csv/paper_tab.csv",
+    "mineru_dir": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/mineru/paper_tab",
+    "key": "q_id",
+    "docs_col": "documents"
+  },
+  "feta_tab": {
+    "csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/question_csv/feta_tab.csv",
+    "mineru_dir": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/mineru/feta_tab",
+    "key": "q_id",
+    "docs_col": "documents"
+  },
+  "spiqa": {
+    "csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/question_csv/spiqa.csv",
+    "mineru_dir": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/mineru/spiqa",
+    "key": "q_id",
+    "docs_col": "documents"
+  },
+  "scgqa": {
+    "csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/question_csv/scgqa.csv",
+    "mineru_dir": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/mineru/scgqa",
+    "key": "q_id",
+    "docs_col": "documents"
+  },
+  "slidevqa": {
+    "csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/question_csv/slidevqa.csv",
+    "mineru_dir": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b338_g2_author_qwen3vl32b/mineru/slidevqa",
+    "key": "q_id",
+    "docs_col": "documents"
+  }
+}

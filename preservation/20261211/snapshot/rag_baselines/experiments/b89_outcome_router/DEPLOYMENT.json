@@ -1,0 +1,55 @@
+{
+  "name": "b89_best_model_specific_router",
+  "evaluation_records": 1514,
+  "selection_priority": [
+    "strict_correctness",
+    "factual_correctness",
+    "completeness",
+    "fewer_b82_calls"
+  ],
+  "qwen3_2b": {
+    "router": "b88_taxonomy_derived_plus_output_guard",
+    "input": "question_text",
+    "models": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b88_taxonomy_router/results/qwen3/models",
+    "route_to_b82_when": "terminal_operation in {arithmetic,counting_aggregation} OR (answer_cardinality == pair AND terminal_operation in {mixed,explanation})",
+    "post_generation_guard": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b83_guarded_router/policy.py:reject_b82_output",
+    "fallback": "b47",
+    "full1514": {
+      "routed_b82": 197,
+      "strict_correct": 677,
+      "factually_correct": 808,
+      "complete": 1093
+    }
+  },
+  "qwen35_2b": {
+    "router": "b89_cost_sensitive_outcome_router_plus_output_guard",
+    "input": "question_text",
+    "embedding_model": "/lustre/orion/lrn088/scratch/faisalf/models/bge-base-en-v1.5",
+    "taxonomy_models": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b88_taxonomy_router/results/qwen3/models",
+    "outcome_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b89_outcome_router/results/qwen35_router.joblib",
+    "feature_order": [
+      "bge_embedding",
+      "planning_structure_predict_proba",
+      "answer_cardinality_predict_proba",
+      "terminal_operation_predict_proba",
+      "specialist_eligible_predict_proba"
+    ],
+    "route_score": "P(win) - 1.5 * P(harm)",
+    "route_threshold": -0.11277003225765014,
+    "post_generation_guard": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b83_guarded_router/policy.py:reject_b82_output",
+    "fallback": "b47",
+    "full1514": {
+      "routed_b82": 1185,
+      "strict_correct": 762,
+      "factually_correct": 878,
+      "complete": 1124
+    }
+  },
+  "training_leakage_control": {
+    "final1514_used_for_model_fit": false,
+    "final1514_used_for_threshold_selection": false,
+    "b89_real_seed_questions": 285,
+    "b89_teacher_validated_synthetic_questions": 514,
+    "b89_total_outcome_training_questions": 799
+  }
+}

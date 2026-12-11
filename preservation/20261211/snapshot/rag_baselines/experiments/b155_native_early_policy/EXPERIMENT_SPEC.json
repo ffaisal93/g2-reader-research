@@ -1,0 +1,54 @@
+{
+  "hypothesis": "A source-supported correctness gate before evidence acquisition can preserve quality and save meaningful compute on native full-PDF inputs.",
+  "data": {
+    "new_native_fit": 512,
+    "native_calibration": 128,
+    "fresh_confirmation": 200,
+    "all_splits_figure_prose_balanced": true,
+    "fresh_confirmation_all_human_references": true,
+    "training_half_human_half_public_synthetic_references": true
+  },
+  "gate_input": "Question, actual visual draft, retrieved visual document provenance, and five raw text chunks restricted to retrieved visual documents. No gold document or evidence page is used.",
+  "gate_target": "KEEP only for a complete correct draft with source-supported facts; otherwise continue the unchanged full program.",
+  "generation_policy": "Same fixed base readers and output budgets; one same-family text-only classification forward. Start other branch in parallel, cancel it on KEEP; every in-flight token/prefill and rejected decision charged.",
+  "no_online_27b": true,
+  "teacher_use": "Offline labels, source-support checks, and optional verified minimal wrong drafts from FIT only.",
+  "calibration_priority": "High-precision correct supported exits, rather than offsetting wrong exits with unrelated gains.",
+  "success_criterion_unchanged": "Each quality metric within1pp of reference; >=5% actual GPU saving with positive lower95%CI and positive latency-saving lower95%CI; separate paired sensitivity and cheap controls.",
+  "new_confirmation_selection": "Reserved before any new development model outcomes. First failed200 sources and all prior sources excluded.",
+  "reader_weights_updated": false,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "supervision": "Pooled actual nonempty prefixes from the three models on the same512 native FIT questions. KEEP iff all3 primary answer metrics are true and an offline source checker supplies literal valid citations from gate passages. Every family trains on the same deduplicated FIT examples.",
+  "policy_training": {
+    "epoch": 1,
+    "lora_rank": 4,
+    "lora_alpha": 8,
+    "learning_rate": 0.0001,
+    "targets": "Every decoder linear projection, including Qwen3.5 hybrid gates; vision and base reading weights frozen",
+    "loss": "A/B discriminative class-balanced CE; weights N_fit/(2*class_count)",
+    "seed": 155,
+    "policy_input_token_limit": 16384,
+    "input_truncation": "Never silently truncate support evidence",
+    "memory": "Non-reentrant gradient checkpointing during training only; no source truncation, one actual example/GPU."
+  },
+  "threshold_selection": "Native calibration128 only: largest coverage with zero observed unsafe KEEP (incorrect/incomplete/nonfactual/unsupported). Compare prompt-only and trained gate under the same rule. Ties: cheaper measured forward, then no adapter. Empirical precision only, no population guarantee.",
+  "cheap_controls": [
+    "Identical prefix alone",
+    "Direct visual512",
+    "Global text512",
+    "Source-aligned text512",
+    "Full VisDoM fusion"
+  ],
+  "fixed_reference_profiles": {
+    "q3": "fusion, visual512/text512/fusion1000",
+    "q35": "preserving full route: direct256/search160/locate192/visual_ground320/text512/solve512",
+    "gemma4_e4b": "fusion, visual512/text512/fusion1000"
+  },
+  "cost_scope": "Actual active generation/classification GPU intervals; canceled overlap charged. CPU and switching included in response time. Common upstream visual retrieval and ingestion excluded. Two resident GPU replicas; no allocated-billing, energy, FLOPs, or shared-pool throughput claim.",
+  "choice_timestamp_unix": 1793434276.7684124,
+  "new_development_model_answers_exist": false
+}

@@ -1,0 +1,61 @@
+model,system,strict,factual,complete,average
+Qwen3.5-0.8B,Base direct,28.80,41.83,50.37,40.33
+Qwen3.5-0.8B,Text-only RAG,20.21,30.16,39.54,29.97
+Qwen3.5-0.8B,VisDoM — base reader,31.70,41.39,57.86,43.65
+Qwen3.5-0.8B,B116 visual-only,36.99,48.48,58.74,48.07
+Qwen3.5-0.8B,B116 + text,35.18,47.73,56.45,46.46
+Qwen3-VL-2B,Base direct,36.50,47.51,59.05,47.69
+Qwen3-VL-2B,Text-only RAG,33.60,42.40,56.36,44.12
+Qwen3-VL-2B,VisDoM — base reader,43.99,54.82,66.05,54.95
+Qwen3-VL-2B,B116 visual-only,44.65,51.48,71.95,56.03
+Qwen3-VL-2B,B116 + text,45.40,51.92,75.96,57.76
+Qwen3.5-2B,Base direct,41.08,52.18,60.28,51.18
+Qwen3.5-2B,Text-only RAG,28.93,40.73,49.32,39.66
+Qwen3.5-2B,VisDoM — base reader,46.24,53.81,63.85,54.63
+Qwen3.5-2B,B116 visual-only,50.95,57.73,76.53,61.73
+Qwen3.5-2B,B116 + text,49.05,56.54,75.52,60.37
+Qwen2.5-VL-3B,Base direct,43.42,56.32,64.95,54.90
+Qwen2.5-VL-3B,Text-only RAG,32.80,46.81,54.87,44.83
+Qwen2.5-VL-3B,VisDoM — base reader,39.15,48.88,67.72,51.92
+Qwen2.5-VL-3B,B116 visual-only,43.42,54.78,68.08,55.42
+Qwen2.5-VL-3B,B116 + text,43.37,55.04,66.75,55.06
+Qwen3-VL-4B,Base direct,52.80,62.04,73.84,62.89
+Qwen3-VL-4B,Text-only RAG,44.47,52.71,64.29,53.82
+Qwen3-VL-4B,VisDoM — base reader,57.29,66.53,74.33,66.05
+Qwen3-VL-4B,B116 visual-only,54.82,63.06,75.91,64.60
+Qwen3-VL-4B,B116 + text,57.33,65.08,79.26,67.22
+Qwen3.5-4B,Base direct,51.43,69.09,65.26,61.93
+Qwen3.5-4B,Text-only RAG,38.66,53.63,56.32,49.54
+Qwen3.5-4B,VisDoM — base reader,61.38,69.62,76.49,69.16
+Qwen3.5-4B,B116 visual-only,58.61,67.64,76.13,67.46
+Qwen3.5-4B,B116 + text,61.38,68.96,81.29,70.54
+Qwen3.5-9B,Base direct,53.50,72.57,66.80,64.29
+Qwen3.5-9B,Text-only RAG,43.46,59.58,62.04,55.03
+Qwen3.5-9B,VisDoM — base reader,63.63,72.17,78.16,71.32
+Qwen3.5-9B,B116 visual-only,64.38,71.38,82.08,72.61
+Qwen3.5-9B,B116 + text,65.96,71.91,84.54,74.14
+Ministral-3-3B,Base direct,51.78,62.09,71.42,61.76
+Ministral-3-3B,Text-only RAG,39.54,47.82,62.97,50.11
+Ministral-3-3B,VisDoM — base reader,52.71,59.93,74.99,62.54
+Ministral-3-3B,B116 visual-only,53.46,60.55,76.71,63.57
+Ministral-3-3B,B116 + text,53.94,60.11,78.47,64.17
+SmolVLM2-2.2B,Base direct,27.30,37.08,59.27,41.22
+SmolVLM2-2.2B,Text-only RAG,3.13,20.78,6.87,10.26
+SmolVLM2-2.2B,VisDoM — base reader,8.15,21.58,26.90,18.88
+SmolVLM2-2.2B,B116 visual-only,27.61,39.50,54.43,40.51
+SmolVLM2-2.2B,B116 + text,24.97,35.40,52.75,37.71
+Gemma-3-4B,Base direct,21.93,34.57,43.90,33.47
+Gemma-3-4B,Text-only RAG,28.05,41.04,49.23,39.44
+Gemma-3-4B,VisDoM — base reader,25.23,33.91,50.02,36.39
+Gemma-3-4B,B116 visual-only,22.46,34.52,46.24,34.40
+Gemma-3-4B,B116 + text,22.59,33.38,47.25,34.40
+Gemma-4-E4B,Base direct,29.63,49.27,49.23,42.71
+Gemma-4-E4B,Text-only RAG,34.79,60.15,46.76,47.23
+Gemma-4-E4B,VisDoM — base reader,50.37,66.05,63.98,60.14
+Gemma-4-E4B,B116 visual-only,31.18,51.78,50.02,44.33
+Gemma-4-E4B,B116 + text,40.07,57.20,59.49,52.25
+InternVL3.5-4B,Base direct,3.65,11.36,7.18,7.40
+InternVL3.5-4B,Text-only RAG,2.69,10.61,3.48,5.59
+InternVL3.5-4B,VisDoM — base reader,1.14,3.04,1.81,2.00
+InternVL3.5-4B,B116 visual-only,3.92,15.81,7.71,9.14
+InternVL3.5-4B,B116 + text,3.48,15.41,7.71,8.87

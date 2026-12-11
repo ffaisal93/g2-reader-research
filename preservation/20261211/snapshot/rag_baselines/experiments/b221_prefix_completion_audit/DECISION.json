@@ -1,0 +1,7 @@
+{
+  "created_unix": 1793493184.880768,
+  "decision": "No expanded prefix-completion training from this pilot.",
+  "reason": "Training-only oracle found zero earlier safe prefixes on Q3 and two of16 on Q35, no primary quality improvement. This does not establish enough general opportunity for a new learned stopper.",
+  "gold_oracle_not_deployable": true,
+  "confirmation_used": false
+}

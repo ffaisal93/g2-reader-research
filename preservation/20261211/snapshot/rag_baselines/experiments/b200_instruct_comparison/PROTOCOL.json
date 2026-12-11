@@ -1,0 +1,30 @@
+{
+  "created_unix": 1793485009.2162178,
+  "families": {
+    "q3": {
+      "prefer_joint": 412,
+      "prefer_full": 91,
+      "identical_skipped": 9,
+      "order_augmented_examples": 1006,
+      "sha256": "fb6d1ef89a1a3d4664e21a0cde363e603463a3c63fd632942d99d6f5e5d3a5be"
+    },
+    "q35": {
+      "prefer_joint": 424,
+      "prefer_full": 87,
+      "identical_skipped": 1,
+      "order_augmented_examples": 1022,
+      "sha256": "00a21f5ec6f53774c746f61d837880e28afd7356355f9a78d9cc80c20f21a66c"
+    }
+  },
+  "backbones": "Public frozen Qwen3-VL-2B and Qwen3.5-2B; no historical B47/B98 weights",
+  "purpose": "Learn a short comparator using an instruction-capable prior after the non-instruction encoder failed.",
+  "epoch": 1,
+  "lora_rank": 16,
+  "learning_rate": 5e-05,
+  "all_language_attention_and_DeltaNet_gate_targets": true,
+  "thinking": false,
+  "confirmation_loaded": false,
+  "online_teacher": false,
+  "training_references_never_in_model_input": true,
+  "screen_only": true
+}

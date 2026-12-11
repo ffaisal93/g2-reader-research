@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "suite": "complete1514",
+  "judge": "Qwen3.5-27B",
+  "router": "B88 predicted taxonomy; derived_specialist_eligible",
+  "output_guard": false,
+  "adapters_used": false,
+  "branches": {
+    "direct": "unadapted visual base-model answer",
+    "prompt_roles": "unadapted model running B82/B83 search-locate-ground-solve prompts"
+  },
+  "systems": {
+    "qwen3_2b": {
+      "records": 1514,
+      "exact_match_count": 109,
+      "exact_match_rate": 0.07199471598414796,
+      "word_f1": 0.22155623710461841,
+      "strict_count": 567,
+      "strict_rate": 0.37450462351387054,
+      "factual_count": 698,
+      "factual_rate": 0.4610303830911493,
+      "complete_count": 940,
+      "complete_rate": 0.6208718626155878,
+      "by_dataset": {
+        "paper_tab": {
+          "records": 377,
+          "exact_match_count": 6,
+          "exact_match_rate": 0.015915119363395226,
+          "word_f1": 0.19006642728714204,
+          "strict_count": 97,
+          "strict_rate": 0.2572944297082228,
+          "factual_count": 134,
+          "factual_rate": 0.35543766578249336,
+          "complete_count": 171,
+          "complete_rate": 0.4535809018567639
+        },
+        "slidevqa": {
+          "records": 551,
+          "exact_match_count": 98,
+          "exact_match_rate": 0.17785843920145192,
+          "word_f1": 0.23245464362357632,
+          "strict_count": 252,
+          "strict_rate": 0.4573502722323049,
+          "factual_count": 304,
+          "factual_rate": 0.5517241379310345,
+          "complete_count": 360,
+          "complete_rate": 0.6533575317604355
+        },
+        "spiqa": {
+          "records": 586,
+          "exact_match_count": 5,
+          "exact_match_rate": 0.008532423208191127,
+          "word_f1": 0.23156756186441843,
+          "strict_count": 218,
+          "strict_rate": 0.3720136518771331,
+          "factual_count": 260,
+          "factual_rate": 0.44368600682593856,
+          "complete_count": 409,
+          "complete_rate": 0.6979522184300341
+        }
+      },
+      "route_counts": {
+        "direct": 1292,
+        "prompt_roles": 222
+      }
+    },
+    "qwen35_2b": {
+      "records": 1514,
+      "exact_match_count": 80,
+      "exact_match_rate": 0.052840158520475564,
+      "word_f1": 0.1939302184947345,
+      "strict_count": 618,
+      "strict_rate": 0.4081902245706737,
+      "factual_count": 763,
+      "factual_rate": 0.5039630118890357,
+      "complete_count": 892,
+      "complete_rate": 0.5891677675033025,
+      "by_dataset": {
+        "paper_tab": {
+          "records": 377,
+          "exact_match_count": 2,
+          "exact_match_rate": 0.005305039787798408,
+          "word_f1": 0.1663778281141787,
+          "strict_count": 109,
+          "strict_rate": 0.2891246684350133,
+          "factual_count": 170,
+          "factual_rate": 0.4509283819628647,
+          "complete_count": 171,
+          "complete_rate": 0.4535809018567639
+        },
+        "slidevqa": {
+          "records": 551,
+          "exact_match_count": 76,
+          "exact_match_rate": 0.13793103448275862,
+          "word_f1": 0.19653834517753305,
+          "strict_count": 235,
+          "strict_rate": 0.426497277676951,
+          "factual_count": 268,
+          "factual_rate": 0.4863883847549909,
+          "complete_count": 299,
+          "complete_rate": 0.542649727767695
+        },
+        "spiqa": {
+          "records": 586,
+          "exact_match_count": 2,
+          "exact_match_rate": 0.0034129692832764505,
+          "word_f1": 0.2092035518927681,
+          "strict_count": 274,
+          "strict_rate": 0.46757679180887374,
+          "factual_count": 325,
+          "factual_rate": 0.5546075085324232,
+          "complete_count": 422,
+          "complete_rate": 0.7201365187713311
+        }
+      },
+      "route_counts": {
+        "direct": 1292,
+        "prompt_roles": 222
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "training_only": true,
+  "question_id": "ne2_52e57ef0f63c5f02f7427406",
+  "target_document": "2303.07747",
+  "target_absent_from_five_visual_pages": true,
+  "target_absent_from_global_and_aligned_top5_chunks": true,
+  "joint_answer_entity": "SAKE",
+  "trusted_training_reference": "LoG-CAN",
+  "refinement": "Abstention after visual grounding found unrelated material.",
+  "primary_scores_unchanged": true,
+  "interpretation": "The completeness loss is not loss of a correct draft fact. It is a wrong complete-form answer becoming an abstention. No prompt change is made to force preservation of that unsupported answer."
+}

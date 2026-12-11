@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Learn continuation value from already-generated question, candidate, rationale and cheap metadata, with no extra neural forward.",
+  "fit_question_pool": 512,
+  "development_questions": 128,
+  "fresh_confirmation_used": false,
+  "no_new_questions_or_teacher_labels": true,
+  "vocabulary_and_scaler_fit_within_each_source_grouped_cv_fold": true,
+  "classifier": "L2 logistic regression; class balanced; C in [.01,.1,1,10], chosen by FIT paper-grouped log loss",
+  "inference_features": "Question + candidate + raw root generation; the 11 existing metadata features; no source-prefill logits, gold/reference/future answers, or target paper IDs",
+  "no_online_teacher_or_model_call": true,
+  "success_demonstrated": false
+}

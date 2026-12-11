@@ -1,0 +1,28 @@
+{
+  "scope": "training-only dual-rubric confidence and value-of-evidence controllers; new81 test remains untouched",
+  "training_questions": 470,
+  "fit": 384,
+  "calibration": 86,
+  "candidate_objectives": [
+    "gain: minimum first-minus-full gain over all3 metrics under both frozen rubrics",
+    "confidence: first answer fully correct,factual and complete under both frozen rubrics"
+  ],
+  "candidate_forms": "same13 forms/regularizations per objective, same bank for every family",
+  "selection": "zero observed any-metric calibration harm under BOTH rubrics, then maximum measured branch GPU seconds saved; normalized grouped-CV error breaks ties",
+  "no_new_model_calls_at_inference": true,
+  "no_model_name_or_taxonomy_rules": true,
+  "quality_and_cost_targets_unchanged": true,
+  "new81_results_used": false,
+  "old73_labels_used_for_fit_or_calibration": false,
+  "primary_teacher": "same frozen single-answer primary rubric; exact question-answer cache reuse",
+  "secondary_teacher": "frozen blinded paired rubric; all changed pairs, no route labels",
+  "no_arbitrary_metric_reward_weights": true,
+  "additional_text_only_control": {
+    "declared_before_inspecting_new81_quality_scores": true,
+    "teacher_grading_separate_from_frozen570_primary_requests": true,
+    "token_cap": 512,
+    "inference": "original-question BM25top5, one answer-only call, no images",
+    "controls_do_not_change_controller": true,
+    "unix": 1793418252.9754548
+  }
+}

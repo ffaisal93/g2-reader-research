@@ -1,0 +1,553 @@
+{
+  "families": {
+    "q3": {
+      "selected_profile": "legacy",
+      "profiles": {
+        "legacy": {
+          "feasible": true,
+          "selected_model": {
+            "kind": "uncertainty",
+            "learner": "trees",
+            "balanced": true,
+            "fit_oof_selected_gain_sum": 37,
+            "fit_oof_selected_routes": 142,
+            "mse": 0.22807297336750418
+          },
+          "trials": [
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 28,
+              "fit_oof_selected_routes": 102,
+              "mse": 0.22565731023745875
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 26,
+              "fit_oof_selected_routes": 96,
+              "mse": 0.2617923601194561
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 28,
+              "fit_oof_selected_routes": 95,
+              "mse": 0.21879890401776647
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 37,
+              "fit_oof_selected_routes": 142,
+              "mse": 0.22807297336750418
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 13,
+              "fit_oof_selected_routes": 59,
+              "mse": 0.23478836989739052
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 18,
+              "fit_oof_selected_routes": 156,
+              "mse": 0.2571669884800947
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 23,
+              "fit_oof_selected_routes": 56,
+              "mse": 0.2342455076177147
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 21,
+              "fit_oof_selected_routes": 49,
+              "mse": 0.2931835403904814
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 26,
+              "fit_oof_selected_routes": 131,
+              "mse": 0.2189197495046179
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 25,
+              "fit_oof_selected_routes": 181,
+              "mse": 0.22648219639068393
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 0,
+              "fit_oof_selected_routes": 0,
+              "mse": 0.2287340901324758
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 26,
+              "fit_oof_selected_routes": 151,
+              "mse": 0.24621922836805135
+            }
+          ],
+          "threshold": 0.15770383205507138,
+          "continue_cases": 7,
+          "joint_quality_percent": [
+            23.4375,
+            38.28125,
+            42.1875
+          ],
+          "adaptive_quality_percent": [
+            24.21875,
+            39.0625,
+            43.75
+          ],
+          "delta_vs_joint_counts": [
+            1,
+            1,
+            2
+          ],
+          "calibration_gain_sum": 4,
+          "forecast_gpu_seconds": 989.8109876470565,
+          "forecast_latency_seconds": 983.4652503700927,
+          "forecast_gpu_saving_vs_legacy_percent": 78.14049216403382,
+          "forecast_latency_saving_vs_legacy_percent": 67.70099283327237,
+          "forecast_gpu_saving_vs_profile_percent": 78.14049216403382,
+          "forecast_latency_saving_vs_profile_percent": 67.70099283327237,
+          "actual_serving_not_done": true
+        },
+        "reuse": {
+          "feasible": true,
+          "selected_model": {
+            "kind": "uncertainty",
+            "learner": "ridge",
+            "balanced": true,
+            "fit_oof_selected_gain_sum": 73,
+            "fit_oof_selected_routes": 256,
+            "mse": 0.1877372227862991
+          },
+          "trials": [
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 69,
+              "fit_oof_selected_routes": 245,
+              "mse": 0.1734980168563979
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 73,
+              "fit_oof_selected_routes": 256,
+              "mse": 0.1877372227862991
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 61,
+              "fit_oof_selected_routes": 153,
+              "mse": 0.17200617459549716
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 64,
+              "fit_oof_selected_routes": 151,
+              "mse": 0.18792749445117352
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 40,
+              "fit_oof_selected_routes": 226,
+              "mse": 0.18331374746727014
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 54,
+              "fit_oof_selected_routes": 214,
+              "mse": 0.21150899807270165
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 50,
+              "fit_oof_selected_routes": 233,
+              "mse": 0.18229251570938013
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 52,
+              "fit_oof_selected_routes": 198,
+              "mse": 0.21981076396577479
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 48,
+              "fit_oof_selected_routes": 98,
+              "mse": 0.17289391858743075
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 55,
+              "fit_oof_selected_routes": 249,
+              "mse": 0.18583074935766616
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 50,
+              "fit_oof_selected_routes": 228,
+              "mse": 0.18194302131057302
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 46,
+              "fit_oof_selected_routes": 189,
+              "mse": 0.21586203971908194
+            }
+          ],
+          "threshold": 0.21791111462206222,
+          "continue_cases": 20,
+          "joint_quality_percent": [
+            23.4375,
+            38.28125,
+            42.1875
+          ],
+          "adaptive_quality_percent": [
+            23.4375,
+            39.0625,
+            42.96875
+          ],
+          "delta_vs_joint_counts": [
+            0,
+            1,
+            1
+          ],
+          "calibration_gain_sum": 2,
+          "forecast_gpu_seconds": 1052.69039423275,
+          "forecast_latency_seconds": 1160.8929195135133,
+          "forecast_gpu_saving_vs_legacy_percent": 76.75183018903563,
+          "forecast_latency_saving_vs_legacy_percent": 61.87390585172161,
+          "forecast_gpu_saving_vs_profile_percent": 56.29492251006851,
+          "forecast_latency_saving_vs_profile_percent": 40.71008278289656,
+          "actual_serving_not_done": true
+        }
+      }
+    },
+    "q35": {
+      "selected_profile": "reuse",
+      "profiles": {
+        "legacy": {
+          "feasible": true,
+          "selected_model": {
+            "kind": "uncertainty",
+            "learner": "ridge",
+            "balanced": false,
+            "fit_oof_selected_gain_sum": 9,
+            "fit_oof_selected_routes": 37,
+            "mse": 0.26343101728457347
+          },
+          "trials": [
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 9,
+              "fit_oof_selected_routes": 37,
+              "mse": 0.26343101728457347
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 2,
+              "fit_oof_selected_routes": 3,
+              "mse": 0.27310663733435553
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 5,
+              "fit_oof_selected_routes": 5,
+              "mse": 0.26295015836713714
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 5,
+              "fit_oof_selected_routes": 204,
+              "mse": 0.2699874805257488
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 3,
+              "fit_oof_selected_routes": 1,
+              "mse": 0.2813793829448044
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 7,
+              "fit_oof_selected_routes": 36,
+              "mse": 0.30576623152894605
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 7,
+              "fit_oof_selected_routes": 10,
+              "mse": 0.2719272450945471
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 8,
+              "fit_oof_selected_routes": 8,
+              "mse": 0.299177748341861
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 0,
+              "fit_oof_selected_routes": 0,
+              "mse": 0.2678698376694764
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 6,
+              "fit_oof_selected_routes": 58,
+              "mse": 0.27755010837205435
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 5,
+              "fit_oof_selected_routes": 38,
+              "mse": 0.2873610280623934
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 0,
+              "fit_oof_selected_routes": 0,
+              "mse": 0.31541650284257955
+            }
+          ],
+          "threshold": 0.2337867284395702,
+          "continue_cases": 1,
+          "joint_quality_percent": [
+            29.6875,
+            42.96875,
+            42.96875
+          ],
+          "adaptive_quality_percent": [
+            30.46875,
+            43.75,
+            43.75
+          ],
+          "delta_vs_joint_counts": [
+            1,
+            1,
+            1
+          ],
+          "calibration_gain_sum": 3,
+          "forecast_gpu_seconds": 1092.845405776918,
+          "forecast_latency_seconds": 1168.162907184451,
+          "forecast_gpu_saving_vs_legacy_percent": 66.46873298292005,
+          "forecast_latency_saving_vs_legacy_percent": 49.95532210427569,
+          "forecast_gpu_saving_vs_profile_percent": 66.46873298292005,
+          "forecast_latency_saving_vs_profile_percent": 49.95532210427569,
+          "actual_serving_not_done": true
+        },
+        "reuse": {
+          "feasible": true,
+          "selected_model": {
+            "kind": "uncertainty",
+            "learner": "ridge",
+            "balanced": false,
+            "fit_oof_selected_gain_sum": 46,
+            "fit_oof_selected_routes": 254,
+            "mse": 0.12066500552888797
+          },
+          "trials": [
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 46,
+              "fit_oof_selected_routes": 254,
+              "mse": 0.12066500552888797
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 42,
+              "fit_oof_selected_routes": 185,
+              "mse": 0.14677330627215715
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 18,
+              "fit_oof_selected_routes": 126,
+              "mse": 0.12314891899053566
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 19,
+              "fit_oof_selected_routes": 179,
+              "mse": 0.14217246675407832
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 25,
+              "fit_oof_selected_routes": 231,
+              "mse": 0.13095557863653426
+            },
+            {
+              "kind": "uncertainty",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 26,
+              "fit_oof_selected_routes": 228,
+              "mse": 0.17604556993466358
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 41,
+              "fit_oof_selected_routes": 249,
+              "mse": 0.12208051538494298
+            },
+            {
+              "kind": "support",
+              "learner": "ridge",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 30,
+              "fit_oof_selected_routes": 201,
+              "mse": 0.17025367439911995
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 28,
+              "fit_oof_selected_routes": 181,
+              "mse": 0.12217964305062153
+            },
+            {
+              "kind": "support",
+              "learner": "trees",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 26,
+              "fit_oof_selected_routes": 123,
+              "mse": 0.13590001863528794
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": false,
+              "fit_oof_selected_gain_sum": 25,
+              "fit_oof_selected_routes": 146,
+              "mse": 0.12965465832992806
+            },
+            {
+              "kind": "support",
+              "learner": "hist",
+              "balanced": true,
+              "fit_oof_selected_gain_sum": 25,
+              "fit_oof_selected_routes": 178,
+              "mse": 0.16893068317231216
+            }
+          ],
+          "threshold": 0.19849577036229193,
+          "continue_cases": 2,
+          "joint_quality_percent": [
+            29.6875,
+            42.96875,
+            42.96875
+          ],
+          "adaptive_quality_percent": [
+            31.25,
+            43.75,
+            44.53125
+          ],
+          "delta_vs_joint_counts": [
+            2,
+            1,
+            2
+          ],
+          "calibration_gain_sum": 5,
+          "forecast_gpu_seconds": 1129.8278623198867,
+          "forecast_latency_seconds": 1213.6561996772652,
+          "forecast_gpu_saving_vs_legacy_percent": 65.33401747903021,
+          "forecast_latency_saving_vs_legacy_percent": 48.006366907002516,
+          "forecast_gpu_saving_vs_profile_percent": 72.52275335413792,
+          "forecast_latency_saving_vs_profile_percent": 61.98662314051824,
+          "actual_serving_not_done": true
+        }
+      }
+    }
+  },
+  "confirmation_used": false,
+  "forecast_only": true,
+  "verified_success": false
+}

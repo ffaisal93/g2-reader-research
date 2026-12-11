@@ -1,0 +1,14 @@
+{
+  "core_source_matches_prior_adaptation_except_experiment_namespace": {
+    "backend.py": true,
+    "graph.py": true,
+    "online.py": true,
+    "repair_images.py": true,
+    "ports.py": true
+  },
+  "reader": "Qwen3.5-4B",
+  "independent_output_root": true,
+  "graph_retrieval_budget_unchanged": true,
+  "online_context_budget_unchanged": true,
+  "local_tests": 13
+}

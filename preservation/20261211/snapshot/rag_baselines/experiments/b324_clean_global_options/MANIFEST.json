@@ -1,0 +1,90 @@
+{
+  "n": 368,
+  "fit": 234,
+  "calibration": 134,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "arms": [
+    "joint",
+    "text",
+    "refined",
+    "fusion",
+    "visual",
+    "dr_visual",
+    "dr_visual_text",
+    "visual_expert"
+  ],
+  "input_sha256": "73c6715230c5b62bb1c0ebc050c80e1377d5a3a9ad31d5313f0c03af752bfe11",
+  "prompts_sha256": "5e52dea182e2d724f1509d723d68f403bb4e08cf9602e3486f37188dddc13381",
+  "source_preparation_sha256": "887d3e70f5c3aefbb57a3a03083eba6cef74d0097ccb2610581d4b856cb202f3",
+  "no_benchmark_questions_sources_or_outcomes_for_fitting": true,
+  "no_new_question_generation": true,
+  "no_base_QA_weight_updates": true,
+  "no_online_teacher": true,
+  "purpose": "Actual global-source-view J/T/R and strong fusion1000/DR-V/DR-VT outputs; later signed realized-gain supervision, including harms.",
+  "same_recipe_for_all_models": true,
+  "source_view_limit": "Pools are smaller than benchmark; charts remain known one-image public TRAIN examples.",
+  "teacher_role": "Offline labels only; validation/fresh confirmation required before promotion.",
+  "quality_retention": "Do not replace frozen SCOPE or fixed strong baselines unless source-held development floors pass; fresh confirmation before claiming cross-model success.",
+  "corpus_sha256": {
+    "fit": "e06ae79f53b4796c809e6c453c7738a1058792b5fb0478ec097ac3eb47af3d18",
+    "cal": "7ab37469d9552a3639a61fa7d966db4a8cef014c4e8b4615c4c6f6b1c4c5a26f"
+  },
+  "budgets": {
+    "joint": 512,
+    "text": 512,
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512,
+    "text_ground": 512,
+    "fusion_readers": 512,
+    "fusion": 1000
+  },
+  "code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "a5872535477a07d3a6dc3544496743dfdbbfcd051500ec25a85eadf392709326",
+    "systems/b324_clean_global_options/run.py": "ba4480688c736932b2e024415522d8045cbb3ab36ee0224cff0c77bbd788486e",
+    "systems/b324_clean_global_options/primary.py": "8046435edc1e00cde11e4a898ad6c7de63cd5ea4135705fbece0d00122b90be4",
+    "systems/b324_clean_global_options/workflow.py": "88f83775a1cf45784ea9d80dae403c475022d0a0f9dc6e23f82222ddaf737bb9",
+    "systems/b324_clean_global_options/features.py": "e14ecbc67a714903aeba2ccdb0997f01507371c500e59e7612b969e0667e4f18"
+  },
+  "script_sha256": {
+    "experiments/b324_clean_global_options/frontier/generate.sbatch": "efaac30863aaad69301e0f543c60ca90b3048fe2c92f25bed4ff2e6411050e71",
+    "experiments/b324_clean_global_options/frontier/teacher_server.sh": "7162a42f70af4c1c83a655145f90e0e1c9206bd32e4c814499d735d5d47ef54b",
+    "experiments/b324_clean_global_options/frontier/grade.sbatch": "e9bfd2168ba2cd239cdb5946a9592c65f61d1233dff47e8744aa9d785512f69f",
+    "experiments/b324_clean_global_options/frontier/features.sbatch": "90e4eb215254625dbb4953088e93e7559f4261595cad17054b4637b5aeced3b1",
+    "experiments/b324_clean_global_options/frontier/worker.sh": "26e56536bf9b796d293bd1a912e28a988c821dea96adc578d34ee8b0b683b5c4",
+    "experiments/b324_clean_global_options/frontier/features_worker.sh": "b83673806160f4cf750f46874c1285845e70c9ad3f9d9634fa7156de10c4c77c"
+  },
+  "forecaster_recipe": {
+    "projection": 16,
+    "ridge_alpha": 10.0,
+    "target": "signed3-metric quality of actual fallback minus actual incumbent",
+    "gate_input": "observed incumbent source state and J/T scores only; never unexecuted answers",
+    "options": [
+      "visual_expert512",
+      "fusion1000",
+      "DR-V",
+      "DR-VT"
+    ],
+    "calibration": "Preserve incumbent on every metric, reach best fixed strict and strictly exceed best fixed Avg3; screen generation-only cost below fixed fusion; require fresh quality confirmation and actual serving cost.",
+    "cost": "FIT stage-interval proxy for candidate ordering only; actual serving measurements required for promotion",
+    "no_online_teacher": true,
+    "no_benchmark_fitting": true,
+    "empty_answer_guard": "A generated empty fallback returns the incumbent; attempted work remains charged. Missing Answer sections are never reconstructed from reasoning.",
+    "observed_agreement": "J/T equality and R/J,R/T equality or empty-R only when R actually executed; no unexecuted answer is inspected.",
+    "metadata_features": "4 measured retrieval-provenance statistics, from supplied source identifiers only; preserves Arxiv version; no target/gold IDs or hard discard rule."
+  },
+  "scheduling": {
+    "nodes_per_family": 6,
+    "gpu_workers_per_node": 8,
+    "source_shards_per_family": 48,
+    "offline_grading_shards": 2,
+    "max_expanded_jobs": 20,
+    "reason": "18 active QA/feature nodes plus2 teacher nodes, rather than many mostly idle streaming teacher copies. Same fixed questions, roles, labels and selection rule."
+  }
+}

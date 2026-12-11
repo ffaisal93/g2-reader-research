@@ -1,0 +1,69 @@
+{
+  "unix": 1793811959.4124577,
+  "verdict": "Completed, audited measurements of a constrained local-reader adaptation; method fidelity requires further validation before an unqualified primary-baseline claim.",
+  "valid_measurement_of_current_implementation": true,
+  "same_questions_allowed_pools_reader_checkpoints_and_judge_as_local_baselines": true,
+  "paper_reproduction": false,
+  "unqualified_method_superiority_claim_supported": false,
+  "paper_source": "https://arxiv.org/html/2601.22055v1",
+  "pinned_upstream_commit": "e4d047a756ef9136ea7f0c4dd8ba36eb1b08ec27",
+  "differences": [
+    {
+      "axis": "Backbone",
+      "paper": "Qwen3-VL-32B-Instruct",
+      "local": "Qwen3-VL-2B-Instruct, Qwen3.5-2B, Gemma-4-E4B-it; own reader used for graph construction and online roles"
+    },
+    {
+      "axis": "Question document pool",
+      "paper": "Five documents per question, as reported in section4.1",
+      "local": "Same question-specific pools as our baselines, with2 through18 documents"
+    },
+    {
+      "axis": "Evaluation",
+      "paper": "GPT-4-based binary accuracy, dataset macro-average and three independent runs",
+      "local": "Anonymous Qwen3.5-27B correctness/factuality/completeness Avg3 pooled across questions; one full run per reader"
+    },
+    {
+      "axis": "Online prompt context",
+      "released_code": "Final trajectory can retain up to20,000 cl100k tokens before incorporation into the reasoner prompt",
+      "local": "Every online role prompt clipped to first2048 plus last2048 o200k tokens; this is an additional adapter restriction",
+      "status": "Material deviation; effect not isolated"
+    },
+    {
+      "axis": "Planning rounds",
+      "released_code": "max_adjust_rounds=3 permits initial execution plus three refinements",
+      "local": "max_adjust_rounds=2 permits initial execution plus two refinements",
+      "status": "Round convention and intended paper behavior need reconciliation"
+    },
+    {
+      "axis": "Embedding",
+      "released_config": "MODELS.embed=text-embedding-3-small; actual paper-run override not independently verified",
+      "local": "Normalized BGE-base-en-v1.5 CLS embeddings"
+    },
+    {
+      "axis": "Retrieval and transport",
+      "released_code": "Initial semantic5 plus BM25 extras; XML-tagged DAG JSON and source prompts",
+      "local": "Strict five candidates including neighbors, no keyword/BM25 extras, constrained DAG JSON, local image caps and documented validation fixes",
+      "status": "Paper declaresk5; paper/code differences require explicit fidelity audit"
+    }
+  ],
+  "upstream_output_caps_preserved": {
+    "checker": 216,
+    "reasoner": 2048
+  },
+  "diagnostics": "DIAGNOSTICS.json",
+  "scores_and_raw_outputs_unchanged": true,
+  "validation_needed": [
+    "Audit context retention, planning dependencies, parsing and stopping against intended upstream behavior",
+    "Evaluate a predeclared diagnostic panel with adequate input/output budgets; preserve frozen run separately",
+    "Separate graph-builder effects from reader effects with controlled shared-graph ablation",
+    "Keep comparisons within one stated metric/backbone/pool protocol; paper reproduction is a separate experiment"
+  ],
+  "provenance_sha256": {
+    "experiments/b333_g2_reader/RESULTS.json": "f858936390bdba40d397166b4ea8e50f1a339bad783dadc2ff509c42ab153e61",
+    "experiments/b333_g2_reader/FINAL_AUDIT.json": "a027b8de666982e53d6553a89c2c8841ba0bed1a204159ed99f2d6876ecc90b3",
+    "systems/b333_g2_reader/online.py": "d105036323eee47f797dcdfdbcf270a8c81257d4979f2e645cef58c382d34a7e",
+    "vendor/G2_Reader/agent_search/pred_kw.py": "11b0873f5f18c30ad43fa9a54e86ce00f00c2bc14c850007094f0bf5c941c355",
+    "vendor/G2_Reader/config/config.py": "070d392f6f61165642bd134d9e55f5da3804286b1a12809694ed578637db2915"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "hypothesis": "A decision model with the same actual retrieved images can distinguish evidence binding mistakes that text-only routers cannot observe.",
+  "families": [
+    "q3",
+    "q35"
+  ],
+  "input_modalities": [
+    "question",
+    "draft",
+    "actual top-five page images",
+    "same five retrieved textual chunks"
+  ],
+  "variants": [
+    "paired no-metric-loss value label",
+    "independent strict-and-factual-and-complete adequacy label"
+  ],
+  "weights_update": "512 existing source-disjoint FIT questions/model, one epoch, all language linear LoRA r8/alpha16/lr5e-5; class weighting only FIT counts; no vision-weight updates",
+  "calibration": "128 existing CAL questions/model; trained/public control, same evidence; existing counterfactual answer grades; no fresh confirmation loaded",
+  "screen": "No deployment claim unless each metric is within1pp of both fixed controls, no metric below joint, and predicted savings survive actual charged scheduling. Independent source-disjoint confirmation must follow a promising screen.",
+  "known_risks": [
+    "512 examples may be insufficient",
+    "public multimodal self-critique may still be miscalibrated",
+    "an extra image prefill may erase cost savings",
+    "native reference labels measure actual complementarity, not a guarantee of future improvement"
+  ],
+  "literature": [
+    {
+      "title": "A Unified Approach to Routing and Cascading for LLMs",
+      "url": "https://arxiv.org/abs/2410.10347",
+      "clue": "Quality estimation is critical; use observed evidence rather than taxonomy alone."
+    },
+    {
+      "title": "DeCoDe",
+      "url": "https://arxiv.org/abs/2505.19220",
+      "clue": "Separate retain/defer/complement competence; this is inspiration, not an implementation equivalence."
+    },
+    {
+      "title": "Conformal Cascade",
+      "url": "https://arxiv.org/abs/2607.25018",
+      "limitation": "Reported guarantees concern multiple-choice sets; do not claim them for open document QA."
+    }
+  ],
+  "source_coverage_issue": "FIT has 90/512 (Qwen3) and 64/512 (Qwen3.5) examples where refinement improves at least one metric; CAL has12/128 and11/128. This imbalance motivates FIT-class weighting, not threshold selection from evaluation outcomes."
+}

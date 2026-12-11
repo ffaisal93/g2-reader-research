@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "family": "q3",
+  "evaluation": "original1514",
+  "training_or_calibration_on_original_eval": false,
+  "threshold_source": "balanced-training validation",
+  "evaluation_records": 1514,
+  "b82_routes": 1408,
+  "b47_routes": 106,
+  "metrics": {
+    "correct": {
+      "count": 654,
+      "rate": 0.4319682959048877
+    },
+    "factually_correct": {
+      "count": 791,
+      "rate": 0.5224570673712021
+    },
+    "complete": {
+      "count": 1071,
+      "rate": 0.7073976221928666
+    }
+  },
+  "b47_strict": 0.44055482166446497,
+  "b82_strict": 0.40752972258916775,
+  "oracle_strict": 0.5165125495376486,
+  "sha256": "5278ae5c6c79cf670e33f3db700486dfd4027e94b94a4e0cdcccd2092548318a"
+}

@@ -1,0 +1,23 @@
+{
+  "models": {
+    "q3": {
+      "parity": 27,
+      "n": 32,
+      "boundary": 31,
+      "early_empty": 9
+    },
+    "q35": {
+      "parity": 29,
+      "n": 32,
+      "boundary": 31,
+      "early_empty": 0
+    },
+    "gemma4_e4b": {
+      "parity": 32,
+      "n": 32,
+      "boundary": 31,
+      "early_empty": 0
+    }
+  },
+  "generation_or_inference_cost_not_measured": true
+}

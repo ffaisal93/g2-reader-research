@@ -1,0 +1,11 @@
+{
+  "created_unix": 1793493066.7153378,
+  "purpose": "Expand the already calibrated cheap-refinement plus preservation-selector timing check from4 to32 CAL questions per backbone.",
+  "unchanged_controller_config_sha256": "e313925dc6494ff6710ad4532753b4e4535f41eca38453347122cb55bfd9ab0e",
+  "same_config_as": "b214_calibrated_discrete_controller",
+  "sampling": "Fixed question hash, no grades involved in cost-panel selection.",
+  "warmed_measured_repeats": true,
+  "all_outputs_checked_against_frozen_CAL_cache": true,
+  "confirmation_used": false,
+  "cost_scope": "Summed active generation GPU intervals and response time using2 resident replicas; excludes cold load/allocation/energy."
+}

@@ -1,0 +1,11 @@
+{
+  "declared_unix": 1793410646.9046159,
+  "reserved_transfer_scores_inspected": false,
+  "head_selection": "13 head/regularization candidates; four-fold source-group OOF predictions; minimize continuation cost under zero observed any-metric harm, MSE tie break",
+  "threshold": "data-driven midpoint between highest-confidence harmful calibration example and next higher score; no manually chosen grid or quality weights; if no safe larger score, continue all; if no observed harmful first answers, allow all nonempty answers",
+  "calibration_split": "88 new original questions, source and image disjoint from all training visual inputs",
+  "minimum_calibration_call_reduction_percent": 5,
+  "test_data": "same reserved80 original questions; no labels or outcomes used for head or threshold selection",
+  "model_data_inference": "same-pass state and token uncertainty; no teacher call at deployment",
+  "learn_code_sha256": "b704d83207f5e2a82525d79fef0e6843d17b9c48b9b61dc0a20224a9210ad041"
+}

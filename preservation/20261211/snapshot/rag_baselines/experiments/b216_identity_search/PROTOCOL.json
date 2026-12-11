@@ -1,0 +1,16 @@
+{
+  "created_unix": 1793490755.764345,
+  "training_only": true,
+  "confirmation_used": false,
+  "hypothesis": "Replace generated SEARCH with the original question while preserving the exact LOCATE user-field interface. B210 omitted Evidence request entirely, which confounded planner removal with interface change.",
+  "locate_user": "Original question: Q\\nEvidence request: Q",
+  "ground_and_solver_unchanged": true,
+  "caps": [
+    512,
+    192,
+    320,
+    512
+  ],
+  "online_calls": 4,
+  "exact_mask_matches_reuse_identical_ground_and_solver_outputs": true
+}

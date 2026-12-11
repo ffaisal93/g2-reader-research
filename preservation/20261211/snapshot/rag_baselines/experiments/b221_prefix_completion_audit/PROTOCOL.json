@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793492403.8616183,
+  "motivation": "Manual development inspection showed a direct draft that answered correctly before adding irrelevant content or ending in an unfinished repeated conclusion. Audit whether a learned semantic stopping head is worth investigating.",
+  "training_questions_each": 16,
+  "boundaries": "First six paragraph boundaries plus full answer, chosen without grade access.",
+  "supervision": "Existing offline strict/factual/complete judge on each prefix; no teacher in any proposed online controller.",
+  "next_hypothesis": "Train a tiny same-pass current-completion readout instead of predicting whether future refinement helps; uncertain cases keep original full pipeline.",
+  "confirmation_used": false,
+  "not_a_method_result": true
+}

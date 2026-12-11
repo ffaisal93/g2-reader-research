@@ -1,0 +1,5 @@
+{
+  "job": "5810161_0",
+  "canceled_redundant_job": "5810160_0",
+  "reason": "Canceled this owned grader during model startup, before its annotations began. The shared offline teacher job grades the exact same ready input batch with the same rubric before the keep/edit batch. No reader jobs or data canceled/deleted."
+}

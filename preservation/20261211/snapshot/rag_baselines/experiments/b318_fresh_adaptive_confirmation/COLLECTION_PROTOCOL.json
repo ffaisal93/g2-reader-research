@@ -1,0 +1,21 @@
+{
+  "questions": 48,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "policy": "The same frozen B317/B313 observed source-adequacy cascade for every family.",
+  "controls": [
+    "joint",
+    "text",
+    "refined",
+    "fusion"
+  ],
+  "no_fitting_or_threshold_changes": true,
+  "all_four_static_controls": true,
+  "fusion": "Matched aligned-input VisDoM style, not historical global text retrieval.",
+  "timing": "Actual adaptive and fully parallel reference, two resident replicas, outcome-blind counterbalanced order. Include all work. Warmup/load excluded. Fusion not a timed baseline.",
+  "outputs_reused_only_for_exact_same_actor_input": true,
+  "confirmation_sources_never_used_in_training": true
+}

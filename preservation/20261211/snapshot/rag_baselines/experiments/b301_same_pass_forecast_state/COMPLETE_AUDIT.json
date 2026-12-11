@@ -1,0 +1,33 @@
+{
+  "models": {
+    "q3": {
+      "n": 432,
+      "state_dimension": 6144,
+      "origins": {
+        "exact_prior_reuse": 304,
+        "regenerated_byte_exact": 128
+      },
+      "manifest_sha256": "ac5dd8007e64343e94f9b12cedf41000a171b8fcb71959f670d35a77d8860044"
+    },
+    "q35": {
+      "n": 432,
+      "state_dimension": 6144,
+      "origins": {
+        "exact_prior_reuse": 304,
+        "regenerated_byte_exact": 128
+      },
+      "manifest_sha256": "2abb34a7bf5895ccd16eaf8527afa50bbec360e5158ed8557a2e697691676caa"
+    },
+    "gemma4_e4b": {
+      "n": 432,
+      "state_dimension": 7680,
+      "origins": {
+        "regenerated_byte_exact": 432
+      },
+      "manifest_sha256": "662fd631a96a9705cc6f71537ea49e916ede8e474ac04cbb7e114bac1064e159"
+    }
+  },
+  "input_identity_and_feature_hashes_checked": true,
+  "no_future_answer_features": true,
+  "no_weight_updates": true
+}

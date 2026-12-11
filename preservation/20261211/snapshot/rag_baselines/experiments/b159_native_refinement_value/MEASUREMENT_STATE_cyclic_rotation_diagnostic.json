@@ -1,0 +1,10 @@
+{
+  "attempts": [],
+  "counts": {
+    "q3": 128,
+    "q35": 76,
+    "gemma4_e4b": 0
+  },
+  "serve_job": "5807537",
+  "phase": "measuring_actual_matched_cost_and_cheap_controls"
+}

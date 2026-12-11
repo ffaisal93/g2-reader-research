@@ -1,0 +1,18 @@
+{
+  "verified_primary_sources": [
+    {
+      "url": "https://arxiv.org/abs/2411.06037",
+      "lesson": "Distinguish insufficient source context from reader failure. Our gate requires answer-specific source support, not lexical relevance alone."
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/chuang25b.html",
+      "lesson": "Train confidence/routing decisions with error supervision, and compare against the same base policy without training."
+    },
+    {
+      "url": "https://aclanthology.org/2026.emnlp-industry.171/",
+      "lesson": "Close prior on confidence-controlled parallel RAG with early stopping. Generic confidence gating and cancellation are not novel contributions."
+    }
+  ],
+  "hypothesis": "A source-supported early visual-draft gate can transfer better than a late relative-utility gate trained on evidence notes, while skipping more future reader work. Not demonstrated yet.",
+  "scope": "Native scientific-document development/confirmation, not the official2271 full benchmark."
+}

@@ -1,0 +1,160 @@
+{
+  "status": "complete",
+  "job_limit": 20,
+  "generation": [
+    {
+      "id": "5785379",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "judge": [
+    {
+      "id": "5785956",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "attempts": {
+    "generation": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+    },
+    "judge": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1
+    }
+  },
+  "counts": {
+    "gemma3_4b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "gemma4_e4b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "internvl35_4b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "ministral3_3b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q25_3b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q3": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q35": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q35_08b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q35_4b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q35_9b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q35_b47": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q3_4b": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "q3_b47": {
+      "records": 2271,
+      "judgments": 2271
+    },
+    "smolvlm2_22b": {
+      "records": 2271,
+      "judgments": 2271
+    }
+  },
+  "active_total_jobs": 0,
+  "updated_unix": 1793222469.147821,
+  "judge_launcher_fix": {
+    "at_unix": 1793220428.1589313,
+    "reason": "Added required --shard-index 0 --num-shards 1 arguments; generated answers unchanged",
+    "cancelled_jobs": [
+      "5785688_2",
+      "5785699_8",
+      "5785660_10",
+      "5785876_0",
+      "5785688_6",
+      "5785688_9",
+      "5785660_11",
+      "5785876_3",
+      "5785876_4",
+      "5785876_7",
+      "5785930_1",
+      "5785930_5",
+      "5785930_12",
+      "5785930_13"
+    ]
+  }
+}

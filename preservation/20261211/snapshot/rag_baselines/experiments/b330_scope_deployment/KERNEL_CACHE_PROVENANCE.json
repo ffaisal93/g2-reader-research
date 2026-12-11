@@ -1,0 +1,10 @@
+{
+  "source_job": "5833187",
+  "purpose": "Copy compiled GPU kernels only; no answer/KV/model cache reuse across measurements.",
+  "source_container": "/lustre/orion/lrn088/scratch/faisalf/containers/vllm-rocm7.14.1-v0.23.0.sif",
+  "sha256": {
+    "kernel_seed/q35/aiter/module_aiter_core.so": "97f3c5344b032ad3b848a657fe08ff47bcae449c0b81057cacea4d71c014066a",
+    "kernel_seed/gemma4_e4b/aiter/module_aiter_core.so": "3f366f57d39a3e3ee3dadcc5f7a069bbc521c96e812be84f88c6ac7242e0853a",
+    "kernel_seed/q3/aiter/module_aiter_core.so": "2b671603b187ec1097ee775282d6349ca528b715a5fdd835435f60a2bc1b13ff"
+  }
+}

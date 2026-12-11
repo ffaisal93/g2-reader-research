@@ -1,0 +1,1 @@
+{"job": "6085842", "depends_on_current_gemma_report": "6085681", "start_only_after_current_experiment": true, "planned_gpu_nodes": 20, "planned_judge_nodes": 2, "max_gpu_nodes_including_queued": 25, "unix": 1796439949.4852934}

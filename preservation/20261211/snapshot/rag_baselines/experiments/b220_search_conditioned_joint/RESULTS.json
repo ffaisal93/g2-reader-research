@@ -1,0 +1,65 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "focused": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "planned_joint": {
+          "correct": 21.875,
+          "factually_correct": 28.125,
+          "complete": 56.25
+        }
+      },
+      "delta_vs_joint_counts": [
+        -2,
+        -3,
+        0
+      ],
+      "delta_vs_focused_counts": [
+        -3,
+        -4,
+        -2
+      ]
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "focused": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        },
+        "planned_joint": {
+          "correct": 34.375,
+          "factually_correct": 50.0,
+          "complete": 50.0
+        }
+      },
+      "delta_vs_joint_counts": [
+        -1,
+        3,
+        -5
+      ],
+      "delta_vs_focused_counts": [
+        -2,
+        -2,
+        -4
+      ]
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "actual_two_call_pipeline_cost_not_measured": true
+}

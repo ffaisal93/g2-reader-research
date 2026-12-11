@@ -1,0 +1,24 @@
+{
+  "families": {
+    "q3": {
+      "parents": 64,
+      "raw_variants": 128,
+      "normalized_variants": 89,
+      "binary_flips": 7
+    },
+    "q35": {
+      "parents": 64,
+      "raw_variants": 125,
+      "normalized_variants": 117,
+      "binary_flips": 4
+    },
+    "gemma4_e4b": {
+      "parents": 64,
+      "raw_variants": 126,
+      "normalized_variants": 116,
+      "binary_flips": 1
+    }
+  },
+  "raw_generations_preserved": true,
+  "length_rule_fixed_before_replay_outcomes": true
+}

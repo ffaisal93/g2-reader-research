@@ -1,0 +1,191 @@
+{
+  "models": {
+    "q3": {
+      "train": 174,
+      "validation": 64,
+      "train_positives": 73,
+      "validation_positives": 16,
+      "auc": 0.6028645833333334,
+      "joint_counts": [
+        16,
+        24,
+        33
+      ],
+      "full_counts": [
+        21,
+        31,
+        38
+      ],
+      "profiles": [
+        {
+          "threshold": 0,
+          "early_exits": 64,
+          "counts": [
+            16,
+            24,
+            33
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": 0.25,
+          "early_exits": 51,
+          "counts": [
+            19,
+            26,
+            36
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": 0.5,
+          "early_exits": 30,
+          "counts": [
+            22,
+            30,
+            41
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": 0.75,
+          "early_exits": 4,
+          "counts": [
+            22,
+            31,
+            38
+          ],
+          "feasible_against_both_joint_and_full": true
+        },
+        {
+          "threshold": 1,
+          "early_exits": 0,
+          "counts": [
+            21,
+            31,
+            38
+          ],
+          "feasible_against_both_joint_and_full": true
+        },
+        {
+          "threshold": Infinity,
+          "early_exits": 0,
+          "counts": [
+            21,
+            31,
+            38
+          ],
+          "feasible_against_both_joint_and_full": true
+        }
+      ],
+      "chosen": {
+        "threshold": 0.75,
+        "early_exits": 4,
+        "counts": [
+          22,
+          31,
+          38
+        ],
+        "feasible_against_both_joint_and_full": true
+      },
+      "nontrivial_quality_screen_passed": true
+    },
+    "q35": {
+      "train": 174,
+      "validation": 64,
+      "train_positives": 84,
+      "validation_positives": 21,
+      "auc": 0.7165005537098561,
+      "joint_counts": [
+        21,
+        27,
+        41
+      ],
+      "full_counts": [
+        17,
+        23,
+        40
+      ],
+      "profiles": [
+        {
+          "threshold": 0,
+          "early_exits": 63,
+          "counts": [
+            21,
+            27,
+            41
+          ],
+          "feasible_against_both_joint_and_full": true
+        },
+        {
+          "threshold": 0.25,
+          "early_exits": 57,
+          "counts": [
+            21,
+            27,
+            41
+          ],
+          "feasible_against_both_joint_and_full": true
+        },
+        {
+          "threshold": 0.5,
+          "early_exits": 30,
+          "counts": [
+            21,
+            27,
+            40
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": 0.75,
+          "early_exits": 7,
+          "counts": [
+            19,
+            25,
+            40
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": 1,
+          "early_exits": 0,
+          "counts": [
+            17,
+            23,
+            40
+          ],
+          "feasible_against_both_joint_and_full": false
+        },
+        {
+          "threshold": Infinity,
+          "early_exits": 0,
+          "counts": [
+            17,
+            23,
+            40
+          ],
+          "feasible_against_both_joint_and_full": false
+        }
+      ],
+      "chosen": {
+        "threshold": 0,
+        "early_exits": 63,
+        "counts": [
+          21,
+          27,
+          41
+        ],
+        "feasible_against_both_joint_and_full": true
+      },
+      "nontrivial_quality_screen_passed": true
+    }
+  },
+  "primary_only_supervision": true,
+  "source_audits_required": true,
+  "source_disjoint_internal_train_validation": true,
+  "no_new_model_calls_or_weight_updates_to_base_readers": true,
+  "not_a_quality_cost_success": true,
+  "scope": "Native TRAIN questions only; no human chart or Gemma states in this screen.",
+  "execution": "J and SEARCH may run in parallel as the reference. First controlled runtime would still finish SEARCH/LOCATE/GROUND and skip only final SOLVE on exits, avoiding cancellation and scheduling confounds. Need actual warm measurement including feature overhead."
+}

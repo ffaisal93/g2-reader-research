@@ -1,0 +1,37 @@
+{
+  "cells": {
+    "fit::q3": {
+      "cases": 128,
+      "paired_source_judgments": 88,
+      "joint_source_judgments": 89,
+      "full_source_judgments": 89,
+      "factual_disagreements": 47
+    },
+    "fit::q35": {
+      "cases": 128,
+      "paired_source_judgments": 89,
+      "joint_source_judgments": 89,
+      "full_source_judgments": 89,
+      "factual_disagreements": 54
+    },
+    "calibration::q3": {
+      "cases": 128,
+      "paired_source_judgments": 98,
+      "joint_source_judgments": 98,
+      "full_source_judgments": 98,
+      "factual_disagreements": 61
+    },
+    "calibration::q35": {
+      "cases": 128,
+      "paired_source_judgments": 98,
+      "joint_source_judgments": 98,
+      "full_source_judgments": 98,
+      "factual_disagreements": 64
+    }
+  },
+  "source_teacher_not_human_gold": true,
+  "source_strict_correctness_requires_both_correct_and_complete": true,
+  "raw_teacher_objects_preserved": true,
+  "benchmark_eval_unchanged": true,
+  "no_selector_performance_claim": true
+}

@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/adaptive_refine_overview.pdf}
+\caption{Online generation in \texttt{Adaptive-Refine}. The frozen source checker ranks the joint and textual drafts and estimates their quality, reusing cached evidence state for each answer check. A low quality estimate triggers \texttt{Search}, \texttt{Locate}, \texttt{Ground}, and \texttt{Edit}, followed by returning the refined answer $\mathtt{R}$ to the same source checker. Its ranking score goes directly to candidate reranking, without repeating the initial refinement decision. Both original drafts remain eligible when candidates are ranked again. The model-specific action-policy chooses whether to keep the selected answer, generate a visual answer, or use modality fusion. Its retrieval input is the normalized rank of the first text chunk from a document also represented among the page images; source-checker rules require the corresponding drafts and scores first. Dark blue denotes drafting and answer flow, bright red conditional refinement, and indigo the trained source checker and model-specific action-policy. All components are frozen during online execution.}
+\label{fig:scope}
+\end{figure*}

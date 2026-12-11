@@ -1,0 +1,17 @@
+{
+  "oracle_intrinsic_all_three_metrics_saving_forecast_percent": {
+    "q3": {
+      "direct": 3.3581630683467645,
+      "text": 4.733390972466111
+    },
+    "q35": {
+      "direct": -0.8749251798117141,
+      "text": -16.04077788719096
+    },
+    "gemma4_e4b": {
+      "direct": 21.6230947569071,
+      "text": 16.965460929516276
+    }
+  },
+  "scope": "Old calibration trace/candidate timings; not measured adaptive policy, not an evaluation result"
+}

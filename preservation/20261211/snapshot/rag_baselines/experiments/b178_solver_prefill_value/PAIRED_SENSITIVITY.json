@@ -1,0 +1,23 @@
+{
+  "questions": 128,
+  "identical_answer_pairs": 103,
+  "different_answer_pairs": 25,
+  "calls": 50,
+  "delta_pp_by_candidate_order": {
+    "False": {
+      "correct": 0.78125,
+      "factually_correct": 0.0,
+      "complete": 0.78125
+    },
+    "True": {
+      "correct": 0.78125,
+      "factually_correct": 0.78125,
+      "complete": 0.78125
+    }
+  },
+  "both_orders_point_nondegradation_1pp": true,
+  "order_sensitive_metric_cases": 1,
+  "method_and_family_names_hidden": true,
+  "teacher_offline_only": true,
+  "confirmation_used": false
+}

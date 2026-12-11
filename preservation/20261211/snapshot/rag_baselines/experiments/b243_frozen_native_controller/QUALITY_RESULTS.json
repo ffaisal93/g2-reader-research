@@ -1,0 +1,75 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 27.500000000000004,
+          "factually_correct": 43.5,
+          "complete": 43.5
+        },
+        "reference": {
+          "correct": 23.5,
+          "factually_correct": 35.0,
+          "complete": 46.0
+        },
+        "controller": {
+          "correct": 28.000000000000004,
+          "factually_correct": 40.0,
+          "complete": 45.0
+        }
+      },
+      "delta_vs_joint_counts": [
+        1,
+        -7,
+        3
+      ],
+      "delta_vs_reference_counts": [
+        9,
+        10,
+        -2
+      ],
+      "point_quality_qualified": false,
+      "refinements": 29,
+      "questions": 200
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 30.0,
+          "factually_correct": 42.5,
+          "complete": 45.5
+        },
+        "reference": {
+          "correct": 35.0,
+          "factually_correct": 43.5,
+          "complete": 52.5
+        },
+        "controller": {
+          "correct": 34.5,
+          "factually_correct": 43.5,
+          "complete": 51.0
+        }
+      },
+      "delta_vs_joint_counts": [
+        9,
+        2,
+        11
+      ],
+      "delta_vs_reference_counts": [
+        -1,
+        0,
+        -3
+      ],
+      "point_quality_qualified": false,
+      "refinements": 171,
+      "questions": 200
+    }
+  },
+  "confirmation_used": true,
+  "policy_frozen_before_labels": true,
+  "point_not_population_noninferiority": true,
+  "cost_and_paired_sensitivity_pending": false,
+  "verified_success": false,
+  "cost_verified": true,
+  "paired_status": "Not run because precommitted primary quality criterion failed."
+}

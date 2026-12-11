@@ -1,0 +1,32 @@
+"""Actual returned-response latency and GPU-service cost, with all quality metrics."""
+import argparse,hashlib,json
+from pathlib import Path
+import numpy as np
+from scipy.stats import beta
+from systems.b138_state_aware_cascade.canonical import key
+from systems.b141_join_controller.grade import EXP,OLD,MODES,FAMILIES
+KEYS=['correct','factually_correct','complete']
+def reduction_interval(baseline,adaptive,groups):
+ rng=np.random.default_rng(141);unique=sorted(set(groups));a=np.asarray([sum(baseline[i] for i,g in enumerate(groups) if g==u) for u in unique]);b=np.asarray([sum(adaptive[i] for i,g in enumerate(groups) if g==u) for u in unique]);draw=rng.integers(0,len(unique),(10000,len(unique)));values=100*(1-b[draw].sum(1)/a[draw].sum(1));return np.quantile(values,[.025,.975]).tolist()
+
+def main():
+ global EXP
+ parser=argparse.ArgumentParser();parser.add_argument('--root');args=parser.parse_args()
+ if args.root:EXP=Path(args.root)
+ from systems.b138_state_aware_cascade.report import paired_interval
+ rows=list(map(json.loads,(OLD/'natural_transfer/generation.jsonl').read_text().splitlines()));groups=[r['source_group_id'] for r in rows];out={};lines=['# Frozen adaptive controller: original-style transfer','','80 reserved questions across four datasets; primary source IDs and every supplied image are excluded from training/calibration. SlideVQA has no cases in this transfer set. These are rendered training-source assets, not a replacement for the full official benchmark.','','| Model | Method | Strict correctness | Factual correctness | Completeness | Average | Mean GPU-service seconds | Mean returned-response seconds |','|---|---|---:|---:|---:|---:|---:|---:|']
+ def grade(qid,text):
+  v=json.loads((EXP/'confirmation/canonical/judgments'/('anonymous__'+key(qid,text)+'.json')).read_text())['judge'];return [float(v[k]) if text.strip() else 0. for k in KEYS]
+ for family in FAMILIES:
+  records={v['id']:v for v in map(lambda p:json.loads(p.read_text()),(EXP/'confirmation/timing'/family).glob('*.json'))};assert len(records)==len(rows);scores={};methods={}
+  for mode in MODES+['first_reader_replay']:
+   texts=[records[r['id']]['always_reference']['first_answer'] if mode=='first_reader_replay' else records[r['id']][mode]['answer'] for r in rows];s=np.array([grade(r['id'],t) for r,t in zip(rows,texts)]);scores[mode]=s;m=s.mean(0)*100;v={'strict':float(m[0]),'factual':float(m[1]),'complete':float(m[2]),'average':float(m.mean())}
+   if mode!='first_reader_replay':v.update(gpu_seconds=float(np.mean([records[r['id']][mode]['gpu_seconds'] for r in rows])),response_seconds=float(np.mean([records[r['id']][mode]['response_seconds'] for r in rows])),answer_ready_seconds=float(np.mean([records[r['id']][mode]['answer_ready_seconds'] for r in rows])),response_p50_seconds=float(np.median([records[r['id']][mode]['response_seconds'] for r in rows])),response_p95_seconds=float(np.quantile([records[r['id']][mode]['response_seconds'] for r in rows],.95)),started_calls=float(np.mean([records[r['id']][mode]['calls_started'] for r in rows])),cpu_gate_seconds=float(np.mean([records[r['id']][mode]['gate_seconds'] for r in rows])))
+   methods[mode]=v;lines.append('| {} | {} | {:.2f}% | {:.2f}% | {:.2f}% | {:.2f}% | {} | {} |'.format(family,mode,*m,m.mean(),'{:.3f}'.format(v['gpu_seconds']) if 'gpu_seconds' in v else 'replay only','{:.3f}'.format(v['response_seconds']) if 'response_seconds' in v else 'replay only'))
+  comparison={}
+  for comparator in ['always_reference','early_only','direct_512']:
+   d=scores['adaptive']-scores[comparator];comparison[comparator]={'delta_strict_factual_complete_pp':(d.mean(0)*100).tolist(),'metric_gains':(d>0).sum(0).tolist(),'metric_harms':(d<0).sum(0).tolist(),'gpu_reduction_percent':100*(1-methods['adaptive']['gpu_seconds']/methods[comparator]['gpu_seconds']),'response_reduction_percent':100*(1-methods['adaptive']['response_seconds']/methods[comparator]['response_seconds']),'gpu_reduction_cluster95CI_percent':reduction_interval([records[r['id']][comparator]['gpu_seconds'] for r in rows],[records[r['id']]['adaptive']['gpu_seconds'] for r in rows],groups),'response_reduction_cluster95CI_percent':reduction_interval([records[r['id']][comparator]['response_seconds'] for r in rows],[records[r['id']]['adaptive']['response_seconds'] for r in rows],groups),'component_delta_primary_source_cluster95CI_pp':{k:paired_interval(scores['adaptive'][:,i],scores[comparator][:,i],groups) for i,k in enumerate(KEYS)}}
+  full=comparison['always_reference'];harms=int(np.any(scores['adaptive']<scores['always_reference'],axis=1).sum());n=len(rows);q=bool(np.all(np.asarray(full['delta_strict_factual_complete_pp'])>=-1));c=full['gpu_reduction_percent']>=5 and full['gpu_reduction_cluster95CI_percent'][0]>0;l=full['response_reduction_percent']>0 and full['response_reduction_cluster95CI_percent'][0]>0
+  out[family]={'n':n,'methods':methods,'comparison':comparison,'exit_stages':{stage:sum(records[r['id']]['adaptive']['exit_stage']==stage for r in rows) for stage in ['early','join','full']},'point_quality_within_1pp':q,'gpu_service_reduced':c,'returned_response_reduced':l,'pilot_point_targets_met':bool(q and c and l),'any_metric_harmed_questions':harms,'any_metric_harm_rate_upper95_percent':float(100*beta.ppf(.95,harms+1,n-harms)) if harms<n else 100.,'population_noninferiority_proven':False}
+ value={'models':out,'all_model_point_targets_met':all(v['pilot_point_targets_met'] for v in out.values()),'test_outcomes_used_for_policy_selection':False,'scope':'small original-style all-input-image-disjoint transfer pilot; no claim of full benchmark or production continuous-batching throughput','cost_definition':'sum of measured per-GPU generation elapsed intervals and feature extraction; model loading/warmup excluded equally; direct baseline one active GPU, full/adaptive two replicas; response latency includes cancellation drain'};(EXP/'confirmation/RESULTS.json').write_text(json.dumps(value,indent=2)+'\n');lines+=['','GPU-service seconds are generation intervals, not FLOPs or energy. Returned-response latency includes cancellation drain; answer-ready time is reported separately in JSON. Exact-answer cache reuse and first-reader replay are explicit. No noninferiority guarantee follows from a small pilot, even with zero observed harm.'];(EXP/'confirmation/RESULTS.md').write_text('\n'.join(lines)+'\n');print(json.dumps(value,indent=2))
+if __name__=='__main__':main()

@@ -1,0 +1,180 @@
+{
+  "models": {
+    "q3": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 10.0,
+        "fit_group_cv_mse": 0.170862366044217
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.1710003622885837
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.170862366044217
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.1734980168563979
+        },
+        {
+          "kind": "support",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.19596325667057865
+        },
+        {
+          "kind": "support",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.18996830445197022
+        },
+        {
+          "kind": "support",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.18229251570938013
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.22139826229540902
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.21051051145100397
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.19271888897607847
+        }
+      ],
+      "calibration_continue_cases": 0,
+      "threshold": 1e+30,
+      "joint_quality_percent": [
+        23.4375,
+        38.28125,
+        42.1875
+      ],
+      "continuation_quality_percent": [
+        17.1875,
+        28.125,
+        38.28125
+      ],
+      "adaptive_quality_percent": [
+        23.4375,
+        38.28125,
+        42.1875
+      ],
+      "delta_vs_joint_counts": [
+        0,
+        0,
+        0
+      ],
+      "forecast_gpu_saving_vs_full_percent": 83.84207018493946,
+      "forecast_latency_saving_vs_full_percent": 73.2769709725514,
+      "actual_serving_not_done": true,
+      "calibration_feasible": true,
+      "constant_joint_control_must_be_reported": true,
+      "confirmation_records_used": false,
+      "calibration_objective": "Minimum cost subject to each metric within1pp of both joint and always-refine controls, plus >=5% GPU/latency saving vs always-refine.",
+      "forecast_gpu_saving_vs_always_refine_percent": 69.62412179598572,
+      "forecast_latency_saving_vs_always_refine_percent": 58.44299778871462,
+      "always_refine_control_must_be_reported": true,
+      "forecasts_only": true
+    },
+    "q35": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "fit_group_cv_mse": 0.12066500552888797
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.12583609770272142
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.12233312610942544
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.12066500552888797
+        },
+        {
+          "kind": "support",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.1356695179980338
+        },
+        {
+          "kind": "support",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.1270855768794604
+        },
+        {
+          "kind": "support",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.12208051538494298
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.15026587163981123
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.1351444981538321
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.12648335102220817
+        }
+      ],
+      "calibration_continue_cases": 2,
+      "threshold": 0.19849577036229193,
+      "joint_quality_percent": [
+        29.6875,
+        42.96875,
+        42.96875
+      ],
+      "continuation_quality_percent": [
+        29.6875,
+        42.96875,
+        45.3125
+      ],
+      "adaptive_quality_percent": [
+        31.25,
+        43.75,
+        44.53125
+      ],
+      "delta_vs_joint_counts": [
+        2,
+        1,
+        2
+      ],
+      "forecast_gpu_saving_vs_full_percent": 65.33401747903021,
+      "forecast_latency_saving_vs_full_percent": 48.006366907002516,
+      "actual_serving_not_done": true,
+      "calibration_feasible": true,
+      "constant_joint_control_must_be_reported": true,
+      "confirmation_records_used": false,
+      "calibration_objective": "Minimum cost subject to each metric within1pp of both joint and always-refine controls, plus >=5% GPU/latency saving vs always-refine.",
+      "forecast_gpu_saving_vs_always_refine_percent": 72.52275335413792,
+      "forecast_latency_saving_vs_always_refine_percent": 61.98662314051824,
+      "always_refine_control_must_be_reported": true,
+      "forecasts_only": true
+    }
+  },
+  "verified_cost_quality_success": false,
+  "confirmation_outcomes_used": false
+}

@@ -1,0 +1,21 @@
+{
+  "attempts": [],
+  "phase": "continuation_opportunity_computed_no_measured_efficiency_claim",
+  "counts": {
+    "q3": 128,
+    "q35": 128,
+    "gemma4_e4b": 128
+  },
+  "collection_job_cancelled": "5806738",
+  "retired_collection_attempts": [
+    {
+      "job": "5806738",
+      "reason": "Visual backend differed from prefix collection; all siblings stopped, partial outputs archived. No grades or performance result used."
+    }
+  ],
+  "job": "5806759",
+  "grade_job": "5806888",
+  "grading_server_prewarm": true,
+  "next_experiment": "b159_native_refinement_value",
+  "fresh_confirmation_used": false
+}

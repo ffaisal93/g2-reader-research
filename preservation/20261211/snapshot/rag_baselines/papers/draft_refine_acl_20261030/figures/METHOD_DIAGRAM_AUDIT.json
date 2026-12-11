@@ -1,0 +1,74 @@
+{
+  "checked_utc": "2026-11-18T19:56:24.853566+00:00",
+  "result": "PASS",
+  "reference_repository": "git@github.com:ChenLiu-1996/figures4papers.git",
+  "reference_commit": "0ddfbd3fc9892e804a3fa01ae46bd0d32617f2aa",
+  "guidance": "scientific-figure-making/SKILL.md and references/design-theory.md, common-patterns.md, api.md",
+  "original_drawing_code": true,
+  "external_artwork_copied": false,
+  "manuscript_prose_edited": false,
+  "outputs": [
+    "PDF with embedded vector text",
+    "SVG with editable text",
+    "300-dpi PNG"
+  ],
+  "validation": [
+    "all rectangular node labels within bounds",
+    "both standalone figures visually inspected",
+    "both figures visually inspected in paper at final scale",
+    "Overleaf archive matches current sources and PDFs",
+    "Revised three-panel adaptive diagram visually inspected standalone and as a dedicated float page near E3",
+    "Online-only figure with expanded refinement stages visually inspected standalone and on paper page 7",
+    "Checked explicit source checker/action-policy names, absence of undeployed DR-V/DR-VT labels, readable input box, and complete color legend",
+    "Verified user palette in SVG, exact requested input/output wording, threshold arrow, and high-contrast text",
+    "New dark-blue/red/burgundy palette visually inspected; exact SVG anchor colors and pale fills checked",
+    "Verified one source-checker block, refined-R feedback path, direct R-score reranking path, and strict containment of text inside the decision polygon",
+    "Both matched-style diagrams visually inspected; rectangular/polygon text containment checked; generated paper and package verified"
+  ],
+  "paper_pages": {
+    "draft_refine": 4,
+    "adaptive_refine": 7
+  },
+  "existing_manuscript_reference_warnings": [
+    "Package natbib Warning: Citation `jeong-etal-2024-adaptive' on page 1 undefined",
+    "LaTeX Warning: Reference `sec:baselines' on page 8 undefined on input line 342.",
+    "LaTeX Warning: Reference `sec:rq4' on page 8 undefined on input line 355.",
+    "LaTeX Warning: Reference `tab:current' on page 12 undefined on input line 406."
+  ],
+  "sha256": {
+    "scripts/draw_method_diagrams.py": "05dc6351e1102dbd94695941804f7e82ccc947f7f65042ec2cc58913bd611cb6",
+    "figures/architecture.tex": "c0ca2d43dff1eb5731465ddfea4054fc773f24051d22d1a3adc22a2008effe45",
+    "figures/scope_overview.tex": "3222a8e3ee8ad7d739efd5538c8a317bd3568cb667e222473b81d2f1f9a9879d",
+    "figures/METHOD_DIAGRAMS.md": "e2c43bf1dff5210cf34cd176d2ea92aa2c8663454d2cbbcb279da81e24d3b358",
+    "figures/draft_refine_overview.pdf": "1000931a2f85f140b97c803f9a7d628a913685f0f0e1b94088e60dafe0357d6c",
+    "figures/draft_refine_overview.svg": "9bf8022adcffd91ff409ba881ebd538473286d016068c0586fe23fc54d1b33e6",
+    "figures/draft_refine_overview.png": "440b8f106b4b65a7fdf513e8d080a8fe4bade06e49b5b1efcaf8ba3bd2f53fe3",
+    "figures/adaptive_refine_overview.pdf": "41b06b656482ccbda6c22708350ba3d039a360d712e1c7f9f30996aa5c10a0b0",
+    "figures/adaptive_refine_overview.svg": "95a18b5db78ab0ffe256deeef9b0bbba2d8e648de9f6df0d13c582c7de0b3b16",
+    "figures/adaptive_refine_overview.png": "28ab741e73f8daee628a2c87356f5c48bfa36e466b8bc5e1b2c8c4e8177f9456"
+  },
+  "training_actions_vs_deployed_routes": "Only deployed keep/visual/fusion routes appear online. DR-V/DR-VT remain offline training options and are omitted from this deployment diagram.",
+  "adaptive_figure_scope": "Online generation only; offline checker/action-policy training panels deferred and preserved in backup.",
+  "expanded_refinement_stages": [
+    "Search",
+    "Locate",
+    "Ground",
+    "Edit",
+    "Check refined R",
+    "Rank J/T_d/R"
+  ],
+  "deferred_training_panel_backup": "backups/adaptive_online_only_20261118_141107",
+  "color_legend": {
+    "#19323C": "Drafting and answer flow",
+    "#F2545B": "Conditional refinement",
+    "#3D348B": "Trained source checker and model-specific action-policy"
+  },
+  "policy_input_label": "Text\u2013image document overlap (first-match rank); source checker scores (when needed)",
+  "palette_applied_to_both_method_diagrams": true,
+  "policy_output_label": "Keep selected answer | Visual answer | (Text + image) modality fusion",
+  "policy_arrow_label": "Apply learned thresholds",
+  "single_reused_source_checker": true,
+  "refined_answer_routing": "Edit R loops back into the same checker; its score bypasses the initial-draft diamond and goes to reranking J/T_d/R.",
+  "shared_method_style": "Matching framed online panels, font hierarchy, arrowheads, stage colors and legends. Indigo is reserved for trained components only.",
+  "cache_label": "Reuse cached evidence state for each answer check"
+}

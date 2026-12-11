@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Full-suite Avg3} & \multicolumn{2}{c}{Adaptive-Refine} & \multicolumn{2}{c}{Savings vs fusion}\\
+Checkpoint & Fusion & DR-V & DR-VT & Strict & Avg3 & CUDA & Wall\\
+\midrule
+Qwen3-VL-2B & 55.17 & 54.65 & 58.21 & 47.64 & 59.11 & 43.51\% & 23.65\% \\
+Qwen3.5-2B & 54.07 & 61.97 & 61.47 & 51.12 & 62.20 & 57.09\% & 53.26\% \\
+Gemma4-E4B & 62.01 & 44.93 & 52.39 & 53.90 & 64.04 & 9.13\% & 9.89\% \\
+\bottomrule
+\end{tabular}
+\caption{Frozen Adaptive-Refine transfer. Quality uses all 2,271 historical-suite questions per checkpoint; CUDA-work and wall-time savings use a separate actual same-host paired panel of 20 fixed questions per checkpoint (four per dataset). Fusion uses 512-token readers and a 1,000-token final fusion. All source-verification and attempted fallback work is included; cold loading and separately recorded warmup are excluded. CUDA intervals are not energy or provisioned node-hours. Qwen3 retains the inner procedure; new Qwen3.5 and Gemma policies were selected only on FIT/CAL.}
+\label{tab:scope-compiled-full}
+\end{table*}

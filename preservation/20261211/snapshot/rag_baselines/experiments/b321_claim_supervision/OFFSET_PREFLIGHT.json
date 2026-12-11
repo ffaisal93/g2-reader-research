@@ -1,0 +1,17 @@
+{
+  "q3": {
+    "proposals_with_valid_offsets": 812,
+    "supervised_endpoints": 2151,
+    "fast_tokenizer": true
+  },
+  "q35": {
+    "proposals_with_valid_offsets": 767,
+    "supervised_endpoints": 2146,
+    "fast_tokenizer": true
+  },
+  "gemma4_e4b": {
+    "proposals_with_valid_offsets": 685,
+    "supervised_endpoints": 1309,
+    "fast_tokenizer": true
+  }
+}

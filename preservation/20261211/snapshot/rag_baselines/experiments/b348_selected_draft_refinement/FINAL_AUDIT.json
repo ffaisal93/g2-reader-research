@@ -1,0 +1,1 @@
+{"complete": true, "models": 2, "questions_per_model": 128, "unchanged_checker_parity_workers": {"q3": [0, 1, 2, 3, 4, 5, 6, 7], "q35": [0, 1, 2, 3, 4, 5, 6, 7]}, "outcome_blind_sampling": true, "only_edit_changes": true, "identical_prompt_control": true, "final_selection_recomputed": true, "conditional_not_population_estimate": true, "unix": 1796421219.1752565}

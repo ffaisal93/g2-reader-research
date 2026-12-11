@@ -1,0 +1,17 @@
+{
+  "families": {
+    "q3": {
+      "threshold": 0.9235635570422258,
+      "source_head_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b238_prefill_source_filter/q3/source.joblib",
+      "source_head_sha256": "1f7bb2115e9f67cc2a1e467f91bfe3b941fdf7b491480eb0d89479a34083ad2e",
+      "calibration_accepted": 49
+    },
+    "q35": {
+      "threshold": 0.8369382678258772,
+      "source_head_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b238_prefill_source_filter/q35/source.joblib",
+      "source_head_sha256": "977a6973a77b0f657e2f9bfdcd136f323fb7044d06f669e2fc03762bb97646f2",
+      "calibration_accepted": 50
+    }
+  },
+  "confirmation_used": false
+}

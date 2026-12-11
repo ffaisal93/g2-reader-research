@@ -1,0 +1,10 @@
+{
+  "total": 128,
+  "eligible": 11,
+  "source": "official human ChartQA TRAIN",
+  "no_eval_records": true,
+  "no_qa_answers_or_csv_seen": true,
+  "confidence_threshold": 95,
+  "probe_is_reading_not_original_question": true,
+  "not_a_verified_correctness_signal": true
+}

@@ -1,0 +1,30 @@
+{
+  "primary_sources_checked": [
+    {
+      "title": "Learning to Route LLMs with Confidence Tokens",
+      "url": "https://proceedings.mlr.press/v267/chuang25b.html",
+      "lesson": "Training confidence from error feedback is established; test a confidence-only adapter rather than claiming novelty for confidence routing."
+    },
+    {
+      "title": "CONFRAG: Confidence-Guided Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2026.emnlp-industry.171/",
+      "lesson": "Concurrent draft and RAG with early cancellation is prior work. Its atomic-fact training and confidence-specific prompting are useful augmentation hypotheses. Our current test preserves all answer-generating base weights and trains only a cached check; no superiority is established."
+    },
+    {
+      "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+      "url": "https://arxiv.org/abs/2411.06037",
+      "lesson": "Available information and the reader ability to use it are separate. Context relevance alone cannot certify that a draft answers every required part."
+    },
+    {
+      "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2605.03534",
+      "lesson": "Set-level coverage and unresolved conflicts matter. Reported controlled sufficiency verification does not universally transfer to natural hallucination detection; keep genuine native-source confirmation."
+    },
+    {
+      "title": "RLM-Cascade: Response-Level Speculative Decoding for Cost-Efficient LLM API Serving",
+      "url": "https://arxiv.org/abs/2606.22840",
+      "lesson": "Response-level drafting and bypassing already exist. Its coding/API setting does not establish document-VQA performance or justify an online27B verifier here."
+    }
+  ],
+  "results_in_this_project_not_inferred_from_related_work": true
+}

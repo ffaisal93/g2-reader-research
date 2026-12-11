@@ -1,0 +1,66 @@
+{
+  "reason": "measured previous81-comparable pilot runtimes; shorter backfill requests; source data/model/token budgets unchanged",
+  "updates": [
+    {
+      "job": "5805089_7",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_6",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_5",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_4",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_8",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_9",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_10",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805089_11",
+      "minutes": 8,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805132_1",
+      "minutes": 7,
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "job": "5805131_0",
+      "minutes": 7,
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "unix": 1793416609.955245
+}

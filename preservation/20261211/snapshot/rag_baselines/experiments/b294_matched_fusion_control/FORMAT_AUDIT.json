@@ -1,0 +1,32 @@
+{
+  "q3": {
+    "n": 128,
+    "missing_final": 1,
+    "empty_final": 1,
+    "truncated": {
+      "visual": 18,
+      "text": 64,
+      "fusion": 1
+    }
+  },
+  "q35": {
+    "n": 128,
+    "missing_final": 34,
+    "empty_final": 34,
+    "truncated": {
+      "visual": 22,
+      "text": 81,
+      "fusion": 39
+    }
+  },
+  "gemma4_e4b": {
+    "n": 128,
+    "missing_final": 30,
+    "empty_final": 30,
+    "truncated": {
+      "visual": 49,
+      "text": 61,
+      "fusion": 43
+    }
+  }
+}

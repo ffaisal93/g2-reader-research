@@ -1,0 +1,37 @@
+{
+  "phase": "pre-generation freeze",
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "development": 128,
+  "fresh_confirmation": 96,
+  "policy_actions": [
+    "preserve",
+    "evidence_first",
+    "conservative",
+    "unanchored",
+    "adaptive"
+  ],
+  "policies_sha256": {
+    "preserve": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+    "evidence_first": "4ee997c6e6891e5922a76e39a46f543f2012662c9388f965aaf734a9878b05e7",
+    "conservative": "b0c6b95abf41813e1f7bad113dda9ce63cc371f37b7f6078305f666678999b26",
+    "unanchored": "f2857e504c86efb8381295556e517b6f10e78f3d13a529b76243d86cd5fd395f",
+    "adaptive": "3d6a8ec9db6985bc4f523407b66bdd17162951bd3456ac12c7656c60e0f17ce2"
+  },
+  "outcome_labels": "offline frozen27B judge; no27B deployed",
+  "learners": "same regularized outcome-regression procedure per checkpoint; sparse and frozenBGE features; alpha selected by grouped development OOF only",
+  "candidate_selector": "preserve versus best non-preserve fixed alternative on development; inspect candidates plus grounded notes; seven generative calls",
+  "policy_router": "question,draft,visual note,text note -> choose one solver policy; six generative calls",
+  "early_gate": "question+direct draft only -> answer now or escalate to fixed adaptive solver; expected1+5r generative calls",
+  "early_operating_rule": "maximum development OOF skips subject to composite and strict drops no more than1pp versus always adaptive; otherwise always escalate",
+  "confirmation_use": "once after all hyperparameters, alternatives and thresholds frozen; do not retune from confirmation results",
+  "corpus_note": "shared label-free pilot corpus; does not establish full benchmark generalization",
+  "success_checks": {
+    "adaptive_policy": "fresh composite improvement versus development-selected best fixed policy; report strict regressions and paired confidence interval, not point score alone",
+    "early_exit": "save logical generative calls while fresh mean and strict remain within1pp of always-adaptive; report uncertainty and compare always-direct; no latency claim without measurement"
+  },
+  "design_provenance": "Candidate policies and research hypotheses were motivated by earlier benchmark diagnostics. Only fitting, hyperparameter/alternative selection and early-exit calibration exclude benchmark and fresh-confirmation outcomes; this does not erase prior benchmark-informed method design."
+}

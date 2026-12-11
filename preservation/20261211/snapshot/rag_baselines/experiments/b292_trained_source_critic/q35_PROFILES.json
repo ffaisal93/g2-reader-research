@@ -1,0 +1,1442 @@
+[
+  {
+    "key": "0/0/0",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/0/0.5",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/0/0.75",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/0/0.9",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/0/0.95",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/0/1",
+    "joint_threshold": 0,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/0",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/0.5",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/0.75",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/0.9",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/0.95",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0/1/1",
+    "joint_threshold": 0,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "compiled_joint",
+    "selection_counts": [
+      34,
+      38,
+      50
+    ],
+    "selection_feasible": true,
+    "selection_forecast_gpu_seconds": 574.8714703979492,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      64,
+      0,
+      0
+    ]
+  },
+  {
+    "key": "0.5/0/0",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/0/0.5",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/0/0.75",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/0/0.9",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/0/0.95",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/0/1",
+    "joint_threshold": 0.5,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.5/1/0",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      35,
+      42
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1137.6863289787173,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      24,
+      0
+    ]
+  },
+  {
+    "key": "0.5/1/0.5",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1489.4867607490419,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      5,
+      19
+    ]
+  },
+  {
+    "key": "0.5/1/0.75",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1528.55098657912,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      2,
+      22
+    ]
+  },
+  {
+    "key": "0.5/1/0.9",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1528.55098657912,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      2,
+      22
+    ]
+  },
+  {
+    "key": "0.5/1/0.95",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1532.141384802997,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      1,
+      23
+    ]
+  },
+  {
+    "key": "0.5/1/1",
+    "joint_threshold": 0.5,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      33,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1399.9753857719302,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      40,
+      0,
+      24
+    ]
+  },
+  {
+    "key": "0.75/0/0",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/0/0.5",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/0/0.75",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/0/0.9",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/0/0.95",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/0/1",
+    "joint_threshold": 0.75,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.75/1/0",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      30,
+      35,
+      42
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1188.7950650627017,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      32,
+      0
+    ]
+  },
+  {
+    "key": "0.75/1/0.5",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1607.9061776573062,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      9,
+      23
+    ]
+  },
+  {
+    "key": "0.75/1/0.75",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1690.9429586936833,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      4,
+      28
+    ]
+  },
+  {
+    "key": "0.75/1/0.9",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1706.6104861595036,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      3,
+      29
+    ]
+  },
+  {
+    "key": "0.75/1/0.95",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1710.2008843833805,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      2,
+      30
+    ]
+  },
+  {
+    "key": "0.75/1/1",
+    "joint_threshold": 0.75,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1537.1041818839908,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      32,
+      0,
+      32
+    ]
+  },
+  {
+    "key": "0.9/0/0",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/0/0.5",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/0/0.75",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/0/0.9",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/0/0.95",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/0/1",
+    "joint_threshold": 0.9,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.9/1/0",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      33,
+      41
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1229.6964789115787,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      38,
+      0
+    ]
+  },
+  {
+    "key": "0.9/1/0.5",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      26,
+      30,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1782.3611378013493,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      12,
+      26
+    ]
+  },
+  {
+    "key": "0.9/1/0.75",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      27,
+      30,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1873.4259102622868,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      6,
+      32
+    ]
+  },
+  {
+    "key": "0.9/1/0.9",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1923.6307909995912,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      3,
+      35
+    ]
+  },
+  {
+    "key": "0.9/1/0.95",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1927.2211892234684,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      2,
+      36
+    ]
+  },
+  {
+    "key": "0.9/1/1",
+    "joint_threshold": 0.9,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1712.4674975273015,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      26,
+      0,
+      38
+    ]
+  },
+  {
+    "key": "0.95/0/0",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/0/0.5",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/0/0.75",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/0/0.9",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/0/0.95",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/0/1",
+    "joint_threshold": 0.95,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "0.95/1/0",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "adaptive",
+    "selection_counts": [
+      27,
+      32,
+      41
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1273.0626066123841,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      43,
+      0
+    ]
+  },
+  {
+    "key": "0.95/1/0.5",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      26,
+      30,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1848.0121374275088,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      15,
+      28
+    ]
+  },
+  {
+    "key": "0.95/1/0.75",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      27,
+      30,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1939.0769098884464,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      9,
+      34
+    ]
+  },
+  {
+    "key": "0.95/1/0.9",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 2008.7860278694034,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      5,
+      38
+    ]
+  },
+  {
+    "key": "0.95/1/0.95",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 2028.6557875434758,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      3,
+      40
+    ]
+  },
+  {
+    "key": "0.95/1/1",
+    "joint_threshold": 0.95,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "adaptive",
+    "selection_counts": [
+      29,
+      32,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1778.00416299361,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      21,
+      0,
+      43
+    ]
+  },
+  {
+    "key": "1/0/0",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 0,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/0/0.5",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 0.5,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/0/0.75",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 0.75,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/0/0.9",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 0.9,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/0/0.95",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 0.95,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/0/1",
+    "joint_threshold": 1,
+    "try_text": false,
+    "text_threshold": 1,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  },
+  {
+    "key": "1/1/0",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 0,
+    "kind": "compiled_text",
+    "selection_counts": [
+      14,
+      18,
+      36
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 311.69411517333987,
+    "selection_quality_dominated_by_cheaper_fixed_actor": false,
+    "selection_routes": [
+      0,
+      64,
+      0
+    ]
+  },
+  {
+    "key": "1/1/0.5",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 0.5,
+    "kind": "adaptive",
+    "selection_counts": [
+      25,
+      29,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1980.9254324561953,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      20,
+      44
+    ]
+  },
+  {
+    "key": "1/1/0.75",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 0.75,
+    "kind": "adaptive",
+    "selection_counts": [
+      26,
+      29,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 2071.990204917133,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      14,
+      50
+    ]
+  },
+  {
+    "key": "1/1/0.9",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 0.9,
+    "kind": "adaptive",
+    "selection_counts": [
+      27,
+      30,
+      47
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 2141.6993228980896,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      10,
+      54
+    ]
+  },
+  {
+    "key": "1/1/0.95",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 0.95,
+    "kind": "adaptive",
+    "selection_counts": [
+      27,
+      30,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 2169.804741019428,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      7,
+      57
+    ]
+  },
+  {
+    "key": "1/1/1",
+    "joint_threshold": 1,
+    "try_text": true,
+    "text_threshold": 1,
+    "kind": "compiled_reference",
+    "selection_counts": [
+      28,
+      31,
+      48
+    ],
+    "selection_feasible": false,
+    "selection_forecast_gpu_seconds": 1951.3600592041014,
+    "selection_quality_dominated_by_cheaper_fixed_actor": true,
+    "selection_routes": [
+      0,
+      0,
+      64
+    ]
+  }
+]

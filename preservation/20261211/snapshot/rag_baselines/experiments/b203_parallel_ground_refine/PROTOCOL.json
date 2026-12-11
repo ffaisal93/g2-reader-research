@@ -1,0 +1,13 @@
+{
+  "created_unix": 1793486381.7621815,
+  "development_only": true,
+  "source": "b156 CAL128",
+  "scope": "Mechanics/cost probe first, then full CAL before any fresh-test answers.",
+  "pipeline": "(joint multimodal draft || independent visual GROUND original Q/all5) -> unchanged preserving SOLVE",
+  "baseline": "Same joint draft || SEARCH -> LOCATE -> GROUND selected -> preserving SOLVE",
+  "same_five_bitmaps": true,
+  "per_image_pixels_unchanged": true,
+  "trained_readers": false,
+  "all_output_caps_at_most512": true,
+  "not_yet_launched": true
+}

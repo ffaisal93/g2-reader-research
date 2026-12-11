@@ -1,0 +1,20 @@
+{
+  "registered_unix": 1793476108.7268186,
+  "hypothesis": "Start from the stronger single-call joint reader; predict whether the unchanged full pipeline adds signed metric-specific value, and defer only where useful.",
+  "families": [
+    "q3",
+    "q35"
+  ],
+  "fit_questions_each": 512,
+  "calibration_questions_each": 128,
+  "same_training_question_IDs_for_both": true,
+  "teacher": "Offline Qwen3.5-27B correctness judgments only; no teacher at inference.",
+  "training_features": "Same-pass joint decoder states/uncertainty plus actual retrieved passage support and score dispersion.",
+  "training_target": "Full minus joint correctness, factuality, completeness independently.",
+  "head_grid": "Ridge alpha1/10/100, uncertainty/uncertainty+support/statePCA32; FIT source-group5fold MSE.",
+  "calibration_rule": "Choose a continuation threshold maximizing mean of the3 quality gains over always-joint, with no aggregate loss in any metric and forecast cost <=95% unchanged full. Constant joint is the explicit zero-continuation control.",
+  "all_role_max_new_tokens_at_most512": true,
+  "no_confirmation_quality_inspection_or_training": true,
+  "collector_sha256": "04fbfc5b4cb0ca8a8034a9697273df972c27bf35a4f2c0e9e125a9f0915ad30c",
+  "verified_success": false
+}

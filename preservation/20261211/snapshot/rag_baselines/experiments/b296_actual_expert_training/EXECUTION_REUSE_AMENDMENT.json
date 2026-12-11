@@ -1,0 +1,8 @@
+{
+  "unix": 1793527762.0752313,
+  "reason": "Reuse the already verified B250 exact component replay for remaining Qwen collection; keep every source, prompt, QA cap and weight unchanged.",
+  "safety": "Each new process must reproduce the first image-bearing and first text-only actual new prompt byte-for-byte and token-count-for-token-count with graphs off/on. Failure stops collection. Existing completed stages are never regenerated.",
+  "timing": "Old cached, eager and graph collection timings are not a matched serving-cost comparison. Final selected-policy cost must be measured under a common engine.",
+  "code_sha256": "4ae81dca665fe8539d11f59a3f3757e644d3e76e82dbbb04b87b1003488a7caa",
+  "no_quality_based_selection": true
+}

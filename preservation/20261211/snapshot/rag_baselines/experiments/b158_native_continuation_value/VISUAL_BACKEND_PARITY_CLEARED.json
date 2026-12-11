@@ -1,0 +1,12 @@
+{
+  "time": 1793446968.0070987,
+  "diagnostic_job": "5806755",
+  "default_backend_cached_raw_prefix_comparisons": 32,
+  "all_exact": true,
+  "reader_and_literal_value_reader_both_checked": true,
+  "two_existing_calibration_cases_per_family": true,
+  "raw_input_tensors_identical_across_variants": true,
+  "fast_and_deterministic_flags_are_not_substitutes_for_original_backend": true,
+  "per_question_parity_still_required": true,
+  "confirmation_used": false
+}

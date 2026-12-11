@@ -1,0 +1,10 @@
+{
+  "hypothesis": "Retain both answer and supporting evidence while stopping before textual Chain-of-Thought output; the answer-only truncation harmed downstream completeness.",
+  "only_change": "Stopping point moves from Evidence header to Chain-of-Thought header; same answer-first prompt,512-token text cap, unchanged visual reader and final fusion1000-token cap.",
+  "offline_fixed_panel": "Same32 FIT questions per backbone, Qwen3 and Gemma; no panel reselection.",
+  "controlled_timing": "Paired same-query warmup of completed Answer-first text and actual Answer+Evidence stop; final solver warmed separately.",
+  "new_teacher": "Method-blind final-answer grading against same human/synthetic FIT references.",
+  "confirmation_used": false,
+  "quality_cost_success": false,
+  "max_total_jobs": 20
+}

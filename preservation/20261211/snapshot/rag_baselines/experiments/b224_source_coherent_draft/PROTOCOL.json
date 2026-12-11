@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793492897.4685326,
+  "hypothesis": "Prevent cross-document/topic mixing and requested-entity-type drift in the cheap joint draft.",
+  "training_only": true,
+  "questions_per_family": 32,
+  "online_calls": 1,
+  "images_chunks_and_output_cap_unchanged": true,
+  "provenance": "Anonymous equality groups of retrieved-page document IDs only. No outer target document/source-group ID or gold answer is used by generation.",
+  "confirmation_used": false
+}

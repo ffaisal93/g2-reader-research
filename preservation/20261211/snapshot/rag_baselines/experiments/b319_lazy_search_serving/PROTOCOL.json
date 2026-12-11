@@ -1,0 +1,9 @@
+{
+  "unix": 1793536895.2096782,
+  "same_frozen_policy_as": "B313/B317",
+  "change": "T input contains only original Q and cached chunks, never SEARCH output. Execute J parallel T; execute SEARCH only after the existing source-adequacy deferral. No new weights, thresholds, prompts, answer policy, or teacher labels.",
+  "scope": "Separate execution-only test on old development CHECK64. Independent B318 confirmation continues with its original frozen execution schedule.",
+  "required": "Exact QA bytes, routes, expansions and source scores must match original B317 fixtures, then actual cost must be measured. Hard deferrals can incur a later SEARCH latency, so speed is not assumed.",
+  "not_speculative_decoding": true,
+  "no_fresh_confirmation_outcomes_used": true
+}

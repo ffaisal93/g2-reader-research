@@ -1,0 +1,20 @@
+{
+  "cells": {
+    "q3::public": {
+      "cases": 128,
+      "hit_total512": 5,
+      "empty_edit": 6,
+      "mean_tokens": 85.453125,
+      "mean_query_seconds": 0.09427026695013047
+    },
+    "q3::trained": {
+      "cases": 128,
+      "hit_total512": 5,
+      "empty_edit": 3,
+      "mean_tokens": 76.7265625,
+      "mean_query_seconds": 0.2687214906811714
+    }
+  },
+  "quality_not_judged_here": true,
+  "no_prompt_budget_or_policy_changes": true
+}

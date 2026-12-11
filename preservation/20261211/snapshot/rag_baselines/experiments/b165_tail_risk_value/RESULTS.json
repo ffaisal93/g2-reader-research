@@ -1,0 +1,666 @@
+{
+  "models": {
+    "q3": {
+      "nodes": {
+        "text": {
+          "enabled": true,
+          "margin": -0.5193518712561932,
+          "accepted_ids": [
+            "ne2_dcbd1b3156d1f1e743ee4458",
+            "ne2_79934da56a7f9e983867305e",
+            "ne2_370d7019088798305673321a",
+            "ne2_f88ff9febd15132255e4582d"
+          ],
+          "relative_harms_observed": 0,
+          "source_support_required_as_hard_veto": false
+        },
+        "visual": {
+          "enabled": true,
+          "margin": -0.44107882059480014,
+          "accepted_ids": [
+            "ne2_a9a8a903af3febc240d10365",
+            "ne2_55bba082ab57c185286b1e91",
+            "ne2_6785f717fc97c869b765a25f",
+            "ne2_dcbd1b3156d1f1e743ee4458",
+            "ne2_e23885d7640690d4e3031184",
+            "ne2_c794f1621297a5151a8e423e",
+            "ne2_c9ffe5dbd6f9897203b7e71b",
+            "ne2_edbb1e80d6a4c53083760933",
+            "ne2_775cc558ea4d23803a118457",
+            "ne2_1ae0fbbaf1bec93edf018b13",
+            "ne2_39aae28f611edc8ebca1f601",
+            "ne2_bbd0e22a899a63f57fe4520f",
+            "ne2_2ad5fd7ea2d94147f9031fb1",
+            "ne2_98fe2f792eaddab72d27c16a",
+            "ne2_70ab93279e483dbebdee0aee",
+            "ne2_eeb2948f87cd118bde525945",
+            "ne2_23b8bf6d8537e2e8b82c2ccc",
+            "ne2_bc3e919c3f72ab73959ccb5e",
+            "ne2_dd1f9e1234a1b593480727e8",
+            "ne2_8ba20ec70d225b82182c963d",
+            "ne2_1661a5cb7391c79691583708",
+            "ne2_e0de20e36f38f9ad027d65cf",
+            "ne2_e27ec021fd8ebbae71d90263",
+            "ne2_8df4580ffe81b49d4c487691",
+            "ne2_82185820350ddc5b37d3a41a",
+            "ne2_71c34fa9a210dcc304d948d4",
+            "ne2_54069e9b38a48d89a8aec25f",
+            "ne2_45114e41efc52012ca14ed4d",
+            "ne2_ae709cb6f9f27115ac524b2e",
+            "ne2_b014b7016f4a87def7789033",
+            "ne2_5d4d48d2ac6cd6011a42545e",
+            "ne2_91a447c8442b01eac4d864f9",
+            "ne2_7af42bf914fd31edb028293e",
+            "ne2_0a9a67ef8c371178ea274aad",
+            "ne2_26ab37b2fd6afb33c97d3416",
+            "ne2_b9ccacd279876410811c65b2",
+            "ne2_1ee2d1dd3a8993fb21a859d4",
+            "ne2_0d4da0d8fd9eb1a016b29fd5",
+            "ne2_f88ff9febd15132255e4582d",
+            "ne2_c316b5e1f05bd91bf49987f1"
+          ],
+          "relative_harms_observed": 0,
+          "source_support_required_as_hard_veto": false
+        }
+      },
+      "root_diagnostics": {
+        "text": {
+          "nonempty": 17,
+          "primary_correct": 4,
+          "relative_nonharmful": 11,
+          "calibrated_relative_nonharmful_exits": 4,
+          "metric_order": [
+            "correct",
+            "factually_correct",
+            "complete"
+          ],
+          "continuation_repairs": [
+            1,
+            2,
+            5
+          ],
+          "continuation_harms": [
+            1,
+            1,
+            1
+          ],
+          "continuation_no_metric_change": 10
+        },
+        "visual": {
+          "nonempty": 106,
+          "primary_correct": 20,
+          "relative_nonharmful": 97,
+          "calibrated_relative_nonharmful_exits": 40,
+          "metric_order": [
+            "correct",
+            "factually_correct",
+            "complete"
+          ],
+          "continuation_repairs": [
+            5,
+            8,
+            3
+          ],
+          "continuation_harms": [
+            4,
+            4,
+            4
+          ],
+          "continuation_no_metric_change": 91
+        }
+      },
+      "best": {
+        "enabled_roots": [
+          "text",
+          "visual"
+        ],
+        "exits": 42,
+        "accepted": {
+          "ne2_a9a8a903af3febc240d10365": "visual",
+          "ne2_55bba082ab57c185286b1e91": "visual",
+          "ne2_6785f717fc97c869b765a25f": "visual",
+          "ne2_dcbd1b3156d1f1e743ee4458": "text",
+          "ne2_e23885d7640690d4e3031184": "visual",
+          "ne2_c794f1621297a5151a8e423e": "visual",
+          "ne2_c9ffe5dbd6f9897203b7e71b": "visual",
+          "ne2_edbb1e80d6a4c53083760933": "visual",
+          "ne2_775cc558ea4d23803a118457": "visual",
+          "ne2_1ae0fbbaf1bec93edf018b13": "visual",
+          "ne2_39aae28f611edc8ebca1f601": "visual",
+          "ne2_bbd0e22a899a63f57fe4520f": "visual",
+          "ne2_2ad5fd7ea2d94147f9031fb1": "visual",
+          "ne2_98fe2f792eaddab72d27c16a": "visual",
+          "ne2_70ab93279e483dbebdee0aee": "visual",
+          "ne2_eeb2948f87cd118bde525945": "visual",
+          "ne2_23b8bf6d8537e2e8b82c2ccc": "visual",
+          "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+          "ne2_dd1f9e1234a1b593480727e8": "visual",
+          "ne2_8ba20ec70d225b82182c963d": "visual",
+          "ne2_1661a5cb7391c79691583708": "visual",
+          "ne2_e0de20e36f38f9ad027d65cf": "visual",
+          "ne2_79934da56a7f9e983867305e": "text",
+          "ne2_e27ec021fd8ebbae71d90263": "visual",
+          "ne2_8df4580ffe81b49d4c487691": "visual",
+          "ne2_82185820350ddc5b37d3a41a": "visual",
+          "ne2_71c34fa9a210dcc304d948d4": "visual",
+          "ne2_54069e9b38a48d89a8aec25f": "visual",
+          "ne2_45114e41efc52012ca14ed4d": "visual",
+          "ne2_ae709cb6f9f27115ac524b2e": "visual",
+          "ne2_b014b7016f4a87def7789033": "visual",
+          "ne2_5d4d48d2ac6cd6011a42545e": "visual",
+          "ne2_91a447c8442b01eac4d864f9": "visual",
+          "ne2_7af42bf914fd31edb028293e": "visual",
+          "ne2_0a9a67ef8c371178ea274aad": "visual",
+          "ne2_26ab37b2fd6afb33c97d3416": "visual",
+          "ne2_b9ccacd279876410811c65b2": "visual",
+          "ne2_1ee2d1dd3a8993fb21a859d4": "visual",
+          "ne2_370d7019088798305673321a": "text",
+          "ne2_0d4da0d8fd9eb1a016b29fd5": "visual",
+          "ne2_f88ff9febd15132255e4582d": "text",
+          "ne2_c316b5e1f05bd91bf49987f1": "visual"
+        },
+        "quality_delta_counts": [
+          0,
+          1,
+          0
+        ],
+        "classification_forwards": 115,
+        "classification_gpu_seconds": 0.0,
+        "estimated_saved_final_solver_gpu_seconds": 333.0190561523437,
+        "conservative_solver_only_net_gpu_seconds": 333.0190561523437,
+        "estimated_unstarted_continuation_gpu_seconds": 333.0190561523437,
+        "unstarted_work_net_gpu_forecast": 333.0190561523437
+      },
+      "alternatives": [
+        {
+          "enabled_roots": [],
+          "exits": 0,
+          "accepted": {},
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 0,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 0.0,
+          "conservative_solver_only_net_gpu_seconds": 0.0,
+          "estimated_unstarted_continuation_gpu_seconds": 0.0,
+          "unstarted_work_net_gpu_forecast": 0.0
+        },
+        {
+          "enabled_roots": [
+            "visual"
+          ],
+          "exits": 40,
+          "accepted": {
+            "ne2_a9a8a903af3febc240d10365": "visual",
+            "ne2_55bba082ab57c185286b1e91": "visual",
+            "ne2_6785f717fc97c869b765a25f": "visual",
+            "ne2_dcbd1b3156d1f1e743ee4458": "visual",
+            "ne2_e23885d7640690d4e3031184": "visual",
+            "ne2_c794f1621297a5151a8e423e": "visual",
+            "ne2_c9ffe5dbd6f9897203b7e71b": "visual",
+            "ne2_edbb1e80d6a4c53083760933": "visual",
+            "ne2_775cc558ea4d23803a118457": "visual",
+            "ne2_1ae0fbbaf1bec93edf018b13": "visual",
+            "ne2_39aae28f611edc8ebca1f601": "visual",
+            "ne2_bbd0e22a899a63f57fe4520f": "visual",
+            "ne2_2ad5fd7ea2d94147f9031fb1": "visual",
+            "ne2_98fe2f792eaddab72d27c16a": "visual",
+            "ne2_70ab93279e483dbebdee0aee": "visual",
+            "ne2_eeb2948f87cd118bde525945": "visual",
+            "ne2_23b8bf6d8537e2e8b82c2ccc": "visual",
+            "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+            "ne2_dd1f9e1234a1b593480727e8": "visual",
+            "ne2_8ba20ec70d225b82182c963d": "visual",
+            "ne2_1661a5cb7391c79691583708": "visual",
+            "ne2_e0de20e36f38f9ad027d65cf": "visual",
+            "ne2_e27ec021fd8ebbae71d90263": "visual",
+            "ne2_8df4580ffe81b49d4c487691": "visual",
+            "ne2_82185820350ddc5b37d3a41a": "visual",
+            "ne2_71c34fa9a210dcc304d948d4": "visual",
+            "ne2_54069e9b38a48d89a8aec25f": "visual",
+            "ne2_45114e41efc52012ca14ed4d": "visual",
+            "ne2_ae709cb6f9f27115ac524b2e": "visual",
+            "ne2_b014b7016f4a87def7789033": "visual",
+            "ne2_5d4d48d2ac6cd6011a42545e": "visual",
+            "ne2_91a447c8442b01eac4d864f9": "visual",
+            "ne2_7af42bf914fd31edb028293e": "visual",
+            "ne2_0a9a67ef8c371178ea274aad": "visual",
+            "ne2_26ab37b2fd6afb33c97d3416": "visual",
+            "ne2_b9ccacd279876410811c65b2": "visual",
+            "ne2_1ee2d1dd3a8993fb21a859d4": "visual",
+            "ne2_0d4da0d8fd9eb1a016b29fd5": "visual",
+            "ne2_f88ff9febd15132255e4582d": "visual",
+            "ne2_c316b5e1f05bd91bf49987f1": "visual"
+          },
+          "quality_delta_counts": [
+            0,
+            1,
+            0
+          ],
+          "classification_forwards": 106,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 315.82261035156245,
+          "conservative_solver_only_net_gpu_seconds": 315.82261035156245,
+          "estimated_unstarted_continuation_gpu_seconds": 315.82261035156245,
+          "unstarted_work_net_gpu_forecast": 315.82261035156245
+        },
+        {
+          "enabled_roots": [
+            "text"
+          ],
+          "exits": 4,
+          "accepted": {
+            "ne2_dcbd1b3156d1f1e743ee4458": "text",
+            "ne2_79934da56a7f9e983867305e": "text",
+            "ne2_370d7019088798305673321a": "text",
+            "ne2_f88ff9febd15132255e4582d": "text"
+          },
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 17,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 31.76233251953125,
+          "conservative_solver_only_net_gpu_seconds": 31.76233251953125,
+          "estimated_unstarted_continuation_gpu_seconds": 31.76233251953125,
+          "unstarted_work_net_gpu_forecast": 31.76233251953125
+        },
+        {
+          "enabled_roots": [
+            "text",
+            "visual"
+          ],
+          "exits": 42,
+          "accepted": {
+            "ne2_a9a8a903af3febc240d10365": "visual",
+            "ne2_55bba082ab57c185286b1e91": "visual",
+            "ne2_6785f717fc97c869b765a25f": "visual",
+            "ne2_dcbd1b3156d1f1e743ee4458": "text",
+            "ne2_e23885d7640690d4e3031184": "visual",
+            "ne2_c794f1621297a5151a8e423e": "visual",
+            "ne2_c9ffe5dbd6f9897203b7e71b": "visual",
+            "ne2_edbb1e80d6a4c53083760933": "visual",
+            "ne2_775cc558ea4d23803a118457": "visual",
+            "ne2_1ae0fbbaf1bec93edf018b13": "visual",
+            "ne2_39aae28f611edc8ebca1f601": "visual",
+            "ne2_bbd0e22a899a63f57fe4520f": "visual",
+            "ne2_2ad5fd7ea2d94147f9031fb1": "visual",
+            "ne2_98fe2f792eaddab72d27c16a": "visual",
+            "ne2_70ab93279e483dbebdee0aee": "visual",
+            "ne2_eeb2948f87cd118bde525945": "visual",
+            "ne2_23b8bf6d8537e2e8b82c2ccc": "visual",
+            "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+            "ne2_dd1f9e1234a1b593480727e8": "visual",
+            "ne2_8ba20ec70d225b82182c963d": "visual",
+            "ne2_1661a5cb7391c79691583708": "visual",
+            "ne2_e0de20e36f38f9ad027d65cf": "visual",
+            "ne2_79934da56a7f9e983867305e": "text",
+            "ne2_e27ec021fd8ebbae71d90263": "visual",
+            "ne2_8df4580ffe81b49d4c487691": "visual",
+            "ne2_82185820350ddc5b37d3a41a": "visual",
+            "ne2_71c34fa9a210dcc304d948d4": "visual",
+            "ne2_54069e9b38a48d89a8aec25f": "visual",
+            "ne2_45114e41efc52012ca14ed4d": "visual",
+            "ne2_ae709cb6f9f27115ac524b2e": "visual",
+            "ne2_b014b7016f4a87def7789033": "visual",
+            "ne2_5d4d48d2ac6cd6011a42545e": "visual",
+            "ne2_91a447c8442b01eac4d864f9": "visual",
+            "ne2_7af42bf914fd31edb028293e": "visual",
+            "ne2_0a9a67ef8c371178ea274aad": "visual",
+            "ne2_26ab37b2fd6afb33c97d3416": "visual",
+            "ne2_b9ccacd279876410811c65b2": "visual",
+            "ne2_1ee2d1dd3a8993fb21a859d4": "visual",
+            "ne2_370d7019088798305673321a": "text",
+            "ne2_0d4da0d8fd9eb1a016b29fd5": "visual",
+            "ne2_f88ff9febd15132255e4582d": "text",
+            "ne2_c316b5e1f05bd91bf49987f1": "visual"
+          },
+          "quality_delta_counts": [
+            0,
+            1,
+            0
+          ],
+          "classification_forwards": 115,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 333.0190561523437,
+          "conservative_solver_only_net_gpu_seconds": 333.0190561523437,
+          "estimated_unstarted_continuation_gpu_seconds": 333.0190561523437,
+          "unstarted_work_net_gpu_forecast": 333.0190561523437
+        }
+      ],
+      "scope": "Same native calibration scores; source-veto versus continuation-value threshold target. No retraining on these questions and no fresh test used.",
+      "cost_is_forecast_only": true,
+      "does_not_establish_cancellation_savings_or_latency": true
+    },
+    "q35": {
+      "nodes": {
+        "direct": {
+          "enabled": true,
+          "margin": -0.10210247471445066,
+          "accepted_ids": [
+            "ne2_e23885d7640690d4e3031184",
+            "ne2_39aae28f611edc8ebca1f601",
+            "ne2_d1c48993b351dbe8fff76ca7",
+            "ne2_2637bf31bbce5074d31d3c89",
+            "ne2_82185820350ddc5b37d3a41a",
+            "ne2_93bb3122562155ff9a10a6a5",
+            "ne2_fba103f661bcffeacf4abace",
+            "ne2_0a9a67ef8c371178ea274aad",
+            "ne2_1ee2d1dd3a8993fb21a859d4",
+            "ne2_0d4da0d8fd9eb1a016b29fd5"
+          ],
+          "relative_harms_observed": 0,
+          "source_support_required_as_hard_veto": false
+        }
+      },
+      "root_diagnostics": {
+        "direct": {
+          "nonempty": 128,
+          "primary_correct": 24,
+          "relative_nonharmful": 109,
+          "calibrated_relative_nonharmful_exits": 10,
+          "metric_order": [
+            "correct",
+            "factually_correct",
+            "complete"
+          ],
+          "continuation_repairs": [
+            8,
+            5,
+            13
+          ],
+          "continuation_harms": [
+            5,
+            12,
+            6
+          ],
+          "continuation_no_metric_change": 96
+        }
+      },
+      "best": {
+        "enabled_roots": [
+          "direct"
+        ],
+        "exits": 10,
+        "accepted": {
+          "ne2_e23885d7640690d4e3031184": "direct",
+          "ne2_39aae28f611edc8ebca1f601": "direct",
+          "ne2_d1c48993b351dbe8fff76ca7": "direct",
+          "ne2_2637bf31bbce5074d31d3c89": "direct",
+          "ne2_82185820350ddc5b37d3a41a": "direct",
+          "ne2_93bb3122562155ff9a10a6a5": "direct",
+          "ne2_fba103f661bcffeacf4abace": "direct",
+          "ne2_0a9a67ef8c371178ea274aad": "direct",
+          "ne2_1ee2d1dd3a8993fb21a859d4": "direct",
+          "ne2_0d4da0d8fd9eb1a016b29fd5": "direct"
+        },
+        "quality_delta_counts": [
+          1,
+          1,
+          1
+        ],
+        "classification_forwards": 128,
+        "classification_gpu_seconds": 0.0,
+        "estimated_saved_final_solver_gpu_seconds": 16.755140930175784,
+        "conservative_solver_only_net_gpu_seconds": 16.755140930175784,
+        "estimated_unstarted_continuation_gpu_seconds": 116.79535052490235,
+        "unstarted_work_net_gpu_forecast": 116.79535052490235
+      },
+      "alternatives": [
+        {
+          "enabled_roots": [],
+          "exits": 0,
+          "accepted": {},
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 0,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 0.0,
+          "conservative_solver_only_net_gpu_seconds": 0.0,
+          "estimated_unstarted_continuation_gpu_seconds": 0.0,
+          "unstarted_work_net_gpu_forecast": 0.0
+        },
+        {
+          "enabled_roots": [
+            "direct"
+          ],
+          "exits": 10,
+          "accepted": {
+            "ne2_e23885d7640690d4e3031184": "direct",
+            "ne2_39aae28f611edc8ebca1f601": "direct",
+            "ne2_d1c48993b351dbe8fff76ca7": "direct",
+            "ne2_2637bf31bbce5074d31d3c89": "direct",
+            "ne2_82185820350ddc5b37d3a41a": "direct",
+            "ne2_93bb3122562155ff9a10a6a5": "direct",
+            "ne2_fba103f661bcffeacf4abace": "direct",
+            "ne2_0a9a67ef8c371178ea274aad": "direct",
+            "ne2_1ee2d1dd3a8993fb21a859d4": "direct",
+            "ne2_0d4da0d8fd9eb1a016b29fd5": "direct"
+          },
+          "quality_delta_counts": [
+            1,
+            1,
+            1
+          ],
+          "classification_forwards": 128,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 16.755140930175784,
+          "conservative_solver_only_net_gpu_seconds": 16.755140930175784,
+          "estimated_unstarted_continuation_gpu_seconds": 116.79535052490235,
+          "unstarted_work_net_gpu_forecast": 116.79535052490235
+        }
+      ],
+      "scope": "Same native calibration scores; source-veto versus continuation-value threshold target. No retraining on these questions and no fresh test used.",
+      "cost_is_forecast_only": true,
+      "does_not_establish_cancellation_savings_or_latency": true
+    },
+    "gemma4_e4b": {
+      "nodes": {
+        "text": {
+          "enabled": true,
+          "margin": -0.2825399453496015,
+          "accepted_ids": [
+            "ne2_f53aa9e0acb7342b1b17bc3c",
+            "ne2_f88ff9febd15132255e4582d"
+          ],
+          "relative_harms_observed": 0,
+          "source_support_required_as_hard_veto": false
+        },
+        "visual": {
+          "enabled": true,
+          "margin": -0.1624692005752416,
+          "accepted_ids": [
+            "ne2_edbb1e80d6a4c53083760933",
+            "ne2_4e50616e650ab093287dc13a",
+            "ne2_bc3e919c3f72ab73959ccb5e",
+            "ne2_45114e41efc52012ca14ed4d",
+            "ne2_91a447c8442b01eac4d864f9",
+            "ne2_b9ccacd279876410811c65b2"
+          ],
+          "relative_harms_observed": 0,
+          "source_support_required_as_hard_veto": false
+        }
+      },
+      "root_diagnostics": {
+        "text": {
+          "nonempty": 44,
+          "primary_correct": 6,
+          "relative_nonharmful": 34,
+          "calibrated_relative_nonharmful_exits": 2,
+          "metric_order": [
+            "correct",
+            "factually_correct",
+            "complete"
+          ],
+          "continuation_repairs": [
+            2,
+            5,
+            6
+          ],
+          "continuation_harms": [
+            0,
+            6,
+            0
+          ],
+          "continuation_no_metric_change": 30
+        },
+        "visual": {
+          "nonempty": 59,
+          "primary_correct": 14,
+          "relative_nonharmful": 48,
+          "calibrated_relative_nonharmful_exits": 6,
+          "metric_order": [
+            "correct",
+            "factually_correct",
+            "complete"
+          ],
+          "continuation_repairs": [
+            10,
+            7,
+            9
+          ],
+          "continuation_harms": [
+            1,
+            5,
+            0
+          ],
+          "continuation_no_metric_change": 43
+        }
+      },
+      "best": {
+        "enabled_roots": [
+          "text",
+          "visual"
+        ],
+        "exits": 8,
+        "accepted": {
+          "ne2_f53aa9e0acb7342b1b17bc3c": "text",
+          "ne2_edbb1e80d6a4c53083760933": "visual",
+          "ne2_4e50616e650ab093287dc13a": "visual",
+          "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+          "ne2_45114e41efc52012ca14ed4d": "visual",
+          "ne2_91a447c8442b01eac4d864f9": "visual",
+          "ne2_b9ccacd279876410811c65b2": "visual",
+          "ne2_f88ff9febd15132255e4582d": "text"
+        },
+        "quality_delta_counts": [
+          0,
+          0,
+          0
+        ],
+        "classification_forwards": 101,
+        "classification_gpu_seconds": 0.0,
+        "estimated_saved_final_solver_gpu_seconds": 236.00751367187502,
+        "conservative_solver_only_net_gpu_seconds": 236.00751367187502,
+        "estimated_unstarted_continuation_gpu_seconds": 236.00751367187502,
+        "unstarted_work_net_gpu_forecast": 236.00751367187502
+      },
+      "alternatives": [
+        {
+          "enabled_roots": [],
+          "exits": 0,
+          "accepted": {},
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 0,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 0.0,
+          "conservative_solver_only_net_gpu_seconds": 0.0,
+          "estimated_unstarted_continuation_gpu_seconds": 0.0,
+          "unstarted_work_net_gpu_forecast": 0.0
+        },
+        {
+          "enabled_roots": [
+            "visual"
+          ],
+          "exits": 6,
+          "accepted": {
+            "ne2_edbb1e80d6a4c53083760933": "visual",
+            "ne2_4e50616e650ab093287dc13a": "visual",
+            "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+            "ne2_45114e41efc52012ca14ed4d": "visual",
+            "ne2_91a447c8442b01eac4d864f9": "visual",
+            "ne2_b9ccacd279876410811c65b2": "visual"
+          },
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 59,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 184.153185546875,
+          "conservative_solver_only_net_gpu_seconds": 184.153185546875,
+          "estimated_unstarted_continuation_gpu_seconds": 184.153185546875,
+          "unstarted_work_net_gpu_forecast": 184.153185546875
+        },
+        {
+          "enabled_roots": [
+            "text"
+          ],
+          "exits": 2,
+          "accepted": {
+            "ne2_f53aa9e0acb7342b1b17bc3c": "text",
+            "ne2_f88ff9febd15132255e4582d": "text"
+          },
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 44,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 51.854328124999995,
+          "conservative_solver_only_net_gpu_seconds": 51.854328124999995,
+          "estimated_unstarted_continuation_gpu_seconds": 51.854328124999995,
+          "unstarted_work_net_gpu_forecast": 51.854328124999995
+        },
+        {
+          "enabled_roots": [
+            "text",
+            "visual"
+          ],
+          "exits": 8,
+          "accepted": {
+            "ne2_f53aa9e0acb7342b1b17bc3c": "text",
+            "ne2_edbb1e80d6a4c53083760933": "visual",
+            "ne2_4e50616e650ab093287dc13a": "visual",
+            "ne2_bc3e919c3f72ab73959ccb5e": "visual",
+            "ne2_45114e41efc52012ca14ed4d": "visual",
+            "ne2_91a447c8442b01eac4d864f9": "visual",
+            "ne2_b9ccacd279876410811c65b2": "visual",
+            "ne2_f88ff9febd15132255e4582d": "text"
+          },
+          "quality_delta_counts": [
+            0,
+            0,
+            0
+          ],
+          "classification_forwards": 101,
+          "classification_gpu_seconds": 0.0,
+          "estimated_saved_final_solver_gpu_seconds": 236.00751367187502,
+          "conservative_solver_only_net_gpu_seconds": 236.00751367187502,
+          "estimated_unstarted_continuation_gpu_seconds": 236.00751367187502,
+          "unstarted_work_net_gpu_forecast": 236.00751367187502
+        }
+      ],
+      "scope": "Same native calibration scores; source-veto versus continuation-value threshold target. No retraining on these questions and no fresh test used.",
+      "cost_is_forecast_only": true,
+      "does_not_establish_cancellation_savings_or_latency": true
+    }
+  },
+  "success_demonstrated": false,
+  "requires_actual_serving": true,
+  "fresh_confirmation_used": false
+}

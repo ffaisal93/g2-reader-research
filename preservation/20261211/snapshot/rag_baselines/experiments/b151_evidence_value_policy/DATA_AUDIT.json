@@ -1,0 +1,53 @@
+{
+  "models": {
+    "q3": {
+      "fit": {
+        "questions": 384,
+        "nonempty_drafts": 329,
+        "keep_targets": 305
+      },
+      "calibration": {
+        "questions": 86,
+        "nonempty_drafts": 77,
+        "keep_targets": 72
+      }
+    },
+    "q35": {
+      "fit": {
+        "questions": 384,
+        "nonempty_drafts": 384,
+        "keep_targets": 323
+      },
+      "calibration": {
+        "questions": 86,
+        "nonempty_drafts": 86,
+        "keep_targets": 71
+      }
+    },
+    "gemma4_e4b": {
+      "fit": {
+        "questions": 384,
+        "nonempty_drafts": 285,
+        "keep_targets": 248
+      },
+      "calibration": {
+        "questions": 86,
+        "nonempty_drafts": 64,
+        "keep_targets": 50
+      }
+    }
+  },
+  "source_sha256": "6da482995fe782a53f4efc89583486b7186c9f412ecc2d05de88c8bf54a2e1d2",
+  "input_fields": [
+    "question",
+    "draft",
+    "visual",
+    "text"
+  ],
+  "reference_answers_in_policy_input": false,
+  "full_solver_answer_in_policy_input": false,
+  "target": "Keep iff the draft is no worse in any primary metric than its actual full-pipeline answer; never labels imperfect ties as correct",
+  "new_evaluation_records_used": false,
+  "same_fit_question_pool": 384,
+  "source_disjoint_calibration_pool": 86
+}

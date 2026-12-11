@@ -1,0 +1,24 @@
+{
+  "fit": 160,
+  "calibration": 64,
+  "confirmation": 96,
+  "prior_outcomes": "all224previousquestions are development now; old confirmation is not called fresh",
+  "new_confirmation": "new source documents; no prior relevant-image hash overlap",
+  "corpus": "all2184candidatepages of balanced train1500; no gold evidence text or reference answers in index",
+  "images": 2184,
+  "chunks": 3761,
+  "question_sha256": "8e9b2298d695daf9fdcc017db4a23e1faa3a638de761563b013324ebafc36c84",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "controller": "frozen model own decoder state and token uncertainty; learned head; no27B at deployment",
+  "actions": [
+    "STOP",
+    "TEXT_REPAIR",
+    "FULL"
+  ],
+  "note": "generation smoke must pass before model-feature claims; actual overhead and matched baseline measured before cost claims",
+  "split_revision": "Group by document ID OR shared relevant-page image; StratifiedGroupKFold7, folds0/1 calibration, random_state138; never outcome selected"
+}

@@ -1,0 +1,8 @@
+{
+  "updated_unix": 1793485728.6629562,
+  "run_new_confirmation": false,
+  "reason": "The selected Q35 head and threshold reproduce B194, which failed its old source-disjoint confirmation against the stronger always-refine control. Do not spend the fresh cohort repeating that known failure.",
+  "no_new_test_QA_generated": true,
+  "policy_freeze_retained": true,
+  "next_focus": "Cheaper refinement stage fusion, with same five pages and retained SEARCH plan."
+}

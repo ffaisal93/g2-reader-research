@@ -1,0 +1,76 @@
+{
+  "status": "complete",
+  "questions": 2271,
+  "arms": {
+    "final_parse_only": {
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 28
+        },
+        "correct": {
+          "count": 1169,
+          "percent": 51.475121092029944
+        },
+        "factually_correct": {
+          "count": 1312,
+          "percent": 57.77190664905328
+        },
+        "complete": {
+          "count": 1632,
+          "percent": 71.86261558784676
+        },
+        "average": 60.36988110964333
+      },
+      "empty_answers": 28,
+      "source": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b134_visdom_parser_fix/evaluation/final_parse_only"
+    },
+    "reader_and_final_parse": {
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 28
+        },
+        "correct": {
+          "count": 1197,
+          "percent": 52.70805812417437
+        },
+        "factually_correct": {
+          "count": 1361,
+          "percent": 59.92954645530603
+        },
+        "complete": {
+          "count": 1703,
+          "percent": 74.98899163364156
+        },
+        "average": 62.54219873770732
+      },
+      "empty_answers": 28,
+      "source": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b134_visdom_parser_fix/evaluation/reader_and_final_parse"
+    },
+    "original_failed_format": {
+      "scores": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 2244
+        },
+        "correct": {
+          "count": 15,
+          "percent": 0.6605019815059445
+        },
+        "factually_correct": {
+          "count": 18,
+          "percent": 0.7926023778071334
+        },
+        "complete": {
+          "count": 18,
+          "percent": 0.7926023778071334
+        },
+        "average": 0.7485689123734037
+      },
+      "empty_answers": 2244
+    }
+  },
+  "primary": "reader_and_final_parse",
+  "prompts_and_budgets": "unchanged; cached readers512, fusion1000"
+}

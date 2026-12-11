@@ -1,0 +1,66 @@
+{
+  "models": {
+    "q3": {
+      "selection": {
+        "n": 64,
+        "counts": [
+          31,
+          37,
+          45
+        ]
+      },
+      "check": {
+        "n": 64,
+        "counts": [
+          31,
+          38,
+          45
+        ],
+        "frozen_policy_meets_fusion_each_metric": true
+      }
+    },
+    "q35": {
+      "selection": {
+        "n": 64,
+        "counts": [
+          19,
+          25,
+          26
+        ]
+      },
+      "check": {
+        "n": 64,
+        "counts": [
+          20,
+          24,
+          34
+        ],
+        "frozen_policy_meets_fusion_each_metric": true
+      }
+    },
+    "gemma4_e4b": {
+      "selection": {
+        "n": 64,
+        "counts": [
+          23,
+          25,
+          31
+        ]
+      },
+      "check": {
+        "n": 64,
+        "counts": [
+          29,
+          33,
+          38
+        ],
+        "frozen_policy_meets_fusion_each_metric": true
+      }
+    }
+  },
+  "aligned_input_fusion_control": true,
+  "all_three_generation_caps512": true,
+  "not_actual_serving": true,
+  "existing_development_not_independent_confirmation": true,
+  "no_main_table_change": true
+}

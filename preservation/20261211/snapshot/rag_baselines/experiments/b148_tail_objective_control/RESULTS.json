@@ -1,0 +1,1175 @@
+{
+  "models": {
+    "q3": {
+      "direct": {
+        "selected_by_fit_only": {
+          "name": "logistic_semantic_context_0.01",
+          "kind": "logistic",
+          "subset": "semantic_context",
+          "parameter": 0.01,
+          "grouped_fit_zero_error_accepts": 8,
+          "grouped_fit_brier": 0.1959389093317813
+        },
+        "calibration_accepted": 4,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.20291133285586838,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.22482682871873538
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.22215407429119813
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.22407169612887232
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 8,
+            "grouped_fit_brier": 0.1959389093317813
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.22297769518799057
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.24210560546558582
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.22237900482993025
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.22169774077045132
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.22876917580292733
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.23907114753337422
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.21162902858683472
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.18982238542199492
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.2186626001224977
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.2216543374275032
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "text": {
+        "selected_by_fit_only": {
+          "name": "logistic_semantic_context_1.0",
+          "kind": "logistic",
+          "subset": "semantic_context",
+          "parameter": 1.0,
+          "grouped_fit_zero_error_accepts": 14,
+          "grouped_fit_brier": 0.15110749714442426
+        },
+        "calibration_accepted": 7,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.09288091485900632,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.14779006933996108
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.1409089602428738
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.14410092433989405
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.11574279581973353
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 11,
+            "grouped_fit_brier": 0.13398204757977997
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 14,
+            "grouped_fit_brier": 0.15110749714442426
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.14262506799897942
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.1422450982758229
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.15369132017095408
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.13801322780650999
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 8,
+            "grouped_fit_brier": 0.12952995398485143
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.11873445542955792
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.14186417331755127
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.13932921810469098
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "reference_prefix": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_1000.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 1000.0,
+          "grouped_fit_zero_error_accepts": 4,
+          "grouped_fit_brier": 0.15639889344666585
+        },
+        "calibration_accepted": 10,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.14871351321653958,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.19459641783309048
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.17682839979050016
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.17587371556421671
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.15788790901451752
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.19118076346296223
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.22150439555937015
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.18174507576248797
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.1840359101584925
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.2064831847705637
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.23114085454231603
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.1888721698119119
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.15639889344666585
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.18161847355824667
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.17895740703457844
+          }
+        ],
+        "evaluation_records_used": false
+      }
+    },
+    "q35": {
+      "direct": {
+        "selected_by_fit_only": {
+          "name": "logistic_semantic_context_0.01",
+          "kind": "logistic",
+          "subset": "semantic_context",
+          "parameter": 0.01,
+          "grouped_fit_zero_error_accepts": 26,
+          "grouped_fit_brier": 0.2294157585302672
+        },
+        "calibration_accepted": 3,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.2094565095546181,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.23169606984413216
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.22807352704580663
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.2298195544742312
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 26,
+            "grouped_fit_brier": 0.2294157585302672
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 17,
+            "grouped_fit_brier": 0.2821605438436426
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 13,
+            "grouped_fit_brier": 0.3172567036433986
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.22927971520165832
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.22862134222720767
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.23650975912915398
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.28381184080092586
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 9,
+            "grouped_fit_brier": 0.25980932343381896
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 24,
+            "grouped_fit_brier": 0.21315186938335737
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 6,
+            "grouped_fit_brier": 0.22861985098726798
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.22955084091812394
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "text": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_1000.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 1000.0,
+          "grouped_fit_zero_error_accepts": 5,
+          "grouped_fit_brier": 0.10871503689792
+        },
+        "calibration_accepted": 1,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.10444131307639092,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.13517921760127416
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.13026338600690257
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.13311847032291488
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.10751131040058749
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.11828387157764336
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.12661314294640993
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.13360967714430896
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.13192158417565988
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.1377894306658488
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.14896948737206
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.12822091633807112
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.10871503689792
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.1341250517208591
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.13147986010556076
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "reference_prefix": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_1000.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 1000.0,
+          "grouped_fit_zero_error_accepts": 25,
+          "grouped_fit_brier": 0.19140047405658112
+        },
+        "calibration_accepted": 2,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.17901717559660604,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.2145463488924051
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.20906602210583036
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.21132598453011373
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 23,
+            "grouped_fit_brier": 0.20501035889244126
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 16,
+            "grouped_fit_brier": 0.2469559093904028
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 13,
+            "grouped_fit_brier": 0.2726467948212674
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.2128893769658259
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.21126749353942606
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.22134757799027072
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 11,
+            "grouped_fit_brier": 0.2610440695134638
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 10,
+            "grouped_fit_brier": 0.23418655330866156
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 25,
+            "grouped_fit_brier": 0.19140047405658112
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.21419719680197039
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.2138095093560918
+          }
+        ],
+        "evaluation_records_used": false
+      }
+    },
+    "gemma4_e4b": {
+      "direct": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_1000.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 1000.0,
+          "grouped_fit_zero_error_accepts": 7,
+          "grouped_fit_brier": 0.15980216743157924
+        },
+        "calibration_accepted": 1,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.15182529223401872,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.2249501659011074
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.22360996646197173
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 6,
+            "grouped_fit_brier": 0.22721183683122737
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.16373981352927855
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.1819125764197155
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.1967951591407957
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.22389359071236833
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.22282692577361982
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.22847273979750238
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.19605833413660045
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.1782129897377335
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.15980216743157924
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.2037260298504878
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.20588721108289612
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "text": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_100.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 100.0,
+          "grouped_fit_zero_error_accepts": 8,
+          "grouped_fit_brier": 0.11604928844605178
+        },
+        "calibration_accepted": 1,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.11829615673901338,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.13955748917087693
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.11108190902120074
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.10949342156031551
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.10103054457002052
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.11768400645283196
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.12646418438798854
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.11608115979912936
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.12323693769293691
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.15353650265273813
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 4,
+            "grouped_fit_brier": 0.13160529869721713
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 8,
+            "grouped_fit_brier": 0.11604928844605178
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 3,
+            "grouped_fit_brier": 0.09576607715854239
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.10724542869275273
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 5,
+            "grouped_fit_brier": 0.10735949718019293
+          }
+        ],
+        "evaluation_records_used": false
+      },
+      "reference_prefix": {
+        "selected_by_fit_only": {
+          "name": "ridge_semantic_context_100.0",
+          "kind": "ridge",
+          "subset": "semantic_context",
+          "parameter": 100.0,
+          "grouped_fit_zero_error_accepts": 14,
+          "grouped_fit_brier": 0.1431667208904678
+        },
+        "calibration_accepted": 7,
+        "calibration_total": 86,
+        "calibration_errors": 0,
+        "calibration_brier": 0.10146749341904607,
+        "fit_head_bank": [
+          {
+            "name": "logistic_stats_context_0.01",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.15796500712610903
+          },
+          {
+            "name": "logistic_stats_context_0.1",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.1477136212943967
+          },
+          {
+            "name": "logistic_stats_context_1.0",
+            "kind": "logistic",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.15274431849244047
+          },
+          {
+            "name": "logistic_semantic_context_0.01",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.01,
+            "grouped_fit_zero_error_accepts": 8,
+            "grouped_fit_brier": 0.12074647221877104
+          },
+          {
+            "name": "logistic_semantic_context_0.1",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 0.1,
+            "grouped_fit_zero_error_accepts": 7,
+            "grouped_fit_brier": 0.14713246084540196
+          },
+          {
+            "name": "logistic_semantic_context_1.0",
+            "kind": "logistic",
+            "subset": "semantic_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 8,
+            "grouped_fit_brier": 0.17013647327478024
+          },
+          {
+            "name": "ridge_stats_context_10.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 0,
+            "grouped_fit_brier": 0.14914979426876587
+          },
+          {
+            "name": "ridge_stats_context_100.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.14696678856330317
+          },
+          {
+            "name": "ridge_stats_context_1000.0",
+            "kind": "ridge",
+            "subset": "stats_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 2,
+            "grouped_fit_brier": 0.17019929852763283
+          },
+          {
+            "name": "ridge_semantic_context_10.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 9,
+            "grouped_fit_brier": 0.1673364398808911
+          },
+          {
+            "name": "ridge_semantic_context_100.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 100.0,
+            "grouped_fit_zero_error_accepts": 14,
+            "grouped_fit_brier": 0.1431667208904678
+          },
+          {
+            "name": "ridge_semantic_context_1000.0",
+            "kind": "ridge",
+            "subset": "semantic_context",
+            "parameter": 1000.0,
+            "grouped_fit_zero_error_accepts": 10,
+            "grouped_fit_brier": 0.11812063100759025
+          },
+          {
+            "name": "hist_stats_context_1.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 1.0,
+            "grouped_fit_zero_error_accepts": 6,
+            "grouped_fit_brier": 0.14751737166755627
+          },
+          {
+            "name": "hist_stats_context_10.0",
+            "kind": "hist",
+            "subset": "stats_context",
+            "parameter": 10.0,
+            "grouped_fit_zero_error_accepts": 1,
+            "grouped_fit_brier": 0.14688993668508254
+          }
+        ],
+        "evaluation_records_used": false
+      }
+    }
+  },
+  "fit": 384,
+  "calibration": 86,
+  "scope": "CPU fit/calibration control only; no serving or evaluation success claim",
+  "created_unix": 1793424857.0972462
+}

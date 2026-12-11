@@ -1,0 +1,67 @@
+\paragraph{A calibrated optional-expert policy.}
+We extend the frozen SCOPE incumbent with a common full-feedback policy
+learner, SCOPE-C. Separate source-clean data provide 234 FIT and 134 CAL
+questions per checkpoint. On FIT, all optional actors are actually executed;
+anonymous reference-based judgments supply their realized strict,
+factuality, and completeness outcomes. A small policy tree maximizes
+realized Avg3 gain minus a fixed cost price. Five target-source-group FIT
+folds select depth from zero to three, with at least 16 examples per leaf.
+CAL selects a price from a fixed grid and requires preservation of all three
+incumbent counts, strongest-fixed strict correctness, higher strongest-fixed
+Avg3, and lower generation-work proxy than fusion. This proxy excludes
+verification overhead and is used only for development screening. Actual
+serving is measured separately. CAL was reused across development
+hypotheses; it is not an untouched evaluation set.
+
+The same learner and promotion rule apply to each checkpoint. If no new
+branch passes CAL, the incumbent is retained, as happens for Qwen3.
+Qwen3.5 learns a retrieval-provenance predicate selecting between SCOPE and
+the structured visual reader; Gemma learns a source-ranking predicate
+selecting between SCOPE and matched fusion. The ranking score is a learned
+readout value, not a calibrated correctness probability. Decision inputs
+contain supplied-source metadata or already observed source checks;
+references and future answers never enter the online policy. The small
+trees add no generated router call. QA base weights remain frozen, while
+the existing source critic is trained.
+
+\paragraph{Compile the observation dependencies.}
+We evaluate a predicate as soon as its required observations exist. A
+retrieval-only predicate can request its reader before running SCOPE;
+a source-ranking predicate first requires SCOPE's observed source state.
+An empty optional answer returns to the incumbent. Actual eager and
+compiled executions must produce identical answers, decisions, and empty
+fallback behavior. Twelve branch-oriented FIT controls and all 144 fresh
+model--question comparisons pass these checks. This changes scheduling
+and avoided work without changing the frozen answer-selection function.
+
+\paragraph{Independent and historical transfer.}
+Policy files are frozen before reserving 48 unused source questions:
+16 native figure/table papers, 16 native prose papers, and 16 human-TRAIN
+ChartQA images. Native visual retrieval uses each target plus nine
+hash-selected distractor papers; the text corpus spans all 48 sources.
+Chart inputs use one known image. Thus this is a source-held transfer
+check with a small retrieval pool, rather than the full retrieval benchmark.
+Avg3 for SCOPE-C versus fusion is 59.03 versus 49.31 for Qwen3,
+62.50 versus 56.94 for Qwen3.5, and 58.33 versus 58.33 for Gemma.
+Gemma's tie exchanges one additional factual success for one lost complete
+answer. These point estimates and the small cohort do not establish
+population non-inferiority on every metric.
+
+The frozen historical full-suite transfer gives Avg3 improvements over
+matched fusion of 3.93, 8.13, and 2.03 points, respectively. SCOPE-C also has
+higher Avg3 than the fixed DR-V and DR-VT controls for each checkpoint.
+Qwen3's output remains exactly the incumbent's. Qwen3.5 still trails DR-V
+strict correctness, 51.12 versus 51.48, and loses two complete answers
+relative to SCOPE. Accordingly, this is an Avg3 result, not uniform
+metric dominance. No full-suite outcome selects these policies, and the
+historically inspected suite remains distinct from the fresh check and
+the original vLLM main-table results.
+
+\input{tables/scope_compiled_full}
+
+The target-suite cost panel uses 20 fixed questions per checkpoint, four per dataset from the original outcome-independent timing panel. All eight algorithms run on the same host with per-input component warmup and counterbalanced measurement order. Two warmed replicas execute the actual calls, including every source check, cache operation, and attempted fallback. The records include warmup separately. Five host clusters limit hardware-uncertainty estimates; these are warm panel measurements, not energy, provisioned GPU-hours, or continuous-batch throughput. Paired intervals and byte-level output checks accompany the released results.
+
+
+% GEMMA COST REPLICATION
+\paragraph{Independent cost replication.}
+The initial 20-question Gemma cost panel has positive mean work saving but an interval containing zero. We therefore freeze a single independent replication on all 80 remaining questions of the original outcome-independent 100-question panel. The policy is unchanged; the initial 20 are not pooled into this interval. Both algorithms execute again on two warmed replicas, with counterbalanced order and all attempted verification and fallback work charged. Every output reproduces its frozen full-suite quality answer byte for byte. Mean CUDA-work saving is 20.06\%, with a host-clustered 95\% interval of [10.16, 30.32]\%. The actual-source-component interval is [10.04, 30.95]\% across 51 components. Both clustered intervals support positive GPU-work saving. These are average savings: 51/80 adaptive requests are slower; observed response-time p95 is 123.65s versus fusion's 94.58s. Cold loading and separately recorded warmup are excluded; these intervals concern warm CUDA work, not energy or provisioned node-hours.

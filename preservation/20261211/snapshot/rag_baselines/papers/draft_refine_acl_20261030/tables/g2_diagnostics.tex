@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrl}
+\toprule
+Reader & Calls & Output tokens & Checker cap (\%) & Reasoner cap (\%) & Final at cap\\
+\midrule
+Qwen3-VL-2B & 7.77 & 3685 & 1.30 & 22.19 & 609/2154\\
+Qwen3.5-2B & 13.09 & 10972 & 36.13 & 36.54 & 623/2270\\
+Gemma-4-E4B & 7.09 & 4095 & 0.54 & 3.93 & 7/2271\\
+\bottomrule\end{tabular}
+\caption{Recorded online G$^2$ adaptation diagnostics. Calls and output tokens are per-question means. Cap rates are fractions of calls of that role; final-at-cap counts use the available final calls, excluding earlier DAG failures. Reaching a cap is a diagnostic, not proof that an answer is wrong. The checker/reasoner output caps of 216/2,048 tokens also occur in the released implementation.}
+\label{tab:g2-diag}
+\end{table*}

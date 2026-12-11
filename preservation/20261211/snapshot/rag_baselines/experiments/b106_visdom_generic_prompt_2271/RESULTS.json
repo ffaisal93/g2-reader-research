@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "questions": 2271,
+  "framework": "VisDoM visual+text+fusion with one dataset-independent answer instruction and matched 1003520 visual pixel cap",
+  "retrieval": "ColQwen2-v0.1 top5 visual + BM25 top5 text",
+  "reader_models": {
+    "q3": "Qwen3-VL-2B-Instruct",
+    "q35": "Qwen3.5-2B"
+  },
+  "official_repo_commit": "2d809ac87360d54b0765e9be1cab75808d37642a",
+  "results": {
+    "q3": {
+      "questions": 2271,
+      "exact_count": 180,
+      "word_f1": 0.3802407543577575,
+      "official_literal_f1": 0.3533479470531752,
+      "strict_count": 1001,
+      "factual_count": 1247,
+      "complete_count": 1502,
+      "empty_answers": 14
+    },
+    "q35": {
+      "questions": 2271,
+      "exact_count": 236,
+      "word_f1": 0.36929661992421503,
+      "official_literal_f1": 0.34934235070560354,
+      "strict_count": 1063,
+      "factual_count": 1237,
+      "complete_count": 1463,
+      "empty_answers": 57
+    }
+  },
+  "original1514_results": {
+    "q3": {
+      "questions": 1514,
+      "exact_count": 177,
+      "word_f1": 0.3820940862912365,
+      "official_literal_f1": 0.34564854759851305,
+      "strict_count": 715,
+      "factual_count": 823,
+      "complete_count": 1123,
+      "empty_answers": 10
+    },
+    "q35": {
+      "questions": 1514,
+      "exact_count": 235,
+      "word_f1": 0.3773575898527262,
+      "official_literal_f1": 0.35068786062357804,
+      "strict_count": 757,
+      "factual_count": 831,
+      "complete_count": 1072,
+      "empty_answers": 35
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "files": {
+    "systems/b268_dual_verified_cached_solver/measured.py": "7214ae96ceb5f3b9592fc76b191bd91fb33f5421d0174cc1dbd763b1960f63a8",
+    "systems/b268_dual_verified_cached_solver/cost.py": "e6fc5e646c57726cd424c81ce0cdde15284578b06077c82fb9996706a725e435",
+    "experiments/b268_dual_verified_cached_solver/frontier/cost_worker.sh": "6f90bf7dff2e8b135c3fd6430a7119e5c40f2307a18859318bd3de36ad07aeba",
+    "experiments/b268_dual_verified_cached_solver/frontier/cost.sbatch": "370dc462ae8b08128830a77f0fcedb661da17f26d9c4d14ba5b630e8a5696995"
+  },
+  "no_jobs_submitted_yet": true,
+  "cases_per_family": 32,
+  "chosen_from": "Hash-selected check-half cases, without conditioning on correctness or KEEP/EDIT.",
+  "reference": "Plain native parallel five-call pipeline, original prompts and caps.",
+  "adaptive": "Same draft/SEARCH/LOCATE/GROUND. Retain draft cache and invoke conditional final role; KEEP skips correction decoding.",
+  "replicas": "Two active GPU replicas per pipeline. Separate reference/adaptive resident pairs share allocated GPUs, execute sequentially in counterbalanced order; idle duplicates remain resident.",
+  "cold_load_excluded": true,
+  "warmup_each_mode": true,
+  "all_prefix_and_planner_raw_outputs_must_match": true,
+  "conditional_output_must_match_frozen_calibration": true,
+  "all_retrieval_and_cache_handling_wall_time_charged": true,
+  "no_forecast_substitution": true
+}

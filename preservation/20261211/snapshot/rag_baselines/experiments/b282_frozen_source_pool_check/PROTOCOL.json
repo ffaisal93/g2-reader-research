@@ -1,0 +1,22 @@
+{
+  "questions": 128,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "policy": "FrozenB281 profile, threshold andB280 source-conditioned heads. Runtime configuration has no stored question decisions or grades.",
+  "corpus": "Existing native calibration source pool, wholly disjoint from FIT documents including retrieval distractors. This pool has prior policy studies; it is development, not fresh confirmation.",
+  "no_new_weight_updates": true,
+  "no_calibration_threshold_updates": true,
+  "controls": [
+    "Neutral joint reader",
+    "Independent text reader with identical scoped passages",
+    "Visual-priority joint reader",
+    "Unchanged five-call visual refinement"
+  ],
+  "same_pixels_caps_and_retrieval": true,
+  "compiled_static_policy_does_not_need_joint_actor_or_queries_at_deployment": true,
+  "controls_always_generated_for_quality_comparison_only": true,
+  "no_actual_warm_serving_claim": true
+}

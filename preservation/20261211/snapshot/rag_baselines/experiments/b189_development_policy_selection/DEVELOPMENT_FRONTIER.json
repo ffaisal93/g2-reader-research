@@ -1,0 +1,77 @@
+{
+  "models": {
+    "q3": {
+      "fastest_quality_feasible": {
+        "name": "joint_aligned_visual_priority",
+        "quality": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "gpu_seconds": 5.714382573127747,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 4.6875,
+          "factually_correct": 6.25,
+          "complete": 7.03125
+        },
+        "quality_feasible": true
+      },
+      "highest_mean_quality_with_at_least5percent_saving": {
+        "name": "joint_aligned_visual_priority",
+        "quality": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "gpu_seconds": 5.714382573127747,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 4.6875,
+          "factually_correct": 6.25,
+          "complete": 7.03125
+        },
+        "quality_feasible": true
+      },
+      "selection_used_only_development": true
+    },
+    "q35": {
+      "fastest_quality_feasible": {
+        "name": "direct_visual_512",
+        "quality": {
+          "correct": 22.65625,
+          "factually_correct": 39.84375,
+          "complete": 39.0625
+        },
+        "gpu_seconds": 5.543083921432496,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 1.5625,
+          "factually_correct": 5.46875,
+          "complete": 0.0
+        },
+        "quality_feasible": true
+      },
+      "highest_mean_quality_with_at_least5percent_saving": {
+        "name": "joint_aligned_visual_priority",
+        "quality": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 42.96875
+        },
+        "gpu_seconds": 8.32650489616394,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 8.59375,
+          "factually_correct": 8.59375,
+          "complete": 3.90625
+        },
+        "quality_feasible": true
+      },
+      "selection_used_only_development": true
+    }
+  },
+  "primary_objective_unchanged": true,
+  "secondary_objective": "Maximize the user-requested mean of strict/factual/complete among per-metric-quality-feasible profiles with >=5% generation-cost saving.",
+  "confirmation_quality_used": false
+}

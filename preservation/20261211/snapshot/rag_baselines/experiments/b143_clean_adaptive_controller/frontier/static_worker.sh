@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+i=${SLURM_LOCALID:-0}
+ids=${ROCR_VISIBLE_DEVICES:-${HIP_VISIBLE_DEVICES:-0,1}}
+export HIP_VISIBLE_DEVICES="$ids"
+unset ROCR_VISIBLE_DEVICES
+export MIOPEN_USER_DB_PATH="$RUNTIME/miopen_$i/db" MIOPEN_CUSTOM_CACHE_DIR="$RUNTIME/miopen_$i/cache"
+mkdir -p "$MIOPEN_USER_DB_PATH" "$MIOPEN_CUSTOM_CACHE_DIR"
+export MIOPEN_FIND_MODE=FAST MIOPEN_FIND_ENFORCE=NONE
+exec /lustre/orion/lrn088/scratch/faisalf/multilingual_uncertainty/.venv/bin/python -m systems.b143_clean_adaptive_controller.static_reader --family "$FAMILY" --model "$RUNTIME/model" --shard-index "$((NODE*8+i))" --num-shards 16

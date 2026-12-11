@@ -1,0 +1,14 @@
+{
+  "authorization": "User: Qwen3.5 native regression is acceptable as long as SCOPE-C outperforms VisDoM; continue to obtain comparable SCOPE-C results.",
+  "criterion": "Pilot split SCOPE-C Avg3 exceeds split VisDoM fusion Avg3 for every model.",
+  "original_gate_passed": false,
+  "original_results_sha256": "53c9d9dae33d9aa53def4167f83de7b2027a4bd030c3c1d9358293172f768d8c",
+  "pilot_scope_c_minus_matched_visdom_avg3_pp": {
+    "q3": 8.0,
+    "q35": 6.333333333333336,
+    "gemma4_e4b": 4.000000000000007
+  },
+  "no_weights_policy_threshold_prompt_or_budget_changes": true,
+  "full_benchmark_is_validation_not_guaranteed_improvement": true,
+  "historical_baselines": "Retain original vLLM quality rows with protocol differences disclosed; acquire matched full vLLM fusion control."
+}

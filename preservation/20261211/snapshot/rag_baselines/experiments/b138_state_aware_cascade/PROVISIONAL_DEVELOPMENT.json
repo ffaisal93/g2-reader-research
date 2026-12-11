@@ -1,0 +1,130 @@
+{
+  "models": {
+    "q3": {
+      "family": "q3",
+      "fit": 157,
+      "calibration": 63,
+      "fallback": "fusion",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "uncertainty_context",
+      "alpha": 10.0,
+      "group_cv_mse": 0.22109496362511796,
+      "stop_margin": 0.2,
+      "repair_margin": 0.2,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.5555555555555556,
+        0.6031746031746031,
+        0.8571428571428571
+      ],
+      "calibration_routed_metrics": [
+        0.5555555555555556,
+        0.6031746031746031,
+        0.8571428571428571
+      ],
+      "calibration_logical_calls": 3.9682539682539684,
+      "calibration_routes": {
+        "direct": 0,
+        "text_repair": 1,
+        "fusion": 62
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 3.445859872611465,
+      "strongest_calibration_strict": 0.5555555555555556,
+      "strongest_calibration_average": 0.671957671957672,
+      "promising_before_confirmation": false
+    },
+    "q35": {
+      "family": "q35",
+      "fit": 157,
+      "calibration": 63,
+      "fallback": "b108_priority",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "uncertainty_context",
+      "alpha": 1000.0,
+      "group_cv_mse": 0.17553491686029105,
+      "stop_margin": 10.0,
+      "repair_margin": 10.0,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.4603174603174603,
+        0.5555555555555556,
+        0.8095238095238095
+      ],
+      "calibration_routed_metrics": [
+        0.4603174603174603,
+        0.5555555555555556,
+        0.8095238095238095
+      ],
+      "calibration_logical_calls": 6.0,
+      "calibration_routes": {
+        "direct": 0,
+        "text_repair": 0,
+        "b108_priority": 63
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 1.0127388535031847,
+      "strongest_calibration_strict": 0.5873015873015873,
+      "strongest_calibration_average": 0.7037037037037037,
+      "promising_before_confirmation": false
+    },
+    "gemma4_e4b": {
+      "family": "gemma4_e4b",
+      "fit": 157,
+      "calibration": 63,
+      "fallback": "fusion",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "state_uncertainty_context",
+      "alpha": 10.0,
+      "group_cv_mse": 0.2680077449357504,
+      "stop_margin": 0.2,
+      "repair_margin": 0.2,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.6984126984126984,
+        0.7142857142857143,
+        0.9047619047619048
+      ],
+      "calibration_routed_metrics": [
+        0.6984126984126984,
+        0.7142857142857143,
+        0.9047619047619048
+      ],
+      "calibration_logical_calls": 4.0,
+      "calibration_routes": {
+        "direct": 0,
+        "text_repair": 0,
+        "fusion": 63
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 3.426751592356688,
+      "strongest_calibration_strict": 0.6984126984126984,
+      "strongest_calibration_average": 0.7724867724867724,
+      "promising_before_confirmation": false
+    }
+  },
+  "provisional_only": true,
+  "omitted_ungraded_question_ids": [
+    "b90_12b35a516d479be83d323ddb",
+    "b90_e22f10911ad9b8adbb49e1fc",
+    "b90_371e68d24428da4148343b6f",
+    "b90_9ec0a8649a78501594a453fa"
+  ],
+  "omission_reason": "missing teacher label, not model quality; final fitting must retain all160/64 rows",
+  "confirmation_labels_read": false
+}

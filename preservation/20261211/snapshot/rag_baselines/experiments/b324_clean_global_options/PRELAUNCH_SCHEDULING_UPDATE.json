@@ -1,0 +1,20 @@
+{
+  "unix": 1793573679.668399,
+  "old_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+    "systems/b324_clean_global_options/run.py": "165ecf73bc0c80ef07db862cb89de8c7af45861f5c3a07fc2e6463e364e865fc",
+    "systems/b324_clean_global_options/primary.py": "276c23eac49b2cb7d29016dbcc2a5689c04ebe51f94a407f5c4934daf4d97ea7",
+    "systems/b324_clean_global_options/workflow.py": "b37cfd726de7390c734ec3803b72e11b4337f1097b2c94bfc8029cd313b22e02",
+    "systems/b324_clean_global_options/features.py": "835b3eada674a3f9118f9867369c5cd60f86378342e610280c3626ca225479f3"
+  },
+  "new_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+    "systems/b324_clean_global_options/run.py": "ba4480688c736932b2e024415522d8045cbb3ab36ee0224cff0c77bbd788486e",
+    "systems/b324_clean_global_options/primary.py": "e9b9453fa8389cd067151b337b765749a97b405d107ee2badbab0f78baab19b2",
+    "systems/b324_clean_global_options/workflow.py": "180942782b6d42e5261fcebe1a3efb21720868fefc63af421527086f91bc7cee",
+    "systems/b324_clean_global_options/features.py": "e14ecbc67a714903aeba2ccdb0997f01507371c500e59e7612b969e0667e4f18"
+  },
+  "all_368_rows_owned_exactly_once_in_48_shards": true,
+  "QA_prompts_and_fitting_recipe_unchanged": true,
+  "no_training_CAL_outcomes_seen": true
+}

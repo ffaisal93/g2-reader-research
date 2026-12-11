@@ -1,0 +1,198 @@
+{
+  "models": {
+    "q3": {
+      "n": 2271,
+      "strict_correct_counts": {
+        "joint": 878,
+        "text": 858,
+        "refined": 1013,
+        "scope": 1082,
+        "b116_visual": 970,
+        "fusion1000": 1015
+      },
+      "JTR_strict_oracle_count": 1344,
+      "fusion_correct_JTR_all_wrong": 120,
+      "JTR_correct_fusion_wrong": 449,
+      "available_correct_but_scope_selected_wrong": 196,
+      "unexecuted_refinement_correct_scope_wrong": 110,
+      "scope_repairs_vs_fusion": 327,
+      "scope_harms_vs_fusion": 260,
+      "counts": {
+        "joint": [
+          878,
+          1064,
+          1483
+        ],
+        "text": [
+          858,
+          1001,
+          1500
+        ],
+        "refined": [
+          1013,
+          1167,
+          1660
+        ],
+        "scope": [
+          1082,
+          1245,
+          1700
+        ],
+        "b116_visual": [
+          970,
+          1144,
+          1609
+        ],
+        "fusion1000": [
+          1015,
+          1292,
+          1452
+        ]
+      },
+      "avg3": {
+        "joint": 50.271539703508,
+        "text": 49.30280346396595,
+        "refined": 56.36283575517393,
+        "scope": 59.107588433876415,
+        "b116_visual": 54.64553060325847,
+        "fusion1000": 55.17393218846324
+      },
+      "route_counts": {
+        "0": 795,
+        "1": 1050,
+        "2": 426
+      }
+    },
+    "q35": {
+      "n": 2271,
+      "strict_correct_counts": {
+        "joint": 1005,
+        "text": 750,
+        "refined": 1118,
+        "scope": 1139,
+        "b116_visual": 1169,
+        "fusion1000": 1039
+      },
+      "JTR_strict_oracle_count": 1346,
+      "fusion_correct_JTR_all_wrong": 183,
+      "JTR_correct_fusion_wrong": 490,
+      "available_correct_but_scope_selected_wrong": 135,
+      "unexecuted_refinement_correct_scope_wrong": 116,
+      "scope_repairs_vs_fusion": 381,
+      "scope_harms_vs_fusion": 281,
+      "counts": {
+        "joint": [
+          1005,
+          1173,
+          1623
+        ],
+        "text": [
+          750,
+          892,
+          1432
+        ],
+        "refined": [
+          1118,
+          1234,
+          1783
+        ],
+        "scope": [
+          1139,
+          1302,
+          1744
+        ],
+        "b116_visual": [
+          1169,
+          1314,
+          1739
+        ],
+        "fusion1000": [
+          1039,
+          1197,
+          1448
+        ]
+      },
+      "avg3": {
+        "joint": 55.79040070453545,
+        "text": 45.11962424776163,
+        "refined": 60.69279318949068,
+        "scope": 61.42668428005285,
+        "b116_visual": 61.969763687068834,
+        "fusion1000": 54.07309555261999
+      },
+      "route_counts": {
+        "0": 1221,
+        "1": 712,
+        "2": 338
+      }
+    },
+    "gemma4_e4b": {
+      "n": 2271,
+      "strict_correct_counts": {
+        "joint": 1032,
+        "text": 817,
+        "refined": 994,
+        "scope": 1064,
+        "b116_visual": 708,
+        "fusion1000": 1171
+      },
+      "JTR_strict_oracle_count": 1214,
+      "fusion_correct_JTR_all_wrong": 245,
+      "JTR_correct_fusion_wrong": 288,
+      "available_correct_but_scope_selected_wrong": 104,
+      "unexecuted_refinement_correct_scope_wrong": 92,
+      "scope_repairs_vs_fusion": 220,
+      "scope_harms_vs_fusion": 327,
+      "counts": {
+        "joint": [
+          1032,
+          1459,
+          1415
+        ],
+        "text": [
+          817,
+          1365,
+          1123
+        ],
+        "refined": [
+          994,
+          1423,
+          1380
+        ],
+        "scope": [
+          1064,
+          1526,
+          1406
+        ],
+        "b116_visual": [
+          708,
+          1219,
+          1134
+        ],
+        "fusion1000": [
+          1171,
+          1506,
+          1548
+        ]
+      },
+      "avg3": {
+        "joint": 57.33157199471598,
+        "text": 48.510201086158816,
+        "refined": 55.731689417290475,
+        "scope": 58.65257595772787,
+        "b116_visual": 44.92881256421547,
+        "fusion1000": 62.01379715250257
+      },
+      "route_counts": {
+        "0": 1265,
+        "1": 919,
+        "2": 87
+      }
+    }
+  },
+  "diagnostic_only": true,
+  "not_training_or_threshold_selection": true,
+  "oracle_not_deployable": true,
+  "no_causal_attribution_from_overlap_counts": true,
+  "complete_drvt": false
+}

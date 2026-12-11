@@ -1,0 +1,7 @@
+{
+  "created_unix": 1793489348.9133725,
+  "change": "Keep shared149M encoder, replace two-class head with two independent two-class family readouts. Same FIT examples, epoch, optimization and calibration masks.",
+  "reason": "Identical question/page pairs can have conflicting LOCATE targets across reader families. Q35 exact-mask calibration accuracy was7.8125%; insufficient use of the family text tag is a hypothesis, not a proven cause.",
+  "confirmation_used": false,
+  "online_teacher": false
+}

@@ -1,0 +1,36 @@
+{
+  "time": 1793457463.422469,
+  "hypothesis": "Predict whether additional refinement helps, from frozen-reader source-context states and observable retrieval diagnostics; do not substitute absolute answer correctness for value of computation.",
+  "fit_questions": 512,
+  "calibration_questions": 128,
+  "fresh_confirmation_questions": 200,
+  "source_reservation": "experiments/b156_native_source_clean_policy/RESERVATION.json",
+  "reader_weights_frozen": true,
+  "feature_encoder_weights_frozen": true,
+  "training": "Family-specific regularized linear harm predictors; C selected by five-fold target-paper-grouped cross-validation on FIT only.",
+  "target": "Any full-continuation metric improvement over the cached draft indicates potential harm from skipping. Wrong-but-unchanged drafts are nonharmful relative to continuation, not certified correct.",
+  "online": "One same-reader text-only feature forward plus a tiny CPU linear probe. No online27B, additional vision pass or answer generation.",
+  "training_and_calibration_questions_not_replaced": true,
+  "cached_fit_roots_reused": true,
+  "full_fit_continuations_generated_without_references": true,
+  "calibration_and_confirmation_weight_updates": false,
+  "source_features_exclude_gold_document_id": true,
+  "maximum_user_jobs": 20,
+  "gpus_per_job": 8,
+  "scope": "Research candidate; requires actual matched serving, cheap controls and untouched confirmation. No performance success claimed.",
+  "predeclared_value_ablation": "Compare source-state probe to metadata-only probe under the same continuation-benefit target; no model forward in metadata check. Select by development conservative cost forecast, then require measured evidence.",
+  "matched_target_ablation": "Same source-state features and grouped-CV learner with absolute source-correctness labels; not selected into primary policy.",
+  "related_primary_work": [
+    {
+      "title": "A Unified Approach to Routing and Cascading for LLMs",
+      "url": "https://proceedings.mlr.press/v267/dekoninck25a.html",
+      "inspiration": "Quality estimation and decisions about additional computation must be tested jointly."
+    },
+    {
+      "title": "When Does Learning to Stop Help? A Cost-Aware Study of Early Exits in Reasoning Models",
+      "url": "https://arxiv.org/abs/2606.30852",
+      "inspiration": "Compare learned stopping against calibrated scalar or low-cost controls, charging repeated prefills and probe overhead."
+    }
+  ],
+  "next_measurement": "Both potential controllers are fully implemented; select on development using the same rule for all three families, then measure full reference, adaptive execution and cheap controls. Confirmation is not automatically launched."
+}

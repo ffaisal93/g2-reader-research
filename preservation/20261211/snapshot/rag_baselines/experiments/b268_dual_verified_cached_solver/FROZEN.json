@@ -1,0 +1,57 @@
+{
+  "files": {
+    "systems/b268_dual_verified_cached_solver/train.py": "019fd6930d51fbbc57800018d39f05111df3c5b5d1d1a2d113dd27f8d5ea2c79",
+    "systems/b268_dual_verified_cached_solver/evaluate.py": "3c1cdb715168c01b499740020e59a3205eeb11212f174493c00756fc752c3428",
+    "systems/b268_dual_verified_cached_solver/report.py": "c0f998ace9d9443aa36c433d9d79f1f5922b6ab54f3bcf90db90bb87a4456cf1",
+    "systems/b268_dual_verified_cached_solver/workflow.py": "868b58d035d24b436a3d152d241bce783358d6cbf9a53428118f32504c7e4040",
+    "systems/b268_dual_verified_cached_solver/grade.py": "446e38b4b1dc29e4795334135a38dfaa7cfca2e0ae3a15f48a9f2e71b3c0cf58",
+    "systems/b268_dual_verified_cached_solver/data.py": "696f4f11a9023b7c6d87600427dba4a087ddc9434fbf0d5313a45eae042e3819",
+    "systems/b267_cached_adaptive_solver/core.py": "fa33c480846634d8eb482e9d568d60537214f0563c36c5e16b216f92f921d3f8",
+    "systems/b262_cached_visual_selector/smoke.py": "231285ad8f68047d45d55d8c76020a230b6441671007e52d638dd1a9d52fb008",
+    "experiments/b268_dual_verified_cached_solver/data/q3.jsonl": "a73e03dfad4c0a6bf87ef18e21c0987fa446bdaa145fc2a4e2f6dfea83104a78",
+    "experiments/b268_dual_verified_cached_solver/data/q35.jsonl": "23e4807fa87aa6914004bed191c79c65b0691768d1031b66850920440ce1d076"
+  },
+  "data_audit": {
+    "families": {
+      "q3": {
+        "natural": 128,
+        "natural_edit": 21,
+        "intervention_edit": 24,
+        "matched_keep": 24,
+        "too_long_interventions_excluded": 0,
+        "conflicting_input_actions_excluded": 1,
+        "final_fit": 160,
+        "final_edits": 44,
+        "calibration": 128
+      },
+      "q35": {
+        "natural": 128,
+        "natural_edit": 15,
+        "intervention_edit": 6,
+        "matched_keep": 6,
+        "too_long_interventions_excluded": 0,
+        "conflicting_input_actions_excluded": 0,
+        "final_fit": 140,
+        "final_edits": 21,
+        "calibration": 128
+      }
+    },
+    "teacher_sources_not_human_gold": true,
+    "reference_based_answer_and_source_checks_both_required_for_every_correction": true,
+    "no_new_teacher_generation": true,
+    "offline_expert_distillation": true,
+    "no_refined_candidate_available_to_online_solver": true,
+    "target_cap_includes_control_token_and_eos": true,
+    "no_target_truncation": true,
+    "base_prefix_frozen": true,
+    "no_eval_records_in_weight_updates": true
+  },
+  "epoch": 1,
+  "rank": 8,
+  "alpha": 16,
+  "lr": 5e-05,
+  "seed": 262,
+  "base_prefix_frozen": true,
+  "no_calibration_weight_updates": true,
+  "calibration_sharding_changes_no_model_or_budget": true
+}

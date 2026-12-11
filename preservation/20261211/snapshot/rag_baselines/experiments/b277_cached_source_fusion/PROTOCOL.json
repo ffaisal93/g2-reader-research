@@ -1,0 +1,16 @@
+{
+  "stage": "8FIT/model mechanical and quality diagnostic only",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "candidates": "Same neutral joint and independent text-only answers fromB274",
+  "change": "Original source-prefill context retained versus fresh answer-only fusion; identical final query, cap512 and base weights",
+  "no_teacher_online": true,
+  "no_eval_records": true,
+  "no_main_result_claim": true,
+  "why": "Independent text complements joint drafts. If choosing cannot recover missing parts, measure source-aware integration separately from cached A/B choice. No fixed visual/text priority.",
+  "cost": "Sourced suffix charges cache preparation/copy; source snapshot copy is included in measured root time. Cold figures are not serving savings.",
+  "cohort": "First4 questions of each stratum within the frozen64FIT cohort:4prose+4figure/table per model. Defined before any B277 outputs."
+}

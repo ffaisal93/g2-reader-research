@@ -1,0 +1,97 @@
+{
+  "questions_per_model": 2271,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "methods": [
+    "text_rag",
+    "visdom",
+    "dr_vt",
+    "compiled"
+  ],
+  "n_shards": 192,
+  "n_tasks": 144,
+  "workers_per_node": 4,
+  "input_sha256": "5d114d158d7a9321b9dcd0ef667098e1e171caa3286db00231ddbc46c104b8a2",
+  "smoke_input_sha256": "97df386427b16d6878c2ddc8e7d112ef2f040fa89b2eb39dbaf25748e55d7568",
+  "b330_serving_sha256": "6fba7483307945d383eec8989b495535ca9c55906fed93fccf65eacacf0dbdfd",
+  "profile": {
+    "dtype": "bfloat16",
+    "thinking": false,
+    "greedy": true,
+    "max_model_len": 32768,
+    "image_pixel_cap": 1003520,
+    "vllm_eager": true,
+    "role_caps": "Unchanged SCOPE-C roles; structured readers512, fusion1000; no increased output budgets.",
+    "profiles": {
+      "q3": {
+        "max_num_seqs": 4,
+        "prefix_caching": true
+      },
+      "q35": {
+        "max_num_seqs": 1,
+        "prefix_caching": false
+      },
+      "gemma4_e4b": {
+        "max_num_seqs": 4,
+        "prefix_caching": true,
+        "native_system_template_whitespace_aligned": true,
+        "generator_overlay": "Transformers5.14.1/tokenizers0.22.2; native critic environment unchanged"
+      }
+    }
+  },
+  "retrieval": "BAAI/bge-base-en-v1.5 normalized CLS, query instruction, max512 FP32, top7 within question-specific allowed documents. Original question for text/VisDoM/SCOPE-C; DR-VT retains own SEARCH query; visual pages unchanged.",
+  "corpus_sha256": {
+    "experiments/b109_visdom_b47_generic_2271/retrieval/slidevqa/chunks.jsonl": "741c5ca11b9e93becdb7d98eebd0062a55288d2effc702f927a5625bfaaf6db5",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/spiqa/chunks.jsonl": "408cb23378d07ad27cb7b50f31857f658a4398695b2baa72001d3b76b8d37b89",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/scigraphqa/chunks.jsonl": "7d1c4d6de62f085354a57530478e04952a5ffc7624d01221272244e532c26180",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/feta_tab/chunks.jsonl": "cd2aa61623bbe578cbf6d010fa936534a1346944d6b12f58cc729ce4211423e4",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/paper_tab/chunks.jsonl": "61b51ae7be0432892d16515bc652ea5522f94dec457c464409b101339cf10e87"
+  },
+  "caps": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "text_ground": 512,
+    "solve": 512
+  },
+  "schedule": "Direct draft overlaps SEARCH. After SEARCH, visual LOCATE->GROUND overlaps DR-VT text retrieval/GROUND. SOLVE waits for all required branches.",
+  "timing": "Warm complete method execution, including image preparation, HTTP calls, retrieval and parsing. No generated-stage or answer reuse. Each method uses an independent cache salt. One generator GPU active; unchanged native critic on second GPU for SCOPE-C, idle during other methods.",
+  "warmup": "All four methods on first assigned input; distinct warm/measurement cache salts. Then one measurement per method per question, fixed shuffled method order.",
+  "no_training_or_policy_changes": true,
+  "pool_manifest_sha256": "3fff47dc2483d80fb215289d7d644b54a051e7f5954b191fd29f3c8ef9c56a1b",
+  "retrieval_audit_sha256": "52f4b4d15dd63cc02e12d12680c44244403f1696e80326baca1b226baf0da1d0",
+  "bge_embedding_sha256": {
+    "experiments/b334_bge7/embeddings/feta_tab.npy": "36c53bc3d81e38fced30e25e821685d58f41332d501fb3ad77313070eed7d835",
+    "experiments/b334_bge7/embeddings/paper_tab.npy": "401b6cb111d069f84097952b4c07244fe407bc0cda6e1cd5097ccaa95fd54e12",
+    "experiments/b334_bge7/embeddings/scigraphqa.npy": "2a5fabbf75fbd4beb989ae0efa2573d5dd38f87c18cf47ee140b8fb1732ace20",
+    "experiments/b334_bge7/embeddings/slidevqa.npy": "a2603ba835f596bae391bff13f8aafdc5a9329a1e2273268bff46672dc4fe4c8",
+    "experiments/b334_bge7/embeddings/spiqa.npy": "f55ad00f617f502f16e09a9403fd772928d95f342108fd6195bc3157669b8311"
+  },
+  "gpu_job_limit": 25,
+  "scope_c_pending": false,
+  "no_online_references": true,
+  "comparison": "Compare with completed B332 BM25@5 on same document pools. Changes retriever and k=5 to7 together; no isolated attribution. QA weights/policy/prompts/caps unchanged. DR-VT includes query embedding and retrieval in timing.",
+  "code_sha256": {
+    "systems/b334_bge7/run.py": "5f08d9f927c332dafd2cad5d0dabbeaf4133bab4e44765aa20325f6f9a5c29a3",
+    "systems/b334_bge7/start.py": "34c57dcf0b0d0ffcfa393464cc62f9c0b466dd2fe71c5f091673d053535d1b41",
+    "systems/b334_bge7/report.py": "267e5c0ffb9172d0d2ccc880a4c4f8e08305519b85ded1f00b589a08257a43d4",
+    "systems/b334_bge7/test_retrieval.py": "b90b17c8ec3746fb62efb56611debd7a1e15bea5715d4c0631ff3c6f1a8ba0d7",
+    "systems/b334_bge7/workflow.py": "1f581f27ffc445eb8fc33b145509d9c14fb511578f9ac1d8d6272c2b0f4c1f1d",
+    "systems/b334_bge7/grade.py": "615c560914996355a714191a217c27254b13ce9bbe454280bcf50385924290dd",
+    "systems/b334_bge7/retrieval.py": "a0f9fb8cdbb7fd03cf9e7d68621a659dfd1d6784dfce189448f864945ac2c250",
+    "systems/b334_bge7/embed.py": "9a6671012fe314c4d60f2c1249924db3fcd50cb0d55e264693b851a99ba0a418",
+    "systems/b332_question_pool/run.py": "df0941014366fc6d465da69c4c09e5a645eb154e563ee1ecb0f2d9f42d8bc3e4",
+    "systems/b331_matched_baselines/run.py": "775280506fe9ecc69eee26370bfc12112fd175ec2a1b6b5c0a56e6f7adfe369f",
+    "systems/b125_b108_all_b47/run.py": "37762f7e8d92df69564a2da76f272deafa61c6006b7d449e7a717ade164c54fc",
+    "experiments/b334_bge7/frontier/smoke.sbatch": "963f29b0c978a01e632407ec130529c4850fed941ab58f9653ebf72900b4f4f6",
+    "experiments/b334_bge7/frontier/grade.sbatch": "b9e7de019e68e6be3fa33d02ccff048e7466fdba8ccd63c999d3274640d8713d",
+    "experiments/b334_bge7/frontier/server_env.sh": "58b2d62b44205cdec8070eacac87f4d756ecb3a4161ecc49838ed686c8c0158e",
+    "experiments/b334_bge7/frontier/embed.sbatch": "a62669cdfff692d1aab2f6da849b02ca148aef191619f226a33fb7647c733669",
+    "experiments/b334_bge7/frontier/worker.sh": "f4e51f609b7a0b6c3885ee21d9e97346a3c75440ac2ab7a63fe474d0c2a5f34f",
+    "experiments/b334_bge7/frontier/full.sbatch": "48106728c851a14ab11c6afd60b6402986c9a4181d9ac05bc8d01d65120647b9"
+  }
+}

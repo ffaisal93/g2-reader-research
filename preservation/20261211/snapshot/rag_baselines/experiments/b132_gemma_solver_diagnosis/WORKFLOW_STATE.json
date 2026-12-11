@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "job_limit": 20,
+  "generation_arrays": [
+    {
+      "id": "5782416",
+      "tasks": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "generation_attempts": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1
+  },
+  "judge_arrays": [
+    {
+      "id": "5782463",
+      "tasks": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "5782477",
+      "tasks": [
+        2,
+        3
+      ]
+    }
+  ],
+  "judge_attempts": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1
+  },
+  "scope": "Gemma diagnostic: two models x six ablations x 200 questions",
+  "updated_unix": 1793191599.8119655,
+  "counts": {
+    "records": {
+      "gemma3_4b": {
+        "policy_only": 200,
+        "visual_priority": 200,
+        "fusion_visual_only": 200,
+        "fusion_text_only": 200,
+        "reader_visual_answer": 200,
+        "reader_text_answer": 200
+      },
+      "gemma4_e4b": {
+        "policy_only": 200,
+        "visual_priority": 200,
+        "fusion_visual_only": 200,
+        "fusion_text_only": 200,
+        "reader_visual_answer": 200,
+        "reader_text_answer": 200
+      }
+    },
+    "judgments": {
+      "gemma3_4b": {
+        "policy_only": 200,
+        "visual_priority": 200,
+        "fusion_visual_only": 200,
+        "fusion_text_only": 200,
+        "reader_visual_answer": 200,
+        "reader_text_answer": 200
+      },
+      "gemma4_e4b": {
+        "policy_only": 200,
+        "visual_priority": 200,
+        "fusion_visual_only": 200,
+        "fusion_text_only": 200,
+        "reader_visual_answer": 200,
+        "reader_text_answer": 200
+      }
+    }
+  },
+  "active_user_jobs": 2,
+  "reported_families": [
+    "gemma3_4b",
+    "gemma4_e4b"
+  ],
+  "completed_unix": 1793191599.8119633
+}

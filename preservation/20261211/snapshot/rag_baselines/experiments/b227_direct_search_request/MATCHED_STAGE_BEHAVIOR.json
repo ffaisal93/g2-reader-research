@@ -1,0 +1,21 @@
+{
+  "created_unix": 1793494231.9644582,
+  "families": {
+    "q3": {
+      "cases": 32,
+      "original_mean_tokens": 24.5,
+      "new_mean_tokens": 14.75,
+      "original_cap_hits": 0,
+      "new_cap_hits": 0
+    },
+    "q35": {
+      "cases": 32,
+      "original_mean_tokens": 157.3125,
+      "new_mean_tokens": 16.46875,
+      "original_cap_hits": 31,
+      "new_cap_hits": 0
+    }
+  },
+  "training_only": true,
+  "not_a_downstream_quality_or_full_pipeline_cost_result": true
+}

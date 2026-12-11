@@ -1,0 +1,30 @@
+{
+  "goal": "Check mechanics and overhead of a short cached policy query before any policy LoRA training.",
+  "fixed_FIT_questions_only": true,
+  "model_weights_unchanged": true,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "modalities": [
+    "text",
+    "visual"
+  ],
+  "draft_tokens": 64,
+  "draft_cap_is_for_smoke_only_not512_QA_policy": true,
+  "contexts_equal_cached_and_reprefilled": true,
+  "cached_image_encoder_calls_required": 0,
+  "new_policy_tokens_max": 255,
+  "mechanics_tolerance": {
+    "logit_cosine_min": 0.999,
+    "AB_logit_max_difference": 0.25,
+    "draft_after_probe_exact_parity": true
+  },
+  "warmup_each_mode": true,
+  "diagnostic_cache_copy_and_full_logit_export_excluded": true,
+  "online_teacher": false,
+  "QA_accuracy_or_whole_system_win_claimed": false,
+  "total_user_job_cap": 20,
+  "node_gpus": 8
+}

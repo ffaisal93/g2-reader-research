@@ -1,0 +1,7 @@
+{
+  "failed_job": "5807942",
+  "cause": "Instrumentation wrapper hid get_image_features parameters from Transformers generation reflection, leaving both raw pixels and an empty multimodal-encoder-output dictionary.",
+  "fix": "Preserve original signatures with functools.wraps.",
+  "CPU_signature_contract_verified": true,
+  "base_readers_or_existing_QA_outputs_changed": false
+}

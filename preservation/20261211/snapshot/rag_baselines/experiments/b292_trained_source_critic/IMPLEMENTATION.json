@@ -1,0 +1,12 @@
+{
+  "unix": 1793522653.568308,
+  "files": {
+    "systems/b292_trained_source_critic/evaluate.py": "ba3f2a36034182f614ff9868fa3c94315937c0769b2ce702792c080e4f5b1c70",
+    "systems/b292_trained_source_critic/data.py": "1ad2938a79631575dfcda30542875e338216f33daad842034e838447577a8a76",
+    "systems/b292_trained_source_critic/core.py": "7637d4c4b87011e21cbea05089dac061acd667ef8f68172d527290bfaed58624",
+    "systems/b292_trained_source_critic/train.py": "99a2189305979746a88a41828a08ae440311e38562c7d8772cb6f0d93a1da882"
+  },
+  "base_answers_fixed": true,
+  "verification_role_only": true,
+  "source_audits_required_before_success": true
+}

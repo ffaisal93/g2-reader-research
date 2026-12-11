@@ -1,0 +1,82 @@
+{
+  "questions_per_model": 2271,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "methods": [
+    "text_rag",
+    "visdom",
+    "dr_vt"
+  ],
+  "n_shards": 192,
+  "n_tasks": 144,
+  "workers_per_node": 4,
+  "input_sha256": "81f5c71a223f3029b0ab3eaa88bbc861bdedf00695628e60a68405e25c4cf0f5",
+  "smoke_input_sha256": "1abe5728b79086073c13b5ff6204606567a34a71b12be9c4fa0829079019af67",
+  "b330_serving_sha256": "6fba7483307945d383eec8989b495535ca9c55906fed93fccf65eacacf0dbdfd",
+  "profile": {
+    "dtype": "bfloat16",
+    "thinking": false,
+    "greedy": true,
+    "max_model_len": 32768,
+    "image_pixel_cap": 1003520,
+    "vllm_eager": true,
+    "role_caps": "Unchanged SCOPE-C roles; structured readers512, fusion1000; no increased output budgets.",
+    "profiles": {
+      "q3": {
+        "max_num_seqs": 4,
+        "prefix_caching": true
+      },
+      "q35": {
+        "max_num_seqs": 1,
+        "prefix_caching": false
+      },
+      "gemma4_e4b": {
+        "max_num_seqs": 4,
+        "prefix_caching": true,
+        "native_system_template_whitespace_aligned": true,
+        "generator_overlay": "Transformers5.14.1/tokenizers0.22.2; native critic environment unchanged"
+      }
+    }
+  },
+  "retrieval": "Question-specific allowed documents for all text queries; BM25 local statistics; original-question top5 for text/VisDoM, SEARCH top5 for DR-VT; visual pages unchanged.",
+  "corpus_sha256": {
+    "experiments/b109_visdom_b47_generic_2271/retrieval/slidevqa/chunks.jsonl": "741c5ca11b9e93becdb7d98eebd0062a55288d2effc702f927a5625bfaaf6db5",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/spiqa/chunks.jsonl": "408cb23378d07ad27cb7b50f31857f658a4398695b2baa72001d3b76b8d37b89",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/scigraphqa/chunks.jsonl": "7d1c4d6de62f085354a57530478e04952a5ffc7624d01221272244e532c26180",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/feta_tab/chunks.jsonl": "cd2aa61623bbe578cbf6d010fa936534a1346944d6b12f58cc729ce4211423e4",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/paper_tab/chunks.jsonl": "61b51ae7be0432892d16515bc652ea5522f94dec457c464409b101339cf10e87"
+  },
+  "caps": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "text_ground": 512,
+    "solve": 512
+  },
+  "schedule": "Direct draft overlaps SEARCH. After SEARCH, visual LOCATE->GROUND overlaps DR-VT text retrieval/GROUND. SOLVE waits for all required branches.",
+  "timing": "Warm complete method execution, including image preparation, HTTP calls, retrieval and parsing. No generated-stage or answer reuse. Each method uses an independent cache salt. One generator GPU active per worker; second allocated GPU idle to preserve B330 host layout.",
+  "warmup": "All four methods on first assigned input; distinct warm/measurement cache salts. Then one measurement per method per question, fixed shuffled method order.",
+  "no_training_or_policy_changes": true,
+  "pool_manifest_sha256": "3fff47dc2483d80fb215289d7d644b54a051e7f5954b191fd29f3c8ef9c56a1b",
+  "scope_c_pending": true,
+  "no_online_references": true,
+  "comparison": "Compare with unchanged B330 fusion and B331 text_rag/dr_vt. Only retrieval pool/statistics change. Fixed retrieval preparation excluded from historical and corrected direct-request timing; DR-VT retrieval included.",
+  "code_sha256": {
+    "systems/b332_question_pool/test_retrieval.py": "d33bc4f09308ec19d4a729725e542e5d78315667a8dbfa7aa7053f0a7e53dce0",
+    "systems/b332_question_pool/report.py": "a3e5d59c7709de13227e09d9a6d0b8a2e055f3db75b6953d5653d53c2c603576",
+    "systems/b332_question_pool/grade.py": "4dea5df3872db1dbfbb8d69346865650ac716ecaf4ce0aebece8abf6703dfde8",
+    "systems/b332_question_pool/run.py": "bc77d9e504a12f0a1649b17e8c267aa468c16048647fbc8523a65469ece45150",
+    "systems/b332_question_pool/retrieval.py": "3caa7a20e3f511744f0d036bae9f3fac6ef13cefeff7fc716af215c1e59b5ce7",
+    "systems/b332_question_pool/prepare.py": "ded940abbac13905fef086bc2c9967c182820b20541db00dc4e1d5ce67e1cbbf",
+    "systems/b332_question_pool/workflow.py": "9c63388c6e88dc7f413bd899e8c589de2d93a72e4e34d6a4ea35ebdd98cd54c0",
+    "experiments/b332_question_pool/frontier/full.sbatch": "68ecee47845d80beddb475fb8046df13d67c6a315f194011fbdf7e99c37dc395",
+    "experiments/b332_question_pool/frontier/worker.sh": "5c59b860c08d627f650e6a04b4fb70e5b6b96291191de26d97c0e79fe6c2f6fc",
+    "experiments/b332_question_pool/frontier/grade.sbatch": "cd9c8aa4a5bcededf1a2c6a2edcc2bd4eb8255482efa582ae998a1984e970a9e",
+    "experiments/b332_question_pool/frontier/server_env.sh": "d9145c2b7ac8cb7a24d9929b1448b68603b1b0d6afb606522ff27edf8db2e7da",
+    "experiments/b332_question_pool/frontier/smoke.sbatch": "510c880aeb4cba4e9020d00f0d78360ba7ff8a063dd328e1a5454a5f9c78af27"
+  }
+}

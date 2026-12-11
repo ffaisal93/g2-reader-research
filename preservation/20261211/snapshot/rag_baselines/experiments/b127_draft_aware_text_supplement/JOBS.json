@@ -1,0 +1,20 @@
+{
+  "generation_array": "5777656",
+  "tasks": 20,
+  "task_mapping": "0-9: Qwen3 base; 10-19: Qwen3.5 base",
+  "nodes_per_job": 1,
+  "gpus_per_node": 8,
+  "questions_per_family": 2271,
+  "maximum_queued_or_running_jobs": 20,
+  "text_tokens": 512,
+  "solver_tokens": 512,
+  "generation_complete": true,
+  "judging_complete": true,
+  "status": "complete",
+  "judge_q3_array": "5777743",
+  "judge_q35_array": "5777757",
+  "judge_resume_array": "5777884",
+  "judge_resume_task": 14,
+  "judge_resume_reason": "One original judge shard reached its scheduler runtime limit with 66 draft-aware Qwen3.5 judgments remaining; all other outputs and judgments preserved",
+  "judge_plan": "B126 and B127 evaluated on the same judge servers in one combined wave after generation frees slots"
+}

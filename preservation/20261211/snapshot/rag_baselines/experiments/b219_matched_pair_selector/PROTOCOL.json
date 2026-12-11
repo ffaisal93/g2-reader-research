@@ -1,0 +1,8 @@
+{
+  "created_unix": 1793492459.037022,
+  "change": "Train against the actual selected expert outputs. Q3 uses all-five-page grounding; Q35 retains focused planning. Same underlying512 FIT questions, same one-epoch training recipe and uniform/balanced controls.",
+  "q35_reuse_requires_identical_data_bytes_and_training_recipe": true,
+  "calibration_used_for_selection_not_weight_updates": true,
+  "confirmation_used": false,
+  "online_teacher": false
+}

@@ -1,0 +1,37 @@
+{
+  "families": {
+    "q3": {
+      "native_fit": 31,
+      "human_chart_pairs": 26,
+      "native_check": 32,
+      "unequal_utility_pairs": 42,
+      "tie_pairs": 15
+    },
+    "q35": {
+      "native_fit": 31,
+      "human_chart_pairs": 26,
+      "native_check": 32,
+      "unequal_utility_pairs": 36,
+      "tie_pairs": 21
+    },
+    "gemma4_e4b": {
+      "native_fit": 31,
+      "human_chart_pairs": 26,
+      "native_check": 32,
+      "unequal_utility_pairs": 33,
+      "tie_pairs": 24
+    }
+  },
+  "why": "Measured pair ordering dominates frozen-choice decisions. Train identical observed pairs in both orders, without own draft history.",
+  "method": "Same base checkpoint, r8 alpha16 language-linear LoRA active only after frozen source prefill. One epoch, lr5e-5. Every context contributes both candidate orders in the same optimizer update.",
+  "target": "Utility is arithmetic mean of original strict/factual/complete labels. Soft target p(B)=(1+U_B-U_A)/2. Reverse order reverses target. Ties target0.5. No per-class or hand-picked metric weights.",
+  "deployment": "Two short cached-source pair queries, reversed order. Choose independent text answer only if forward B-minus-A logit minus reverse B-minus-A logit is positive; otherwise copy joint. Threshold0 fixed, no check tuning.",
+  "auxiliary": "Official human TRAIN chart scalar positives and same-column visible wrong-value negatives. Both scalar candidates cover the requested scalar slot; correct/factual differ. Underlying tables never enter online prompts.",
+  "no_eval_records_in_weight_updates": true,
+  "no_generation_loss": true,
+  "no_teacher_online": true,
+  "no_new_student_answer_generations": true,
+  "no_claim_of_quality_or_serving_success": true,
+  "sampling_audit": "32 native TRAIN question contexts are held out by connected components of all source document IDs (target, retrieved images and text). Both32-question sides have16prose+16figure/table questions. One known grading-defect question lies on the train side and is excluded for every checkpoint, leaving31 native training contexts.26 official human TRAIN charts supplement them. The held-out side has prior zero-shot results; it is development, not fresh confirmation.",
+  "online_role_count": "Same two observed candidates, two short reversed-order source-cache queries, copy one answer. Small selection adapter only; base readers stay unchanged."
+}

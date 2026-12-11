@@ -1,0 +1,12 @@
+{
+  "files": {
+    "systems/b271_cached_refinement_gain_gate/train.py": "a8e497a66aa08dda570445b99ef774c26b9d44d4e8f13ee58726c4c16b2846e6",
+    "systems/b271_cached_refinement_gain_gate/report.py": "8322b8235c362f7a7975c6dee5920de759be575b436867c3ada64705bf7759db",
+    "systems/b271_cached_refinement_gain_gate/data.py": "43963508184273469e16606cee5d5f227dacb049009a195e5182dcda4a72118b",
+    "systems/b271_cached_refinement_gain_gate/workflow.py": "6ba7f35c16428a4c8f856007b854d632c713c699e7f098ecdc7f382dea5faf49",
+    "systems/b271_cached_refinement_gain_gate/core.py": "8043315aa63ae550ad3640e380fbcf55cb2cefe98a1abfa8fea3ba3ea7381ee0",
+    "systems/b271_cached_refinement_gain_gate/evaluate.py": "aa1111c406fb3dc1a8255fd3817b29676b2d34bb5338fa80327bb29353b37452"
+  },
+  "no_model_scores_available_at_readout_freeze": true,
+  "eligibility_requires_genuine_repair_of_joint_and_nontrivial_positive_forecast": true
+}

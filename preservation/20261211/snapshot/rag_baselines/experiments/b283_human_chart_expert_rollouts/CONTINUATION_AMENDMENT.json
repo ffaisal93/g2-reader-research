@@ -1,0 +1,8 @@
+{
+  "reason": "Long-lived login orchestration sessions ended withSIGTERM. Allocation-end finalization now prepares and submits remaining offline labels under a lock, instead of relying on that session. Resume only unfinished reader records; idle ranks avoid loading a model.",
+  "generation_inputs_weights_caps_unchanged": true,
+  "future_short_job_walltime_minutes": 5,
+  "per_arm_guard_seconds": 20,
+  "partial_files_retained": true,
+  "global_job_limit_enforced_by_existing_shared_submit_lock": true
+}

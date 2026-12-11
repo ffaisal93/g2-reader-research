@@ -1,0 +1,73 @@
+{
+  "unix": 1793546228.9211988,
+  "set_before_full_benchmark_grading": true,
+  "frozen_reference": "c9b823129089492bf2af6862dfca7f7fa1e5b2a4f4af000bd48a65c943c5443a",
+  "start_only_after_current_full_reference_is_reported": true,
+  "training_source": "Existing native/public TRAIN FIT questions and source-disjoint CAL only; audit every original-global and scoped source against the full benchmark before use.",
+  "stage1": {
+    "hypothesis": "Match source-view coverage: retain existing scoped-source examples and add actual original-question global-text-view expert outputs for the same FIT questions.",
+    "reason_known_before_benchmark_results": "The verified controller was trained/calibrated on visual-source-scoped chunks; deployment uses historical global chunks. This shift is known from the input protocol, without inspecting scores.",
+    "policy_change": false,
+    "base_QA_weights_frozen": true,
+    "offline_teacher_only": true,
+    "control": "Frozen current SCOPE; unchanged source-readout and one-adequacy-threshold computation rule.",
+    "retention": "Require CAL metricwise floors for all three checkpoints on both existing scoped and new global source views; disclose failures rather than swap family-specific policies.",
+    "promotion": "Freeze on train/CAL only, then use an independently reserved source cohort before any new full-suite claim."
+  },
+  "stage2": {
+    "hypothesis": "Only if justified on separate development, let the computation controller request full VisDoM fusion or planning, rather than predicting that an unavailable answer can be selected.",
+    "prior_evidence": "Earlier CAL-only audit found5/5/8 fusion-only strict successes outside the J/T/R answer pool. Cheap fusion and older option-value forecasts did not suffice; these are retained negative controls.",
+    "input": "Already observed source-conditioned J/T states and scores, plus measured work; never unseen expert answers or benchmark outcomes at inference.",
+    "target": "Realized gain of the actual verifier compare-and-select operation, including its harms; not a perfect-selector oracle or clipped optimistic reward.",
+    "family_rule": "One recipe for every checkpoint, not a manually assigned family preference.",
+    "status": "Hypothesis only; no new model or success claim."
+  },
+  "no_benchmark_labels_for_fitting_thresholds_or_variant_choice": true,
+  "old_reference_results_never_overwritten": true,
+  "stage3": {
+    "recorded_unix": 1793547338.0977075,
+    "before_any_full_benchmark_grade_values_inspected": true,
+    "status": "Hypothesis only; does not alter or delay the frozen benchmark.",
+    "hypothesis": "Prefix-faithful cascade: start with the exact first visual-reader call of a fixed strong route; source-check its parsed answer, exit when beneficial, otherwise execute the unchanged remainder and reuse that same call.",
+    "reason": "Current J/T followed by optional full fusion would duplicate readers. Reusing the exact fallback prefix can save work without asking a new fusion prompt to reproduce the strong baseline.",
+    "examples": "VisDoM visual reader -> optional text reader and unchanged fusion; or existing direct visual draft -> optional original planning remainder. A common train/CAL rule chooses root/fallback and gate for each checkpoint, rather than hard-coded family preferences.",
+    "supervision": "Actual candidate/fallback source and primary labels on clean training data only. For a gain predictor use signed realized fallback-minus-prefix outcomes, including harms; do not assume an oracle comparator.",
+    "no_online_teacher": true,
+    "no_rewriting_fallback_to_force_preservation": true,
+    "mandatory_controls": [
+      "Exact fallback-output parity with the corresponding fixed route.",
+      "Charge the cached source verification and account for loss of parallel V/T overlap.",
+      "Measure quality, summed CUDA intervals and latency together.",
+      "A constant always-fallback gate should compile away unnecessary verification/cache work and reproduce the fixed route."
+    ],
+    "retention": "Use held-source development floors against the chosen fixed route; preserve original SCOPE reference; require fresh confirmation before new cross-model claims.",
+    "novelty_limit": "Earlier shared-prefix controllers and cascades already exist in this project/literature. The new hypothesis is their combination with trained cached-source verification and faithful fallback reuse, not inventing prefix reuse."
+  },
+  "provenance_ablation": {
+    "recorded_unix": 1793548274.6903224,
+    "before_full_benchmark_grade_values_inspected": true,
+    "status": "Hypothesis only, after frozen reference.",
+    "observed_in_code": "The visual input labels are image_1..image_5, while textual chunks name document IDs. The visual document/page IDs exist in retrieval metadata but are not exposed in the current verifier prompt.",
+    "hypothesis": "Append an explicit image-ID -> document/page mapping to the cached verification suffix, so matching textual-source identifiers can be related to images without another reader call.",
+    "fairness": "No gold target ID, answer or new image; only already available retrieval provenance. Nonmatching text is not automatically discarded.",
+    "controlled_test": "Keep all QA candidates, pixels, sources and budgets unchanged; fit/refit on clean FIT source views only and calibrate on held-source CAL. Compare against source-view augmentation without this change. Never edit the frozen B322/B292 verifier in place.",
+    "potential_benefit": "Addresses a source-binding observability gap rather than adding a question taxonomy rule or a model-family priority.",
+    "not_a_demonstrated_fix": true
+  },
+  "ready_score_and_speculation": {
+    "recorded_unix": 1793548669.7229517,
+    "before_full_benchmark_grade_values_inspected": true,
+    "status": "Hypotheses for after the frozen full report.",
+    "zero_policy_change_subtest": "J source verification depends on the completed J prefix and answer, not on T. Run it as soon as J finishes while T continues, then retain the original J/T comparison and optional planning rule. Require answer, route and numeric score parity plus measured cost/latency.",
+    "learned_early_J_exit": "If useful on source-held training/development data, use that same already-paid J source state to predict the signed benefit of finishing current SCOPE versus returning J. No extra generative call or larger online model. Always-continue must reproduce original SCOPE.",
+    "speculation": "For an early exit, a concurrently running T can be cancelled using the existing Reader stopping hook. Charge every wasted token/prefill and cancellation cleanup. An unchanged fallback must never consume a cancelled partial T.",
+    "fallback_variant": "For a faithful VisDoM-prefix cascade, speculative V/T preserves baseline overlap on continuation and can cancel T/skip fusion on an accepted V. This is speculative execution, not token-level lossless speculative decoding.",
+    "required_controls": [
+      "Pure dependency overlap before any learned gating.",
+      "Always-continue/always-fallback exact-output control.",
+      "Source-held actual-gain labels; avoid relying on verifier in-sample wins.",
+      "Quality floors for all three metrics and actual paired warm latency/CUDA costs."
+    ],
+    "not_yet_a_demonstrated_improvement": true
+  }
+}

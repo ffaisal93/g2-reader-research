@@ -1,0 +1,11 @@
+{
+	"org.label-schema.build-arch": "amd64",
+	"org.label-schema.build-date": "Thursday_8_October_2026_12:28:19_EDT",
+	"org.label-schema.schema-version": "1.0",
+	"org.label-schema.usage.apptainer.version": "1.5.3-150600.4.40.1",
+	"org.label-schema.usage.singularity.deffile.bootstrap": "docker",
+	"org.label-schema.usage.singularity.deffile.from": "rocm/vllm:rocm7.14.1_cdna_ubuntu24.04_py3.14_pytorch_2.11_vllm_0.23.0",
+	"org.opencontainers.image.base.digest": "sha256:04b7c83e7fec4ea0e6d38fd77025aa39b5f7d0a61ecd49a977f1a520616fdbab",
+	"org.opencontainers.image.base.name": "docker.io/rocm/vllm:rocm7.14.1_cdna_ubuntu24.04_py3.14_pytorch_2.11_vllm_0.23.0",
+	"org.opencontainers.image.version": "24.04"
+}

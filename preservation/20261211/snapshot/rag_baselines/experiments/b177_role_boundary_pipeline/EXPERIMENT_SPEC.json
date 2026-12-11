@@ -1,0 +1,16 @@
+{
+  "hypothesis": "Stop textual reader after answer-bearing section while retaining all visual/planning/final solver stages.",
+  "q3_gemma": "Reorder original three headers Answer/Evidence/Chain-of-thought; stop at Evidence; compare original and completed Answer-first text in the same final fusion.",
+  "q35": "Keep original two-line evidence prompt; stop at reference header. Compare original note, offline exact evidence-only truncation, and actual stopped evidence note.",
+  "no_online_teacher": true,
+  "all_text_caps": 512,
+  "final_solver_caps": {
+    "q3": 1000,
+    "q35": 512,
+    "gemma4_e4b": 1000
+  },
+  "pilot": "Existing fixed32 FIT questions; no new panel selection; upstream visual/planning outputs cached to isolate textual change.",
+  "actual_whole_program_cost_measured": false,
+  "confirmation_used": false,
+  "quality_cost_success": false
+}

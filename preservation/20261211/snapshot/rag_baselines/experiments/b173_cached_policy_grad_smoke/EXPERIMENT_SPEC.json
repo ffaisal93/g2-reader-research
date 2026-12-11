@@ -1,0 +1,23 @@
+{
+  "new_FIT_questions": true,
+  "original_smoke_results_unchanged": true,
+  "purpose": "Check shift-invariant A/B probabilities and whether a tiny policy-suffix embedding prompt can be trained through the retained cache.",
+  "classification_space_guard": {
+    "logit_cosine_min": 0.999,
+    "AB_probability_absolute_difference_max": 0.05,
+    "AB_choice_parity": true,
+    "draft_after_probe_exact_parity": true,
+    "cached_image_encoder_calls": 0
+  },
+  "why_new_guard": "Raw vocabulary logits can share a constant offset without changing A/B decisions. The original raw-logit failure flags are retained and this normalized guard is tested on different FIT examples.",
+  "policy_gradient": {
+    "last_suffix_embedding_positions": 16,
+    "foundation_weights_frozen": true,
+    "optimizer_updates": 0,
+    "target_arbitrary_for_gradient_test_not_true_route_label": true
+  },
+  "no_QA_accuracy_or_cost_quality_success_claim": true,
+  "no_online_teacher": true,
+  "max_total_jobs": 20,
+  "gpus_per_node": 8
+}

@@ -1,0 +1,223 @@
+{
+  "family": "q35",
+  "questions": 128,
+  "reference_primary_percent": {
+    "correct": 21.09375,
+    "factually_correct": 34.375,
+    "complete": 39.0625
+  },
+  "methods": {
+    "direct_visual_512": {
+      "primary_percent": {
+        "correct": 22.65625,
+        "factually_correct": 39.84375,
+        "complete": 39.0625
+      },
+      "delta_pp": {
+        "correct": 1.5625,
+        "factually_correct": 5.46875,
+        "complete": 0.0
+      },
+      "gains": [
+        9,
+        17,
+        11
+      ],
+      "harms": [
+        7,
+        10,
+        11
+      ],
+      "mean_gpu_seconds": 5.543083921432496,
+      "all_three_point_nondecreasing": true,
+      "strata": {
+        "figure_or_table": {
+          "n": 64,
+          "primary_percent": [
+            25.0,
+            37.5,
+            45.3125
+          ],
+          "reference_percent": [
+            21.875,
+            32.8125,
+            45.3125
+          ]
+        },
+        "prose": {
+          "n": 64,
+          "primary_percent": [
+            20.3125,
+            42.1875,
+            32.8125
+          ],
+          "reference_percent": [
+            20.3125,
+            35.9375,
+            32.8125
+          ]
+        }
+      }
+    },
+    "joint_global_visual_priority": {
+      "primary_percent": {
+        "correct": 24.21875,
+        "factually_correct": 32.8125,
+        "complete": 39.0625
+      },
+      "delta_pp": {
+        "correct": 3.125,
+        "factually_correct": -1.5625,
+        "complete": 0.0
+      },
+      "gains": [
+        13,
+        15,
+        13
+      ],
+      "harms": [
+        9,
+        17,
+        13
+      ],
+      "mean_gpu_seconds": 9.014757875442506,
+      "all_three_point_nondecreasing": false,
+      "strata": {
+        "figure_or_table": {
+          "n": 64,
+          "primary_percent": [
+            23.4375,
+            31.25,
+            43.75
+          ],
+          "reference_percent": [
+            21.875,
+            32.8125,
+            45.3125
+          ]
+        },
+        "prose": {
+          "n": 64,
+          "primary_percent": [
+            25.0,
+            34.375,
+            34.375
+          ],
+          "reference_percent": [
+            20.3125,
+            35.9375,
+            32.8125
+          ]
+        }
+      }
+    },
+    "joint_aligned_visual_priority": {
+      "primary_percent": {
+        "correct": 29.6875,
+        "factually_correct": 42.96875,
+        "complete": 42.96875
+      },
+      "delta_pp": {
+        "correct": 8.59375,
+        "factually_correct": 8.59375,
+        "complete": 3.90625
+      },
+      "gains": [
+        16,
+        23,
+        16
+      ],
+      "harms": [
+        5,
+        12,
+        11
+      ],
+      "mean_gpu_seconds": 8.32650489616394,
+      "all_three_point_nondecreasing": true,
+      "strata": {
+        "figure_or_table": {
+          "n": 64,
+          "primary_percent": [
+            28.125,
+            40.625,
+            48.4375
+          ],
+          "reference_percent": [
+            21.875,
+            32.8125,
+            45.3125
+          ]
+        },
+        "prose": {
+          "n": 64,
+          "primary_percent": [
+            31.25,
+            45.3125,
+            37.5
+          ],
+          "reference_percent": [
+            20.3125,
+            35.9375,
+            32.8125
+          ]
+        }
+      }
+    },
+    "joint_global_balanced": {
+      "primary_percent": {
+        "correct": 22.65625,
+        "factually_correct": 31.25,
+        "complete": 39.0625
+      },
+      "delta_pp": {
+        "correct": 1.5625,
+        "factually_correct": -3.125,
+        "complete": 0.0
+      },
+      "gains": [
+        13,
+        17,
+        17
+      ],
+      "harms": [
+        11,
+        21,
+        17
+      ],
+      "mean_gpu_seconds": 12.364229253768922,
+      "all_three_point_nondecreasing": false,
+      "strata": {
+        "figure_or_table": {
+          "n": 64,
+          "primary_percent": [
+            18.75,
+            25.0,
+            39.0625
+          ],
+          "reference_percent": [
+            21.875,
+            32.8125,
+            45.3125
+          ]
+        },
+        "prose": {
+          "n": 64,
+          "primary_percent": [
+            26.5625,
+            37.5,
+            39.0625
+          ],
+          "reference_percent": [
+            20.3125,
+            35.9375,
+            32.8125
+          ]
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "no_confirmation_outcomes_used": true,
+  "matched_full_DAG_timing_not_done": true,
+  "verified_cost_quality_success": false
+}

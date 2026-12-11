@@ -1,0 +1,47 @@
+{
+  "status": "OFFLINE_TEACHER_UPPER_BOUND",
+  "deployable_under_2b_constraint": false,
+  "system": "B92 evidence-aware teacher upper bound",
+  "scope": "complete1514",
+  "selection_model": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-27B",
+  "selection_inputs": [
+    "question",
+    "predicted_taxonomy",
+    "B47_answer",
+    "B82_answer",
+    "B82_evidence_note",
+    "B82_location_note"
+  ],
+  "selection_excludes": [
+    "reference_answer",
+    "evaluation_correctness_label",
+    "evaluation_judge_rationale"
+  ],
+  "families": {
+    "qwen3": {
+      "default": "b47",
+      "alternative": "b82",
+      "alternative_confidence_threshold": 0.7,
+      "alternative_routes": 91,
+      "strict": {"count": 682, "rate": 0.45046235138705415},
+      "factual": {"count": 809, "rate": 0.5343461030383091},
+      "complete": {"count": 1103, "rate": 0.7285336856010568}
+    },
+    "qwen35": {
+      "default": "b82",
+      "alternative": "b47",
+      "alternative_confidence_threshold": 0.0,
+      "alternative_routes": 527,
+      "strict": {"count": 793, "rate": 0.5237780713342141},
+      "factual": {"count": 890, "rate": 0.5878467635402906},
+      "complete": {"count": 1161, "rate": 0.7668428005284016}
+    }
+  },
+  "calibration": {
+    "records_per_family": 799,
+    "evaluation_used": false,
+    "freeze_sha256": "e0bf64fecfcdf76f9a1a8cf6b3a08aaa3dc8759fed9dd30e0107f1edbe6e0f84",
+    "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b92_teacher_arbiter/frozen/THRESHOLDS.json"
+  },
+  "results": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b92_teacher_arbiter/evaluation/RESULTS.json"
+}

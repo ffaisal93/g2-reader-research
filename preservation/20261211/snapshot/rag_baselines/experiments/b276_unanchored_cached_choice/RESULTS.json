@@ -1,0 +1,441 @@
+{
+  "models": {
+    "q3": {
+      "n": 64,
+      "joint_percent": [
+        14.0625,
+        28.125,
+        42.1875
+      ],
+      "text_percent": [
+        20.3125,
+        28.125,
+        48.4375
+      ],
+      "policies": {
+        "source_only::joint_first": {
+          "percent": [
+            15.625,
+            29.6875,
+            43.75
+          ],
+          "text_choices": 4,
+          "repairs_vs_joint": [
+            1,
+            1,
+            1
+          ],
+          "harms_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.09957398736476898,
+          "top_token_AB": 64,
+          "primary": true
+        },
+        "source_only::text_first": {
+          "percent": [
+            20.3125,
+            29.6875,
+            48.4375
+          ],
+          "text_choices": 62,
+          "repairs_vs_joint": [
+            10,
+            12,
+            9
+          ],
+          "harms_vs_joint": [
+            6,
+            11,
+            5
+          ],
+          "mean_query_gpu_seconds": 0.08905612444877625,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "source_only::order_balanced_secondary": {
+          "percent": [
+            15.625,
+            31.25,
+            46.875
+          ],
+          "text_choices": 36,
+          "repairs_vs_joint": [
+            5,
+            9,
+            7
+          ],
+          "harms_vs_joint": [
+            4,
+            7,
+            4
+          ],
+          "mean_query_gpu_seconds": 0.18863011181354522,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        },
+        "draft_history::joint_first": {
+          "percent": [
+            15.625,
+            29.6875,
+            43.75
+          ],
+          "text_choices": 1,
+          "repairs_vs_joint": [
+            1,
+            1,
+            1
+          ],
+          "harms_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.09013557362556458,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "draft_history::text_first": {
+          "percent": [
+            17.1875,
+            25.0,
+            48.4375
+          ],
+          "text_choices": 60,
+          "repairs_vs_joint": [
+            8,
+            10,
+            9
+          ],
+          "harms_vs_joint": [
+            6,
+            12,
+            5
+          ],
+          "mean_query_gpu_seconds": 0.0901063482761383,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "draft_history::order_balanced_secondary": {
+          "percent": [
+            14.0625,
+            29.6875,
+            42.1875
+          ],
+          "text_choices": 18,
+          "repairs_vs_joint": [
+            2,
+            4,
+            3
+          ],
+          "harms_vs_joint": [
+            2,
+            3,
+            3
+          ],
+          "mean_query_gpu_seconds": 0.18024192190170288,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        }
+      },
+      "source_only_order_disagreements": 60,
+      "draft_history_order_disagreements": 59,
+      "mean_snapshot_copy_gpu_seconds": 0.0016482225004583596
+    },
+    "q35": {
+      "n": 64,
+      "joint_percent": [
+        14.0625,
+        31.25,
+        50.0
+      ],
+      "text_percent": [
+        25.0,
+        39.0625,
+        54.6875
+      ],
+      "policies": {
+        "source_only::joint_first": {
+          "percent": [
+            26.5625,
+            37.5,
+            56.25
+          ],
+          "text_choices": 47,
+          "repairs_vs_joint": [
+            9,
+            8,
+            8
+          ],
+          "harms_vs_joint": [
+            1,
+            4,
+            4
+          ],
+          "mean_query_gpu_seconds": 0.12321044886112213,
+          "top_token_AB": 17,
+          "primary": true
+        },
+        "source_only::text_first": {
+          "percent": [
+            14.0625,
+            31.25,
+            50.0
+          ],
+          "text_choices": 3,
+          "repairs_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "harms_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.0915755684375763,
+          "top_token_AB": 23,
+          "primary": false
+        },
+        "source_only::order_balanced_secondary": {
+          "percent": [
+            18.75,
+            34.375,
+            56.25
+          ],
+          "text_choices": 17,
+          "repairs_vs_joint": [
+            3,
+            3,
+            4
+          ],
+          "harms_vs_joint": [
+            0,
+            1,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.21478601729869845,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        },
+        "draft_history::joint_first": {
+          "percent": [
+            25.0,
+            35.9375,
+            56.25
+          ],
+          "text_choices": 43,
+          "repairs_vs_joint": [
+            8,
+            7,
+            7
+          ],
+          "harms_vs_joint": [
+            1,
+            4,
+            3
+          ],
+          "mean_query_gpu_seconds": 0.09207272779941558,
+          "top_token_AB": 59,
+          "primary": false
+        },
+        "draft_history::text_first": {
+          "percent": [
+            17.1875,
+            31.25,
+            56.25
+          ],
+          "text_choices": 9,
+          "repairs_vs_joint": [
+            2,
+            1,
+            4
+          ],
+          "harms_vs_joint": [
+            0,
+            1,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.09102600872516632,
+          "top_token_AB": 59,
+          "primary": false
+        },
+        "draft_history::order_balanced_secondary": {
+          "percent": [
+            20.3125,
+            32.8125,
+            59.375
+          ],
+          "text_choices": 22,
+          "repairs_vs_joint": [
+            4,
+            2,
+            6
+          ],
+          "harms_vs_joint": [
+            0,
+            1,
+            0
+          ],
+          "mean_query_gpu_seconds": 0.18309873652458192,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        }
+      },
+      "source_only_order_disagreements": 46,
+      "draft_history_order_disagreements": 38,
+      "mean_snapshot_copy_gpu_seconds": 0.000306517515797168
+    },
+    "gemma4_e4b": {
+      "n": 64,
+      "joint_percent": [
+        17.1875,
+        53.125,
+        32.8125
+      ],
+      "text_percent": [
+        14.0625,
+        48.4375,
+        29.6875
+      ],
+      "policies": {
+        "source_only::joint_first": {
+          "percent": [
+            18.75,
+            53.125,
+            32.8125
+          ],
+          "text_choices": 37,
+          "repairs_vs_joint": [
+            3,
+            6,
+            3
+          ],
+          "harms_vs_joint": [
+            2,
+            6,
+            3
+          ],
+          "mean_query_gpu_seconds": 0.09438858652114868,
+          "top_token_AB": 64,
+          "primary": true
+        },
+        "source_only::text_first": {
+          "percent": [
+            15.625,
+            50.0,
+            32.8125
+          ],
+          "text_choices": 40,
+          "repairs_vs_joint": [
+            3,
+            4,
+            3
+          ],
+          "harms_vs_joint": [
+            4,
+            6,
+            3
+          ],
+          "mean_query_gpu_seconds": 0.08380812466144562,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "source_only::order_balanced_secondary": {
+          "percent": [
+            18.75,
+            56.25,
+            32.8125
+          ],
+          "text_choices": 38,
+          "repairs_vs_joint": [
+            3,
+            6,
+            3
+          ],
+          "harms_vs_joint": [
+            2,
+            4,
+            3
+          ],
+          "mean_query_gpu_seconds": 0.1781967111825943,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        },
+        "draft_history::joint_first": {
+          "percent": [
+            17.1875,
+            53.125,
+            32.8125
+          ],
+          "text_choices": 16,
+          "repairs_vs_joint": [
+            1,
+            1,
+            1
+          ],
+          "harms_vs_joint": [
+            1,
+            1,
+            1
+          ],
+          "mean_query_gpu_seconds": 0.08388749015331268,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "draft_history::text_first": {
+          "percent": [
+            15.625,
+            51.5625,
+            32.8125
+          ],
+          "text_choices": 24,
+          "repairs_vs_joint": [
+            1,
+            2,
+            1
+          ],
+          "harms_vs_joint": [
+            2,
+            3,
+            1
+          ],
+          "mean_query_gpu_seconds": 0.08399015641212464,
+          "top_token_AB": 64,
+          "primary": false
+        },
+        "draft_history::order_balanced_secondary": {
+          "percent": [
+            17.1875,
+            53.125,
+            34.375
+          ],
+          "text_choices": 14,
+          "repairs_vs_joint": [
+            1,
+            1,
+            2
+          ],
+          "harms_vs_joint": [
+            1,
+            1,
+            1
+          ],
+          "mean_query_gpu_seconds": 0.1678776465654373,
+          "primary": false,
+          "secondary_rule_registered_after_technical_logits_before_quality_readout": true
+        }
+      },
+      "source_only_order_disagreements": 29,
+      "draft_history_order_disagreements": 22,
+      "mean_snapshot_copy_gpu_seconds": 0.0006313029481098055
+    }
+  },
+  "training_only_diagnostic": true,
+  "cohort_conditioned_on_qwen_errors": true,
+  "threshold_frozen_at_half": true,
+  "no_selection_of_order_or_cache_by_check_scores": true,
+  "no_actual_warm_serving_or_generalization_claim": true
+}

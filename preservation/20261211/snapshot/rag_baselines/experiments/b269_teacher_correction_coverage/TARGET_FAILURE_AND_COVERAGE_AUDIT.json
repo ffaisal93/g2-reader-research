@@ -1,0 +1,16 @@
+{
+  "training_only": true,
+  "cases": 64,
+  "counts": {
+    "target_doc_in_visual": 61,
+    "target_doc_in_scoped_text": 59,
+    "target_doc_in_global_text": 37,
+    "global_recovers_missing_visual_doc": 0,
+    "teacher_no_source_answer": 15,
+    "primary_all3": 27,
+    "source_target_valid": 49,
+    "source_target_all3": 45
+  },
+  "document_presence_not_evidence_page_or_answer_coverage": true,
+  "no_new_QA_outputs_or_policy_updates": true
+}

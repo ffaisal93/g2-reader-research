@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "title": "vLLM MTP documentation",
+      "url": "https://docs.vllm.ai/projects/speculators/en/latest/user_guide/algorithms/mtp/"
+    },
+    {
+      "title": "Exploring Speculative Decoding in vLLM on AMD GPUs",
+      "url": "https://vllm.ai/blog/2026-08-23-speculative-decoding-amd-gpus"
+    },
+    {
+      "title": "Component-Aware Self-Speculative Decoding in Hybrid Language Models",
+      "url": "https://arxiv.org/abs/2605.01106"
+    }
+  ],
+  "local_checkpoint_observation": "Qwen3.5-2B text_config declares one MTP layer and15 mtp.* tensors are present; not used by the native HF reader. Hardware/parity validation is required before claiming a gain.",
+  "negative_research_hint": "The component-skipping paper reports poor acceptance for sequential Qwen3.5 hybrids; do not assume an attention-skipping drafter will be useful.",
+  "current_cpu_replay_only": "Consensus sharply reduces rejected proposals but retains modest coverage; actual stage speed remains unmeasured."
+}

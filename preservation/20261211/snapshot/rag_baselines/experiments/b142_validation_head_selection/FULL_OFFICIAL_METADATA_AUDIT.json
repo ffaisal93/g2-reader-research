@@ -1,0 +1,207 @@
+{
+  "official_eval_records": 2271,
+  "matched_official_document_metadata": 2271,
+  "development_record_overlaps": [
+    {
+      "id": "original_565a9e02bc6b9a0549c0e843",
+      "split": "fit",
+      "dataset": "fetaqa",
+      "eval_record_ids": [
+        "feta_tab_18584"
+      ]
+    },
+    {
+      "id": "original_54ba8ce9f9a5f9f4cbb55658",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_98eb245c727c0bd050d7686d133fa7cd9d25a0fb"
+      ]
+    },
+    {
+      "id": "original_63a2294fcacf8577bfe4c1c5",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_c1c611409b5659a1fd4a870b6cc41f042e2e9889"
+      ]
+    },
+    {
+      "id": "original_aab5af47b441c066f5fa1fe5",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_7c794fa0b2818d354ca666969107818a2ffdda0c"
+      ]
+    },
+    {
+      "id": "original_effa9ddfc1cd64923f9f208e",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_efe49829725cfe54de01405c76149a4fe4d18747"
+      ]
+    },
+    {
+      "id": "original_9b6a0c3a32210381a37e3d2d",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_cc9f0ac8ead575a9b485a51ddc06b9ecb2e2a44d"
+      ]
+    },
+    {
+      "id": "original_c44792709f33f837d054d616",
+      "split": "fit",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_9ebb2adf92a0f8db99efddcade02a20a219ca7d9"
+      ]
+    }
+  ],
+  "development_target_document_overlaps": [
+    {
+      "id": "original_565a9e02bc6b9a0549c0e843",
+      "dataset": "fetaqa",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_54ba8ce9f9a5f9f4cbb55658",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_63a2294fcacf8577bfe4c1c5",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_aab5af47b441c066f5fa1fe5",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_effa9ddfc1cd64923f9f208e",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_9b6a0c3a32210381a37e3d2d",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_d19a7bf452a14a4e8d6644ea",
+      "dataset": "qasper",
+      "matching_eval_records": 6
+    },
+    {
+      "id": "original_1a43c625ae1476adfd50f357",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_c44792709f33f837d054d616",
+      "dataset": "qasper",
+      "matching_eval_records": 5
+    },
+    {
+      "id": "original_b7cfad139c77aaae5b135760",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_3ba511de9c560033779937e6",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_d9a64787f2aea6e5cb200d9c",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_76d02889d04cebe1f219b98a",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "original_6b6c2fe6689fa7fba2ef2b94",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    }
+  ],
+  "reserved_transfer_official_record_overlaps": [
+    {
+      "id": "natural_95821ce13428954aa4c069d1",
+      "split": "reserved_transfer",
+      "dataset": "fetaqa",
+      "eval_record_ids": [
+        "feta_tab_18621"
+      ]
+    },
+    {
+      "id": "natural_4affb6e2bfd1218748dbde12",
+      "split": "reserved_transfer",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_3070d6d6a52aa070f0c0a7b4de8abddd3da4f056"
+      ]
+    },
+    {
+      "id": "natural_cc26048b2d4ed4217ecd85a4",
+      "split": "reserved_transfer",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_e292676c8c75dd3711efd0e008423c11077938b1"
+      ]
+    },
+    {
+      "id": "natural_6024e641a882e2d1218544bc",
+      "split": "reserved_transfer",
+      "dataset": "qasper",
+      "eval_record_ids": [
+        "paper_tab_4b8a0e99bf3f2f6c80c57c0e474c47a5ee842b2c"
+      ]
+    }
+  ],
+  "reserved_transfer_official_document_overlaps": [
+    {
+      "id": "natural_95821ce13428954aa4c069d1",
+      "dataset": "fetaqa",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "natural_4affb6e2bfd1218748dbde12",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "natural_cc26048b2d4ed4217ecd85a4",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "natural_970316edc26a307b88d3cb8d",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "natural_d90fc723edd729bab975ea12",
+      "dataset": "qasper",
+      "matching_eval_records": 1
+    },
+    {
+      "id": "natural_6024e641a882e2d1218544bc",
+      "dataset": "qasper",
+      "matching_eval_records": 2
+    },
+    {
+      "id": "natural_c2dfbb8619f7fcfdb1b39079",
+      "dataset": "scigraphqa",
+      "matching_eval_records": 1
+    }
+  ],
+  "evaluation_answers_and_scores_used": false,
+  "note": "deduplication uses question text, source IDs and target document metadata only; shared unlabeled retrieval-corpus documents are reported separately"
+}

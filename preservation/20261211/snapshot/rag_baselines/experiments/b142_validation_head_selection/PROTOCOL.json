@@ -1,0 +1,27 @@
+{
+  "reserved_transfer_outcomes_inspected": false,
+  "scope": "frozen validation-selected early/evidence-join controllers; then untouched reserved80 native parallel confirmation",
+  "data": "same396fit88calibration",
+  "head_candidates": "same13 forms/regularizations; fit data only; model selection and zero-harm threshold on validation, not test",
+  "quality_constraint": "zero observed any-metric calibration harm",
+  "no_new_gpu_passes": true,
+  "declared_final_selection_unix": 1793412890.728674,
+  "common_model_selection_rule": "fit same13 small early-head and same13 join-head candidates on identical396 training rows; choose head and data-derived threshold on identical88 source/image-disjoint original calibration rows; zero observed any-metric harm; maximize conservative measured GPU-service savings, CV training error only breaks ties",
+  "early_savings_lower_bound": "fusion skips final solve; planned route skips LOCATE,GROUND,SOLVE; charge all already-started search/text work in full, even if cancellation could save more",
+  "join_savings": "skip final solve only; all evidence branches already paid for",
+  "no_new_model_or_teacher_passes": true,
+  "question_or_dataset_rules": false,
+  "no_family_specific_hyperparameters": true,
+  "test": "freeze before inspecting reserved80 results; same native parallel comparison for all three models",
+  "primary_targets": "all3 scores within1pp of full reference; at least5% actual GPU-service saving and positive lower95% bootstrap; returned-response latency improvement with positive lower95% bootstrap",
+  "classifier_data": "same484 questions, identical396 training and88 calibration rows for every VLM",
+  "serving_protocol_revision": {
+    "declared_unix": 1793413693.715624,
+    "reason": "fixed baseline and controllers share a critical-path-first DAG scheduler; LOCATE/GROUND overlap direct draft rather than waiting behind text",
+    "no_change_to_frozen_head_weights": true,
+    "test_outcomes_inspected": false,
+    "warmup": "both model replicas receive image and text prefill warmups, excluded equally",
+    "latency": "actual return after cancellation drain; answer-ready time separate",
+    "runtime_sha256": "fdf5012b04b425d4de6600ba7fab6d9f48109f61f29b57a2c5e5c972799f210a"
+  }
+}

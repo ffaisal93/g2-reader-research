@@ -1,0 +1,92 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "focused": {
+          "correct": 17.1875,
+          "factually_correct": 28.125,
+          "complete": 38.28125
+        },
+        "identity": {
+          "correct": 17.1875,
+          "factually_correct": 28.125,
+          "complete": 38.28125
+        },
+        "parser_only": {
+          "correct": 17.1875,
+          "factually_correct": 27.34375,
+          "complete": 38.28125
+        }
+      },
+      "delta_vs_identity_counts": [
+        0,
+        -1,
+        0
+      ],
+      "delta_vs_focused_counts": [
+        0,
+        -1,
+        0
+      ],
+      "delta_vs_joint_counts": [
+        -8,
+        -14,
+        -5
+      ],
+      "point_quality_floor_vs_reference_1pp": true,
+      "dominated_by_cheap_joint": true,
+      "exact_g_s_reuse": 100
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 42.96875
+        },
+        "focused": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 45.3125
+        },
+        "identity": {
+          "correct": 32.03125,
+          "factually_correct": 43.75,
+          "complete": 46.09375
+        },
+        "parser_only": {
+          "correct": 30.46875,
+          "factually_correct": 42.1875,
+          "complete": 43.75
+        }
+      },
+      "delta_vs_identity_counts": [
+        -2,
+        -2,
+        -3
+      ],
+      "delta_vs_focused_counts": [
+        1,
+        -1,
+        -2
+      ],
+      "delta_vs_joint_counts": [
+        1,
+        -1,
+        1
+      ],
+      "point_quality_floor_vs_reference_1pp": false,
+      "dominated_by_cheap_joint": false,
+      "exact_g_s_reuse": 101
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "actual_cost_not_measured": true,
+  "historical_results_unchanged": true
+}

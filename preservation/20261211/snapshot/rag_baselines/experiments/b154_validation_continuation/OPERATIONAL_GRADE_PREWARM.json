@@ -1,0 +1,13 @@
+{
+  "job": "5806367",
+  "time": 1793431537.9367638,
+  "user_jobs_before": 14,
+  "source_freeze_sha256": "9baaa69c2b84f7607f8c0369e9a2f73e598c58999112ef095a668eba45ba52e7",
+  "old_submission_script_sha256": "e05eee7045f2ba4fc02d42cc09f983da8455b97a86e3b54626eb515632d6cad4",
+  "new_submission_script_sha256": "785b557bdfe5cd941fcf5d4405af93c942d7eb5700e9a32b9d8ee983f0dd5ad4",
+  "change": "Offline judge startup overlaps remaining generation. Clients wait for both immutable grading manifests.",
+  "student_policy_or_inference_code_changed": false,
+  "judge_rubric_sampling_or_sharding_changed": false,
+  "confirmation_outcomes_used_to_select_policy": false,
+  "only_progress_counts_used": true
+}

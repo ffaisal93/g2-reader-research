@@ -1,0 +1,37 @@
+{
+  "verified_unix": 1793158209.1636117,
+  "all_five_models_all_four_systems_generating": true,
+  "counts": {
+    "smolvlm2_22b": {
+      "base": 1670,
+      "b116_visual": 1663,
+      "visdom": 1657,
+      "b116_text": 1663
+    },
+    "ministral3_3b": {
+      "base": 30,
+      "b116_visual": 28,
+      "visdom": 15,
+      "b116_text": 26
+    },
+    "gemma3_4b": {
+      "base": 167,
+      "b116_visual": 166,
+      "visdom": 154,
+      "b116_text": 165
+    },
+    "internvl35_4b": {
+      "base": 1121,
+      "b116_visual": 1077,
+      "visdom": 965,
+      "b116_text": 1047
+    },
+    "gemma4_e4b": {
+      "base": 60,
+      "b116_visual": 57,
+      "visdom": 45,
+      "b116_text": 57
+    }
+  },
+  "note": "Generated records verified; these counts are not final evaluation scores."
+}

@@ -1,0 +1,20 @@
+\section{Results}
+\input{tables/main_results}
+\input{tables/individual_metrics}
+\paragraph{Qwen gains are consistent on the composite.}
+For all seven Qwen checkpoints, \drvt{} exceeds the fusion adaptation on the composite score in Table~\ref{tab:main}. Gains range from 1.17 points for Qwen3-VL-4B to 5.74 for Qwen3.5-2B, averaging 2.84 points across these checkpoints. Every Qwen \drvt{} score also exceeds the corresponding direct visual and direct text baseline. These are observed differences, not significance claims.
+
+The gains do not mean that text is always helpful. Within Draft-Refine, adding text improves Qwen3-VL-2B, Qwen3-VL-4B, Qwen3.5-4B, and Qwen3.5-9B, but reduces the composite for Qwen3.5-0.8B, Qwen3.5-2B, and Qwen2.5-VL-3B. In particular, Qwen3.5-2B visual-only refinement reaches 61.73, above its visual--text result of 60.37. The correct conclusion is that the combined pipeline can outperform fusion while still failing to extract a positive marginal benefit from text for some checkpoints.
+
+\paragraph{Completeness is one contributor, not the entire outcome.}
+Table~\ref{tab:individual} decomposes the two 2B cases. For Qwen3-2B, \drvt{} reaches 45.40 strict correctness versus 43.99 for fusion, and 75.96 completeness versus 66.05. Its factuality, however, is lower: 51.92 versus 54.82. Thus a 2.81-point composite gain coexists with a factuality regression. Qwen3.5-2B improves all three displayed metrics relative to fusion: strict correctness rises from 46.24 to 49.05, factuality from 53.81 to 56.54, and completeness from 63.85 to 75.52. Neither pattern should be reduced to an unqualified claim of more faithful generation.
+
+\paragraph{Cross-family results limit the claim.}
+For Ministral-3-3B, \drvt{} scores 64.17 versus 62.54 for corrected fusion, while the direct visual reader scores 61.76. Other families expose different failure modes. Gemma-3-4B is strongest with the direct textual baseline (39.44); Gemma-4-E4B favors fusion (60.14) over \drvt{} (52.25); SmolVLM2 favors the direct visual reader (41.22) over \drvt{} (37.71). InternVL's very low scores are accompanied by repetitive outputs and remain a runtime/protocol diagnostic. They do not justify conclusions about that model family's document-reasoning potential.
+
+\paragraph{A smaller pipeline can exceed a larger direct reader.}
+Qwen3.5-4B with \drvt{} obtains 70.54, exceeding the Qwen3.5-9B direct visual score of 64.29 by 6.25 points. Nominal 4B versus 9B labels correspond to approximately 56\% fewer parameters. This is a comparison of complete pipelines: the 4B system uses six calls and textual evidence, whereas the 9B baseline uses one visual call. We do not infer lower latency, fewer FLOPs, or equal-evidence superiority from this result. The 9B refinement pipeline remains stronger at 74.14.
+
+\subsection{Fine-Tuning a Direct 2B Reader}
+\input{tables/fine_tuning}
+We separately compare a previously trained Qwen3-VL-2B reader with the corresponding base reader and base Qwen3.5-2B under the same one-call visual protocol. Table~\ref{tab:training} shows that fine-tuning raises Qwen3's composite from 47.69 to 52.94, exceeding base Qwen3.5's 51.18 by 1.76 points. Factuality is 55.66 versus 52.18 and completeness is 62.57 versus 60.28, but strict correctness is 40.60 versus 41.08. This supports a composite-score improvement, not a win on every metric. The training experiment is not required for the prompt-only method and is not evidence that using a trained draft universally improves Draft-Refine. Full training-data, checkpoint-selection, and exposure audits are required before treating it as a standalone training contribution.

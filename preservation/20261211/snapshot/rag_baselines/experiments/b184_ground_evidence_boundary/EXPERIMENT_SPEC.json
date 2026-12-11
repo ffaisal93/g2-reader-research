@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Stop textual grounding after its evidence field and before generated rank/document/chunk references; final solver still receives all first-field facts.",
+  "pilot_evidence": "Fixed32 FIT panel B177: strict+1,factual+2,complete+1;8-case full-DAG smoke next, then full development only if promising.",
+  "invariant": "No reader weights, source bitmaps, questions, retrieval queries, role dependencies, visual notes, or solver prompt changed.",
+  "actual_prefix_checks": "Same text evidence prefix and identical direct/SEARCH/LOCATE/visualGROUND outputs; query-shape warmups and balanced reference/variant order.",
+  "text_cap": 512,
+  "solver_cap": 512,
+  "output_quality_requires_new_blind_grades": true,
+  "confirmation_used": false,
+  "success_demonstrated": false,
+  "max_total_jobs": 20
+}

@@ -1,0 +1,9 @@
+{
+  "canceled_owned_pending_job": "5810754",
+  "reason": "Reuse already loaded B241 offline teacher on both shards after its training audit; same primary grading rubric and canonical IDs.",
+  "reused_jobs": [
+    "5810700",
+    "5810701"
+  ],
+  "created_unix": 1793497317.3283625
+}

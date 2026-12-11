@@ -1,0 +1,19 @@
+{
+  "models": {
+    "q3": {
+      "fit": 235,
+      "validation": 128
+    },
+    "q35": {
+      "fit": 235,
+      "validation": 128
+    },
+    "gemma4_e4b": {
+      "fit": 235,
+      "validation": 128
+    }
+  },
+  "all_frozen_feature_hashes_match": true,
+  "all_old_held_source_probability_checks_pass": true,
+  "no_new_qa_or_weight_updates": true
+}

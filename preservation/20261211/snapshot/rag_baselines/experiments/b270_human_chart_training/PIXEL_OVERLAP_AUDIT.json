@@ -1,0 +1,1164 @@
+{
+  "known_eval_images": 9323,
+  "missing_known_paths": 0,
+  "train_charts": 128,
+  "exact_overlap": 0,
+  "near_matches_for_review": 1,
+  "records": [
+    {
+      "id": "chart_train_71869d5d8598d214ded00076",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_62379.png",
+      "sha256": "39f7881924a8056f16fb9efad94eff3e47deea7a3d5e9eb7cae635b9aaf0655a",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/bookofdaniel-090827093753-phpapp01_95/page_0019.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2284a644ee5445c86dc19d4a",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/27427523000626.png",
+      "sha256": "bd54d2301c2faf2e688101276b136722be5ebe688a9895a4a2d6ad36103ba909",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 6,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1910.08210/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_3f904ecd3383fa400a5659ed",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_101033.png",
+      "sha256": "354d1b52c30e8c98e8ff4f9b7ec90bb3bacbe483b2b3b4160754dd2f49565a2d",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1709.00139v4/page_0007.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a5f8d7c4e9dac045f1058d91",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/5113.png",
+      "sha256": "04f432055ce13156cc336ab0ee2a310f794baabc28542a13e44407fd824248b0",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Peter Sallis/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_b449b7fa3eea2c5c896a596f",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_101099.png",
+      "sha256": "d99dafe596b9f4624a5529380086362b9cdf923756d882e06f85f24662a2efc7",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 18,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/amazonbusinessmodelfinal-12886154816988-phpapp02-121203003732-phpapp02_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f6921ca3c763e57ed4d9f284",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_60807.png",
+      "sha256": "9c9659cc600773f2dea1179005f4b25d3886b58123a7f9d3d562030447b59a90",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/anaofspine-101212113106-phpapp01_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_096630c0c748e4098b4ac3f0",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_5396.png",
+      "sha256": "ff6ec6f64d47a0e95cb61e3eaccff88821b28c335d291a2efdee01e1bb170b30",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/2002.01984/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_aa317f13d60e6d3daa31795a",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1311.png",
+      "sha256": "31b2f7e163845a8aed5ab1ec7c35533bb1a21b3694bb6979fd83b04109610963",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1908.06379/page_0006.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_c5afbc4b98676ccfe81d56f4",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/18027349005976.png",
+      "sha256": "77b246b8cd27242a5126f7c30fa642fc4ceeeb3e4398466c17c55700fdbbfb9e",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 8,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1702.08694v3/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_76396cfb433728d9479b4109",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_101461.png",
+      "sha256": "b0607063606b7dc69aa46841194dc3fff77dca6e84c0438a7b10e4c5c5cbdc03",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1906.10843v1/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_d118810b240b4f152ceb4f7c",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/6289.png",
+      "sha256": "4bb42b8a28b6e2c3165b643368f553ccf47b677a0c6067a3a9b4746c17426434",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Group of Eight/page_0000.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_20165844dea7fa65e3c199e6",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/35349851002942.png",
+      "sha256": "4686e3c0e78a90c760a5e27b87350ccfad2894d6b0848fa137d12c8a62344fbe",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 5,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/1712.02555/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_13aa462671c9fe2784e8323c",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_60148.png",
+      "sha256": "ee0a4f6ab4dc0fb15103098b7813f547d044a331176676e102d6c37e81982835",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/presentation-140726083339-phpapp01_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a1b644c02df2d4735f7a08a8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_3573.png",
+      "sha256": "24e1f801b0646e54ed4988553c2a012ffbdb0501b5d9f510661687a60089d8de",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 17,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/1811.09529/page_0016.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_db6a28e95e1780179089ba68",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/5491.png",
+      "sha256": "bd7f9088e95c41382922f59f7b07453dc0d219c82d104844809171ff810f9cfd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/shrmsurveyfindings-strategic-benefits-wellness-initiatives-151014165419-lva1-app6892_95/page_0012.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_b5361374b3dc4ac6ec114c9b",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_5586.png",
+      "sha256": "7989fc97e743739c55f402a5b6acbe3073701a6d5e566cf15baa89f47672176b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/2010.08182v3/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_c7f5d56aa38daf0d8400d3aa",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20360.png",
+      "sha256": "2526b91624ecde2dbadac3c65a95fd0e8da0593048164295b849f59d837fd661",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/appannieapp012015new0126-150126041258-conversion-gate02_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a92e1c8b050442c2d55ace02",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/4511.png",
+      "sha256": "0ab98499ee3f33bbce5f5b794ada269f50195bca84a4f28e74f2f62d498e25e5",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1912.08775v1/page_0005.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_65d94c1a26a7e333274100d6",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/2902.png",
+      "sha256": "fe8dfa8e16bd11bf0ba34a4b4a557c61e2e4ae65af15e7e124d2cadd84fea08c",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/citizenscience-practiceandpolicy-huji-151214131928_95/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a69ce048e275699e85dfb223",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_40734.png",
+      "sha256": "1eadda3f5fa332cbab523425176825aef96d8fbeaa8d78fd967b47b0aec6de87",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/1909.00154/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a52d4d03c5b1ddbf736968a2",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20287.png",
+      "sha256": "77c6912fdd43cca900e568e7f1a1f9cabff822c66e827d5816d0846a99be33be",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/agile-australia-when-enterprise-meets-devops-150623023618-lva1-app6891_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_47db9afb9bc65abfa099e225",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_100101.png",
+      "sha256": "8a3a50e4680c913cea5a2ef93269e6ab7fb2665b4730d702c55dfeab36ef19a8",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 18,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/apachestormvs-140811162542-phpapp01_95/page_0012.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2f502bc18ebb1c4ed38223b2",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_40847.png",
+      "sha256": "fb683d33f284ae1967e3f675415de1c6d4b8f675bb8633f3972c9cde9feb7bb4",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/etbworldconflictseng090319-090319105418-phpapp02_95/page_0012.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_076c77a5faeee50980f0920e",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_24205.png",
+      "sha256": "0475ba718ffac4e43d2d706dca43fb97c2c5bfc99dbf03f04c6c4db25070030c",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/20140706whatcanfundraiserslearnfromrappers-140707171243-phpapp02_95/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_1e41bf36d6c676ab12c086ea",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/28906613004157.png",
+      "sha256": "a2a101af957f0f4890a70cde9f8b32b105e692ce9e6bd708988d6b50f92574eb",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 8,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1910.08210/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_85beb7df628759e65aafa127",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/32695001001254.png",
+      "sha256": "418a4d6c454ac78a354d0c2926f62fd7b976ab82344978d6e94ce0497c56e176",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 7,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1901.09755/page_0004.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_89c25ec79cd51a7621ea9d82",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/17463.png",
+      "sha256": "18f1be9afa638deb054dbf2b1415d914adea32aced4c25c0d5d70d4c800bd35f",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 17,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/b2b-social-testing-lopez-141009140744-conversion-gate02_95/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_842532fa07affe7032d54ee9",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_951.png",
+      "sha256": "050f16e4c92ea63febe08362868c4c8b29903cc909eb3acd8edf83036f8ea365",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1608.06005v1/page_0019.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2862d59a9381da65fe86dd81",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_80158.png",
+      "sha256": "6c60f351a1b54a4c9c4165408e55000a6e901b103b9af3aa2369c42526c3c28b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/1902.08830/page_0022.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_298164befb5ed2affd78a351",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/3732.png",
+      "sha256": "5d9f2bbfd256ebd76d6ebc2351300eef22e67959e141a2748d3811c3d5a2e1c9",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/asoextended-150217100406-conversion-gate01_95/page_0015.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_893c3b60620484c6ec26f8c5",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/85373521001641.png",
+      "sha256": "14017fffd6d516a282963e943f038338eae59dd669abb68bb62f67c2442835b1",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/colawarscontinue-final-140515114621-phpapp02_95/page_0012.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_283b561c49202b209ec04884",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/12604.png",
+      "sha256": "097f6de738d8614b5bace520ba91aaab3ffa97f520b92e42aa949c42ddb2e5cd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/earthlinkweb-150213112111-conversion-gate02_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_45f7fc3119d07b17d19e73e8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/08688106002893.png",
+      "sha256": "73313d775f3baf7549c241e90b1ce3ce9cf42dac4ce4a151a0f266b8324728ef",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/donorretentionisntspeeddating-150827141331-lva1-app6891_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_77dee2c606b3ee8ce657cecc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_80377.png",
+      "sha256": "062337862dcfd7024638562f8a735d98fbca82f67f62e272ccccacba5ee066dc",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1611.07718v2/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_26504e2057d2dd9d2fca2ca7",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_40838.png",
+      "sha256": "219777ba7d0d047ab5e6117e070aeeb3c612ddd81f084c688d4e637e3002eac4",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/everything-old-is-new-again-121117053917-phpapp01_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_651c18873002d85c7a28541e",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_82847.png",
+      "sha256": "57431b16b2f060c3741438528a5888489c37d6383164f6778af5f0ef241a90bf",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/copyofuntitleddesign2-140627143425-phpapp02_95/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_fdcca0231207900c5059fe7c",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/65269301017204.png",
+      "sha256": "fe8f1b46685916f2e6dfe44e68749ff8bf511cf3653b47cba6f95c55a21ef3d7",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 7,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/List of Chief Ministers of Himachal Pradesh/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_26b1d01f0b543b98eb7719f7",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/3742.png",
+      "sha256": "20a1a6f9106e92a3d5fbc3f30593acddaa76e16bad28d5b353f6c8aa99df4777",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/awsustainablefinal-110317140215-phpapp01_95/page_0016.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_60e3f32884da8d864197c8bd",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/6877.png",
+      "sha256": "d0f0854ea650f571aee8afbd95a40d4d3bbfeadff12341d53b3ce9838089c5ea",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1712.02030v2/page_0030.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a34183ac8a7962c9540eb21b",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_102452.png",
+      "sha256": "d1948020c7f17b9700fed14ba7b10df8510534a876b026d4874fe694059dc9cd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/finalpresentationbayes-151030084118-lva1-app6892_95/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_73c7284fc518e48e9d4930ae",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/12220.png",
+      "sha256": "385ef2a1a4cd4d3dc59ba444b853dbf6f7413ca87a832c71b6146b2648bb160f",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 9,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1209.3394v5/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a0efe06a3fe7212731b07612",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/54723242000598.png",
+      "sha256": "4c1d20c5580bc4ac3f54ff9d16ba9e4739d6fa8797507dfd568676a69644507d",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1902.00672/page_0020.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_522bb4ba7fc1362c28dc665b",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_101955.png",
+      "sha256": "4ea3aac29cf102f5dd787f811d76ddbd5a00c6e56998fab383cea53cf2b0df86",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Reba (TV series)/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_337fe72a1abba9ceedf0e670",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/17490.png",
+      "sha256": "8e791a1cb1e0061b7c2737e8429bc7f142117a418d2a1ba1165078ef74d84c28",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/1810.02100/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2422b487575b697f32a052ee",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/2245.png",
+      "sha256": "bcf2778848d4ba051cfec184aa3984a08f3b4b5820365cb7fc3a62d13518ce0e",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/research2guidancemhealthappdevelopereconomicsslideshare-140522052520-phpapp01_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_00834d4f91d630150e55a259",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/96980063004401.png",
+      "sha256": "9843aaf948364cd5bc5c29bd9a73acbe1338961934741b416d889e9b223fdb8c",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 4,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Courtney Ford/page_0003.png",
+      "needs_visual_review": true
+    },
+    {
+      "id": "chart_train_58c619bf06edc8b719cb0aae",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_60319.png",
+      "sha256": "9cbc876289a38c895a33ebc49dcb41ceeae4b6b61ce0a3ad161f2f5af3c381bb",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 19,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/androiddesignbysankalpjoshi-131008043332-phpapp02_95/page_0005.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e210c9db4c503db97c5749a8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_43132.png",
+      "sha256": "41790c682b04d9930c26fd1d9ed557477b7d88130938f9a0ad933be6431476d9",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1906.11180/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_cfd42bbb14e4045b6e0f57fb",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_101775.png",
+      "sha256": "f9a676af9fc8efae366a67cee129fe57a2bf8f6005a488e0e067c0cebb2884ba",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/connectedcarsecurity-150902031020-lva1-app6892_95/page_0005.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_9ca8602f34b54e79fa11c288",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20730.png",
+      "sha256": "da6461fd8aec0f82a6884d2107abcdbc58a5cbc2fb5c36c299bbf562625e77bc",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1701.02877/page_0024.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_c3347de0b783ac56e3ce0277",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/96088636003197.png",
+      "sha256": "9dfe327e5031dd1eb1c81bbecb7a68b9ae29b023b932ecd9c85dc99bd1c48443",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/awsustainablefinal-110317140215-phpapp01_95/page_0018.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_b68462d67c74056fc1198762",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/1317.png",
+      "sha256": "e92c4639d5bf9b114109b84117d49ad7b48192a4cb0cad59738453872e382ffa",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1606.01062v1/page_0015.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f493fc5e49ea2b208b1d41fc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1177.png",
+      "sha256": "d908fe640c0c5bf403d42845d714e98ba986594c652e674aa1ab073a7da5d5be",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 18,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/cobaltpresentation-110513172526-phpapp02_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_9a44ef4625497671f47452e1",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_80968.png",
+      "sha256": "c006e7218f080736d2a67329f42c886569d9c3819bcc216837fb0602f3870d0a",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1812.10479/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_ee667301ca81127e0747ba85",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_100681.png",
+      "sha256": "1ab739608e6fc3d21d32b8d2b3274f9aa73633bdaddc1c92541320de68e77909",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/2007.15176v2/page_0007.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_fc51b31bfed11fc05007cb3b",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/16073.png",
+      "sha256": "993a50cebb1c5b35974b4ba63824d8b0514829c2af74b7a18e4f8147eefa121d",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1909.03544/page_0000.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_4bb28d7fef97374d423e9493",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_60478.png",
+      "sha256": "10cc2c2fb966003c2b90eaa7f4c9ba5cbf6bccaafd95cb78bc0493a92d8b1b2f",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/2204.08110/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_62488dbab8387dc50d74415c",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_22.png",
+      "sha256": "4e20d89083108ed7f14a9042b5de9912cc72526379c81367280af0d25b9cd2c2",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 18,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/dentalplaqueperio-120125055232-phpapp02_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_0c93a7261657c7f2a987e551",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_83527.png",
+      "sha256": "7889701d9e23855d0b99595235785a41ab52c3375117e2689cfd6d02452939da",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1106.3826v2/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_10c33689c5e4ea72aeed716a",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/10148.png",
+      "sha256": "664c8bac55d7c3adaed24cc173da0bf1f66feb1164e7b89fee17d5b53521b21a",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/ngosocialcontractingenundpfinal-160224122114_95/page_0006.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2656e41ea8078dbc0d59ebb0",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/8401.png",
+      "sha256": "0917c874f2a9e4da7c533ce1ba8c2f07a8c3756a49ba291aaddedfe1fec893f1",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/indonesiamobilemarketresearch-ag-150106055934-conversion-gate02_95/page_0013.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_3ae3175749bfdd4255b57e52",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/OECD_SELF-EMPLOYED_WITH_EMPLOYEES_ESP_TUR_ZAF_000026.png",
+      "sha256": "7feb8e9a37cdf78ba889aa058c02fff8068125b4eebebc6527c9524736a31ccd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/dempartysystemsworkshopv-150307225705-conversion-gate01_95/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_38d031807b6948404d0e7d27",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_41094.png",
+      "sha256": "854098de064bed0fec70c5171b1aac47591646b0aebb3725329f1c6c8b7aeb59",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/earlybird-110722143746-phpapp02_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_d1e31e9ec8ecd7178711af68",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/78151143005674.png",
+      "sha256": "511a46c3de4d80378140777724cf0d5ad02426a0f00815e758e321e6d38e6d71",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1710.05654v2/page_0020.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_7e5ab1592ab03cccaef4f28a",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20430.png",
+      "sha256": "381fed2e9632e5b8453338e86cce43805ed4b4a13820a23142d45a3f1b7b6699",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/q4fy14earningspresentationfinalschedules-140804061403-phpapp01_95/page_0019.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_d017e37d67fd7e13d4e126a5",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/10461.png",
+      "sha256": "ddee0330457f48ec1562c32a9e88407e06e100c477e82228f1200c0d1c5c1ae4",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1603.00286v5/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_b0d52939a61712f89e7eddc4",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_954.png",
+      "sha256": "6d537d7f51e42a2c34e2b3b4fd76d6527f698071d5c22cf324322b6ee42063b7",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/rjowen-digitalexperiences-140714083730-phpapp01_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_ad653ec8f891ec58625e0bb6",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1488.png",
+      "sha256": "23325ae888df3e9859ab3f9f4f67668a6cec491d3d4679f16cf4cf04a364b7d1",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1902.00672/page_0013.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_1c8652c0fa4c6868a4531840",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/8042.png",
+      "sha256": "c4b4e2b82760c890721189daef2bb9578bb94808a2c166f4b548dc23823b24bd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1912.06670/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_9440789390e466645993b317",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/15300.png",
+      "sha256": "a8b9b2c21baf839389a5a4a6a0224233cd8f5370b27663a287decc114cc15f01",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 9,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1909.03544/page_0004.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_3185938254d94e6c822956f8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_974.png",
+      "sha256": "7d9f5eb98dcefcd646cedaf49b5edebfb6a8f0c468dc4a54c23f5f6d48b9c1cc",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1701.02877/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f4ea06e1271f69ce6b17fc1d",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_80209.png",
+      "sha256": "7bbcfa0ee2573e62fbba2ecaa315fb79fdafb73130245e9a84afbbc64b8b03c4",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/2018 Chicago Bears season/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2bebbe34204b287bf038bcac",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20418.png",
+      "sha256": "fb2a3d41a580c5afdd640f9f6841ed7c534248cc0e9468fd2eb369f9cd6d27b2",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/1808.07733/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_bc338d5a46de42ca0e21eed9",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/4562.png",
+      "sha256": "b3127d60980fc3827b7abd8d8b93d2a9fa77b76563ee382a2a40506ca743f6a5",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/overviewofe-commerceinthemiddleeast-140508065901-phpapp01_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_a66c5bf380fc83210b7d2406",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/4549.png",
+      "sha256": "3bd635d31a808c1d23bdda50443df30ad89cfc73f945c32367bac7aaa07f4fc1",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/List of Chief Ministers of Himachal Pradesh/page_0000.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f9b3db1dbf21c052b38482dc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_102167.png",
+      "sha256": "726a544e81d23a382e8b13ab635076eae9cb4e1bdd12752311096b68f9906b69",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 17,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1911.07228/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e3a55d6899bda30df042fa1d",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1261.png",
+      "sha256": "c797265d123e3f4b18b33e283825dd29b83dcc25803acf0fd8f87b9de935eb52",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 9,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1606.01062v1/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_5572d306a700c1c58c5557ad",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/OECD_AIR_POLLUTION_EXPOSURE_BEN_ISR_JOR_LUX_TCD_000014.png",
+      "sha256": "39f0e99988b4cd7da7afd497d9db1b3e1a48d09bcc5748ca0ca202639f57f92a",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Nora Arnezeder/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_be25edfdc15f27b4661ce22e",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_104135.png",
+      "sha256": "aefc6135d9b725f35b5db628fbdeceefc667fbcf9a2e9b4b7d973c3e99d3426b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 19,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/aviewoffruitcultureinafghanistan-141025192131-conversion-gate02_95/page_0018.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_043d3ac44b5cba85cbfda5aa",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_60692.png",
+      "sha256": "27f7d786f3ac5511eb669f0bada5e0c54c92aa8ebc4b8c1adc28afb4a6a8d4ee",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1708.01249v1/page_0025.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_acc3390625044560c2ca47d6",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_281.png",
+      "sha256": "577ea1897afd6a637806c6f0fa8ff5f13af12db318e00ebf4dffa5b436f88b7a",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 19,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/connectivetissue-150209063549-conversion-gate01_95/page_0013.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e064e5bf327e91da5177c8c8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1507.png",
+      "sha256": "f0081f1d8ba0ed577c66f3ef2cd1ec3b8a952103cb8fcae396ee4deed69c4a1b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 18,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/marymeekersinternettrends2015underlined-150604010855-lva1-app6891_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_b1e57739b5ba52731d60bcd0",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_41781.png",
+      "sha256": "005081dec5528e7dc524e0410264bb5156d67bd2b1e840879f2268a6bda014ed",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/marymeekersinternettrends2015underlined-150604010855-lva1-app6891_95/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_32f617eab314520a01292b6d",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20797.png",
+      "sha256": "93142c269e752f7421a705b512d62ee00dc1840d9eb075093c7c9b098d8a6e56",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/bookofdaniel-090827093753-phpapp01_95/page_0019.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_22cb148143501138cd57a3e5",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_1663.png",
+      "sha256": "2b5d02424d6db4fe198e8129508fa6ff58a75b6e02c74774f233846f4a805786",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1603.00286v5/page_0022.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_0bd85ad0163aeecc3512bafc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_60009.png",
+      "sha256": "354f455b3f79bb38b1ce6d36f621b2fb52da53dbc7b88cecf714d7a4799e9b7f",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/anaofspine-101212113106-phpapp01_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_18edc2946126b6027e40a2fc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/7342.png",
+      "sha256": "7da0192c36bf2dcdd141985c7d5b268ce66688472e157ca7ebda0c64b159b4b5",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/aquacultureproducerorganisationscairo25sept2012-121023231529-phpapp02_95/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2fc571a209e20f56b1aff28f",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/10875.png",
+      "sha256": "1ddf08a2b442c95b5896f086623f7f65ee62d6f837c02b9b4c1f10226c5d29c7",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/buselmay2012-141017152353-conversion-gate02_95/page_0013.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_3670199557d8fd6e5ca45a58",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_61796.png",
+      "sha256": "5f512e3c74071fb1f9161cf7e86d72a6b5a3635d7facd15b7bca176bacd0baae",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/List of career achievements by Wayne Gretzky/page_0004.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f1ec4599fe41e8c8d8780f00",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_83393.png",
+      "sha256": "1fd88027807f3fb9f2a0cad54dfb934ba9ec4f401b0b5cbf5d4452dec3e69b83",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/finalppt-140630033917-phpapp02_95/page_0007.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_971c6253bc68e893770ec98d",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/18177.png",
+      "sha256": "0bbfc697451dd0fc73af31eeb3206cbadc854cf6972bf72089a04c70d69673f9",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/b2b-social-testing-lopez-141009140744-conversion-gate02_95/page_0006.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_2c274df000c6e82bf57fd228",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20957.png",
+      "sha256": "bd9f8fc04c13abd540ff38b1a333dd1cda8b3b3037859a1ed791f9d2a44615b4",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/amitpresentation-141220101151-conversion-gate01_95/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_6c8c7b2459cdf5d9ce8fe836",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_124.png",
+      "sha256": "81497f1f18f921de1649829027e26b343229b0a3f0b2cf2d2579046c32dc5ca8",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/copyofuntitleddesign2-140627143425-phpapp02_95/page_0012.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_bad796ceb1008c301c2696cf",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_22667.png",
+      "sha256": "a0d2f402de33f18d16465c8c89867fb057b0d83fa3156351305cf0062278f2f5",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/asixstepcontentmarketingmodel-120206005134-phpapp01_95/page_0006.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_fb97c5d70414ffbea0b5a4fc",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_60804.png",
+      "sha256": "30a2efa99997e37aafb7edb8b97f5d59f6a7cca1c062b8e166a74cc673b443a2",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1703.07626v1/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e6b8308a221e89698b1f3aab",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_100962.png",
+      "sha256": "77e66e9dbd4a6c6f6715fe4e63cfce1e064f3178f47a5dc3818f3ef98e02dc5b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1609.06577v1/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_62309461187f610bf4faadf1",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/4215.png",
+      "sha256": "1be0a0cc66bfe20f3a2e650dda81a527b651b73dc7675dbe407c2d10ec123d0d",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 9,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1811.01088/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_cbd9bee8bc94332df388c67f",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20278.png",
+      "sha256": "3893c4a621587cd911c080b02068d5b2c6d975b537b50ed0c17f39410a46f662",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/everything10minpano9-15-150904223222-lva1-app6892_95/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_757db8e774ba4012f5c3b9ae",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_42965.png",
+      "sha256": "85dd0fcddba0dc4620b6fb821f17e0102245fd365ba6ef05f33dba6bc04ed673",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 16,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1806.05387v1/page_0033.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f1cc60379550e14124766637",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/10180.png",
+      "sha256": "5b8e5bf001e14145b6a838d11b3de0c92175dd2d3650c0fc70dcf850e1f84284",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/avoidingdeathbypowerpointslideshare-090322075422-phpapp01_95/page_0000.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_6aff18891df6c2c1ae781e12",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/3898.png",
+      "sha256": "045cdb4560661bdccf42fe554b8d125889b84d8063c0e3abc4f3196afc16239d",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/bearing1-151117114834-lva1-app6892_95/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_ae727526efc3845ca3e1fab8",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/74389469000589.png",
+      "sha256": "7ec150ee60f8f6d7e9467249ea304ea7f14c48166e0328b24cd66191a1d138dd",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 7,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1911.12579/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_357a5060ab0b87847c8ed003",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_24156.png",
+      "sha256": "e8b66d424a610304ef0ef34c78d825014dbbc5b229b1a6c6a313861395559562",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/1909.00361/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_60b87b5a4ef361f3b9fc1dbb",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/85839291000279.png",
+      "sha256": "ab3f90e74008602af6fbc5a3f2fef824a377eee4c584f6a596920da5f89a3bfb",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 11,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Colleen Ballinger/page_0021.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_d817862ef6a9b41890261330",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_83375.png",
+      "sha256": "eff2d8135abc99dbc463816ae13cc52ebae903cd15026f0f62e7870fe3331e38",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/ardentcapitalandthailandinvestments2014-01-15v3-140120212530-phpapp02_95/page_0003.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_d75f467abfaf0acfb96e7564",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_900.png",
+      "sha256": "62f628dfade1aa9fce381ec6e8ef2a8b63f29b09956415d0e613fe9772700dc5",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1711.06964v1/page_0014.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_35830df572befe51dd9a28c1",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/16010.png",
+      "sha256": "146bd9c27c38b2601222cd3adceefa193ae32c9b27fd9dfa19afa3cc0eecc7f9",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 10,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/spiqa/1705.09882v2/page_0008.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e35f652d801b6ed181a39573",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_100424.png",
+      "sha256": "51b7a17c8bb9ba5338846cd91aada21d1b4e3031c6ad74763a9af3edd68f3463",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/marymeekersinternettrends2015underlined-150604010855-lva1-app6891_95/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_f3e1607011a32b91e728263b",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_40960.png",
+      "sha256": "2b8e749459f07507994134d6ccc27bed77e7c58fcaabe0012bd1cc63e99dc50b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/paper_tab/2002.01984/page_0021.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_9aa6bb2f8f144624b536e8ec",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_1054.png",
+      "sha256": "c441d52cb9674d4cdc15779914e57a47e597a97e06eb35455f9d897ccc10c70b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/americalooksto2024keyfindings-140701054257-phpapp01_95/page_0007.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_6c1cce9658cbc07e48e731bd",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/8329.png",
+      "sha256": "184b28d0139fd521f8885d64259024ae918172036279a48ce3a862f63def1112",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Christa B. Allen/page_0000.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_035b1991f84659e660947cdb",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_100982.png",
+      "sha256": "367cea9739667238cc51eabc1e77fc68d3c529f5d1c791f4067d692a1c49f582",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/roleofhrbusinesspartner-141201132920-conversion-gate01_95/page_0019.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_dee6e5152c7b374965feb5a7",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/16413.png",
+      "sha256": "cdd7d49670b337d8fe4218319bd6a5c8ab5405e17f2057aa1a89b4b738adcc7b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/research2guidancemhealthappdevelopereconomicsslideshare-140522052520-phpapp01_95/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_0f29b6e21c4c5d2561681116",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_285.png",
+      "sha256": "0f5fb9ebe544537f533fb86e35a9de310a9cf0d4e2535a0085063eaad59f3018",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 15,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Death Cab for Cutie/page_0006.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_ed017acc895b99bd2972f920",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/13870.png",
+      "sha256": "3acc1237c816a087d1788a3362a2586a9c7bfb74827a946c0233a8e44b6cd029",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Jaime Pressly/page_0001.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_6b3751f42aedd4707f72c098",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/07019431002523.png",
+      "sha256": "412bd5ea80a69fb945daa612c271ecd5879b580d2a0cfc135be343d328eab17e",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 8,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/1916 Cumberland vs. Georgia Tech football game/page_0005.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_7d6ccfe571de97bcf5b15870",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20169.png",
+      "sha256": "c1b86134c71eea1acde2a6068cb5ba938443e793bd632514362bd05257bd8b9f",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 17,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/List of Wonder Woman enemies/page_0023.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_e402865ab2732299861671a4",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/1839.png",
+      "sha256": "75751228ada68d9ed63573131a7cac58da149e8bbeaf46a7db295fd21ddad1c3",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1611.02955v1/page_0026.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_ad15a6ea1dfedb2f46f06d7e",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/01503134001790.png",
+      "sha256": "ed37c38f24198a2265e1b9e5e3d9bdb333fe179f530ec7f91a24cbd7b818be6b",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 8,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/List of awards and nominations received by Nicki Minaj/page_0013.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_75fe4a7761eccf21878c2a0f",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/16811.png",
+      "sha256": "c747620315af0dc3166c986fbca39374ad06ff1f082e4f719be91c6936f46de1",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/research2guidancemhealthappdevelopereconomicsslideshare-140522052520-phpapp01_95/page_0009.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_69256326d51db4bd843aaf74",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_40076.png",
+      "sha256": "032ab910ba40ac31292fb3d6938366293141c7bc386fb7b43d88657b358458bf",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 17,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/renewableenergypresentation-150404092630-conversion-gate01_95/page_0002.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_c3576887bde42ff030facf33",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/5062.png",
+      "sha256": "fed02acecd448988be30fee1d94ca8363c0d2021979b2d20faad7ee5eaa9f0fc",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 13,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/asixstepcontentmarketingmodel-120206005134-phpapp01_95/page_0011.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_cb95c5bc9bf833c9403f9df7",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20007.png",
+      "sha256": "3561b50017d35485a0137f6a1f0f566e0cc0458ac4823384d5399a83830b6723",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/assets/all/1902.08830/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_3e6bc96a126ef61a8b09f816",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/4423.png",
+      "sha256": "a6d1188ae60a8cdd030662db7948ccf7c7e9bc7c979fa6af4833b38f6b0e3b00",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/scigraphqa/1708.07972v1/page_0010.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_29a45cdb2b37ef8f11350df4",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/15866.png",
+      "sha256": "2a2d55b49d29628bd0ec8313c998352999aad97377eaa2090dfca237f916e406",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b102_full_visdombench_2271/data/assets/ingested/feta_tab/Jimi Jamison/page_0004.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_8a8956ee058ab3ce5181a5ef",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_100797.png",
+      "sha256": "c966c00671c93aef8429a9be666f4cc424248362eff563e034f35234bb287621",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/americalooksto2024keyfindings-140701054257-phpapp01_95/page_0007.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_49e938d7589a5632d25dfe7c",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/multi_col_20162.png",
+      "sha256": "1648957fea72e768393d6f9d3c0054b6cbbe800ff78d5cd6104f45a13f069ef7",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 14,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/everything10minpano9-15-150904223222-lva1-app6892_95/page_0017.png",
+      "needs_visual_review": false
+    },
+    {
+      "id": "chart_train_50150a2fb95e5e943108d7bd",
+      "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/images/two_col_83338.png",
+      "sha256": "f695d1042761ba4effb5d532ce6ea075b58a433829b895b3f8f5172f0c0cca17",
+      "exact_byte_overlap": false,
+      "nearest_dhash_distance": 12,
+      "nearest_known_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/eval_packets/b40_b47_b79_b80_frontier_eval_20261020/data/assets/ingested/slidevqa/researchreportonfootballinindia2015-150122112755-conversion-gate01_95/page_0005.png",
+      "needs_visual_review": false
+    }
+  ],
+  "cropped_charts_inside_full_pages_not_certified_by_this_screen": true,
+  "semantic_source_identity_not_proven": true,
+  "no_evaluation_answers_or_outcomes_used": true
+}

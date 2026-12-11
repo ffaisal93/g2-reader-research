@@ -1,0 +1,14 @@
+{
+  "created_unix": 1793494590.9642153,
+  "questions_each": 32,
+  "training_only": true,
+  "arms": {
+    "parser_only": "Reuse identity LOCATE raw output; normalize image-ID separators. Regenerate GROUND/SOLVE only when selected page set changes.",
+    "ids_only": "Change only LOCATE system instruction to emit IDs, keep192-token cap; same tolerant parser and original GROUND/SOLVE."
+  },
+  "other_inputs_and_caps_unchanged": true,
+  "none_fallback_preserved": true,
+  "historical_tables_and_parser_unchanged": true,
+  "confirmation_used": false,
+  "online_teacher": false
+}

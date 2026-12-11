@@ -1,0 +1,103 @@
+{
+  "n": 80,
+  "independent_of_initial20": true,
+  "not_pooled": true,
+  "single_fixed_replication": true,
+  "protocol_sha256": "07733d330e1b0850ca5002d4cf499ad2e3c0d1d58112f6e20fef97110c09c19b",
+  "all_frozen_full_quality_parity": true,
+  "mean_cost": {
+    "compiled": {
+      "wall_seconds": 63.694642639414084,
+      "gpu_seconds": 97.63825007209778
+    },
+    "fusion": {
+      "wall_seconds": 79.70222492934917,
+      "gpu_seconds": 122.13451684570313
+    }
+  },
+  "comparisons": {
+    "wall_seconds": {
+      "mean_saved": 16.00758228993509,
+      "paired_question95CI_seconds": [
+        7.147865657999664,
+        25.08937949827998
+      ],
+      "host_bootstrap": {
+        "saving_percent": 20.084235169249997,
+        "ci95_percent": [
+          10.193927458940943,
+          30.301234948684364
+        ],
+        "clusters": 19,
+        "bootstrap_replicates": 5000
+      },
+      "source_component_bootstrap": {
+        "saving_percent": 20.084235169249997,
+        "ci95_percent": [
+          9.981188812872105,
+          31.000987988019997
+        ],
+        "clusters": 51,
+        "bootstrap_replicates": 5000
+      }
+    },
+    "gpu_seconds": {
+      "mean_saved": 24.496266773605345,
+      "paired_question95CI_seconds": [
+        11.166475868511196,
+        38.33722050925254
+      ],
+      "host_bootstrap": {
+        "saving_percent": 20.05679263017216,
+        "ci95_percent": [
+          10.156966387822592,
+          30.315465450376365
+        ],
+        "clusters": 19,
+        "bootstrap_replicates": 5000
+      },
+      "source_component_bootstrap": {
+        "saving_percent": 20.05679263017216,
+        "ci95_percent": [
+          10.044666471111665,
+          30.94695318573715
+        ],
+        "clusters": 51,
+        "bootstrap_replicates": 5000
+      }
+    }
+  },
+  "source_components": 51,
+  "host_clusters": 19,
+  "work_savings_supported_by_both_cluster_intervals": true,
+  "descriptive_request_distributions": {
+    "wall_seconds": {
+      "methods": {
+        "compiled": {
+          "p50": 79.40049898641882,
+          "p95": 123.65349549467064
+        },
+        "fusion": {
+          "p50": 79.6101971839089,
+          "p95": 94.57709036946761
+        }
+      },
+      "requests_where_compiled_uses_less": 29,
+      "requests_where_compiled_uses_more": 51
+    },
+    "gpu_seconds": {
+      "methods": {
+        "compiled": {
+          "p50": 123.83091236114501,
+          "p95": 185.20073631210326
+        },
+        "fusion": {
+          "p50": 123.74509375,
+          "p95": 144.434918359375
+        }
+      },
+      "requests_where_compiled_uses_less": 29,
+      "requests_where_compiled_uses_more": 51
+    }
+  }
+}

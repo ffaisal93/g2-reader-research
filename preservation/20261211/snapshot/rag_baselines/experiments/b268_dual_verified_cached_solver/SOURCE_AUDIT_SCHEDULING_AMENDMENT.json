@@ -1,0 +1,10 @@
+{
+  "reason": "Reuse warm offline teacher servers for source audit after the unchanged primary grading and frozen policy selection. Separate source labels never change weights, thresholds or primary metrics.",
+  "files": {
+    "systems/b268_dual_verified_cached_solver/workflow.py": "3adf44d644630c32302e5c8f8ed5202f81c7995cd1328d7d0eceb5f51d076abe",
+    "systems/b268_dual_verified_cached_solver/grade.py": "2e13c3b419e003c39a2f34adb87b668f08b07a343356e984b40172f7e64a6618"
+  },
+  "no_rubric_change": true,
+  "no_generation_change": true,
+  "no_primary_outcomes_inspected_when_scheduling_changed": true
+}

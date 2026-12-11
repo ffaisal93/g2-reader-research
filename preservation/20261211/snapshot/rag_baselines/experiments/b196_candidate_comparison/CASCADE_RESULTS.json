@@ -1,0 +1,160 @@
+{
+  "q3": {
+    "configuration": {
+      "kind": "uncertainty",
+      "alpha": 100.0,
+      "mse": 0.11456351042693412
+    },
+    "trials": [
+      {
+        "kind": "uncertainty",
+        "alpha": 1.0,
+        "mse": 0.11968836926266994
+      },
+      {
+        "kind": "uncertainty",
+        "alpha": 10.0,
+        "mse": 0.11657042244640593
+      },
+      {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "mse": 0.11456351042693412
+      },
+      {
+        "kind": "support",
+        "alpha": 1.0,
+        "mse": 0.13887101561858003
+      },
+      {
+        "kind": "support",
+        "alpha": 10.0,
+        "mse": 0.12632893867994535
+      },
+      {
+        "kind": "support",
+        "alpha": 100.0,
+        "mse": 0.11827721249904005
+      },
+      {
+        "kind": "state",
+        "alpha": 1.0,
+        "mse": 0.16269371028269772
+      },
+      {
+        "kind": "state",
+        "alpha": 10.0,
+        "mse": 0.14002180974875914
+      },
+      {
+        "kind": "state",
+        "alpha": 100.0,
+        "mse": 0.12782383063973898
+      }
+    ],
+    "threshold": 1e+30,
+    "continue_cases": 0,
+    "retained_full_answers": 0,
+    "joint_quality_percent": [
+      23.4375,
+      38.28125,
+      42.1875
+    ],
+    "adaptive_quality_percent": [
+      23.4375,
+      38.28125,
+      42.1875
+    ],
+    "delta_vs_joint_counts": [
+      0,
+      0,
+      0
+    ],
+    "forecast_gpu_saving_vs_full_percent": 83.84207018493946,
+    "forecast_latency_saving_vs_full_percent": 73.2769709725514,
+    "forecast_only": true,
+    "online_teacher": false,
+    "confirmation_used": false,
+    "independent_fresh_confirmation_required": true,
+    "stacking_note": "Hyperparameters selected on FIT group CV; selected-model OOF outcomes train early head. CAL is development only."
+  },
+  "q35": {
+    "configuration": {
+      "kind": "uncertainty",
+      "alpha": 100.0,
+      "mse": 0.09176817154958261
+    },
+    "trials": [
+      {
+        "kind": "uncertainty",
+        "alpha": 1.0,
+        "mse": 0.09573068736801675
+      },
+      {
+        "kind": "uncertainty",
+        "alpha": 10.0,
+        "mse": 0.09321222535383517
+      },
+      {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "mse": 0.09176817154958261
+      },
+      {
+        "kind": "support",
+        "alpha": 1.0,
+        "mse": 0.1042011354131835
+      },
+      {
+        "kind": "support",
+        "alpha": 10.0,
+        "mse": 0.09879080300015147
+      },
+      {
+        "kind": "support",
+        "alpha": 100.0,
+        "mse": 0.0937408387249486
+      },
+      {
+        "kind": "state",
+        "alpha": 1.0,
+        "mse": 0.11048983690806813
+      },
+      {
+        "kind": "state",
+        "alpha": 10.0,
+        "mse": 0.10188136593344281
+      },
+      {
+        "kind": "state",
+        "alpha": 100.0,
+        "mse": 0.09538756398260757
+      }
+    ],
+    "threshold": 0.0037383437083870806,
+    "continue_cases": 51,
+    "retained_full_answers": 15,
+    "joint_quality_percent": [
+      29.6875,
+      42.96875,
+      42.96875
+    ],
+    "adaptive_quality_percent": [
+      30.46875,
+      44.53125,
+      44.53125
+    ],
+    "delta_vs_joint_counts": [
+      1,
+      2,
+      2
+    ],
+    "forecast_gpu_saving_vs_full_percent": 29.442091244251912,
+    "forecast_latency_saving_vs_full_percent": 13.301586892128736,
+    "forecast_only": true,
+    "online_teacher": false,
+    "confirmation_used": false,
+    "independent_fresh_confirmation_required": true,
+    "stacking_note": "Hyperparameters selected on FIT group CV; selected-model OOF outcomes train early head. CAL is development only."
+  }
+}

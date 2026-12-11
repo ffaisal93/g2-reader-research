@@ -1,0 +1,32 @@
+{
+  "contexts": 235,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "same_fitting_contexts_as_b292": true,
+  "no_new_questions_generated": true,
+  "no_validation_or_evaluation_sources": true,
+  "base_readers_frozen": true,
+  "actual_actors": [
+    "joint",
+    "text",
+    "refined",
+    "fusion"
+  ],
+  "joint_and_text": "Exact existing B286 actual outputs.",
+  "refined": "Existing native Qwen control reused only after joint/input/cap equality checks. Missing actual charts and Gemma controls collected unchanged.",
+  "fusion": "Aligned-input shared-instruction VisDoM-style profile;512-token visual/text/final calls, same as B294.",
+  "planning_caps": {
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512
+  },
+  "purpose": "Isolate missing actual-expert coverage before considering more synthetic questions or future-value prediction.",
+  "teacher_not_online": true,
+  "no_weight_updates_yet": true,
+  "not_a_new_evaluation": true,
+  "source_label_audit_required_before_training": true
+}

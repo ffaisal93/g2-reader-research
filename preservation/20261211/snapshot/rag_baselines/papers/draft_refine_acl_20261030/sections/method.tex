@@ -1,0 +1,45 @@
+\section{Draft-First Evidence Refinement}
+\label{sec:method}
+Let $q$ be a question, $V=\{v_1,\ldots,v_5\}$ the retrieved page images, and $\mathcal{C}$ an indexed text corpus. Let $M_\theta$ be one fixed checkpoint. Each occurrence below is an independently prompted call to this checkpoint, not a separately trained model. Figure~\ref{fig:architecture} shows the dependency structure.
+\input{figures/architecture}
+
+\subsection{Direct draft and evidence request}
+The direct reader uses the full visual context to produce an answer draft,
+\begin{equation}
+ d = M_\theta(q,V;\pi_{\mathrm{direct}}).
+\end{equation}
+Independently, a text-only request generator reformulates the original question:
+\begin{equation}
+ r = M_\theta(q;\pi_{\mathrm{search}}).
+\end{equation}
+The request must preserve entities, scope, conditions, comparisons, and every requested part. Crucially, this \textsc{Search} call sees \emph{only the question}; it does not inspect retrieved images, read textual evidence, or answer the question. In the visual path, it does not run a new corpus search. Its name denotes the evidence-seeking request passed to subsequent roles.
+
+\subsection{Localize and ground}
+The localization role receives the question, request, and all five images. It returns image identifiers and visible locations. The implemented pipeline extracts the selected image identifiers to form $V_\ell\subseteq V$:
+\begin{align}
+ \ell &= M_\theta(q,r,V;\pi_{\mathrm{locate}}),\\
+ e_v &= M_\theta(q,V_\ell;\pi_{\mathrm{ground}}).
+\end{align}
+Grounding reports the visible facts needed by the question, preserving their entity, row, column, panel, date, unit, and condition bindings. It includes a source-location reference. For derived questions, it is asked for source facts rather than a calculated answer.
+
+The current implementation selects whole images; a textual mention of a region does not imply an executed crop tool. If localization yields no valid image identifier, the pipeline falls back to all five retrieved images. The reference is generated descriptive text, not a verified bounding box. These distinctions prevent the implementation from being mistaken for a region-supervised or tool-executing agent.
+
+\subsection{Optional textual supplementation}
+The visual--text variant retrieves five chunks using the same evidence request:
+\begin{align}
+ T_r &= \operatorname{BM25}(r,\mathcal{C};k=5),\\
+ e_t &= M_\theta(q,r,T_r;\pi_{\mathrm{text}}).
+\end{align}
+Text grounding extracts relevant source facts and their references. The final editor sees a text evidence note, not the complete raw image set or necessarily every retrieved passage. The textual branch is therefore vulnerable to its own extraction errors. Its BM25 query also differs from the original-question query used by the direct text and fusion baselines; existing system-level differences are not pure solver-policy comparisons.
+
+\subsection{Preserving final editor}
+The final answer is
+\begin{equation}
+ \hat{a}=M_\theta(q,d,e_v[,e_t];\pi_{\mathrm{edit}}).
+\end{equation}
+The visual editor treats the direct draft as the default. It may correct a claim when the visual note explicitly establishes the contradicting entity, value, row, column, or statement. It is instructed to retain necessary units, comparisons, explanations, and every requested answer item. An ambiguous or incomplete note is not itself a reason to replace a complete draft.
+
+In \drvt, text has a deliberately narrower role: it fills an explicitly requested item left unanswered by both the visual draft and visual evidence. It cannot replace or reinterpret an already answered visual item. This asymmetry is the policy evaluated in the main tables, not a learned confidence estimator. It is implemented through instructions; no programmatic verifier guarantees compliance. We analyze alternative policies because this restriction can also preserve an incorrect draft.
+
+\subsection{Calls and parallelism}
+\drv{} uses five calls: direct draft, request, localization, visual grounding, and solving. The draft and request can overlap, yielding four dependency rounds. \drvt{} adds one text-grounding call. After the request, localization and text grounding can overlap, so the six-call pipeline still has four potential sequential rounds. These are dependency counts, not measured latency or amortized FLOPs. Executing more calls can increase total compute even when calls run concurrently.

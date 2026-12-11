@@ -1,0 +1,32 @@
+{
+  "q3": {
+    "fit_primary_unsafe": 59,
+    "fit_paired_unsafe": 56,
+    "fit_union_unsafe": 64,
+    "fit_disagree_on_harm": 13,
+    "calibration_primary_unsafe": 9,
+    "calibration_paired_unsafe": 8,
+    "calibration_union_unsafe": 11,
+    "calibration_disagree_on_harm": 5
+  },
+  "q35": {
+    "fit_primary_unsafe": 61,
+    "fit_paired_unsafe": 45,
+    "fit_union_unsafe": 68,
+    "fit_disagree_on_harm": 30,
+    "calibration_primary_unsafe": 15,
+    "calibration_paired_unsafe": 11,
+    "calibration_union_unsafe": 16,
+    "calibration_disagree_on_harm": 6
+  },
+  "gemma4_e4b": {
+    "fit_primary_unsafe": 112,
+    "fit_paired_unsafe": 105,
+    "fit_union_unsafe": 120,
+    "fit_disagree_on_harm": 23,
+    "calibration_primary_unsafe": 27,
+    "calibration_paired_unsafe": 23,
+    "calibration_union_unsafe": 30,
+    "calibration_disagree_on_harm": 10
+  }
+}

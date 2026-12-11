@@ -1,0 +1,248 @@
+[
+  {
+    "record": {
+      "id": "original_5562074e29027222d2fb48fd",
+      "family": "q35",
+      "prefix": "reference_prefix",
+      "cascade_split": "calibration",
+      "question": "How many chosen charities were there in 2011, 2012, 2013, 2014 and 2015?",
+      "answer": "To determine how many chosen charities were in each year from 2011 to 2015, we examine the \"Charities\" table (image_4).\n\n- In 2011: 10 charities are listed.\n- In 2012: 10 charities are listed.\n- In 2013: 10 charities are listed.\n- In 2014: 10 charities are listed.\n- In 2015: 10 charities are listed.\n\nThus, there were 10 chosen charities in each of the years 2011, 2012, 2013, 2014, and 2015.\n\n10",
+      "generation": {
+        "answer": "To determine how many chosen charities were in each year from 2011 to 2015, we examine the \"Charities\" table (image_4).\n\n- In 2011: 10 charities are listed.\n- In 2012: 10 charities are listed.\n- In 2013: 10 charities are listed.\n- In 2014: 10 charities are listed.\n- In 2015: 10 charities are listed.\n\nThus, there were 10 chosen charities in each of the years 2011, 2012, 2013, 2014, and 2015.\n\n10",
+        "family": "q35",
+        "input_tokens": 5008,
+        "output_tokens": 168,
+        "max_tokens": 256,
+        "generation_gpu_seconds": 20.668158203125,
+        "feature_gpu_seconds": 0.0,
+        "feature_seconds": 5.390960723161697e-06,
+        "wall_seconds": 20.93933795799967,
+        "state_norm": "model.language_model.norm",
+        "same_pass_features": false,
+        "thinking": false,
+        "reference_used_by_generation": false,
+        "candidate_answer": "To determine how many chosen charities were in each year from 2011 to 2015, we examine the \"Charities\" table (image_4).\n\n- In 2011: 10 charities are listed.\n- In 2012: 10 charities are listed.\n- In 2013: 10 charities are listed.\n- In 2014: 10 charities are listed.\n- In 2015: 10 charities are listed.\n\nThus, there were 10 chosen charities in each of the years 2011, 2012, 2013, 2014, and 2015.\n\n10",
+        "probe_gpu_seconds": 0.13978359985351563,
+        "probe_wall_seconds": 0.13984536402858794,
+        "probe_probability_A_given_AB": 0.9324532747268677,
+        "probe_AB_probability_mass": 0.9995612502098083,
+        "probe_generated_token": "A",
+        "probe_prefill_tokens": 243,
+        "probe_cache_tokens": 5175,
+        "probe_vision_inputs": false,
+        "probe_decoder_steps": 1,
+        "combined_wall_seconds": 21.081696671957616,
+        "confidence_protocol": "quoted-candidate cached verification v1"
+      },
+      "primary_uid": "cand_5375713f4d00858a1434426eb786d8e0e89653dbb3fb706efe4016a47a84f99d",
+      "primary_grade": {
+        "correct": false,
+        "factually_correct": false,
+        "complete": true,
+        "rationale": "Candidate claims 10 charities yearly, contradicting reference counts of 9, 6, and 3."
+      },
+      "base_answer_matches_stored": true,
+      "answer_generation_adapter_disabled": true,
+      "cached_confidence_adapter_enabled": true,
+      "evaluation_records_used": false,
+      "new_speculative_prompt": false
+    },
+    "reference": {
+      "question_id": "original_5562074e29027222d2fb48fd",
+      "question": "How many chosen charities were there in 2011, 2012, 2013, 2014 and 2015?",
+      "dataset": "fetaqa",
+      "reference_answer": "In 2011, there were nine chosen charities, in 2012, 2013 and 2014, there were six and in 2015, there were three."
+    },
+    "pages": [
+      {
+        "id": "image_1",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/fetaqa/fetaqa__19164_0.jpg",
+        "sha256": "a39c126abbddf9622f8298b940dae634b2d3522d5fc947f152d2f186e05de099"
+      },
+      {
+        "id": "image_2",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/fetaqa/fetaqa__18705_0.jpg",
+        "sha256": "a9c2e542d241c3a29e6c17a460a8ea7cb14ad41745e8e0434dd12df7f6c23b99"
+      },
+      {
+        "id": "image_3",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/fetaqa/fetaqa__11978_0.jpg",
+        "sha256": "be9f93336397034feb1a9a982abf5544d0aec942982c6aac7de27bb3885b9db4"
+      },
+      {
+        "id": "image_4",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/fetaqa/fetaqa__14437_0.jpg",
+        "sha256": "3b567844be2f6932db98821184a7b3ef5e9581ba7fb24d1ab10fbd109ff2fca2"
+      },
+      {
+        "id": "image_5",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/fetaqa/fetaqa__16402_0.jpg",
+        "sha256": "9764974eee792f4970611cd4007ab5ed87e856b698a76a37fcb6d804d89426ba"
+      }
+    ]
+  },
+  {
+    "record": {
+      "id": "original_1d3ffbb2b0496de56a018eb0",
+      "family": "q35",
+      "prefix": "reference_prefix",
+      "cascade_split": "calibration",
+      "question": "Were there more Open Access articles published by OASPA Members in OA-only journals with a CC-BY license in the number of adopted policies was 200 in the 2nd and the 3rd quarters or 2012?",
+      "answer": "To determine which period had more Open Access articles published by OASPA Members in OA-only journals with a CC-BY license, we compare the data from image_1.\n\n- In 2012, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 95,000.\n- In 2015, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 140,000.\n\nSince 140,000 is greater than 95,000, there were more Open Access articles published in 2015.\n\nAnswer: 2015",
+      "generation": {
+        "answer": "To determine which period had more Open Access articles published by OASPA Members in OA-only journals with a CC-BY license, we compare the data from image_1.\n\n- In 2012, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 95,000.\n- In 2015, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 140,000.\n\nSince 140,000 is greater than 95,000, there were more Open Access articles published in 2015.\n\nAnswer: 2015",
+        "family": "q35",
+        "input_tokens": 3798,
+        "output_tokens": 164,
+        "max_tokens": 256,
+        "generation_gpu_seconds": 20.05908984375,
+        "feature_gpu_seconds": 0.0,
+        "feature_seconds": 5.711044650524855e-06,
+        "wall_seconds": 20.171851817984134,
+        "state_norm": "model.language_model.norm",
+        "same_pass_features": false,
+        "thinking": false,
+        "reference_used_by_generation": false,
+        "candidate_answer": "To determine which period had more Open Access articles published by OASPA Members in OA-only journals with a CC-BY license, we compare the data from image_1.\n\n- In 2012, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 95,000.\n- In 2015, the number of Open Access articles published by OASPA Members in OA-only journals with a CC-BY license was approximately 140,000.\n\nSince 140,000 is greater than 95,000, there were more Open Access articles published in 2015.\n\nAnswer: 2015",
+        "probe_gpu_seconds": 0.13941038513183593,
+        "probe_wall_seconds": 0.13947699003620073,
+        "probe_probability_A_given_AB": 0.8933094143867493,
+        "probe_AB_probability_mass": 0.999751091003418,
+        "probe_generated_token": "A",
+        "probe_prefill_tokens": 239,
+        "probe_cache_tokens": 3961,
+        "probe_vision_inputs": false,
+        "probe_decoder_steps": 1,
+        "combined_wall_seconds": 20.31403855001554,
+        "confidence_protocol": "quoted-candidate cached verification v1"
+      },
+      "primary_uid": "cand_73ca01694d80cf559da86e5e07a4b683231407bf9241f5d9ce52560702c941cc",
+      "primary_grade": {
+        "correct": false,
+        "factually_correct": false,
+        "complete": true,
+        "rationale": "Candidate incorrectly answered 2015 instead of the correct 2012."
+      },
+      "base_answer_matches_stored": true,
+      "answer_generation_adapter_disabled": true,
+      "cached_confidence_adapter_enabled": true,
+      "evaluation_records_used": false,
+      "new_speculative_prompt": false
+    },
+    "reference": {
+      "question_id": "original_1d3ffbb2b0496de56a018eb0",
+      "question": "Were there more Open Access articles published by OASPA Members in OA-only journals with a CC-BY license in the number of adopted policies was 200 in the 2nd and the 3rd quarters or 2012?",
+      "dataset": "slidevqa",
+      "reference_answer": "2012"
+    },
+    "pages": [
+      {
+        "id": "image_1",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__5692_0.jpg",
+        "sha256": "361c52e1668b6d9f1ec4390f6372c4de2236601e2997edbf93c4793d4a24c8eb"
+      },
+      {
+        "id": "image_2",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__5914_1.jpg",
+        "sha256": "0f124d58daf3ae902d23dabf579d145fbd0263a895170b5903fdd3bd4c2cfe9f"
+      },
+      {
+        "id": "image_3",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__5692_1.jpg",
+        "sha256": "f619c21e75be47d507bcf0532e4b7d235835fd95314f85c770923e68d04b7e14"
+      },
+      {
+        "id": "image_4",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__5248_1.jpg",
+        "sha256": "b6a18e064aad42dcb7a4b976c5a7c24c904be89224eddc9112199aa1f2dc82d9"
+      },
+      {
+        "id": "image_5",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__6491_0.jpg",
+        "sha256": "260b011fa9c2a878079a562c4479a0bf0bd887c8560f47002702422743314990"
+      }
+    ]
+  },
+  {
+    "record": {
+      "id": "original_b46d95d7e0b647e6e4c877bf",
+      "family": "q35",
+      "prefix": "reference_prefix",
+      "cascade_split": "calibration",
+      "question": "The problem where \u201ceven a tiny misalignment makes overall bad impression\u201d is associated with which reason of poor diagrams design?",
+      "answer": "To determine which reason of poor diagrams design is associated with the problem of a \"tiny misalignment making an overall bad impression,\" we need to examine the content of the provided images.\n\n- Image_1 is a bar chart about Americans' worry about viruses on their smartphones. It does not contain information about diagram design or layout issues.\n- Image_2 lists three reasons for poor diagrams design: \"Lack of white space,\" \"Incorrect layout,\" and \"Unreadable chaotic look.\" It does not mention the specific problem of misalignment.\n- Image_3 is a slide about a Phase II study design. It is unrelated to the topic.\n- Image_4 is a slide titled \"Incorrect layout\" and explicitly states, \"Even a tiny misalignment makes overall bad impression.\" This directly links the problem to the concept of incorrect layout.\n- Image_5 is a bar chart about venture capital funding. It is unrelated to the topic.\n\nBased on this analysis, the problem of a \"tiny misalignment making an overall bad impression\" is directly associated with the reason of poor diagrams design that is \"Incorrect layout.\"\n\nThe correct answer is: Incorrect layout",
+      "generation": {
+        "answer": "To determine which reason of poor diagrams design is associated with the problem of a \"tiny misalignment making an overall bad impression,\" we need to examine the content of the provided images.\n\n- Image_1 is a bar chart about Americans' worry about viruses on their smartphones. It does not contain information about diagram design or layout issues.\n- Image_2 lists three reasons for poor diagrams design: \"Lack of white space,\" \"Incorrect layout,\" and \"Unreadable chaotic look.\" It does not mention the specific problem of misalignment.\n- Image_3 is a slide about a Phase II study design. It is unrelated to the topic.\n- Image_4 is a slide titled \"Incorrect layout\" and explicitly states, \"Even a tiny misalignment makes overall bad impression.\" This directly links the problem to the concept of incorrect layout.\n- Image_5 is a bar chart about venture capital funding. It is unrelated to the topic.\n\nBased on this analysis, the problem of a \"tiny misalignment making an overall bad impression\" is directly associated with the reason of poor diagrams design that is \"Incorrect layout.\"\n\nThe correct answer is: Incorrect layout",
+        "family": "q35",
+        "input_tokens": 3963,
+        "output_tokens": 240,
+        "max_tokens": 256,
+        "generation_gpu_seconds": 23.692537109375,
+        "feature_gpu_seconds": 0.0,
+        "feature_seconds": 6.032001692801714e-06,
+        "wall_seconds": 23.811738577031065,
+        "state_norm": "model.language_model.norm",
+        "same_pass_features": false,
+        "thinking": false,
+        "reference_used_by_generation": false,
+        "candidate_answer": "To determine which reason of poor diagrams design is associated with the problem of a \"tiny misalignment making an overall bad impression,\" we need to examine the content of the provided images.\n\n- Image_1 is a bar chart about Americans' worry about viruses on their smartphones. It does not contain information about diagram design or layout issues.\n- Image_2 lists three reasons for poor diagrams design: \"Lack of white space,\" \"Incorrect layout,\" and \"Unreadable chaotic look.\" It does not mention the specific problem of misalignment.\n- Image_3 is a slide about a Phase II study design. It is unrelated to the topic.\n- Image_4 is a slide titled \"Incorrect layout\" and explicitly states, \"Even a tiny misalignment makes overall bad impression.\" This directly links the problem to the concept of incorrect layout.\n- Image_5 is a bar chart about venture capital funding. It is unrelated to the topic.\n\nBased on this analysis, the problem of a \"tiny misalignment making an overall bad impression\" is directly associated with the reason of poor diagrams design that is \"Incorrect layout.\"\n\nThe correct answer is: Incorrect layout",
+        "probe_gpu_seconds": 0.14338951110839843,
+        "probe_wall_seconds": 0.1434548320248723,
+        "probe_probability_A_given_AB": 0.8354835510253906,
+        "probe_AB_probability_mass": 0.9997336864471436,
+        "probe_generated_token": "A",
+        "probe_prefill_tokens": 315,
+        "probe_cache_tokens": 4202,
+        "probe_vision_inputs": false,
+        "probe_decoder_steps": 1,
+        "combined_wall_seconds": 23.96030811103992,
+        "confidence_protocol": "quoted-candidate cached verification v1"
+      },
+      "primary_uid": "cand_29ae7409d1ed8ab38a6315cf8683b8168cf891a37207e3ca008b1d4d7db6ffbf",
+      "primary_grade": {
+        "correct": false,
+        "factually_correct": false,
+        "complete": true,
+        "rationale": "Candidate contradicts reference answer by selecting Incorrect layout."
+      },
+      "base_answer_matches_stored": true,
+      "answer_generation_adapter_disabled": true,
+      "cached_confidence_adapter_enabled": true,
+      "evaluation_records_used": false,
+      "new_speculative_prompt": false
+    },
+    "reference": {
+      "question_id": "original_b46d95d7e0b647e6e4c877bf",
+      "question": "The problem where \u201ceven a tiny misalignment makes overall bad impression\u201d is associated with which reason of poor diagrams design?",
+      "dataset": "slidevqa",
+      "reference_answer": "Unreadable chaotic look"
+    },
+    "pages": [
+      {
+        "id": "image_1",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__2901_1.jpg",
+        "sha256": "a47ea24a4f38790401b36df9cbd43f1b0dc796bb0cc9d1d4d6c58b1ac8bae425"
+      },
+      {
+        "id": "image_2",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__3969_0.jpg",
+        "sha256": "da66f5998fc470b2f17880127987960f9c7e59a3b9a040f3ed005a8f3cc06701"
+      },
+      {
+        "id": "image_3",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__4056_1.jpg",
+        "sha256": "edeb949a5ba769db54e2d7accf530ba5e2fd7cb6b7d421c7e5215350e8300ebf"
+      },
+      {
+        "id": "image_4",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__3969_1.jpg",
+        "sha256": "d5edde192e339be5263c5e2fe0b4d863c6e81364b291cd0bec321f8f583c0216"
+      },
+      {
+        "id": "image_5",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/sft_1000_v2/assets/slidevqa/slidevqa__4608_1.jpg",
+        "sha256": "744578289860d3fdcc8e5f8024948b75b796ad2f24a28af8bb7c8794315b4478"
+      }
+    ]
+  }
+]

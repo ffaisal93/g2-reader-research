@@ -1,0 +1,22 @@
+{
+  "reason": "Source-prefill-only replay is much shorter than full draft generation. Shorten queued jobs, preserve resumability and all frozen inputs/policies.",
+  "changes": [
+    {
+      "job": "5814266_0",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5814266_1",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5814266_2",
+      "rc": 0,
+      "error": ""
+    }
+  ],
+  "future_resume_guard_seconds": 30,
+  "guard_reason": "Prefill-only cases need less headroom than full512-token generation. Existing workers retain their loaded80-second guard; no active generation changed."
+}

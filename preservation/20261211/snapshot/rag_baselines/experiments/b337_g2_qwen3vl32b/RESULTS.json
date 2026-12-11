@@ -1,0 +1,20 @@
+{
+  "models": {
+    "q3vl_32b": {
+      "n": 2271,
+      "graphs": 1277,
+      "mean_seconds": 150.00233900189775,
+      "mean_calls": 7.468075737560546,
+      "mean_generated_tokens": 2679.7203874944958,
+      "online_model_format_failures": 0,
+      "percentages": [
+        60.06164685160722,
+        67.89960369881109,
+        76.17789520035227
+      ],
+      "avg3": 68.04638191692352
+    }
+  },
+  "all_quality_graded": true,
+  "unix": 1796284799.1474676
+}

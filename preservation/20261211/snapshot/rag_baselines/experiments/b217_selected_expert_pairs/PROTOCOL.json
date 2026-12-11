@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793491527.4268746,
+  "purpose": "Match selector supervision to the chosen reader profile: Q3 all-five visual grounding, Q35 original focused planner. These profiles were selected using FIT/CAL only.",
+  "same_underlying_FIT_questions_each": 512,
+  "same_CAL_questions_each": 128,
+  "existing_questions_no_synthetic_augmentation": true,
+  "only_changed_expert_outputs_regenerated": true,
+  "online_teacher": false,
+  "confirmation_used": false
+}

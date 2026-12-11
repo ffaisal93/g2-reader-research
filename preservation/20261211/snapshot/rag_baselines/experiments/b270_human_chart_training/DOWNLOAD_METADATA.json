@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/vis-nlp/ChartQA",
+  "commit": "044eabfc306abfe9340c5741f0093aefc5973d06",
+  "split": "train_human",
+  "url": "https://raw.githubusercontent.com/vis-nlp/ChartQA/044eabfc306abfe9340c5741f0093aefc5973d06/ChartQA%20Dataset/train/train_human.json",
+  "sha256": "4eaaa03e406dbbbe43caff925dbec9930b87fadba960f1c2ab30a5def287c384",
+  "questions": 7398,
+  "no_validation_or_test_downloaded": true,
+  "no_training_started": true
+}

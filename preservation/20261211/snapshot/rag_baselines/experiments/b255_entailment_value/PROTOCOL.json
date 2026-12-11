@@ -1,0 +1,14 @@
+{
+  "phase": "FIT8 engineering probe",
+  "hypothesis": "Evidence absent is different from evidence contradicting the draft. A small pretrained three-way NLI model provides that distinction before a model-specific continuation-value head.",
+  "labels_order": [
+    "contradiction",
+    "entailment",
+    "neutral"
+  ],
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "source": "https://huggingface.co/cross-encoder/nli-deberta-v3-small",
+  "no_new_QA_training_or_quality_claim": true,
+  "no_evaluation_labels_in_features": true,
+  "implementation_sha256": "439b36069778b5ce9b0cb085b09fdbf8814696b6c3a3cba9bd36468bdac063e0"
+}

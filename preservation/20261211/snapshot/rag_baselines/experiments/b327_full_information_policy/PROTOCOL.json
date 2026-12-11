@@ -1,0 +1,31 @@
+{
+  "unix": 1793578928.6169314,
+  "source": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b324_clean_global_options",
+  "code_sha256": "3079318c39104413652ddb201aedb81ca0d50c68d46824e00a291ee55062523c",
+  "development_iteration": true,
+  "no_new_QA_calls_or_online_teacher": true,
+  "root_options_features_and_floors": "Exactly B324 original SCOPE with4 actual optional routes,41 observed-state features and134 source-held CAL questions. Original reference not overwritten.",
+  "training_objective": "Direct sum of actual Avg3 outcome gains minus normalized measured-FIT expected cost; no imagined future-answer accuracy or oracle routing at inference.",
+  "tree": "Greedy full-information policy tree; candidate depths0/1/2/3, minimum16 FIT questions per leaf,9 deterministic empirical-quantile thresholds per feature, ties prefer simpler/earlier action.",
+  "model_selection": "For each fixed cost price, choose depth by five target-source-group FIT-fold realized policy utility. Then refit all234 FIT questions. No CAL labels select tree complexity.",
+  "fold": "sha256(327-policy-fold::source_group_id) mod5; target groups held, supplied FIT distractors may overlap folds.",
+  "prices": [
+    0.0,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6,
+    10.0,
+    "infinity"
+  ],
+  "calibration": "Unchanged hard floors: preserve every original SCOPE metric, match strongest fixed strict and strictly exceed strongest fixed Avg3; cost screen below fusion. No one-answer tolerance.",
+  "runtime": "At most3 feature comparisons; no extra decoder call. Actual verification and fallback work still must be timed.",
+  "cost_limit": "Inherited generation-only FIT proxy excludes verifier overhead; not a real cost win.",
+  "no_benchmark_inputs_or_labels_loaded": true,
+  "fresh_confirmation_unconsumed": true,
+  "no_verified_cross_model_success": true
+}

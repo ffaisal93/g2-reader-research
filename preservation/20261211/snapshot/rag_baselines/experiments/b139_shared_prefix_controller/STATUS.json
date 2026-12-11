@@ -1,0 +1,12 @@
+{
+  "updated_unix": 1793409949.4600034,
+  "complete_predictions": {
+    "q3": 320,
+    "q35": 320,
+    "gemma4_e4b": 320
+  },
+  "canonical_requests": 4064,
+  "canonical_grades": 4064,
+  "success_verified": false,
+  "phase": "confirmation_and_actual_conditional_execution_complete"
+}

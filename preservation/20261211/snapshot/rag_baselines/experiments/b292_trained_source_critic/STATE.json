@@ -1,0 +1,28 @@
+{
+  "training": [
+    "5815102",
+    "5815114",
+    "5815120",
+    "5815121",
+    "5815127",
+    "5815130"
+  ],
+  "evaluation": [
+    "5815150"
+  ],
+  "phase": "trained_role_and_observed_late_comparison_development_checks_complete_no_success_claim",
+  "summary": {
+    "q3": {
+      "training_complete": true,
+      "validation_scored": 128
+    },
+    "q35": {
+      "training_complete": true,
+      "validation_scored": 128
+    },
+    "gemma4_e4b": {
+      "training_complete": true,
+      "validation_scored": 128
+    }
+  }
+}

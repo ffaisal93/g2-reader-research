@@ -1,0 +1,38 @@
+{
+  "splits": {
+    "fit": {
+      "questions": 512,
+      "documents": 288,
+      "figure_or_table": 256,
+      "prose": 256,
+      "human_references": 256,
+      "source_questions_sha256": "fdd4732ec0e16631e534c83f1e741619210e952f898ba980ddef1190d95e3d1d"
+    },
+    "calibration": {
+      "questions": 128,
+      "documents": 107,
+      "figure_or_table": 64,
+      "prose": 64,
+      "human_references": 128,
+      "source_questions_sha256": "1066c3b8f1958c2223b3080620af7dfe7248abe1892a5cf506cab7651891fe73"
+    },
+    "confirmation": {
+      "questions": 200,
+      "documents": 200,
+      "figure_or_table": 100,
+      "prose": 100,
+      "human_references": 200,
+      "source_questions_sha256": "96113fa256698634fcdef6f84ddcb873e5a9b4c90b13cf4269ec7c9b851d734a"
+    }
+  },
+  "all_source_documents": 595,
+  "zero_normalized_question_overlap": true,
+  "sampling": "Fixed hash order, per-document caps: FIT2, calibration/test figures3, calibration/test prose1. Every figure/prose split is balanced; multiple questions per figure paper require source-clustered reporting.",
+  "training_reference_mix": "Human QASPER prose and public SPIQA synthetic figure QA; calibration and confirmation references human.",
+  "new_model_answers_generated_or_inspected": false,
+  "failed_first_confirmation_used_for_training": false,
+  "consumed_confirmation_source_excluded": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b146_cached_confidence_probe/native_confirmation/source_questions.jsonl",
+  "original_arxiv_version_used_when_explicit_in_metadata": true,
+  "zero_document_overlap_between_splits_and_known_prior_source_ids": true,
+  "historical_source_identity_scope": "Some old training-only full-page asset filenames encode image hashes, not recoverable parent PDF IDs. We exclude every known prior target/corpus source, all canonical evaluation target+distractor sources, and decoded QASPER distractor sources; do not claim complete parent-source reconstruction for opaque historical training assets. Active readers are frozen base models and no historical task adapters are used. New FIT/calibration/test paper separation is enforced independently."
+}

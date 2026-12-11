@@ -1,0 +1,60 @@
+{
+  "families": {
+    "q3": {
+      "fit": {
+        "value": {
+          "A": 422,
+          "B": 90
+        },
+        "adequacy": {
+          "A": 176,
+          "B": 336
+        }
+      },
+      "calibration": {
+        "value": {
+          "A": 116,
+          "B": 12
+        },
+        "adequacy": {
+          "A": 30,
+          "B": 98
+        }
+      }
+    },
+    "q35": {
+      "fit": {
+        "value": {
+          "A": 448,
+          "B": 64
+        },
+        "adequacy": {
+          "A": 207,
+          "B": 305
+        }
+      },
+      "calibration": {
+        "value": {
+          "A": 117,
+          "B": 11
+        },
+        "adequacy": {
+          "A": 38,
+          "B": 90
+        }
+      }
+    }
+  },
+  "input_fields": [
+    "question",
+    "current draft",
+    "five actual retrieved images",
+    "same actual retrieved supporting text"
+  ],
+  "gold_or_future_answers_in_inputs": false,
+  "paper_ids_in_inputs": false,
+  "fit_questions_per_family": 512,
+  "calibration_questions_per_family": 128,
+  "confirmation_loaded": false,
+  "teacher_only_offline_labels": true
+}

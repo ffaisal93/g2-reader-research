@@ -1,0 +1,9 @@
+{
+  "created_unix": 1793488749.7414627,
+  "training_only": true,
+  "confirmation_used": false,
+  "hypothesis": "Omit SEARCH alone, retain focused generative LOCATE using original question, independent visual GROUND, unchanged preserving SOLVE.",
+  "comparison": "Same FIT32 joint and five-call reuse reference; change only LOCATE user input by removing generated evidence-request text.",
+  "online_llm_calls": 4,
+  "expected_cost_reduction_not_measured": true
+}

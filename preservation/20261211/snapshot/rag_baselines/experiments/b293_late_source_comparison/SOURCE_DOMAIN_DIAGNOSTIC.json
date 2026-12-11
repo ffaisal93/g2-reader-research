@@ -1,0 +1,312 @@
+{
+  "models": {
+    "q3": {
+      "selection/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            9,
+            14,
+            16
+          ],
+          "joint": [
+            7,
+            11,
+            14
+          ],
+          "text": [
+            8,
+            11,
+            17
+          ],
+          "refined": [
+            8,
+            13,
+            16
+          ]
+        }
+      },
+      "selection/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            20,
+            24,
+            29
+          ],
+          "joint": [
+            19,
+            23,
+            28
+          ],
+          "text": [
+            2,
+            4,
+            23
+          ],
+          "refined": [
+            21,
+            23,
+            28
+          ]
+        }
+      },
+      "check/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            12,
+            16,
+            22
+          ],
+          "joint": [
+            9,
+            13,
+            19
+          ],
+          "text": [
+            11,
+            14,
+            21
+          ],
+          "refined": [
+            13,
+            18,
+            22
+          ]
+        }
+      },
+      "check/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            22,
+            22,
+            29
+          ],
+          "joint": [
+            21,
+            21,
+            29
+          ],
+          "text": [
+            5,
+            6,
+            20
+          ],
+          "refined": [
+            19,
+            19,
+            29
+          ]
+        }
+      }
+    },
+    "q35": {
+      "selection/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            12,
+            14,
+            21
+          ],
+          "joint": [
+            12,
+            14,
+            21
+          ],
+          "text": [
+            8,
+            11,
+            15
+          ],
+          "refined": [
+            7,
+            9,
+            20
+          ]
+        }
+      },
+      "selection/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            22,
+            24,
+            29
+          ],
+          "joint": [
+            22,
+            24,
+            29
+          ],
+          "text": [
+            6,
+            7,
+            21
+          ],
+          "refined": [
+            21,
+            22,
+            28
+          ]
+        }
+      },
+      "check/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            9,
+            13,
+            20
+          ],
+          "joint": [
+            9,
+            13,
+            20
+          ],
+          "text": [
+            11,
+            15,
+            19
+          ],
+          "refined": [
+            10,
+            14,
+            20
+          ]
+        }
+      },
+      "check/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            22,
+            22,
+            29
+          ],
+          "joint": [
+            22,
+            22,
+            29
+          ],
+          "text": [
+            6,
+            7,
+            22
+          ],
+          "refined": [
+            21,
+            21,
+            28
+          ]
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "selection/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            9,
+            15,
+            13
+          ],
+          "joint": [
+            5,
+            10,
+            12
+          ],
+          "text": [
+            8,
+            15,
+            13
+          ],
+          "refined": [
+            8,
+            14,
+            11
+          ]
+        }
+      },
+      "selection/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            16,
+            17,
+            26
+          ],
+          "joint": [
+            15,
+            16,
+            26
+          ],
+          "text": [
+            2,
+            8,
+            9
+          ],
+          "refined": [
+            17,
+            18,
+            28
+          ]
+        }
+      },
+      "check/native_fit": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            13,
+            18,
+            18
+          ],
+          "joint": [
+            11,
+            16,
+            18
+          ],
+          "text": [
+            11,
+            18,
+            16
+          ],
+          "refined": [
+            7,
+            13,
+            18
+          ]
+        }
+      },
+      "check/human_chart_train": {
+        "n": 32,
+        "counts": {
+          "selected": [
+            18,
+            18,
+            29
+          ],
+          "joint": [
+            16,
+            16,
+            28
+          ],
+          "text": [
+            7,
+            11,
+            9
+          ],
+          "refined": [
+            16,
+            17,
+            27
+          ]
+        }
+      }
+    }
+  },
+  "diagnostic_only_no_threshold_refit": true,
+  "global_selection_floors_do_not_guarantee_domain_floors": true
+}

@@ -1,0 +1,14 @@
+{
+  "unix": 1793546117.707543,
+  "initial_job": "5818730",
+  "initial_workers_exit_cleanly": true,
+  "reason": "Allocation guard checkpoints a few quality-only controls; no QA/route parity failure.",
+  "continuation_job": "5818822",
+  "tasks": [
+    0,
+    1,
+    2
+  ],
+  "no_policy_prompt_threshold_or_weight_change": true,
+  "coordinator_restart_note": "The pre-production guard correctly blocked before the continuation was registered; restarted after registering5818822. No worker/model failure or policy edit."
+}

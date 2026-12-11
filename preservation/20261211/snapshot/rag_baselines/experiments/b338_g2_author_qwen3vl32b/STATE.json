@@ -1,0 +1,198 @@
+{
+  "phase": "paused_by_user",
+  "model": "Qwen3-VL-32B-Instruct",
+  "gpu_job_limit": 25,
+  "unix": 1796324174.2988555,
+  "failed_smoke_attempts": [
+    {
+      "job": "6062136",
+      "reason": "Undefined embedding client in released graph builder; service initialized in wrapper.",
+      "unix": 1796264073.886662
+    },
+    {
+      "job": "6062822",
+      "reason": "Missing compute-node tokenizer cache configuration; reusing verified shared cache.",
+      "unix": 1796313183.2560055
+    }
+  ],
+  "smoke_job": "6069385",
+  "full_submissions": [
+    {
+      "job": "6069545",
+      "indices": [
+        0
+      ],
+      "unix": 1796313995.899646
+    },
+    {
+      "job": "6069546",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "unix": 1796314016.0510175
+    },
+    {
+      "job": "6070195",
+      "indices": [
+        0
+      ],
+      "unix": 1796317843.3761735
+    },
+    {
+      "job": "6070205",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "unix": 1796317863.657696
+    },
+    {
+      "job": "6070680",
+      "indices": [
+        10
+      ],
+      "unix": 1796321892.780389
+    },
+    {
+      "job": "6070681",
+      "indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "unix": 1796321913.1756477
+    },
+    {
+      "job": "6070701",
+      "indices": [
+        6
+      ],
+      "unix": 1796321934.2140663
+    },
+    {
+      "job": "6070702",
+      "indices": [
+        4,
+        5
+      ],
+      "unix": 1796321954.6206057
+    },
+    {
+      "job": "6070715",
+      "indices": [
+        23
+      ],
+      "unix": 1796322165.3662286
+    },
+    {
+      "job": "6070735",
+      "indices": [
+        24
+      ],
+      "unix": 1796322759.6408489
+    },
+    {
+      "job": "6070872",
+      "indices": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "unix": 1796323398.0062082
+    },
+    {
+      "job": "6070907",
+      "indices": [
+        21
+      ],
+      "unix": 1796323581.8850663
+    },
+    {
+      "job": "6070935",
+      "indices": [
+        22
+      ],
+      "unix": 1796323969.7466877
+    }
+  ],
+  "question_memories": 335,
+  "qa": 334,
+  "online_repetitions": 1,
+  "single_run_user_request": true,
+  "pause_reason": "Prioritize single reusable corpus graph with matched per-question retrieval filters",
+  "paused_unix": 1796324189.4590964
+}

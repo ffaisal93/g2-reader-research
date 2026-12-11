@@ -1,0 +1,31 @@
+{
+  "unix": 1793549015.8993895,
+  "observed_queue": [
+    "5819336|memory-symbolic-probe|PENDING",
+    "5819272_168|scope-full-suite|RUNNING",
+    "5819278_155|scope-full-suite|RUNNING",
+    "5819280_0|scope-offline-judge|RUNNING",
+    "5819300_148|scope-full-suite|RUNNING",
+    "5819278_162|scope-full-suite|RUNNING",
+    "5819278_163|scope-full-suite|RUNNING",
+    "5819278_166|scope-full-suite|RUNNING",
+    "5819278_167|scope-full-suite|RUNNING",
+    "5819278_170|scope-full-suite|RUNNING",
+    "5819278_171|scope-full-suite|RUNNING",
+    "5819300_158|scope-full-suite|RUNNING",
+    "5819272_160|scope-full-suite|RUNNING",
+    "5819272_161|scope-full-suite|RUNNING",
+    "5819272_164|scope-full-suite|RUNNING",
+    "5819272_165|scope-full-suite|RUNNING",
+    "5819208_159|scope-full-suite|RUNNING",
+    "5819194_154|scope-full-suite|RUNNING",
+    "5819194_156|scope-full-suite|RUNNING",
+    "5819158_153|scope-full-suite|RUNNING",
+    "5819158_169|scope-full-suite|RUNNING"
+  ],
+  "external_job": "5819336",
+  "external_name": "memory-symbolic-probe",
+  "our_expanded_jobs": 20,
+  "action": "No SCOPE submission until expanded total is below20. Unrelated project pending job is not cancelled. Global coordinator queue includes all user jobs; wait for current short allocations to drain.",
+  "no_policy_change": true
+}

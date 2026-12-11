@@ -1,0 +1,96 @@
+{
+  "status": "PASS_LIVE_COMPLETE1514_EXCEEDS_B47",
+  "name": "B83 guarded calculation router",
+  "base_answer_system": "B47",
+  "specialist": "B82 selected guarded",
+  "policy": {
+    "default": "B47",
+    "route_to_b82": "explicit calculation/comparison question excluding yes/no forms",
+    "fallback_to_b47": [
+      "solve finish_reason is length",
+      "candidate answer exceeds 100 words",
+      "candidate answer has excessive repeated 8-grams"
+    ]
+  },
+  "complete1514": {
+    "records": 1514,
+    "b47_semantic_correct": 667,
+    "b83_semantic_correct": 676,
+    "b47_factually_correct": 798,
+    "b83_factually_correct": 808,
+    "b47_complete": 1092,
+    "b83_complete": 1096,
+    "semantic_gains": 25,
+    "semantic_losses": 16,
+    "semantic_net": 9,
+    "route_counts": {
+      "b47_default": 1309,
+      "b82_calculation": 187,
+      "b47_invalid_b82": 18
+    }
+  },
+  "limitations": [
+    "The routing rule was identified using complete1514 error analysis and needs confirmation on a new untouched evaluation set.",
+    "Frozen evaluation reuses the original Qwen3.5-27B judgment for the selected unchanged B47 or B82 answer."
+  ],
+  "artifacts": {
+    "live_runner": "systems/b83_guarded_router/run_guarded_agent.py",
+    "policy": "systems/b83_guarded_router/policy.py",
+    "frozen_builder": "systems/b83_guarded_router/build_frozen_complete1514.py",
+    "summary": "experiments/b83_guarded_router/evaluation/complete1514_frozen/SUMMARY.json",
+    "records": "experiments/b83_guarded_router/evaluation/complete1514_frozen/records",
+    "live_records": "experiments/b83_guarded_router/evaluation/complete1514_live/records",
+    "live_semantic_records": "experiments/b83_guarded_router/evaluation/complete1514_live_semantic/records",
+    "live_comparison": "experiments/b83_guarded_router/evaluation/complete1514_live/COMPARISON_WITH_B47.json"
+  },
+  "live_complete1514": {
+    "records": 1514,
+    "generation_jobs": [
+      "5731724",
+      "5731762",
+      "5731790"
+    ],
+    "judge_job": "5731827",
+    "judge": "Qwen3.5-27B",
+    "route_counts": {
+      "b47_default": 1309,
+      "b82_calculation": 187,
+      "b47_invalid_b82": 18
+    },
+    "b47": {
+      "exact_match": 0.20541611624834874,
+      "word_f1": 0.44023612717005756,
+      "semantic_correct": 667,
+      "factually_correct": 798,
+      "complete": 1092
+    },
+    "b83": {
+      "exact_match": 0.1955085865257596,
+      "word_f1": 0.43371642601218124,
+      "semantic_correct": 678,
+      "factually_correct": 810,
+      "complete": 1133
+    },
+    "paired": {
+      "semantic_correct": {
+        "gains": 68,
+        "losses": 57,
+        "ties": 1389,
+        "net": 11
+      },
+      "factually_correct": {
+        "gains": 76,
+        "losses": 64,
+        "ties": 1374,
+        "net": 12
+      },
+      "complete": {
+        "gains": 77,
+        "losses": 36,
+        "ties": 1401,
+        "net": 41
+      }
+    },
+    "conclusion": "B83 exceeds B47 on semantic correctness, factual correctness, and completeness; exact match and word F1 are lower."
+  }
+}

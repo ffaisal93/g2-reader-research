@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/e4_answer_route.pdf}
+\caption{\texttt{E4}: Answer-route policy adaptation. (a) Offline training pairs one feature vector per question with five action utilities and selects a tree on calibration questions. (b) Online execution uses retrieval features directly and calls \texttt{E3} only when a rule or action requires it. At each decision node, a feature value is compared with its learned cutoff to choose the next branch. The reached leaf selects one of the five available routes. Any previously computed \texttt{E3} result is reused. Indigo marks trained policy components.}
+\label{fig:answer-route}
+\end{figure*}

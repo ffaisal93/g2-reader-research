@@ -1,0 +1,27 @@
+{
+  "unix": 1793524271.0484385,
+  "frozen_code": {
+    "systems/b293_late_source_comparison/serve.py": "93953abd713e095a2a80b44419651959f8d730d485fde59d4418f5c315455d09",
+    "systems/b293_late_source_comparison/run.py": "47669ebfbe407de5fd612210f5690b4ec8c7d841629dd906e8f1ecf3227a4e0e",
+    "systems/b292_trained_source_critic/core.py": "7637d4c4b87011e21cbea05089dac061acd667ef8f68172d527290bfaed58624",
+    "systems/b276_unanchored_cached_choice/run.py": "b2fdf6defdfc7b28141827d09de47bec140f4b9b2fe3f2c7c32bb0c6e374317a",
+    "systems/b277_cached_source_fusion/run.py": "1079a4c253ce902b9bd5bdde11d8388a2a96449adbf2562b5dc43ab249494b85",
+    "systems/b138_state_aware_cascade/runner.py": "e4d1bdabae955d61516459297e821df9fdb4228386293472ff7b97406ad0991a",
+    "experiments/b293_late_source_comparison/frozen/gemma4_e4b.json": "e9e7478fc693d9b8a714abb4544c3d6d51bef19acd7ddea2b6fae9cbb9037a04"
+  },
+  "cases": "All64 source-disjoint internal development-check questions; hash-ordered before timing. Eight distinct selection-half warmups, one per worker, both modes.",
+  "schedule": "Two8-GPU jobs, four two-resident-reader workers each. Counterbalanced reference/adaptive execution order.",
+  "reference": "J concurrent with SEARCH then LOCATE then GROUND; SOLVE waits for J and GROUND. Adapter disabled. No source snapshot or critics.",
+  "adaptive": "J concurrent SEARCH, retained source snapshot before any assistant token. Conditional source critics/J/T exits; gated planning only if necessary. Late comparison only observed proposals.",
+  "metrics": "Measured sum of actual CUDA event intervals, including snapshot and critic cache copies; measured wall makespan includes background SEARCH. Cold model loading and warmup excluded. Not energy, device allocation cost or continuous-batching throughput.",
+  "parity": "Executed QA answers byte-identical to corresponding frozen controls, critic probabilities within1e-5; checks read old outputs only after online execution.",
+  "no_online_teacher": true,
+  "new_weights": false,
+  "post_execution_assertion_amendment": {
+    "unix": 1793524343.119384,
+    "earlier_sha256": "93953abd713e095a2a80b44419651959f8d730d485fde59d4418f5c315455d09",
+    "current_sha256": "62e81dd3dee6a71c109fd6058358960c5bbeef77693b44438c367e94e8b97b4b",
+    "change": "Additional post-execution byte checks compare all four actual reference planning outputs and J to stored controls. No QA, score, routing, schedule or measurement path changed. Report rechecks these fields on every output regardless of worker version.",
+    "measured_records_existing_at_amendment": 0
+  }
+}

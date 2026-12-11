@@ -1,0 +1,8 @@
+{
+  "retired_unix": 1793484814.4576204,
+  "reason": "One-epoch shared semantic comparator loses factual quality on Qwen3 and all three primary metrics on Qwen3.5 at its fixed zero boundary.",
+  "confirmation_not_used": true,
+  "do_not_scale_this_fixed_policy": true,
+  "training_finished": true,
+  "checkpoint_retained_for_audit": true
+}

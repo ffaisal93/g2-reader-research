@@ -1,0 +1,8 @@
+{
+  "status": "training/validation-only feasibility test; no test submitted",
+  "data": "same384fit86calibration, same labels, same26 candidate heads/stage",
+  "single_change": "calibration accepts only fully correct,factual,complete drafts under both rubrics, not wrong-but-tied drafts",
+  "all_prior73_and81_test_labels_excluded_from_fit_and_calibration": true,
+  "new_confirmation_needed_if_validation_passes": true,
+  "created_unix": 1793418376.3466136
+}

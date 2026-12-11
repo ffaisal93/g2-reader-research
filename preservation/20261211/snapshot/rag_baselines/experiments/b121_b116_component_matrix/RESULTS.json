@@ -1,0 +1,1223 @@
+{
+  "questions": 2271,
+  "status": "complete",
+  "arms": {
+    "q3_direct_base_b82_base": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 994,
+            "percent": 43.77
+          },
+          "factually_correct": {
+            "count": 1163,
+            "percent": 51.21
+          },
+          "complete": {
+            "count": 1625,
+            "percent": 71.55
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 689,
+            "percent": 45.51
+          },
+          "factually_correct": {
+            "count": 769,
+            "percent": 50.79
+          },
+          "complete": {
+            "count": 1170,
+            "percent": 77.28
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 305,
+            "percent": 40.29
+          },
+          "factually_correct": {
+            "count": 394,
+            "percent": 52.05
+          },
+          "complete": {
+            "count": 455,
+            "percent": 60.11
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 171,
+            "percent": 48.86
+          },
+          "factually_correct": {
+            "count": 208,
+            "percent": 59.43
+          },
+          "complete": {
+            "count": 250,
+            "percent": 71.43
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 116,
+            "percent": 30.77
+          },
+          "factually_correct": {
+            "count": 143,
+            "percent": 37.93
+          },
+          "complete": {
+            "count": 243,
+            "percent": 64.46
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 134,
+            "percent": 32.92
+          },
+          "factually_correct": {
+            "count": 186,
+            "percent": 45.7
+          },
+          "complete": {
+            "count": 205,
+            "percent": 50.37
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 292,
+            "percent": 52.99
+          },
+          "factually_correct": {
+            "count": 323,
+            "percent": 58.62
+          },
+          "complete": {
+            "count": 427,
+            "percent": 77.5
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 281,
+            "percent": 47.95
+          },
+          "factually_correct": {
+            "count": 303,
+            "percent": 51.71
+          },
+          "complete": {
+            "count": 500,
+            "percent": 85.32
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2232,
+          "length": 39
+        },
+        "mean_completion_tokens": 56.884632320563625
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        },
+        "factually_correct": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        },
+        "complete": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        }
+      }
+    },
+    "q3_direct_b47_b82_base": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 971,
+            "percent": 42.76
+          },
+          "factually_correct": {
+            "count": 1192,
+            "percent": 52.49
+          },
+          "complete": {
+            "count": 1573,
+            "percent": 69.26
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 699,
+            "percent": 46.17
+          },
+          "factually_correct": {
+            "count": 793,
+            "percent": 52.38
+          },
+          "complete": {
+            "count": 1173,
+            "percent": 77.48
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 272,
+            "percent": 35.93
+          },
+          "factually_correct": {
+            "count": 399,
+            "percent": 52.71
+          },
+          "complete": {
+            "count": 400,
+            "percent": 52.84
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 162,
+            "percent": 46.29
+          },
+          "factually_correct": {
+            "count": 203,
+            "percent": 58.0
+          },
+          "complete": {
+            "count": 234,
+            "percent": 66.86
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 119,
+            "percent": 31.56
+          },
+          "factually_correct": {
+            "count": 158,
+            "percent": 41.91
+          },
+          "complete": {
+            "count": 231,
+            "percent": 61.27
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 110,
+            "percent": 27.03
+          },
+          "factually_correct": {
+            "count": 196,
+            "percent": 48.16
+          },
+          "complete": {
+            "count": 166,
+            "percent": 40.79
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 286,
+            "percent": 51.91
+          },
+          "factually_correct": {
+            "count": 319,
+            "percent": 57.89
+          },
+          "complete": {
+            "count": 446,
+            "percent": 80.94
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 294,
+            "percent": 50.17
+          },
+          "factually_correct": {
+            "count": 316,
+            "percent": 53.92
+          },
+          "complete": {
+            "count": 496,
+            "percent": 84.64
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2258,
+          "length": 13
+        },
+        "mean_completion_tokens": 40.29194187582563
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 147,
+          "harms": 170,
+          "net": -23
+        },
+        "factually_correct": {
+          "repairs": 185,
+          "harms": 156,
+          "net": 29
+        },
+        "complete": {
+          "repairs": 151,
+          "harms": 203,
+          "net": -52
+        }
+      }
+    },
+    "q3_direct_base_b82_trained": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 906,
+            "percent": 39.89
+          },
+          "factually_correct": {
+            "count": 1139,
+            "percent": 50.15
+          },
+          "complete": {
+            "count": 1491,
+            "percent": 65.65
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 647,
+            "percent": 42.73
+          },
+          "factually_correct": {
+            "count": 753,
+            "percent": 49.74
+          },
+          "complete": {
+            "count": 1102,
+            "percent": 72.79
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 259,
+            "percent": 34.21
+          },
+          "factually_correct": {
+            "count": 386,
+            "percent": 50.99
+          },
+          "complete": {
+            "count": 389,
+            "percent": 51.39
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 162,
+            "percent": 46.29
+          },
+          "factually_correct": {
+            "count": 201,
+            "percent": 57.43
+          },
+          "complete": {
+            "count": 237,
+            "percent": 67.71
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 104,
+            "percent": 27.59
+          },
+          "factually_correct": {
+            "count": 150,
+            "percent": 39.79
+          },
+          "complete": {
+            "count": 210,
+            "percent": 55.7
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 97,
+            "percent": 23.83
+          },
+          "factually_correct": {
+            "count": 185,
+            "percent": 45.45
+          },
+          "complete": {
+            "count": 152,
+            "percent": 37.35
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 293,
+            "percent": 53.18
+          },
+          "factually_correct": {
+            "count": 323,
+            "percent": 58.62
+          },
+          "complete": {
+            "count": 427,
+            "percent": 77.5
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 250,
+            "percent": 42.66
+          },
+          "factually_correct": {
+            "count": 280,
+            "percent": 47.78
+          },
+          "complete": {
+            "count": 465,
+            "percent": 79.35
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2209,
+          "length": 62
+        },
+        "mean_completion_tokens": 58.99251431087627
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 162,
+          "harms": 250,
+          "net": -88
+        },
+        "factually_correct": {
+          "repairs": 224,
+          "harms": 248,
+          "net": -24
+        },
+        "complete": {
+          "repairs": 155,
+          "harms": 289,
+          "net": -134
+        }
+      }
+    },
+    "q3_direct_b47_b82_trained": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 895,
+            "percent": 39.41
+          },
+          "factually_correct": {
+            "count": 1178,
+            "percent": 51.87
+          },
+          "complete": {
+            "count": 1475,
+            "percent": 64.95
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 649,
+            "percent": 42.87
+          },
+          "factually_correct": {
+            "count": 769,
+            "percent": 50.79
+          },
+          "complete": {
+            "count": 1118,
+            "percent": 73.84
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 246,
+            "percent": 32.5
+          },
+          "factually_correct": {
+            "count": 409,
+            "percent": 54.03
+          },
+          "complete": {
+            "count": 357,
+            "percent": 47.16
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 156,
+            "percent": 44.57
+          },
+          "factually_correct": {
+            "count": 212,
+            "percent": 60.57
+          },
+          "complete": {
+            "count": 227,
+            "percent": 64.86
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 105,
+            "percent": 27.85
+          },
+          "factually_correct": {
+            "count": 151,
+            "percent": 40.05
+          },
+          "complete": {
+            "count": 213,
+            "percent": 56.5
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 90,
+            "percent": 22.11
+          },
+          "factually_correct": {
+            "count": 197,
+            "percent": 48.4
+          },
+          "complete": {
+            "count": 130,
+            "percent": 31.94
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 266,
+            "percent": 48.28
+          },
+          "factually_correct": {
+            "count": 312,
+            "percent": 56.62
+          },
+          "complete": {
+            "count": 425,
+            "percent": 77.13
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 278,
+            "percent": 47.44
+          },
+          "factually_correct": {
+            "count": 306,
+            "percent": 52.22
+          },
+          "complete": {
+            "count": 480,
+            "percent": 81.91
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2254,
+          "length": 17
+        },
+        "mean_completion_tokens": 40.48084544253633
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 212,
+          "harms": 311,
+          "net": -99
+        },
+        "factually_correct": {
+          "repairs": 308,
+          "harms": 293,
+          "net": 15
+        },
+        "complete": {
+          "repairs": 174,
+          "harms": 324,
+          "net": -150
+        }
+      }
+    },
+    "q35_direct_base_b82_base": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 1146,
+            "percent": 50.46
+          },
+          "factually_correct": {
+            "count": 1324,
+            "percent": 58.3
+          },
+          "complete": {
+            "count": 1714,
+            "percent": 75.47
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 812,
+            "percent": 53.63
+          },
+          "factually_correct": {
+            "count": 907,
+            "percent": 59.91
+          },
+          "complete": {
+            "count": 1220,
+            "percent": 80.58
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 334,
+            "percent": 44.12
+          },
+          "factually_correct": {
+            "count": 417,
+            "percent": 55.09
+          },
+          "complete": {
+            "count": 494,
+            "percent": 65.26
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 185,
+            "percent": 52.86
+          },
+          "factually_correct": {
+            "count": 216,
+            "percent": 61.71
+          },
+          "complete": {
+            "count": 257,
+            "percent": 73.43
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 136,
+            "percent": 36.07
+          },
+          "factually_correct": {
+            "count": 172,
+            "percent": 45.62
+          },
+          "complete": {
+            "count": 247,
+            "percent": 65.52
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 149,
+            "percent": 36.61
+          },
+          "factually_correct": {
+            "count": 201,
+            "percent": 49.39
+          },
+          "complete": {
+            "count": 237,
+            "percent": 58.23
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 339,
+            "percent": 61.52
+          },
+          "factually_correct": {
+            "count": 381,
+            "percent": 69.15
+          },
+          "complete": {
+            "count": 449,
+            "percent": 81.49
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 337,
+            "percent": 57.51
+          },
+          "factually_correct": {
+            "count": 354,
+            "percent": 60.41
+          },
+          "complete": {
+            "count": 524,
+            "percent": 89.42
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2229,
+          "length": 35,
+          "abort": 7
+        },
+        "mean_completion_tokens": 64.33905768383971
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        },
+        "factually_correct": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        },
+        "complete": {
+          "repairs": 0,
+          "harms": 0,
+          "net": 0
+        }
+      }
+    },
+    "q35_direct_b47_b82_base": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 1098,
+            "percent": 48.35
+          },
+          "factually_correct": {
+            "count": 1271,
+            "percent": 55.97
+          },
+          "complete": {
+            "count": 1732,
+            "percent": 76.27
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 752,
+            "percent": 49.67
+          },
+          "factually_correct": {
+            "count": 838,
+            "percent": 55.35
+          },
+          "complete": {
+            "count": 1244,
+            "percent": 82.17
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 346,
+            "percent": 45.71
+          },
+          "factually_correct": {
+            "count": 433,
+            "percent": 57.2
+          },
+          "complete": {
+            "count": 488,
+            "percent": 64.46
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 185,
+            "percent": 52.86
+          },
+          "factually_correct": {
+            "count": 220,
+            "percent": 62.86
+          },
+          "complete": {
+            "count": 255,
+            "percent": 72.86
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 134,
+            "percent": 35.54
+          },
+          "factually_correct": {
+            "count": 170,
+            "percent": 45.09
+          },
+          "complete": {
+            "count": 252,
+            "percent": 66.84
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 161,
+            "percent": 39.56
+          },
+          "factually_correct": {
+            "count": 213,
+            "percent": 52.33
+          },
+          "complete": {
+            "count": 233,
+            "percent": 57.25
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 285,
+            "percent": 51.72
+          },
+          "factually_correct": {
+            "count": 319,
+            "percent": 57.89
+          },
+          "complete": {
+            "count": 460,
+            "percent": 83.48
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 333,
+            "percent": 56.83
+          },
+          "factually_correct": {
+            "count": 349,
+            "percent": 59.56
+          },
+          "complete": {
+            "count": 532,
+            "percent": 90.78
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 2250,
+          "length": 21
+        },
+        "mean_completion_tokens": 55.402025539409955
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 213,
+          "harms": 261,
+          "net": -48
+        },
+        "factually_correct": {
+          "repairs": 228,
+          "harms": 281,
+          "net": -53
+        },
+        "complete": {
+          "repairs": 197,
+          "harms": 179,
+          "net": 18
+        }
+      }
+    },
+    "q35_direct_base_b82_trained": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 944,
+            "percent": 41.57
+          },
+          "factually_correct": {
+            "count": 1340,
+            "percent": 59.0
+          },
+          "complete": {
+            "count": 1363,
+            "percent": 60.02
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 664,
+            "percent": 43.86
+          },
+          "factually_correct": {
+            "count": 911,
+            "percent": 60.17
+          },
+          "complete": {
+            "count": 968,
+            "percent": 63.94
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 280,
+            "percent": 36.99
+          },
+          "factually_correct": {
+            "count": 429,
+            "percent": 56.67
+          },
+          "complete": {
+            "count": 395,
+            "percent": 52.18
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 162,
+            "percent": 46.29
+          },
+          "factually_correct": {
+            "count": 216,
+            "percent": 61.71
+          },
+          "complete": {
+            "count": 216,
+            "percent": 61.71
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 109,
+            "percent": 28.91
+          },
+          "factually_correct": {
+            "count": 209,
+            "percent": 55.44
+          },
+          "complete": {
+            "count": 166,
+            "percent": 44.03
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 118,
+            "percent": 28.99
+          },
+          "factually_correct": {
+            "count": 213,
+            "percent": 52.33
+          },
+          "complete": {
+            "count": 179,
+            "percent": 43.98
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 317,
+            "percent": 57.53
+          },
+          "factually_correct": {
+            "count": 370,
+            "percent": 67.15
+          },
+          "complete": {
+            "count": 406,
+            "percent": 73.68
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 238,
+            "percent": 40.61
+          },
+          "factually_correct": {
+            "count": 332,
+            "percent": 56.66
+          },
+          "complete": {
+            "count": 396,
+            "percent": 67.58
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "stop": 1851,
+          "length": 420
+        },
+        "mean_completion_tokens": 117.21224130339057
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 131,
+          "harms": 333,
+          "net": -202
+        },
+        "factually_correct": {
+          "repairs": 252,
+          "harms": 236,
+          "net": 16
+        },
+        "complete": {
+          "repairs": 86,
+          "harms": 437,
+          "net": -351
+        }
+      }
+    },
+    "q35_direct_b47_b82_trained": {
+      "predictions": 2271,
+      "judgments": 2271,
+      "scopes": {
+        "full2271": {
+          "n": 2271,
+          "correct": {
+            "count": 992,
+            "percent": 43.68
+          },
+          "factually_correct": {
+            "count": 1302,
+            "percent": 57.33
+          },
+          "complete": {
+            "count": 1507,
+            "percent": 66.36
+          }
+        },
+        "original1514": {
+          "n": 1514,
+          "correct": {
+            "count": 702,
+            "percent": 46.37
+          },
+          "factually_correct": {
+            "count": 859,
+            "percent": 56.74
+          },
+          "complete": {
+            "count": 1095,
+            "percent": 72.32
+          }
+        },
+        "new757": {
+          "n": 757,
+          "correct": {
+            "count": 290,
+            "percent": 38.31
+          },
+          "factually_correct": {
+            "count": 443,
+            "percent": 58.52
+          },
+          "complete": {
+            "count": 412,
+            "percent": 54.43
+          }
+        }
+      },
+      "by_dataset": {
+        "feta_tab": {
+          "n": 350,
+          "correct": {
+            "count": 175,
+            "percent": 50.0
+          },
+          "factually_correct": {
+            "count": 231,
+            "percent": 66.0
+          },
+          "complete": {
+            "count": 240,
+            "percent": 68.57
+          }
+        },
+        "paper_tab": {
+          "n": 377,
+          "correct": {
+            "count": 117,
+            "percent": 31.03
+          },
+          "factually_correct": {
+            "count": 186,
+            "percent": 49.34
+          },
+          "complete": {
+            "count": 196,
+            "percent": 51.99
+          }
+        },
+        "scigraphqa": {
+          "n": 407,
+          "correct": {
+            "count": 115,
+            "percent": 28.26
+          },
+          "factually_correct": {
+            "count": 212,
+            "percent": 52.09
+          },
+          "complete": {
+            "count": 172,
+            "percent": 42.26
+          }
+        },
+        "slidevqa": {
+          "n": 551,
+          "correct": {
+            "count": 309,
+            "percent": 56.08
+          },
+          "factually_correct": {
+            "count": 349,
+            "percent": 63.34
+          },
+          "complete": {
+            "count": 443,
+            "percent": 80.4
+          }
+        },
+        "spiqa": {
+          "n": 586,
+          "correct": {
+            "count": 276,
+            "percent": 47.1
+          },
+          "factually_correct": {
+            "count": 324,
+            "percent": 55.29
+          },
+          "complete": {
+            "count": 456,
+            "percent": 77.82
+          }
+        }
+      },
+      "final_solver_generation": {
+        "finish_reasons": {
+          "length": 256,
+          "stop": 2015
+        },
+        "mean_completion_tokens": 87.16820783795684
+      },
+      "vs_same_family_base_base": {
+        "correct": {
+          "repairs": 215,
+          "harms": 369,
+          "net": -154
+        },
+        "factually_correct": {
+          "repairs": 288,
+          "harms": 310,
+          "net": -22
+        },
+        "complete": {
+          "repairs": 174,
+          "harms": 381,
+          "net": -207
+        }
+      }
+    }
+  }
+}

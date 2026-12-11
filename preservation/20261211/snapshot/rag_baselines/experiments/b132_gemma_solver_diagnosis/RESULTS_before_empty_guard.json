@@ -1,0 +1,498 @@
+{
+  "status": "complete",
+  "questions_per_model": 200,
+  "results": {
+    "gemma3_4b": {
+      "base": {
+        "n": 200,
+        "correct": {
+          "count": 42,
+          "percent": 21.0
+        },
+        "factually_correct": {
+          "count": 66,
+          "percent": 33.0
+        },
+        "complete": {
+          "count": 79,
+          "percent": 39.5
+        },
+        "average": 31.166666666666668
+      },
+      "b116_visual": {
+        "n": 200,
+        "correct": {
+          "count": 44,
+          "percent": 22.0
+        },
+        "factually_correct": {
+          "count": 74,
+          "percent": 37.0
+        },
+        "complete": {
+          "count": 82,
+          "percent": 41.0
+        },
+        "average": 33.333333333333336
+      },
+      "b116_text": {
+        "n": 200,
+        "correct": {
+          "count": 43,
+          "percent": 21.5
+        },
+        "factually_correct": {
+          "count": 69,
+          "percent": 34.5
+        },
+        "complete": {
+          "count": 83,
+          "percent": 41.5
+        },
+        "average": 32.5
+      },
+      "visdom": {
+        "n": 200,
+        "correct": {
+          "count": 50,
+          "percent": 25.0
+        },
+        "factually_correct": {
+          "count": 70,
+          "percent": 35.0
+        },
+        "complete": {
+          "count": 99,
+          "percent": 49.5
+        },
+        "average": 36.5
+      },
+      "policy_only": {
+        "n": 200,
+        "correct": {
+          "count": 45,
+          "percent": 22.5
+        },
+        "factually_correct": {
+          "count": 73,
+          "percent": 36.5
+        },
+        "complete": {
+          "count": 82,
+          "percent": 41.0
+        },
+        "average": 33.333333333333336,
+        "paired_vs_b116_text": {
+          "correct": {
+            "repairs": 3,
+            "harms": 1
+          },
+          "factually_correct": {
+            "repairs": 6,
+            "harms": 2
+          },
+          "complete": {
+            "repairs": 2,
+            "harms": 3
+          }
+        }
+      },
+      "visual_priority": {
+        "n": 200,
+        "correct": {
+          "count": 48,
+          "percent": 24.0
+        },
+        "factually_correct": {
+          "count": 81,
+          "percent": 40.5
+        },
+        "complete": {
+          "count": 83,
+          "percent": 41.5
+        },
+        "average": 35.333333333333336,
+        "paired_vs_b116_text": {
+          "correct": {
+            "repairs": 7,
+            "harms": 2
+          },
+          "factually_correct": {
+            "repairs": 14,
+            "harms": 2
+          },
+          "complete": {
+            "repairs": 6,
+            "harms": 6
+          }
+        }
+      },
+      "fusion_visual_only": {
+        "n": 200,
+        "correct": {
+          "count": 43,
+          "percent": 21.5
+        },
+        "factually_correct": {
+          "count": 63,
+          "percent": 31.5
+        },
+        "complete": {
+          "count": 94,
+          "percent": 47.0
+        },
+        "average": 33.333333333333336,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 4,
+            "harms": 11
+          },
+          "factually_correct": {
+            "repairs": 5,
+            "harms": 12
+          },
+          "complete": {
+            "repairs": 9,
+            "harms": 14
+          }
+        }
+      },
+      "fusion_text_only": {
+        "n": 200,
+        "correct": {
+          "count": 33,
+          "percent": 16.5
+        },
+        "factually_correct": {
+          "count": 53,
+          "percent": 26.5
+        },
+        "complete": {
+          "count": 55,
+          "percent": 27.5
+        },
+        "average": 23.5,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 12,
+            "harms": 29
+          },
+          "factually_correct": {
+            "repairs": 20,
+            "harms": 37
+          },
+          "complete": {
+            "repairs": 9,
+            "harms": 53
+          }
+        }
+      },
+      "reader_visual_answer": {
+        "n": 200,
+        "correct": {
+          "count": 42,
+          "percent": 21.0
+        },
+        "factually_correct": {
+          "count": 64,
+          "percent": 32.0
+        },
+        "complete": {
+          "count": 75,
+          "percent": 37.5
+        },
+        "average": 30.166666666666668,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 14,
+            "harms": 22
+          },
+          "factually_correct": {
+            "repairs": 17,
+            "harms": 23
+          },
+          "complete": {
+            "repairs": 11,
+            "harms": 35
+          }
+        }
+      },
+      "reader_text_answer": {
+        "n": 200,
+        "correct": {
+          "count": 43,
+          "percent": 21.5
+        },
+        "factually_correct": {
+          "count": 49,
+          "percent": 24.5
+        },
+        "complete": {
+          "count": 47,
+          "percent": 23.5
+        },
+        "average": 23.166666666666668,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 23,
+            "harms": 30
+          },
+          "factually_correct": {
+            "repairs": 20,
+            "harms": 41
+          },
+          "complete": {
+            "repairs": 17,
+            "harms": 69
+          }
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "base": {
+        "n": 200,
+        "correct": {
+          "count": 58,
+          "percent": 29.0
+        },
+        "factually_correct": {
+          "count": 104,
+          "percent": 52.0
+        },
+        "complete": {
+          "count": 94,
+          "percent": 47.0
+        },
+        "average": 42.666666666666664
+      },
+      "b116_visual": {
+        "n": 200,
+        "correct": {
+          "count": 62,
+          "percent": 31.0
+        },
+        "factually_correct": {
+          "count": 111,
+          "percent": 55.5
+        },
+        "complete": {
+          "count": 100,
+          "percent": 50.0
+        },
+        "average": 45.5
+      },
+      "b116_text": {
+        "n": 200,
+        "correct": {
+          "count": 76,
+          "percent": 38.0
+        },
+        "factually_correct": {
+          "count": 121,
+          "percent": 60.5
+        },
+        "complete": {
+          "count": 113,
+          "percent": 56.5
+        },
+        "average": 51.666666666666664
+      },
+      "visdom": {
+        "n": 200,
+        "correct": {
+          "count": 93,
+          "percent": 46.5
+        },
+        "factually_correct": {
+          "count": 130,
+          "percent": 65.0
+        },
+        "complete": {
+          "count": 120,
+          "percent": 60.0
+        },
+        "average": 57.166666666666664
+      },
+      "policy_only": {
+        "n": 200,
+        "correct": {
+          "count": 79,
+          "percent": 39.5
+        },
+        "factually_correct": {
+          "count": 132,
+          "percent": 66.0
+        },
+        "complete": {
+          "count": 113,
+          "percent": 56.5
+        },
+        "average": 54.0,
+        "paired_vs_b116_text": {
+          "correct": {
+            "repairs": 7,
+            "harms": 4
+          },
+          "factually_correct": {
+            "repairs": 15,
+            "harms": 4
+          },
+          "complete": {
+            "repairs": 7,
+            "harms": 7
+          }
+        }
+      },
+      "visual_priority": {
+        "n": 200,
+        "correct": {
+          "count": 74,
+          "percent": 37.0
+        },
+        "factually_correct": {
+          "count": 117,
+          "percent": 58.5
+        },
+        "complete": {
+          "count": 108,
+          "percent": 54.0
+        },
+        "average": 49.833333333333336,
+        "paired_vs_b116_text": {
+          "correct": {
+            "repairs": 11,
+            "harms": 13
+          },
+          "factually_correct": {
+            "repairs": 10,
+            "harms": 14
+          },
+          "complete": {
+            "repairs": 11,
+            "harms": 16
+          }
+        }
+      },
+      "fusion_visual_only": {
+        "n": 200,
+        "correct": {
+          "count": 70,
+          "percent": 35.0
+        },
+        "factually_correct": {
+          "count": 111,
+          "percent": 55.5
+        },
+        "complete": {
+          "count": 93,
+          "percent": 46.5
+        },
+        "average": 45.666666666666664,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 2,
+            "harms": 25
+          },
+          "factually_correct": {
+            "repairs": 11,
+            "harms": 30
+          },
+          "complete": {
+            "repairs": 2,
+            "harms": 29
+          }
+        }
+      },
+      "fusion_text_only": {
+        "n": 200,
+        "correct": {
+          "count": 69,
+          "percent": 34.5
+        },
+        "factually_correct": {
+          "count": 124,
+          "percent": 62.0
+        },
+        "complete": {
+          "count": 82,
+          "percent": 41.0
+        },
+        "average": 45.833333333333336,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 5,
+            "harms": 29
+          },
+          "factually_correct": {
+            "repairs": 23,
+            "harms": 29
+          },
+          "complete": {
+            "repairs": 4,
+            "harms": 42
+          }
+        }
+      },
+      "reader_visual_answer": {
+        "n": 200,
+        "correct": {
+          "count": 75,
+          "percent": 37.5
+        },
+        "factually_correct": {
+          "count": 103,
+          "percent": 51.5
+        },
+        "complete": {
+          "count": 92,
+          "percent": 46.0
+        },
+        "average": 45.0,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 15,
+            "harms": 33
+          },
+          "factually_correct": {
+            "repairs": 15,
+            "harms": 42
+          },
+          "complete": {
+            "repairs": 11,
+            "harms": 39
+          }
+        }
+      },
+      "reader_text_answer": {
+        "n": 200,
+        "correct": {
+          "count": 57,
+          "percent": 28.5
+        },
+        "factually_correct": {
+          "count": 90,
+          "percent": 45.0
+        },
+        "complete": {
+          "count": 61,
+          "percent": 30.5
+        },
+        "average": 34.666666666666664,
+        "paired_vs_visdom": {
+          "correct": {
+            "repairs": 14,
+            "harms": 50
+          },
+          "factually_correct": {
+            "repairs": 13,
+            "harms": 53
+          },
+          "complete": {
+            "repairs": 10,
+            "harms": 69
+          }
+        }
+      }
+    }
+  }
+}

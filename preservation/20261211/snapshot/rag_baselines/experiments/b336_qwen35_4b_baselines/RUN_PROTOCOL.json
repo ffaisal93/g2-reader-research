@@ -1,0 +1,24 @@
+{
+  "model": "Qwen3.5-4B",
+  "methods": [
+    "visual_rag",
+    "text_rag",
+    "visdom",
+    "dr_v",
+    "dr_vt"
+  ],
+  "questions": 2271,
+  "input_sha256": "5d114d158d7a9321b9dcd0ef667098e1e171caa3286db00231ddbc46c104b8a2",
+  "source_protocol": "B334 BGE@7 plus B331 visual controls",
+  "retrieval": "Same fixed 5 images and original-question BGE@7 text; DR-VT uses own Search with same question pool and BGE index.",
+  "no_training": true,
+  "no_teacher_online": true,
+  "thinking": false,
+  "generator_gpus_per_worker": 1,
+  "workers_per_node": 8,
+  "hardware_note": "8 active one-GPU workers per node, as in the 4B G2 run; B334 used four workers plus resident checker allocations.",
+  "gpus_per_job": 8,
+  "gpu_job_limit_global": 25,
+  "learned_E3_E4": "Pending separate model-specific training; do not reuse 2B checker or policy.",
+  "grade_shards": 8
+}

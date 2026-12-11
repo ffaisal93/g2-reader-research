@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Reader & Strict & Factual & Complete & Avg3 & Mean s & Empty\\
+\midrule
+Qwen3-VL-2B & 26.07 & 37.87 & 37.82 & 33.92 & 72.01 & 117\\
+Qwen3.5-2B & 20.48 & 33.38 & 29.46 & 27.77 & 313.12 & 1\\
+Gemma-4-E4B & 49.71 & 63.50 & 63.94 & 59.05 & 175.03 & 0\\
+\bottomrule\end{tabular}
+\caption{Constrained local-reader G$^2$-Reader adaptation, reported separately because method fidelity remains provisional. Each reader builds its own graphs. All 2,271 outputs are graded, including empty outputs. Online time includes graph loading and retrieval; offline graph construction and model loading are excluded. The context and retrieval restrictions in Section~\ref{sec:g2} prevent interpreting these as a reproduction of the published method.}
+\label{tab:g2}
+\end{table*}

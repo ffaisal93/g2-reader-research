@@ -1,0 +1,15 @@
+{
+  "change": "Calibrate to the actual aggregate quality objective, rather than forbidding every individually harmful exit. This changes development policy selection, not the final held-out success criterion.",
+  "candidates": [
+    "Untrained same-family base policy",
+    "Paired-repair LoRA policy, identical training protocol across families"
+  ],
+  "threshold_objective": "Maximize predicted solver GPU saved minus classifier overhead subject to nonnegative aggregate delta in strict/factual/complete on source-disjoint calibration.",
+  "runtime": "After existing notes, one same-family text-only classification forward; keep draft or execute unchanged solver. No online27B.",
+  "actual_calibration_questions": 86,
+  "native_confirmation_questions": 200,
+  "native_confirmation_answers_generated": false,
+  "max_simultaneous_user_jobs": 20,
+  "source": "b153_paired_repair_value",
+  "no_claim_of_statistical_risk_guarantee": true
+}

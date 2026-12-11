@@ -1,0 +1,103 @@
+{
+  "unix": 1793524170.0970025,
+  "scope": "Five selected development cases; not an exhaustive or prevalence audit. Original primary labels retained unchanged.",
+  "cases": [
+    {
+      "id": "ne2_472cb3bdeef501d22a4c6041",
+      "finding": "Primary factuality false positive: selected answer calls publisher-level annotation audience-based crowdsource. Visible Table 1 assigns audience-based to publisher-level and crowdsource to article-level. OCR concatenates adjacent cells.",
+      "source": "experiments/b156_native_source_clean_policy/assets/all/1908.02322/page_0001.png",
+      "primary_selected": [
+        1,
+        1,
+        1
+      ],
+      "manual_selected": [
+        0,
+        0,
+        1
+      ],
+      "strict_note": "Source-binding assertion is wrong despite the reference being only Yes."
+    },
+    {
+      "id": "chart_train_c3347de0b783ac56e3ce0277",
+      "finding": "Selected answer correctly counts four countries; World is an aggregate, not a fifth country. Joint/refined incorrectly count it.",
+      "source": "experiments/b270_human_chart_training/images/96088636003197.png",
+      "selected_gain_source_verified": true
+    },
+    {
+      "id": "chart_train_2bebbe34204b287bf038bcac",
+      "finding": "Selected France is supported by 2016 France category and Global Partner segment 10. Joint/refined incorrectly claim data absent.",
+      "source": "experiments/b270_human_chart_training/images/multi_col_20418.png",
+      "selected_gain_source_verified": true
+    },
+    {
+      "id": "ne2_42855af1cb335df7b122a746",
+      "finding": "Visible Table3 split4 has baseline11.6mm and mixture11.4mm. Selected answer repairs J's wrong baseline11.4, but does not explicitly compute0.2mm requested difference. Factuality gain supported, strict/completeness failure retained.",
+      "source": "experiments/b156_native_source_clean_policy/assets/all/2003.04583/page_0006.png",
+      "selected_factual_gain_source_verified": true
+    },
+    {
+      "id": "ne2_3143c83e357d03cb0024c23c",
+      "finding": "Primary false negative: rationale claims source language not explicitly named, yet candidate explicitly says all tweets from the English datasets were translated into Spanish. Supplied1805.10824chunk3 states that fact; extra languages from other retrieved papers in J/R are not this paper's sources.",
+      "source_chunk": "all::1805.10824::chunk-3",
+      "source_passage": "Since the present study focuses on Spanish tweets, all tweets from the English datasets were translated into Spanish.",
+      "primary_selected": [
+        0,
+        1,
+        0
+      ],
+      "manual_selected": [
+        1,
+        1,
+        1
+      ],
+      "primary_rationale": "Candidate describes translation direction but fails to explicitly name the source language."
+    }
+  ],
+  "sensitivity_only_one_found_label_corrected": {
+    "primary_counts": [
+      31,
+      36,
+      47
+    ],
+    "adjusted_counts": [
+      30,
+      35,
+      47
+    ],
+    "joint_primary_counts": [
+      27,
+      32,
+      46
+    ],
+    "full_primary_counts": [
+      23,
+      30,
+      45
+    ],
+    "not_an_exhaustive_corrected_evaluation": true
+  },
+  "sensitivity_both_found_labels_corrected": {
+    "primary_counts": [
+      31,
+      36,
+      47
+    ],
+    "adjusted_counts": [
+      31,
+      35,
+      48
+    ],
+    "joint_primary_counts": [
+      27,
+      32,
+      46
+    ],
+    "full_primary_counts": [
+      23,
+      30,
+      45
+    ],
+    "not_an_exhaustive_corrected_evaluation": true
+  }
+}

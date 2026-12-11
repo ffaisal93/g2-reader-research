@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "system": "B105 prompt-only B82-VT Qwen3-2B",
+  "full2271": {
+    "questions": 2271,
+    "exact_count": 268,
+    "word_f1": 0.3990033880415897,
+    "official_literal_f1": 0.37354862806950623,
+    "strict_count": 1082,
+    "factual_count": 1264,
+    "complete_count": 1644,
+    "empty_answers": 0
+  },
+  "original1514": {
+    "questions": 1514,
+    "exact_count": 266,
+    "word_f1": 0.4061441648424756,
+    "official_literal_f1": 0.37094964867284513,
+    "strict_count": 751,
+    "factual_count": 836,
+    "complete_count": 1197,
+    "empty_answers": 0
+  }
+}

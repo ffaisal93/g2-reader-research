@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\method}{\textsc{Draft-Refine}}
+\newcommand{\drv}{\textsc{DR-V}}
+\newcommand{\drvt}{\textsc{DR-VT}}
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+\usepackage{xcolor}
+\newcommand{\zffcomment}[1]{{\color{red}\bfseries[Comment: #1]}}
+% \title{A Study on Better Utilization of Small-Model Strengths for Document Question Answering...a }
+\title{Towards a methodology on overcoming the weakness of small multimodal models in Document Question Answering}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\section{Introduction}
+
+Organizations handling sensitive documents need question-answering systems that can run within their own computing environments. Some require air-gapped operation, with no connection to external networks. Local deployment allows document content to be processed without sending it to an external service~\citep{kulmatycski2025eicassistant}. Small multimodal models, which can read both text and images, offer a practical option when local memory and computing resources are limited~\citep{bai2025qwen3vl}. However, using a smaller model does not by itself make the complete answering procedure efficient or reliable. The steps assigned to that model also matter.
+
+In document question answering, retrieval-augmented generation (RAG) first selects relevant material from the document collection and supplies it to a model to generate an answer~\citep{lewis2020rag}. The form of this evidence matters. Scientific papers and technical reports contain facts in text, tables, charts and figures, and converting everything to text can lose visual relationships. Systems can therefore retrieve page images alongside extracted text to retain information such as chart labels and table structure~\citep{faysse2025colpali}. Our focus is what happens after retrieval: how should a small model use the supplied evidence to produce a correct and complete answer?
+
+The simplest procedure is \emph{direct answering}, where one model call receives the question and retrieved text, page images or both. An existing system for answering questions across visually rich documents, VisDoM, uses separate text-based and image-based answering processes. It then combines their responses into a final answer, a step called modality fusion~\citep{suri-etal-2025-visdom}. A further option is \emph{planning}, which divides answering into narrower tasks performed through separate model calls. For example, one call can select relevant pages, another can extract facts and a final call can assemble the answer. G$^2$-Reader, a graph-based document QA system, organizes this process using two graph data structures: a Content Graph that links document elements and a Planning Graph that connects smaller questions and their dependencies~\citep{du2026g2reader}.
+
+Choosing among these procedures requires understanding where small models need help and where additional steps may introduce errors. We examine three connected challenges. First, direct answering can be incomplete even when the supplied evidence contains the required facts. Prior work shows that a language model can answer individual questions correctly yet fail to combine those facts into an overall answer~\citep{press2023compositionality}. Second, additional steps can introduce errors as well as improvements. An incorrect evidence note can affect later reasoning, and a revision may replace a correct answer with an incorrect one~\citep{shridhar-etal-2024-art}. Sensitivity to instruction formatting adds further uncertainty~\citep{sclar2024formatting}. Third, models differ in their ability to interpret images and reason about their contents~\citep{liu2023mmbench}. A procedure that emphasizes image-derived answers may therefore suit a different model from one that relies more on extracted text. These observations motivate testing the complete procedure for each generator rather than assuming that more planning will help.
+
+Previous work addresses strategy selection and revision. Adaptive-RAG selects answering strategies according to question complexity~\citep{jeong-etal-2024-adaptive}, while ART decides when to refine and compares original and revised answers~\citep{shridhar-etal-2024-art}. Our focus is how these decisions should account for retrieved text and images and for the generator's measured performance. This matters for local deployment because repeatedly invoking a small model can still make answering slow. Additional steps must justify their time through better answers, and the deployed procedure must work without sending documents to a stronger external model.
+
+We therefore introduce a new RAG answering procedure, \texttt{Draft-Refine}, which keeps an initial answer available while planned evidence collection supplies facts for correction and completion. We then make refinement selective through a trained answer checker and learn model-specific rules for selecting among available answering procedures. The checker uses the supplied documents to assess candidate answers, while the route policy learns from how well each generator performs and how long each procedure takes. A locally run stronger model assesses training answers before deployment; it is not required during answering. This progression connects three decisions: how to improve an answer, whether further refinement is needed and which procedure suits the generator's observed strengths.
+
+Our contributions are:
+\begin{enumerate}
+\item We introduce Draft-Refine, which combines an initial answer with planned evidence collection and guided revision. Its revision instruction asks the model to correct errors and complete missing parts while preserving supported information.
+\item We develop two lightweight training stages while keeping the generator's original weights fixed. An answer checker learns to rank candidate answers against document evidence and helps decide whether refinement is needed. A separate decision tree selects among answering procedures using measured answer quality and generation time for each generator.
+\item We evaluate five Qwen and Gemma models on all 2,271 VisDoMBench questions using shared question-specific document pools. We compare answer quality, online response time and generation calls against direct answering, modality fusion and graph-guided planning. Supporting experiments examine whether direct-answer fine-tuning improves the complete answering procedure.
+\end{enumerate}
+
+
+\bibliography{references}
+\end{document}

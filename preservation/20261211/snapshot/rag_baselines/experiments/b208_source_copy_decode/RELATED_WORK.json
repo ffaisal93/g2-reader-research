@@ -1,0 +1,29 @@
+{
+  "checked_unix": 1793487458.4422767,
+  "sources": [
+    {
+      "url": "https://github.com/apoorvumang/prompt-lookup-decoding",
+      "role": "Original input-ngram proposal method; prior work, not our novelty."
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/assisted_decoding",
+      "role": "Official target-model verification and lookup-decoding API."
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.04487",
+      "role": "LLMA: prior referenced-span drafting and target verification; our prototype is an application/compatibility experiment, not a claim to invent this method."
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.08223",
+      "role": "Speculative RAG: relevant draft-then-verify architecture; unlike it, this token-copy test adds no auxiliary online language model."
+    }
+  ],
+  "local_compatibility": {
+    "q35_recurrent_cache_is_not_directly_croppable": true,
+    "required": "Restore recurrent state and replay accepted prefix after rejection, or implement model-specific rollback; never silently use standard cache cropping.",
+    "native_q35_mtp_checkpoint_weights_present": true,
+    "current_hf_q35_model_ignores_mtp_weights": true
+  },
+  "hypothesis": "Reuse existing draft, grounded notes, source-page OCR and FIT-only role boilerplate as proposals; target reader remains the verifier. First replay opportunities, then actual cache/parity/timing test.",
+  "rechecked_unix": 1793488883.0298784
+}

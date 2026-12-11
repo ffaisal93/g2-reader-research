@@ -1,0 +1,93 @@
+{
+  "status": "PASS_FULL_COMPLETE1514",
+  "name": "B83 Qwen3.5-2B live guarded router",
+  "selected_bank": "lr5e5",
+  "direct_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/outputs/delta16_base/b47/raw_merged",
+  "specialist_root": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/merged_models/lr5e5",
+  "policy": "systems/b83_guarded_router/policy.py",
+  "route_counts": {
+    "direct_default": 1309,
+    "b82_calculation": 199,
+    "direct_invalid_b82": 6
+  },
+  "complete1514": {
+    "questions": 1514,
+    "exact_match_count": 219,
+    "exact_match_rate": 0.14464993394980186,
+    "word_f1": 0.33538782170537457,
+    "strict_count": 734,
+    "strict_rate": 0.4848084544253633,
+    "factual_count": 838,
+    "factual_rate": 0.5535006605019815,
+    "complete_count": 1144,
+    "complete_rate": 0.7556142668428005,
+    "by_dataset": {
+      "paper_tab": {
+        "questions": 377,
+        "exact_match_count": 12,
+        "exact_match_rate": 0.03183023872679045,
+        "word_f1": 0.23756034558472147,
+        "strict_count": 122,
+        "strict_rate": 0.32360742705570295,
+        "factual_count": 171,
+        "factual_rate": 0.4535809018567639,
+        "complete_count": 209,
+        "complete_rate": 0.5543766578249337
+      },
+      "slidevqa": {
+        "questions": 551,
+        "exact_match_count": 162,
+        "exact_match_rate": 0.294010889292196,
+        "word_f1": 0.4032836407229442,
+        "strict_count": 295,
+        "strict_rate": 0.5353901996370236,
+        "factual_count": 329,
+        "factual_rate": 0.5970961887477314,
+        "complete_count": 440,
+        "complete_rate": 0.7985480943738656
+      },
+      "spiqa": {
+        "questions": 586,
+        "exact_match_count": 45,
+        "exact_match_rate": 0.07679180887372014,
+        "word_f1": 0.3344840029661346,
+        "strict_count": 317,
+        "strict_rate": 0.5409556313993175,
+        "factual_count": 338,
+        "factual_rate": 0.5767918088737202,
+        "complete_count": 495,
+        "complete_rate": 0.8447098976109215
+      }
+    }
+  },
+  "comparison_direct_q35": {
+    "questions": 1514,
+    "strict": {
+      "q35_b83_only": 144,
+      "baseline_only": 112,
+      "net": 32,
+      "rate_difference_points": 2.1136063408190227,
+      "mcnemar_exact_two_sided_p": 0.052471673332143066
+    },
+    "factual": {
+      "q35_b83_only": 163,
+      "baseline_only": 118,
+      "net": 45,
+      "rate_difference_points": 2.97225891677675,
+      "mcnemar_exact_two_sided_p": 0.008552468514409488
+    },
+    "complete": {
+      "q35_b83_only": 121,
+      "baseline_only": 104,
+      "net": 17,
+      "rate_difference_points": 1.1228533685601056,
+      "mcnemar_exact_two_sided_p": 0.28609877375780046
+    }
+  },
+  "artifacts": {
+    "report": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/FULL_EVAL_REPORT.json",
+    "predictions": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/evaluation/complete1514/lr5e5/b83/records",
+    "judgments": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/evaluation/complete1514/lr5e5/judgments"
+  },
+  "home_storage_used": false
+}

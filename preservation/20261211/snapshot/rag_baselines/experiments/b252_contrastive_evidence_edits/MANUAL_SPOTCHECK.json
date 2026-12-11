@@ -1,0 +1,14 @@
+{
+  "seed_uid": "0ae0a1d4ff8c84380b1e6a5e64755e14c66ec839bbf63cfb91f3b6aef7ee9ce8",
+  "question": "How does the proposed method compare to the baseline method in terms of accuracy?",
+  "image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2101.02381/page_0006.png",
+  "image_sha256": "ab173aabe36ae854b46ea73c26121ea70013ba767d485f9f62293bac0c9e30ac",
+  "inspected_with_local_image_view": true,
+  "findings": [
+    "Table3 top-left: Proposed method63.4; Baseline58.9.",
+    "Replacing63.4 with60.9 incorrectly takes the BAGEM w/o GCO row.",
+    "Replacing58.9 with61.8 incorrectly takes the Boundary Augmented row."
+  ],
+  "edits_spotchecked": 2,
+  "entire_dataset_manually_validated": false
+}

@@ -1,0 +1,38 @@
+{
+  "families": {
+    "q3": {
+      "cases": 8,
+      "all_answer_parity": true,
+      "measured": {
+        "gpu_seconds": {
+          "normal_mean": 15.723256940841674,
+          "graph_mean": 14.683431560516357,
+          "saving_percent": 6.613295096795979
+        },
+        "sequential_response_seconds": {
+          "normal_mean": 17.50468554724648,
+          "graph_mean": 16.466992507732357,
+          "saving_percent": 5.928087292475559
+        }
+      }
+    },
+    "q35": {
+      "cases": 8,
+      "all_answer_parity": true,
+      "measured": {
+        "gpu_seconds": {
+          "normal_mean": 23.76595226669312,
+          "graph_mean": 15.441151405334473,
+          "saving_percent": 35.02826551168946
+        },
+        "sequential_response_seconds": {
+          "normal_mean": 25.30033033338259,
+          "graph_mean": 16.984150185002363,
+          "saving_percent": 32.86984809604411
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "actual_parallel_deployment_not_tested": true
+}

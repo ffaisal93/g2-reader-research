@@ -1,0 +1,59 @@
+\begin{table*}[p]
+\centering\scriptsize
+\begin{tabular}{llrrrr}
+\toprule
+Generator & Method & Strict & Factual & Complete & Avg3\\
+\midrule
+Qwen3-VL-2B & Visual RAG & 35.89 & 49.23 & 58.04 & 47.72\\
+Qwen3-VL-2B & Textual RAG & 35.89 & 45.05 & 60.59 & 47.17\\
+Qwen3-VL-2B & Joint RAG & 38.88 & 47.69 & 65.48 & 50.68\\
+Qwen3-VL-2B & Modality fusion & 45.18 & 56.63 & 65.74 & 55.85\\
+Qwen3-VL-2B & G$^2$-Reader & 28.75 & 39.94 & 39.85 & 36.18\\
+Qwen3-VL-2B & DR-V & 43.81 & 50.46 & 72.52 & 55.60\\
+Qwen3-VL-2B & DR-VT & 44.78 & 51.34 & 75.61 & 57.24\\
+Qwen3-VL-2B & Check-and-Refine & 47.73 & 55.22 & 76.62 & 59.86\\
+Qwen3-VL-2B & Adaptive-Refine & 47.86 & 55.35 & 76.40 & 59.87\\
+\midrule
+Qwen3.5-2B & Visual RAG & 47.56 & 58.48 & 66.80 & 57.61\\
+Qwen3.5-2B & Textual RAG & 31.70 & 44.65 & 52.80 & 43.05\\
+Qwen3.5-2B & Joint RAG & 45.75 & 53.06 & 72.39 & 57.07\\
+Qwen3.5-2B & Modality fusion & 48.66 & 55.61 & 66.93 & 57.07\\
+Qwen3.5-2B & G$^2$-Reader & 19.99 & 33.86 & 27.79 & 27.21\\
+Qwen3.5-2B & DR-V & 49.76 & 57.02 & 75.43 & 60.74\\
+Qwen3.5-2B & DR-VT & 50.42 & 56.89 & 75.83 & 61.05\\
+Qwen3.5-2B & Check-and-Refine & 51.65 & 58.04 & 78.51 & 62.73\\
+Qwen3.5-2B & Adaptive-Refine & 52.00 & 58.26 & 78.29 & 62.85\\
+\midrule
+Qwen3.5-4B & Visual RAG & 52.62 & 70.41 & 65.65 & 62.89\\
+Qwen3.5-4B & Textual RAG & 43.86 & 57.16 & 63.36 & 54.79\\
+Qwen3.5-4B & Joint RAG & 62.40 & 68.69 & 83.05 & 71.38\\
+Qwen3.5-4B & Modality fusion & 64.07 & 71.07 & 79.61 & 71.58\\
+Qwen3.5-4B & G$^2$-Reader & 49.85 & 58.74 & 63.58 & 57.39\\
+Qwen3.5-4B & DR-V & 58.39 & 68.43 & 75.47 & 67.43\\
+Qwen3.5-4B & DR-VT & 62.35 & 69.53 & 81.42 & 71.10\\
+Qwen3.5-4B & Check-and-Refine & 63.41 & 70.28 & 82.96 & 72.21\\
+Qwen3.5-4B & Adaptive-Refine & 63.41 & 70.28 & 82.96 & 72.21\\
+\midrule
+Gemma-4-E4B & Visual RAG & 29.46 & 50.73 & 48.97 & 43.05\\
+Gemma-4-E4B & Textual RAG & 38.75 & 63.41 & 52.40 & 51.52\\
+Gemma-4-E4B & Joint RAG & 47.38 & 64.69 & 65.04 & 59.03\\
+Gemma-4-E4B & Modality fusion & 52.53 & 66.75 & 69.22 & 62.84\\
+Gemma-4-E4B & G$^2$-Reader & 49.19 & 63.98 & 64.24 & 59.14\\
+Gemma-4-E4B & DR-V & 30.43 & 52.93 & 48.48 & 43.95\\
+Gemma-4-E4B & DR-VT & 40.69 & 57.77 & 60.68 & 53.05\\
+Gemma-4-E4B & Check-and-Refine & 50.20 & 67.55 & 65.79 & 61.18\\
+Gemma-4-E4B & Adaptive-Refine & 54.60 & 68.08 & 71.20 & 64.63\\
+\midrule
+Qwen3-VL-32B & Visual RAG & 55.44 & 73.01 & 67.33 & 65.26\\
+Qwen3-VL-32B & Textual RAG & 52.66 & 62.22 & 72.17 & 62.35\\
+Qwen3-VL-32B & Joint RAG & 68.60 & 74.20 & 86.83 & 76.54\\
+Qwen3-VL-32B & Modality fusion & 67.64 & 74.28 & 80.67 & 74.20\\
+Qwen3-VL-32B & G$^2$-Reader & 61.82 & 68.47 & 78.16 & 69.48\\
+Qwen3-VL-32B & DR-V & 66.97 & 72.26 & 86.44 & 75.22\\
+Qwen3-VL-32B & DR-VT & 69.79 & 73.89 & 90.09 & 77.92\\
+Qwen3-VL-32B & Check-and-Refine & 69.09 & 74.50 & 87.14 & 76.91\\
+Qwen3-VL-32B & Adaptive-Refine & 69.00 & 74.28 & 87.05 & 76.78\\
+\bottomrule\end{tabular}
+\caption{Full-benchmark strict correctness, judged factuality, completeness and their mean, using the same selected runs as Table~\ref{tab:current}.}
+\label{tab:main-rubric}
+\end{table*}

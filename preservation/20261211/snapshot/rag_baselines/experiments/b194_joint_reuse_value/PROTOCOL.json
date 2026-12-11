@@ -1,0 +1,20 @@
+{
+  "timestamp": 1793480595.9557197,
+  "hypothesis": "Reuse the strong aligned joint draft in four-role visual refinement, with no second direct draft or textual answer. Learn its signed incremental value using the same group-CV and per-metric calibration rule as the original joint-first controller.",
+  "pilot": "B192 FIT32 only; strict gain one case each, q35 completeness loss was wrong unsupported answer becoming abstention, not loss of a correct draft fact. Scores not changed.",
+  "fit_questions_each": 512,
+  "calibration_questions_each": 128,
+  "confirmation_quality_inspected": false,
+  "teacher_offline_only": true,
+  "same_questions_algorithm_and_role_prompts_both_models": true,
+  "head_grid": "Ridge alpha1/10/100; uncertainty/support/statePCA32; paper-group5fold MSE",
+  "calibration": "Minimize forecast cost subject to every quality component within1pp of both joint and always-refine controls, and >=5% GPU/latency saving vs always-refine. Otherwise mark infeasible and retain always-refine.",
+  "reuse": "All existing joint states; Qwen3.5 SEARCH/LOCATE/GROUND exact32-of32 pilot parity; no new gold-conditioned inference.",
+  "code_sha256": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/workflow.py": "54db48b6d44ae03f1c4a557494b536195f294e4b3abe6ce4ac56712953ae8e35",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/collect.py": "f74eef2310c1dd49e9c144f1dfbded75b817e8d9da44c1b23526b40a89ad0639",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/grade.py": "4650596cc50448c41a10c2e6f978e6df5b3f14709515375805dc96033032fb0c",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/train.py": "d37a0622e15cbc03c70fee355a9da9b878319afaae7acd9c8940a225d3d72649"
+  },
+  "initial_calibration_rule_superseded_by": "STRONG_CONTROL_AMENDMENT.json"
+}

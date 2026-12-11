@@ -1,0 +1,9 @@
+{
+  "training_only": true,
+  "confirmation_used": false,
+  "matched_same_teacher_prompt": true,
+  "known_training_targets_offline_only": true,
+  "inputs": "Same128 hard FIT cases from B237; existing draft/ground note with or without the identical five retrieved policy_chunks already available to the joint reader.",
+  "no_new_retrieval_or_teacher_online": true,
+  "purpose": "Distinguish missing compressed visual facts from facts available in existing raw retrieved text before more editor training."
+}

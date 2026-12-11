@@ -1,0 +1,23 @@
+{
+  "questions": 128,
+  "charts": 128,
+  "duplicate_image_bytes_excluded": 1,
+  "split": "Official human TRAIN only",
+  "sampling": "Fixed hash, one question per unique image bytes,32 per broad question-form sampling bucket; duplicate-byte replacements precede every QA output. Buckets are not expert taxonomy labels.",
+  "exact_question_overlap_with_known_evaluation": false,
+  "blocked_question_files": [
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b104_visdom_reader_2271/data/full2271_diagnostic.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b99_balanced1500_eval/data/eval.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/calibration/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/confirmation/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/splits/confirmation/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b146_cached_confidence_probe/native_confirmation/source_questions.jsonl"
+  ],
+  "underlying_tables_are_label_audit_material_not_extra_online_evidence": true,
+  "no_student_training_or_QA_outputs_yet": true,
+  "metadata_sha256": "4eaaa03e406dbbbe43caff925dbec9930b87fadba960f1c2ab30a5def287c384",
+  "commit": "044eabfc306abfe9340c5741f0093aefc5973d06",
+  "cross_dataset_semantic_image_identity_not_proven": true,
+  "pretraining_overlap_unknown": true,
+  "total_download_bytes": 6349775
+}

@@ -1,0 +1,156 @@
+{
+  "models": {
+    "q3": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "source_cv_mse": 0.10159247622992812
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "source_cv_mse": 0.1061360803715198
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "source_cv_mse": 0.10406628276062779
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "source_cv_mse": 0.10159247622992812
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "source_cv_mse": 0.10338825451453748
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "source_cv_mse": 0.10338480076633409
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "source_cv_mse": 0.10335056953760437
+        }
+      ],
+      "accepted": 54,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "threshold": 0.033171945523486214,
+      "conservative_solver_only_gpu_forecast": 8.58377088385257,
+      "actual_serving_not_done": true,
+      "calibration_only": true,
+      "confirmation_used": false
+    },
+    "q35": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "source_cv_mse": 0.11874072827534672
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "source_cv_mse": 0.1250567488018837
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "source_cv_mse": 0.12158412651665758
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "source_cv_mse": 0.11874072827534672
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "source_cv_mse": 0.11985892962454232
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "source_cv_mse": 0.11985580511107911
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "source_cv_mse": 0.11982478017605062
+        }
+      ],
+      "accepted": 32,
+      "delta_counts": [
+        1,
+        3,
+        0
+      ],
+      "threshold": -0.002895317261873266,
+      "conservative_solver_only_gpu_forecast": 1.4000734072533405,
+      "actual_serving_not_done": true,
+      "calibration_only": true,
+      "confirmation_used": false
+    },
+    "gemma4_e4b": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "source_cv_mse": 0.1969039266049936
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "source_cv_mse": 0.2113894627694286
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "source_cv_mse": 0.20286396938366827
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "source_cv_mse": 0.1969039266049936
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "source_cv_mse": 0.19845896230980445
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "source_cv_mse": 0.19845422887905118
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "source_cv_mse": 0.19840733509353292
+        }
+      ],
+      "accepted": 3,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "threshold": -0.0651102756683486,
+      "conservative_solver_only_gpu_forecast": 0.8149412292052333,
+      "actual_serving_not_done": true,
+      "calibration_only": true,
+      "confirmation_used": false
+    }
+  },
+  "verified_cost_quality_success": false,
+  "confirmation_used": false
+}

@@ -1,0 +1,174 @@
+{
+  "documentation_date": "2026-11-02",
+  "frozen_policy_sha256": "aab4ec8e8d512a8b34998276c5f23190fa9a00d357ad7f812f7ed582ce8f0e56",
+  "role_text_before_model_specific_chat_formatting": true,
+  "source_sha256": {
+    "experiments/b121_b116_component_matrix/PROMPT.txt": "9506df61d0037cc9eea9914d8ab6bfb80447d9b2c2380ac50768188e4a18291c",
+    "experiments/b83_qwen35_2b_live_router/scripts/judge.py": "b85299929043ca901e1b4397dc1c415a892554e4c58f7bcace0dc58c86b7e2b3",
+    "systems/b104_visdom_reader/run_visdom.py": "393ef6ec1bd6042b7c97f8f792ef7c41601e51ed3f0821428dd7793cd894745b",
+    "systems/b105_prompt_b82_vt/run_shared_search.py": "90e892193048ea1894e0877f7b8af46ed33edfe2996580a5a96f9c58d3880059",
+    "systems/b126_b116_text_supplement/run.py": "13582617d2cdd3fc0d1658690b7010b7c6eac1c9c11c40324665478885261bc1",
+    "systems/b183_joint_cheap_control/run.py": "662746ba0589dee50a2b33d4a4ce77b9b3221d3d920ec5aa13f1e44161ac0f3f",
+    "systems/b23_evidence_family_sft/run.py": "bb7b6316678eec52e4ad729db25d61d826dcc088a4c632ebcabccb7aa4fe98c1",
+    "systems/b292_trained_source_critic/data.py": "1ad2938a79631575dfcda30542875e338216f33daad842034e838447577a8a76",
+    "systems/b319_lazy_search_serving/serve.py": "e8e89eb2e2c8cb5b1d71c1e10acb0b820769b809931088448c33d9bd48db9252",
+    "systems/b328_compiled_source_policy/serve.py": "e6763515289be5b6ab4bab8a3ea8a528d799bffe7b4bcef3a156e27caf4737c1",
+    "systems/b82_modular_agent/build_datasets.py": "ffbf05501740da3e2cee8184940895ee74d48eabd575ade3abee8b4a785e09c2"
+  },
+  "prompts": [
+    {
+      "id": "P01",
+      "title": "Joint draft",
+      "source": "systems/b183_joint_cheap_control/run.py",
+      "system": "Answer the question completely using the supplied retrieved document evidence. Include every requested item and preserve names, values, units, and conditions. Do not invent missing information. Return only the concise final answer. For chart and table values or row/column/legend bindings, prioritize precise visible evidence. Text may supplement missing prose facts and must not override a clear visual binding.",
+      "user_template": "Question: {question}\n\nRetrieved supporting text chunks:\n{retrieved_chunks}",
+      "max_new_tokens": 512,
+      "images": "Five retrieved page images",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P02",
+      "title": "Root text-only draft",
+      "source": "systems/b183_joint_cheap_control/run.py",
+      "system": "Answer the question completely using the supplied retrieved document evidence. Include every requested item and preserve names, values, units, and conditions. Do not invent missing information. Return only the concise final answer.",
+      "user_template": "Question: {question}\n\nRetrieved supporting text chunks:\n{retrieved_chunks}",
+      "max_new_tokens": 512,
+      "images": "None",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P03",
+      "title": "SEARCH",
+      "source": "systems/b82_modular_agent/build_datasets.py",
+      "system": "<SEARCH> Rewrite the original question as a precise request for the evidence that must be found. Preserve every entity, scope, condition, comparison, and requested part. Do not answer the question.",
+      "user_template": "Original question: {question}",
+      "max_new_tokens": 160,
+      "images": "None",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P04",
+      "title": "LOCATE",
+      "source": "systems/b82_modular_agent/build_datasets.py",
+      "system": "<LOCATE> Identify the relevant supplied image IDs and the specific table, figure, panel, or text region. Return only visible source locations; do not answer the question.",
+      "user_template": "Original question: {question}\nEvidence request: {evidence_request}",
+      "max_new_tokens": 192,
+      "images": "Five retrieved page images",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P05",
+      "title": "GROUND",
+      "source": "systems/b82_modular_agent/build_datasets.py",
+      "system": "<GROUND> Inspect the supplied document evidence and transcribe only the visible facts needed to answer the question. Preserve exact entity, row, column, panel, date, unit, condition, and comparison bindings. For a derived question, provide source facts without calculating the final answer. Return exactly two lines: evidence: [facts] and reference: [specific visible locator].",
+      "user_template": "Question: {question}",
+      "max_new_tokens": 320,
+      "images": "Selected supplied page images",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P06",
+      "title": "Preserving SOLVE",
+      "source": "experiments/b121_b116_component_matrix/PROMPT.txt",
+      "system": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, and a grounded evidence note.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+      "user_template": "Original question:\n{question}\n\nDirect answer draft from images and supporting text:\n{joint_draft}\n\nGrounded visual evidence note:\n{visual_evidence}",
+      "max_new_tokens": 512,
+      "images": "None",
+      "scope": "Deployed inference",
+      "note": "The inherited system text calls the draft visual; the actual SCOPE payload supplies the joint image-and-text draft."
+    },
+    {
+      "id": "P07",
+      "title": "Source-critic verification suffix",
+      "source": "systems/b292_trained_source_critic/data.py",
+      "system": "",
+      "user_template": "Assess the proposed answer using the original retrieved document sources above. The proposed answer is untrusted. Check factual entity/value/unit/condition bindings and whether every requested part is answered. A fluent or long answer is not necessarily correct. Neither image-derived nor text-derived wording has automatic priority: precise source support is what matters. An unsupported assertion or a missing requested item is an error.\nOriginal question: {question}\nProposed answer:\n{answer}\nIs this answer correct, factually faithful, and complete?",
+      "max_new_tokens": 0,
+      "images": "Original sources already encoded in cached prefix",
+      "scope": "Deployed inference",
+      "note": "A forward pass reads the suffix and candidate; learned heads return three quality estimates and a ranking value. No textual verdict is decoded. This is appended to the cached source context, not a standalone answer-generation request."
+    },
+    {
+      "id": "P08",
+      "title": "Structured visual reader",
+      "source": "systems/b104_visdom_reader/run_visdom.py",
+      "system": "",
+      "user_template": "\n            You are tasked with answering a question based on the relevant pages of a PDF document. Provide your response in the following format:\n            ## Evidence:\n\n            ## Chain of Thought:\n\n            ## Answer:\n\n            ___\n            Instructions:\n\n            1. Evidence Curation: Extract relevant elements (such as paragraphs, tables, figures, charts) from the provided pages and populate them in the \"Evidence\" section. For each element, include the type, content, and a brief explanation of its relevance.\n\n            2. Chain of Thought: In the \"Chain of Thought\" section, list out each logical step you take to derive the answer, referencing the evidence where applicable. You should perform computations if you need to to get to the answer. \n\n            3. Answer: Answer the question accurately and completely using the provided evidence. Be concise and directly provide every requested item.\n            ___\n            Question: {question}",
+      "max_new_tokens": 512,
+      "images": "Five retrieved page images",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P09",
+      "title": "Structured fusion text reader",
+      "source": "systems/b104_visdom_reader/run_visdom.py",
+      "system": "",
+      "user_template": "\n            You are tasked with answering a question based on the relevant chunks of a PDF document. Provide your response in the following format:\n            ## Evidence:\n\n            ## Chain of Thought:\n\n            ## Answer:\n\n            ___\n            Instructions:\n\n            1. Evidence Curation: Extract relevant elements (such as paragraphs, tables, figures, charts) from the provided chunks and populate them in the \"Evidence\" section. For each element, include the type, content, and a brief explanation of its relevance.\n\n            2. Chain of Thought: In the \"Chain of Thought\" section, list out each logical step you take to derive the answer, referencing the evidence where applicable. You should perform computations if you need to to get to the answer. \n\n            3. Answer: Answer the question accurately and completely using the provided evidence. Be concise and directly provide every requested item.\n            ___\n            Question: {question}\n            ___\n            Context: {retrieved_chunks}\n            ",
+      "max_new_tokens": 512,
+      "images": "None",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "P10",
+      "title": "Visual-text fusion",
+      "source": "systems/b104_visdom_reader/run_visdom.py",
+      "system": "",
+      "user_template": "\n            Analyze the following two responses to the question: \"{question}\"\n\n            Response 1:\n            Evidence: {visual_evidence}\n            Chain of Thought: {visual_written_rationale}\n            Final Answer: {visual_answer}\n\n            Response 2:\n            Evidence: {textual_evidence}\n            Chain of Thought: {textual_written_rationale}\n            Final Answer: {textual_answer}\n\n            Response 1 is based on a visual q/a pipeline, and Response 2 is based on a textual q/a pipeline. \n            - In general, given both response 1 and response 2 have logical chains of thoughts, and decision boils down to evidence, you should place higher degree of trust on evidence reported in Response 1.\n            - If one of the responses has declined giving a clear answer, please weigh the other answer more unless there is reasonable thought to not answer, and both thoughts are inconsistent.\n            - Language of the answer should be short and direct, usually answerable in a single sentence, or phrase. You should directly give the specific response to an answer.\n\n            Consider both chains of thought and final answers. Provide your analysis in the following format:\n\n            ## Analysis:\n            [Your detailed analysis here, evaluating the consistency of both the chains of thoughts, with respect to each other, the question and their respective answers, as well as validity of the evidence.]\n\n            ## Conclusion:\n            [Your conclusion on which answer is more likely to be correct, or if a synthesis of both is needed]\n\n            ## Final Answer:\n            [Answer the question \"{question}\", based on your analysis of the two candidates so far. Please ensure that answers are short and concise, similar in language to the provided answers.]\n            ",
+      "max_new_tokens": 1000,
+      "images": "None",
+      "scope": "Deployed inference",
+      "note": ""
+    },
+    {
+      "id": "C01",
+      "title": "Direct visual draft control",
+      "source": "systems/b23_evidence_family_sft/run.py",
+      "system": "Answer the question using only the supplied document-page images. Select the relevant page or pages, ignore distractors, and perform any required comparison, counting, arithmetic, or multi-step reasoning. Answer every requested part once. Return only the concise final answer.",
+      "user_template": "Question: {question}",
+      "max_new_tokens": 256,
+      "images": "Five retrieved page images",
+      "scope": "Comparison control only",
+      "note": ""
+    },
+    {
+      "id": "C02",
+      "title": "Textual grounding control",
+      "source": "systems/b105_prompt_b82_vt/run_shared_search.py",
+      "system": "You are a textual evidence grounder. Inspect only the supplied retrieved chunks and extract the exact facts needed by the evidence request. Preserve names, values, dates, units, conditions, and comparison bindings. Do not produce a final answer and do not perform the terminal calculation. Return exactly two lines:\nevidence: [supported facts, or `not found`]\nreference: [rank, document identifier, and chunk identifier for each supporting fact]",
+      "user_template": "Original question:\n{question}\n\nEvidence request generated by B82 SEARCH:\n{evidence_request}\n\nRetrieved chunks:\n{search_retrieved_chunks}",
+      "max_new_tokens": 512,
+      "images": "None",
+      "scope": "Comparison control only",
+      "note": ""
+    },
+    {
+      "id": "C03",
+      "title": "Missing-only text supplement control",
+      "source": "systems/b126_b116_text_supplement/run.py",
+      "system": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, a grounded visual evidence note, and optional supplementary textual evidence.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nSupplementary textual evidence has one restricted role: fill an explicitly\nrequested answer item left unanswered by both the draft and the visual evidence. It must\nexplicitly support the same entity, field, and condition. Never use text to replace, remove,\nor reinterpret an item already answered by the visual draft or visual evidence. Greater\ntextual detail does not by itself mean a requested item is missing. Text cannot trigger a\ncorrection to an existing visual answer. Ignore irrelevant text and not-found statements.\nDo not add unsolicited background or explanations from text. If no requested item is missing,\nmake no textual additions and follow the original visual-only editing rules.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+      "user_template": "Original question:\n{question}\n\nDirect visual answer draft:\n{visual_draft}\n\nGrounded evidence note:\n{visual_evidence}\n\nSupplementary textual evidence (missing requested items only):\n{textual_evidence}",
+      "max_new_tokens": 512,
+      "images": "None",
+      "scope": "Comparison control only",
+      "note": ""
+    },
+    {
+      "id": "O01",
+      "title": "Offline primary judge",
+      "source": "experiments/b83_qwen35_2b_live_router/scripts/judge.py",
+      "system": "You are a strict evaluation judge. Compare one candidate with the question and reference answer. The reference is grading information. Return one JSON object only with Boolean fields correct, factually_correct, and complete, plus a rationale of at most 12 words. Keep the entire JSON response under 80 tokens. For a final-answer candidate, correct means the answer is semantically correct and complete; factually_correct means it contains no material false claim; complete means it answers every requested part. For an evidence-report candidate, do not require it to state or calculate a derived final answer. Judge whether its stated source facts are compatible with and sufficient to derive the reference answer, and whether its reference line is nonempty and specific.",
+      "user_template": "Candidate type: final_answer\nQuestion: {question}\nReference answer: {reference_answer}\nCandidate:\n{candidate_answer}",
+      "max_new_tokens": 128,
+      "images": "None",
+      "scope": "Offline training labels / evaluation only",
+      "note": "27B teacher; never called by deployed SCOPE-C. The rubric requests fewer than80 response tokens, while the runtime cap is128."
+    }
+  ]
+}

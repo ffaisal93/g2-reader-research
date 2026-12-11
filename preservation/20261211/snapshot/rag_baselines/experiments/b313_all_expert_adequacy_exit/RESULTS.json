@@ -1,0 +1,6042 @@
+{
+  "models": {
+    "q3": {
+      "chosen": {
+        "threshold": 0.23677458825955366,
+        "counts": [
+          55,
+          72,
+          94
+        ],
+        "avg3_floor": true,
+        "every_metric_floor": true,
+        "token_budget": true,
+        "qualifies": true,
+        "expansions": 45,
+        "generated_tokens": 59529
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            55,
+            72,
+            94
+          ],
+          "controls": {
+            "joint": [
+              45,
+              62,
+              82
+            ],
+            "text": [
+              32,
+              43,
+              82
+            ],
+            "refined": [
+              47,
+              60,
+              80
+            ],
+            "fusion": [
+              50,
+              63,
+              76
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "expansions": 45,
+          "routes": [
+            65,
+            52,
+            17,
+            0
+          ],
+          "generated_tokens": 59529,
+          "reference_generated_tokens": 64595,
+          "generation_calls": 537,
+          "cached_source_passes": 311
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            32,
+            37,
+            51
+          ],
+          "controls": {
+            "joint": [
+              30,
+              34,
+              48
+            ],
+            "text": [
+              16,
+              20,
+              41
+            ],
+            "refined": [
+              32,
+              37,
+              51
+            ],
+            "fusion": [
+              31,
+              38,
+              45
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "expansions": 21,
+          "routes": [
+            36,
+            18,
+            10,
+            0
+          ],
+          "generated_tokens": 23200,
+          "reference_generated_tokens": 28304,
+          "generation_calls": 255,
+          "cached_source_passes": 147
+        }
+      },
+      "profiles": [
+        {
+          "threshold": 0.0,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 0,
+          "generated_tokens": 43659
+        },
+        {
+          "threshold": 3.4525108509315356e-10,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 1,
+          "generated_tokens": 44211
+        },
+        {
+          "threshold": 1.1317710539735035e-06,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 2,
+          "generated_tokens": 44428
+        },
+        {
+          "threshold": 1.2051548570494387e-06,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 3,
+          "generated_tokens": 44971
+        },
+        {
+          "threshold": 2.7937320387769782e-06,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 4,
+          "generated_tokens": 45496
+        },
+        {
+          "threshold": 4.677927901155238e-06,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 5,
+          "generated_tokens": 45868
+        },
+        {
+          "threshold": 5.99776395524931e-06,
+          "counts": [
+            50,
+            67,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 6,
+          "generated_tokens": 46115
+        },
+        {
+          "threshold": 9.896539006388903e-06,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 7,
+          "generated_tokens": 46642
+        },
+        {
+          "threshold": 6.921676246207416e-05,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 8,
+          "generated_tokens": 46919
+        },
+        {
+          "threshold": 7.182304398814987e-05,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 9,
+          "generated_tokens": 47838
+        },
+        {
+          "threshold": 0.0001472665326873726,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 10,
+          "generated_tokens": 48422
+        },
+        {
+          "threshold": 0.00015076304276319974,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 11,
+          "generated_tokens": 48942
+        },
+        {
+          "threshold": 0.00016183090678587326,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 12,
+          "generated_tokens": 49532
+        },
+        {
+          "threshold": 0.0002003577318016165,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 13,
+          "generated_tokens": 49866
+        },
+        {
+          "threshold": 0.0002551280021890395,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 14,
+          "generated_tokens": 49977
+        },
+        {
+          "threshold": 0.00027555225929468813,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 15,
+          "generated_tokens": 50150
+        },
+        {
+          "threshold": 0.0011509601120951235,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 16,
+          "generated_tokens": 50328
+        },
+        {
+          "threshold": 0.0013281813144114633,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 17,
+          "generated_tokens": 50558
+        },
+        {
+          "threshold": 0.0015352039242842327,
+          "counts": [
+            51,
+            68,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 18,
+          "generated_tokens": 50844
+        },
+        {
+          "threshold": 0.0023303279470265233,
+          "counts": [
+            52,
+            69,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 19,
+          "generated_tokens": 51228
+        },
+        {
+          "threshold": 0.0028274675061449477,
+          "counts": [
+            52,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 20,
+          "generated_tokens": 51348
+        },
+        {
+          "threshold": 0.0047336192142537845,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 21,
+          "generated_tokens": 51677
+        },
+        {
+          "threshold": 0.004802639473050086,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 22,
+          "generated_tokens": 51951
+        },
+        {
+          "threshold": 0.00559863503503865,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 23,
+          "generated_tokens": 52297
+        },
+        {
+          "threshold": 0.00902297024341413,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 24,
+          "generated_tokens": 52583
+        },
+        {
+          "threshold": 0.011245844278227748,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 25,
+          "generated_tokens": 52806
+        },
+        {
+          "threshold": 0.012553393958623628,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 26,
+          "generated_tokens": 53071
+        },
+        {
+          "threshold": 0.013209436801322466,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 27,
+          "generated_tokens": 53291
+        },
+        {
+          "threshold": 0.025932877536181162,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 28,
+          "generated_tokens": 53617
+        },
+        {
+          "threshold": 0.03442144280113907,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 29,
+          "generated_tokens": 54043
+        },
+        {
+          "threshold": 0.03958242048996096,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 30,
+          "generated_tokens": 54460
+        },
+        {
+          "threshold": 0.043084559055816526,
+          "counts": [
+            52,
+            69,
+            91
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 31,
+          "generated_tokens": 55089
+        },
+        {
+          "threshold": 0.055992187555248575,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 32,
+          "generated_tokens": 55212
+        },
+        {
+          "threshold": 0.05858488672242442,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 33,
+          "generated_tokens": 55576
+        },
+        {
+          "threshold": 0.11711820287327895,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 34,
+          "generated_tokens": 55882
+        },
+        {
+          "threshold": 0.12300832614650463,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 35,
+          "generated_tokens": 56223
+        },
+        {
+          "threshold": 0.14345000780526093,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 36,
+          "generated_tokens": 56491
+        },
+        {
+          "threshold": 0.15541714611694996,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 37,
+          "generated_tokens": 56743
+        },
+        {
+          "threshold": 0.15832092882028825,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 38,
+          "generated_tokens": 57213
+        },
+        {
+          "threshold": 0.16996845504073788,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 39,
+          "generated_tokens": 57588
+        },
+        {
+          "threshold": 0.19135126480014045,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 40,
+          "generated_tokens": 57922
+        },
+        {
+          "threshold": 0.19973475309057825,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 41,
+          "generated_tokens": 58490
+        },
+        {
+          "threshold": 0.22087415477369407,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 42,
+          "generated_tokens": 58892
+        },
+        {
+          "threshold": 0.23020271682663462,
+          "counts": [
+            53,
+            70,
+            92
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 43,
+          "generated_tokens": 59242
+        },
+        {
+          "threshold": 0.23219074167834805,
+          "counts": [
+            54,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 44,
+          "generated_tokens": 59442
+        },
+        {
+          "threshold": 0.23677458825955366,
+          "counts": [
+            55,
+            72,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 45,
+          "generated_tokens": 59529
+        },
+        {
+          "threshold": 0.23842544029273918,
+          "counts": [
+            55,
+            72,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 46,
+          "generated_tokens": 59634
+        },
+        {
+          "threshold": 0.26735717097634454,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 47,
+          "generated_tokens": 59888
+        },
+        {
+          "threshold": 0.28661011564834143,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 48,
+          "generated_tokens": 60330
+        },
+        {
+          "threshold": 0.289520078685754,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 49,
+          "generated_tokens": 60457
+        },
+        {
+          "threshold": 0.32732590759695884,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 50,
+          "generated_tokens": 60810
+        },
+        {
+          "threshold": 0.32743500767247563,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 51,
+          "generated_tokens": 61126
+        },
+        {
+          "threshold": 0.375180871043103,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 52,
+          "generated_tokens": 61444
+        },
+        {
+          "threshold": 0.3896264825753239,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 53,
+          "generated_tokens": 61640
+        },
+        {
+          "threshold": 0.42434747266177186,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 54,
+          "generated_tokens": 62233
+        },
+        {
+          "threshold": 0.44224846155879366,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 55,
+          "generated_tokens": 62468
+        },
+        {
+          "threshold": 0.46068658280982305,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 56,
+          "generated_tokens": 62564
+        },
+        {
+          "threshold": 0.5456753762466882,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 57,
+          "generated_tokens": 62749
+        },
+        {
+          "threshold": 0.6219331394089348,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 58,
+          "generated_tokens": 62842
+        },
+        {
+          "threshold": 0.7315038700099342,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 59,
+          "generated_tokens": 63414
+        },
+        {
+          "threshold": 0.7555991126304273,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 60,
+          "generated_tokens": 63496
+        },
+        {
+          "threshold": 0.7937130338943944,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 61,
+          "generated_tokens": 63817
+        },
+        {
+          "threshold": 0.8077345724935404,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 62,
+          "generated_tokens": 64187
+        },
+        {
+          "threshold": 0.8155008302143036,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 63,
+          "generated_tokens": 64368
+        },
+        {
+          "threshold": 0.8307517452009695,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 64,
+          "generated_tokens": 64730
+        },
+        {
+          "threshold": 0.8353192327009278,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 65,
+          "generated_tokens": 65297
+        },
+        {
+          "threshold": 0.8584838974982764,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 66,
+          "generated_tokens": 65425
+        },
+        {
+          "threshold": 0.8635861587406034,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 67,
+          "generated_tokens": 65719
+        },
+        {
+          "threshold": 0.8676053821287445,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 68,
+          "generated_tokens": 65988
+        },
+        {
+          "threshold": 0.8774569347341228,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 69,
+          "generated_tokens": 66267
+        },
+        {
+          "threshold": 0.8890914187757597,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 70,
+          "generated_tokens": 66838
+        },
+        {
+          "threshold": 0.8960092733622734,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 71,
+          "generated_tokens": 67010
+        },
+        {
+          "threshold": 0.8983365458145027,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 72,
+          "generated_tokens": 67393
+        },
+        {
+          "threshold": 0.932353781200234,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 73,
+          "generated_tokens": 67787
+        },
+        {
+          "threshold": 0.960930784208157,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 74,
+          "generated_tokens": 68041
+        },
+        {
+          "threshold": 0.9706744400778702,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 75,
+          "generated_tokens": 68240
+        },
+        {
+          "threshold": 0.9736162789688869,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 76,
+          "generated_tokens": 68381
+        },
+        {
+          "threshold": 0.9765060989911102,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 77,
+          "generated_tokens": 68488
+        },
+        {
+          "threshold": 0.9771839869070393,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 78,
+          "generated_tokens": 68774
+        },
+        {
+          "threshold": 0.9818273581306078,
+          "counts": [
+            54,
+            71,
+            94
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 79,
+          "generated_tokens": 69204
+        },
+        {
+          "threshold": 0.9823368279390802,
+          "counts": [
+            54,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 80,
+          "generated_tokens": 69441
+        },
+        {
+          "threshold": 0.982408101769738,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 81,
+          "generated_tokens": 69576
+        },
+        {
+          "threshold": 0.9848997241670361,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 82,
+          "generated_tokens": 69810
+        },
+        {
+          "threshold": 0.9873118700153289,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 83,
+          "generated_tokens": 69995
+        },
+        {
+          "threshold": 0.9902450456377433,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 84,
+          "generated_tokens": 70561
+        },
+        {
+          "threshold": 0.9921298500496118,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 85,
+          "generated_tokens": 70927
+        },
+        {
+          "threshold": 0.9930211225714731,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 86,
+          "generated_tokens": 71376
+        },
+        {
+          "threshold": 0.9936546014132124,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 87,
+          "generated_tokens": 71487
+        },
+        {
+          "threshold": 0.9957140937243565,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 88,
+          "generated_tokens": 72094
+        },
+        {
+          "threshold": 0.995748939897686,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 89,
+          "generated_tokens": 72404
+        },
+        {
+          "threshold": 0.9960507613817644,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 90,
+          "generated_tokens": 72654
+        },
+        {
+          "threshold": 0.9961961328559916,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 91,
+          "generated_tokens": 72842
+        },
+        {
+          "threshold": 0.9962729491068452,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 92,
+          "generated_tokens": 73420
+        },
+        {
+          "threshold": 0.9963131040184767,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 93,
+          "generated_tokens": 73976
+        },
+        {
+          "threshold": 0.9966492670139067,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 94,
+          "generated_tokens": 74257
+        },
+        {
+          "threshold": 0.9972007800940527,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 95,
+          "generated_tokens": 74520
+        },
+        {
+          "threshold": 0.99726572351481,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 96,
+          "generated_tokens": 74807
+        },
+        {
+          "threshold": 0.9983551345471101,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 97,
+          "generated_tokens": 75252
+        },
+        {
+          "threshold": 0.998574814837649,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 98,
+          "generated_tokens": 75423
+        },
+        {
+          "threshold": 0.9988162161777802,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 99,
+          "generated_tokens": 75496
+        },
+        {
+          "threshold": 0.9991558447315384,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 100,
+          "generated_tokens": 75842
+        },
+        {
+          "threshold": 0.9991655020969279,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 101,
+          "generated_tokens": 76172
+        },
+        {
+          "threshold": 0.9992445434219652,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 102,
+          "generated_tokens": 76443
+        },
+        {
+          "threshold": 0.99925295476398,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 103,
+          "generated_tokens": 76565
+        },
+        {
+          "threshold": 0.9995160613941395,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 104,
+          "generated_tokens": 76866
+        },
+        {
+          "threshold": 0.9995186575419822,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 105,
+          "generated_tokens": 77027
+        },
+        {
+          "threshold": 0.999536646668342,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 106,
+          "generated_tokens": 77085
+        },
+        {
+          "threshold": 0.9995632378422247,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 107,
+          "generated_tokens": 77295
+        },
+        {
+          "threshold": 0.999606415347669,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 108,
+          "generated_tokens": 77465
+        },
+        {
+          "threshold": 0.999613474435797,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 109,
+          "generated_tokens": 77680
+        },
+        {
+          "threshold": 0.999692903124325,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 110,
+          "generated_tokens": 77909
+        },
+        {
+          "threshold": 0.9997447643824381,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 111,
+          "generated_tokens": 78444
+        },
+        {
+          "threshold": 0.9998670366913419,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 112,
+          "generated_tokens": 78865
+        },
+        {
+          "threshold": 0.9998921345560986,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 113,
+          "generated_tokens": 78933
+        },
+        {
+          "threshold": 0.9998986631156993,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 114,
+          "generated_tokens": 79008
+        },
+        {
+          "threshold": 0.9999315699526266,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 115,
+          "generated_tokens": 79106
+        },
+        {
+          "threshold": 0.9999371320631018,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 116,
+          "generated_tokens": 79413
+        },
+        {
+          "threshold": 0.999937691632601,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 117,
+          "generated_tokens": 79747
+        },
+        {
+          "threshold": 0.999977943561388,
+          "counts": [
+            54,
+            70,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 118,
+          "generated_tokens": 80109
+        },
+        {
+          "threshold": 0.9999832042400433,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 119,
+          "generated_tokens": 80252
+        },
+        {
+          "threshold": 0.9999921441354144,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 120,
+          "generated_tokens": 80542
+        },
+        {
+          "threshold": 0.9999923065685,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 121,
+          "generated_tokens": 80734
+        },
+        {
+          "threshold": 0.9999924407670213,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 122,
+          "generated_tokens": 81151
+        },
+        {
+          "threshold": 0.9999944669709494,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 123,
+          "generated_tokens": 81259
+        },
+        {
+          "threshold": 0.9999986419543135,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 124,
+          "generated_tokens": 81523
+        },
+        {
+          "threshold": 0.9999990213145684,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 125,
+          "generated_tokens": 81851
+        },
+        {
+          "threshold": 0.9999991263096123,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 126,
+          "generated_tokens": 81936
+        },
+        {
+          "threshold": 0.9999998886574636,
+          "counts": [
+            55,
+            71,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 127,
+          "generated_tokens": 82091
+        },
+        {
+          "threshold": 0.9999998946650314,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 128,
+          "generated_tokens": 82214
+        },
+        {
+          "threshold": 0.9999999013605895,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 129,
+          "generated_tokens": 82309
+        },
+        {
+          "threshold": 0.9999999761559455,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 130,
+          "generated_tokens": 82674
+        },
+        {
+          "threshold": 0.999999987085768,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 131,
+          "generated_tokens": 82800
+        },
+        {
+          "threshold": 0.9999999965288106,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 132,
+          "generated_tokens": 82886
+        },
+        {
+          "threshold": 0.9999999971349721,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 133,
+          "generated_tokens": 83238
+        },
+        {
+          "threshold": 0.9999999998406511,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 83420
+        },
+        {
+          "threshold": 1.999999999840651,
+          "counts": [
+            56,
+            72,
+            93
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 83420
+        }
+      ],
+      "selected_feature": "adapted"
+    },
+    "q35": {
+      "chosen": {
+        "threshold": 0.00381235655264559,
+        "counts": [
+          58,
+          72,
+          86
+        ],
+        "avg3_floor": true,
+        "every_metric_floor": false,
+        "token_budget": true,
+        "qualifies": true,
+        "expansions": 24,
+        "generated_tokens": 70423
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            58,
+            72,
+            86
+          ],
+          "controls": {
+            "joint": [
+              57,
+              64,
+              88
+            ],
+            "text": [
+              33,
+              44,
+              71
+            ],
+            "refined": [
+              54,
+              63,
+              90
+            ],
+            "fusion": [
+              36,
+              51,
+              51
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "expansions": 24,
+          "routes": [
+            69,
+            54,
+            11,
+            0
+          ],
+          "generated_tokens": 70423,
+          "reference_generated_tokens": 77394,
+          "generation_calls": 474,
+          "cached_source_passes": 291
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            32,
+            38,
+            49
+          ],
+          "controls": {
+            "joint": [
+              31,
+              35,
+              49
+            ],
+            "text": [
+              17,
+              22,
+              41
+            ],
+            "refined": [
+              31,
+              35,
+              48
+            ],
+            "fusion": [
+              20,
+              24,
+              34
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "expansions": 8,
+          "routes": [
+            46,
+            14,
+            4,
+            0
+          ],
+          "generated_tokens": 26831,
+          "reference_generated_tokens": 30794,
+          "generation_calls": 216,
+          "cached_source_passes": 135
+        }
+      },
+      "profiles": [
+        {
+          "threshold": 0.0,
+          "counts": [
+            56,
+            69,
+            85
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 0,
+          "generated_tokens": 63587
+        },
+        {
+          "threshold": 1.7632450768187593e-08,
+          "counts": [
+            56,
+            69,
+            85
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 1,
+          "generated_tokens": 63775
+        },
+        {
+          "threshold": 2.5735964301287675e-08,
+          "counts": [
+            56,
+            69,
+            85
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 2,
+          "generated_tokens": 63827
+        },
+        {
+          "threshold": 4.0588327979744006e-08,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 3,
+          "generated_tokens": 64100
+        },
+        {
+          "threshold": 1.9132717603356363e-07,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 4,
+          "generated_tokens": 64387
+        },
+        {
+          "threshold": 2.9809654293488557e-07,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 5,
+          "generated_tokens": 64529
+        },
+        {
+          "threshold": 3.6681315895021517e-07,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 6,
+          "generated_tokens": 64616
+        },
+        {
+          "threshold": 1.7507810172209065e-06,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 7,
+          "generated_tokens": 64746
+        },
+        {
+          "threshold": 2.6896619623315458e-06,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 8,
+          "generated_tokens": 65048
+        },
+        {
+          "threshold": 5.938797974603994e-06,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 9,
+          "generated_tokens": 65413
+        },
+        {
+          "threshold": 8.015879300746193e-06,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 10,
+          "generated_tokens": 66060
+        },
+        {
+          "threshold": 1.5920208430800268e-05,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 11,
+          "generated_tokens": 66257
+        },
+        {
+          "threshold": 2.2259968152764435e-05,
+          "counts": [
+            57,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 12,
+          "generated_tokens": 66596
+        },
+        {
+          "threshold": 2.354958207159164e-05,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 13,
+          "generated_tokens": 67018
+        },
+        {
+          "threshold": 3.745287289132892e-05,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 14,
+          "generated_tokens": 67472
+        },
+        {
+          "threshold": 0.0001731627748941364,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 15,
+          "generated_tokens": 67568
+        },
+        {
+          "threshold": 0.0007090383050984585,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 16,
+          "generated_tokens": 67847
+        },
+        {
+          "threshold": 0.0007212688053753111,
+          "counts": [
+            57,
+            70,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 17,
+          "generated_tokens": 68190
+        },
+        {
+          "threshold": 0.001221752323009659,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 18,
+          "generated_tokens": 68346
+        },
+        {
+          "threshold": 0.0015666259008989298,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 19,
+          "generated_tokens": 68740
+        },
+        {
+          "threshold": 0.0015757562060389073,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 20,
+          "generated_tokens": 69088
+        },
+        {
+          "threshold": 0.002073554511454147,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 21,
+          "generated_tokens": 69512
+        },
+        {
+          "threshold": 0.0035678615339558265,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 22,
+          "generated_tokens": 69988
+        },
+        {
+          "threshold": 0.0036530712106953396,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 23,
+          "generated_tokens": 70076
+        },
+        {
+          "threshold": 0.00381235655264559,
+          "counts": [
+            58,
+            72,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 24,
+          "generated_tokens": 70423
+        },
+        {
+          "threshold": 0.005513462784646404,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 25,
+          "generated_tokens": 70812
+        },
+        {
+          "threshold": 0.005542392092581012,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 26,
+          "generated_tokens": 71102
+        },
+        {
+          "threshold": 0.010740810082005222,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 27,
+          "generated_tokens": 71369
+        },
+        {
+          "threshold": 0.011754670358074582,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 28,
+          "generated_tokens": 71462
+        },
+        {
+          "threshold": 0.01588034460243537,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 29,
+          "generated_tokens": 71571
+        },
+        {
+          "threshold": 0.018757762407005146,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 30,
+          "generated_tokens": 72054
+        },
+        {
+          "threshold": 0.023122495020487056,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 31,
+          "generated_tokens": 72127
+        },
+        {
+          "threshold": 0.02361072670118958,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 32,
+          "generated_tokens": 72195
+        },
+        {
+          "threshold": 0.024992007582264084,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 33,
+          "generated_tokens": 72445
+        },
+        {
+          "threshold": 0.02830337853970269,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 34,
+          "generated_tokens": 72900
+        },
+        {
+          "threshold": 0.02903551679324089,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 35,
+          "generated_tokens": 73300
+        },
+        {
+          "threshold": 0.03195735932350136,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 36,
+          "generated_tokens": 73415
+        },
+        {
+          "threshold": 0.035176735535140884,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 37,
+          "generated_tokens": 73526
+        },
+        {
+          "threshold": 0.042359238452065344,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 38,
+          "generated_tokens": 73785
+        },
+        {
+          "threshold": 0.05409256182925591,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 39,
+          "generated_tokens": 73944
+        },
+        {
+          "threshold": 0.05764936211602465,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 40,
+          "generated_tokens": 74112
+        },
+        {
+          "threshold": 0.0668399808616934,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 41,
+          "generated_tokens": 74206
+        },
+        {
+          "threshold": 0.07541426713340371,
+          "counts": [
+            57,
+            71,
+            86
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 42,
+          "generated_tokens": 74550
+        },
+        {
+          "threshold": 0.08194817586000892,
+          "counts": [
+            57,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 43,
+          "generated_tokens": 74695
+        },
+        {
+          "threshold": 0.09129857509823106,
+          "counts": [
+            57,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 44,
+          "generated_tokens": 74845
+        },
+        {
+          "threshold": 0.1170782804252988,
+          "counts": [
+            57,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 45,
+          "generated_tokens": 75129
+        },
+        {
+          "threshold": 0.16551051067545555,
+          "counts": [
+            57,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 46,
+          "generated_tokens": 75183
+        },
+        {
+          "threshold": 0.20334710900315814,
+          "counts": [
+            57,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 47,
+          "generated_tokens": 75592
+        },
+        {
+          "threshold": 0.2797778764959262,
+          "counts": [
+            57,
+            71,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 48,
+          "generated_tokens": 75886
+        },
+        {
+          "threshold": 0.2924296041889022,
+          "counts": [
+            57,
+            71,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 49,
+          "generated_tokens": 76138
+        },
+        {
+          "threshold": 0.3080870071674442,
+          "counts": [
+            57,
+            71,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 50,
+          "generated_tokens": 76550
+        },
+        {
+          "threshold": 0.36046343508785605,
+          "counts": [
+            57,
+            71,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 51,
+          "generated_tokens": 76704
+        },
+        {
+          "threshold": 0.3965142372390704,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 52,
+          "generated_tokens": 77087
+        },
+        {
+          "threshold": 0.42631332312056935,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 53,
+          "generated_tokens": 77176
+        },
+        {
+          "threshold": 0.7031215055426818,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 54,
+          "generated_tokens": 77483
+        },
+        {
+          "threshold": 0.7877892233304488,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 55,
+          "generated_tokens": 77745
+        },
+        {
+          "threshold": 0.8186995934037443,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 56,
+          "generated_tokens": 77960
+        },
+        {
+          "threshold": 0.8646417690733176,
+          "counts": [
+            56,
+            70,
+            87
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 57,
+          "generated_tokens": 78346
+        },
+        {
+          "threshold": 0.8714390170149151,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 58,
+          "generated_tokens": 78872
+        },
+        {
+          "threshold": 0.9158748091473513,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 59,
+          "generated_tokens": 79353
+        },
+        {
+          "threshold": 0.9409602628513507,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 60,
+          "generated_tokens": 79526
+        },
+        {
+          "threshold": 0.9774571106373698,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 61,
+          "generated_tokens": 79917
+        },
+        {
+          "threshold": 0.9821999470885007,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 62,
+          "generated_tokens": 80293
+        },
+        {
+          "threshold": 0.9837436727660047,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 63,
+          "generated_tokens": 80517
+        },
+        {
+          "threshold": 0.9868470857156267,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 64,
+          "generated_tokens": 80892
+        },
+        {
+          "threshold": 0.9872761756956452,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 65,
+          "generated_tokens": 81623
+        },
+        {
+          "threshold": 0.9908883552503827,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 66,
+          "generated_tokens": 81682
+        },
+        {
+          "threshold": 0.9914314143509759,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 67,
+          "generated_tokens": 81904
+        },
+        {
+          "threshold": 0.9915889021406853,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 68,
+          "generated_tokens": 81985
+        },
+        {
+          "threshold": 0.9929519012117403,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 69,
+          "generated_tokens": 82065
+        },
+        {
+          "threshold": 0.9930592278122454,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 70,
+          "generated_tokens": 82337
+        },
+        {
+          "threshold": 0.993463112388492,
+          "counts": [
+            56,
+            70,
+            88
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 71,
+          "generated_tokens": 82848
+        },
+        {
+          "threshold": 0.9948137774840722,
+          "counts": [
+            57,
+            70,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 72,
+          "generated_tokens": 83094
+        },
+        {
+          "threshold": 0.9954507302773518,
+          "counts": [
+            57,
+            70,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 73,
+          "generated_tokens": 83417
+        },
+        {
+          "threshold": 0.9956824407015563,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 74,
+          "generated_tokens": 83804
+        },
+        {
+          "threshold": 0.9957500410967692,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 75,
+          "generated_tokens": 84097
+        },
+        {
+          "threshold": 0.9960322475897107,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 76,
+          "generated_tokens": 84360
+        },
+        {
+          "threshold": 0.9971867740213483,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 77,
+          "generated_tokens": 84534
+        },
+        {
+          "threshold": 0.9986877206681838,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 78,
+          "generated_tokens": 84840
+        },
+        {
+          "threshold": 0.9989913062041872,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 79,
+          "generated_tokens": 84953
+        },
+        {
+          "threshold": 0.9992505744541731,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 80,
+          "generated_tokens": 85359
+        },
+        {
+          "threshold": 0.9993184541285792,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 81,
+          "generated_tokens": 85559
+        },
+        {
+          "threshold": 0.9994184912977433,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 82,
+          "generated_tokens": 85605
+        },
+        {
+          "threshold": 0.9994352194336187,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 83,
+          "generated_tokens": 85986
+        },
+        {
+          "threshold": 0.9995775241611,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 84,
+          "generated_tokens": 86061
+        },
+        {
+          "threshold": 0.9995853949684588,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 85,
+          "generated_tokens": 86431
+        },
+        {
+          "threshold": 0.9996232693694214,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 86,
+          "generated_tokens": 86649
+        },
+        {
+          "threshold": 0.9996819845491595,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 87,
+          "generated_tokens": 86720
+        },
+        {
+          "threshold": 0.9996851499271792,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 88,
+          "generated_tokens": 86804
+        },
+        {
+          "threshold": 0.9996894894679864,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 89,
+          "generated_tokens": 86941
+        },
+        {
+          "threshold": 0.9997188425594448,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 90,
+          "generated_tokens": 87035
+        },
+        {
+          "threshold": 0.9997347194684868,
+          "counts": [
+            56,
+            69,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 91,
+          "generated_tokens": 87111
+        },
+        {
+          "threshold": 0.9997633453251924,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 92,
+          "generated_tokens": 87210
+        },
+        {
+          "threshold": 0.9997748769542351,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 93,
+          "generated_tokens": 87350
+        },
+        {
+          "threshold": 0.9998378966743701,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 94,
+          "generated_tokens": 87768
+        },
+        {
+          "threshold": 0.9998593486403894,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 95,
+          "generated_tokens": 88169
+        },
+        {
+          "threshold": 0.9998612270783193,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 96,
+          "generated_tokens": 88379
+        },
+        {
+          "threshold": 0.9998801688286125,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 97,
+          "generated_tokens": 88566
+        },
+        {
+          "threshold": 0.9998950848545206,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 98,
+          "generated_tokens": 88843
+        },
+        {
+          "threshold": 0.9999168959323288,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 99,
+          "generated_tokens": 89176
+        },
+        {
+          "threshold": 0.9999237429205783,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 100,
+          "generated_tokens": 89285
+        },
+        {
+          "threshold": 0.9999308075324216,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 101,
+          "generated_tokens": 89351
+        },
+        {
+          "threshold": 0.9999349073836737,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 102,
+          "generated_tokens": 89847
+        },
+        {
+          "threshold": 0.9999397854820169,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 103,
+          "generated_tokens": 89897
+        },
+        {
+          "threshold": 0.9999537582416476,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 104,
+          "generated_tokens": 90059
+        },
+        {
+          "threshold": 0.9999666413823568,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 105,
+          "generated_tokens": 90329
+        },
+        {
+          "threshold": 0.9999676610752356,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 106,
+          "generated_tokens": 90406
+        },
+        {
+          "threshold": 0.9999763513319704,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 107,
+          "generated_tokens": 90599
+        },
+        {
+          "threshold": 0.9999804743437233,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 108,
+          "generated_tokens": 90787
+        },
+        {
+          "threshold": 0.999982984794117,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 109,
+          "generated_tokens": 91021
+        },
+        {
+          "threshold": 0.9999830765635888,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 110,
+          "generated_tokens": 91237
+        },
+        {
+          "threshold": 0.9999875532414755,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 111,
+          "generated_tokens": 91537
+        },
+        {
+          "threshold": 0.9999891292853592,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 112,
+          "generated_tokens": 91699
+        },
+        {
+          "threshold": 0.9999902246849299,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 113,
+          "generated_tokens": 92091
+        },
+        {
+          "threshold": 0.9999958214306913,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 114,
+          "generated_tokens": 92626
+        },
+        {
+          "threshold": 0.9999959870236313,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 115,
+          "generated_tokens": 92976
+        },
+        {
+          "threshold": 0.9999961107712775,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 116,
+          "generated_tokens": 93165
+        },
+        {
+          "threshold": 0.9999962278277371,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 117,
+          "generated_tokens": 93305
+        },
+        {
+          "threshold": 0.9999964267065852,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 118,
+          "generated_tokens": 93799
+        },
+        {
+          "threshold": 0.9999968133259076,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 119,
+          "generated_tokens": 94204
+        },
+        {
+          "threshold": 0.9999982598476069,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 120,
+          "generated_tokens": 94251
+        },
+        {
+          "threshold": 0.9999984486624505,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 121,
+          "generated_tokens": 94453
+        },
+        {
+          "threshold": 0.9999988422842393,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 122,
+          "generated_tokens": 94493
+        },
+        {
+          "threshold": 0.9999993085625715,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 123,
+          "generated_tokens": 94631
+        },
+        {
+          "threshold": 0.9999995190843036,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 124,
+          "generated_tokens": 94713
+        },
+        {
+          "threshold": 0.9999996052305063,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 125,
+          "generated_tokens": 94832
+        },
+        {
+          "threshold": 0.9999997279693362,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 126,
+          "generated_tokens": 94940
+        },
+        {
+          "threshold": 0.9999997288147725,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 127,
+          "generated_tokens": 95193
+        },
+        {
+          "threshold": 0.999999819558965,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 128,
+          "generated_tokens": 95365
+        },
+        {
+          "threshold": 0.9999998554082387,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 129,
+          "generated_tokens": 95431
+        },
+        {
+          "threshold": 0.9999998644081948,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 130,
+          "generated_tokens": 95514
+        },
+        {
+          "threshold": 0.999999975388858,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 131,
+          "generated_tokens": 95756
+        },
+        {
+          "threshold": 0.9999999807988258,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 132,
+          "generated_tokens": 95827
+        },
+        {
+          "threshold": 0.9999999909992481,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 133,
+          "generated_tokens": 95868
+        },
+        {
+          "threshold": 0.9999999966429219,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 96016
+        },
+        {
+          "threshold": 1.9999999966429218,
+          "counts": [
+            56,
+            68,
+            89
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 96016
+        }
+      ],
+      "selected_feature": "adapted"
+    },
+    "gemma4_e4b": {
+      "chosen": {
+        "threshold": 0.0008212703617047674,
+        "counts": [
+          46,
+          75,
+          71
+        ],
+        "avg3_floor": true,
+        "every_metric_floor": true,
+        "token_budget": true,
+        "qualifies": true,
+        "expansions": 7,
+        "generated_tokens": 26329
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            46,
+            75,
+            71
+          ],
+          "controls": {
+            "joint": [
+              41,
+              74,
+              66
+            ],
+            "text": [
+              32,
+              65,
+              54
+            ],
+            "refined": [
+              45,
+              73,
+              65
+            ],
+            "fusion": [
+              41,
+              53,
+              53
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "expansions": 7,
+          "routes": [
+            92,
+            40,
+            2,
+            0
+          ],
+          "generated_tokens": 26329,
+          "reference_generated_tokens": 32563,
+          "generation_calls": 423,
+          "cached_source_passes": 271
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            31,
+            38,
+            46
+          ],
+          "controls": {
+            "joint": [
+              27,
+              32,
+              46
+            ],
+            "text": [
+              18,
+              29,
+              25
+            ],
+            "refined": [
+              23,
+              30,
+              45
+            ],
+            "fusion": [
+              29,
+              33,
+              38
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "expansions": 6,
+          "routes": [
+            39,
+            23,
+            2,
+            0
+          ],
+          "generated_tokens": 9821,
+          "reference_generated_tokens": 12663,
+          "generation_calls": 210,
+          "cached_source_passes": 132
+        }
+      },
+      "profiles": [
+        {
+          "threshold": 0.0,
+          "counts": [
+            44,
+            73,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 0,
+          "generated_tokens": 25440
+        },
+        {
+          "threshold": 4.2859276432181764e-07,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 1,
+          "generated_tokens": 25654
+        },
+        {
+          "threshold": 5.410202088681433e-07,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 2,
+          "generated_tokens": 25757
+        },
+        {
+          "threshold": 3.0944781251167003e-06,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 3,
+          "generated_tokens": 25891
+        },
+        {
+          "threshold": 2.4638746274924612e-05,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 4,
+          "generated_tokens": 25949
+        },
+        {
+          "threshold": 2.524583466237998e-05,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 5,
+          "generated_tokens": 26068
+        },
+        {
+          "threshold": 6.503899306056595e-05,
+          "counts": [
+            45,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 6,
+          "generated_tokens": 26234
+        },
+        {
+          "threshold": 0.0008212703617047674,
+          "counts": [
+            46,
+            75,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 7,
+          "generated_tokens": 26329
+        },
+        {
+          "threshold": 0.0020769493526837136,
+          "counts": [
+            46,
+            75,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 8,
+          "generated_tokens": 26553
+        },
+        {
+          "threshold": 0.004134469938075095,
+          "counts": [
+            46,
+            75,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 9,
+          "generated_tokens": 26638
+        },
+        {
+          "threshold": 0.006676561079402085,
+          "counts": [
+            46,
+            75,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 10,
+          "generated_tokens": 26899
+        },
+        {
+          "threshold": 0.007182020603024632,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 11,
+          "generated_tokens": 26976
+        },
+        {
+          "threshold": 0.007801018324408955,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 12,
+          "generated_tokens": 27119
+        },
+        {
+          "threshold": 0.04075273858325865,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 13,
+          "generated_tokens": 27227
+        },
+        {
+          "threshold": 0.04234839951410849,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 14,
+          "generated_tokens": 27366
+        },
+        {
+          "threshold": 0.06653827102471521,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 15,
+          "generated_tokens": 27638
+        },
+        {
+          "threshold": 0.09456634666933224,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 16,
+          "generated_tokens": 27703
+        },
+        {
+          "threshold": 0.1310569485223675,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 17,
+          "generated_tokens": 27775
+        },
+        {
+          "threshold": 0.16861246058440482,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 18,
+          "generated_tokens": 27815
+        },
+        {
+          "threshold": 0.1767388602333172,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 19,
+          "generated_tokens": 27878
+        },
+        {
+          "threshold": 0.18820482277971762,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 20,
+          "generated_tokens": 28050
+        },
+        {
+          "threshold": 0.20002724674126982,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 21,
+          "generated_tokens": 28258
+        },
+        {
+          "threshold": 0.20470080182760872,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 22,
+          "generated_tokens": 28340
+        },
+        {
+          "threshold": 0.23987227888336085,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 23,
+          "generated_tokens": 28659
+        },
+        {
+          "threshold": 0.2643750418038426,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 24,
+          "generated_tokens": 28803
+        },
+        {
+          "threshold": 0.2793932431398206,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 25,
+          "generated_tokens": 28904
+        },
+        {
+          "threshold": 0.28953818213178534,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 26,
+          "generated_tokens": 28947
+        },
+        {
+          "threshold": 0.3186196942269691,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 27,
+          "generated_tokens": 29183
+        },
+        {
+          "threshold": 0.3302207033512176,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 28,
+          "generated_tokens": 29279
+        },
+        {
+          "threshold": 0.3649621392223917,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 29,
+          "generated_tokens": 29358
+        },
+        {
+          "threshold": 0.37372905749296587,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 30,
+          "generated_tokens": 29424
+        },
+        {
+          "threshold": 0.37605633938994887,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 31,
+          "generated_tokens": 29591
+        },
+        {
+          "threshold": 0.41423572917897106,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 32,
+          "generated_tokens": 29803
+        },
+        {
+          "threshold": 0.45515798793994644,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 33,
+          "generated_tokens": 29904
+        },
+        {
+          "threshold": 0.49477000172520047,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 34,
+          "generated_tokens": 30181
+        },
+        {
+          "threshold": 0.5686626713031657,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 35,
+          "generated_tokens": 30288
+        },
+        {
+          "threshold": 0.5722478379989838,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 36,
+          "generated_tokens": 30468
+        },
+        {
+          "threshold": 0.619066987367023,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 37,
+          "generated_tokens": 30604
+        },
+        {
+          "threshold": 0.6344526731316972,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 38,
+          "generated_tokens": 30720
+        },
+        {
+          "threshold": 0.6382847509702032,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 39,
+          "generated_tokens": 30851
+        },
+        {
+          "threshold": 0.6810774049641296,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 40,
+          "generated_tokens": 30995
+        },
+        {
+          "threshold": 0.7009068326456465,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 41,
+          "generated_tokens": 31087
+        },
+        {
+          "threshold": 0.7575889098829913,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 42,
+          "generated_tokens": 31526
+        },
+        {
+          "threshold": 0.8250677774307725,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 43,
+          "generated_tokens": 31633
+        },
+        {
+          "threshold": 0.8290214373722607,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 44,
+          "generated_tokens": 31998
+        },
+        {
+          "threshold": 0.8398816468451659,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 45,
+          "generated_tokens": 32102
+        },
+        {
+          "threshold": 0.8518785866793406,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 46,
+          "generated_tokens": 32353
+        },
+        {
+          "threshold": 0.867919800277226,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 47,
+          "generated_tokens": 32489
+        },
+        {
+          "threshold": 0.8826655308052348,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "expansions": 48,
+          "generated_tokens": 32525
+        },
+        {
+          "threshold": 0.8871827529831731,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 49,
+          "generated_tokens": 32630
+        },
+        {
+          "threshold": 0.889876912794024,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 50,
+          "generated_tokens": 32693
+        },
+        {
+          "threshold": 0.8965074721452801,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 51,
+          "generated_tokens": 32940
+        },
+        {
+          "threshold": 0.9165619792033011,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 52,
+          "generated_tokens": 33068
+        },
+        {
+          "threshold": 0.9442726986115544,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 53,
+          "generated_tokens": 33155
+        },
+        {
+          "threshold": 0.9475817040418468,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 54,
+          "generated_tokens": 33248
+        },
+        {
+          "threshold": 0.956997994259672,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 55,
+          "generated_tokens": 33362
+        },
+        {
+          "threshold": 0.9578815204133051,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 56,
+          "generated_tokens": 33532
+        },
+        {
+          "threshold": 0.9593169911376594,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 57,
+          "generated_tokens": 33656
+        },
+        {
+          "threshold": 0.9607029265539319,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 58,
+          "generated_tokens": 33774
+        },
+        {
+          "threshold": 0.9669339160492385,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 59,
+          "generated_tokens": 33848
+        },
+        {
+          "threshold": 0.9676675686127791,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 60,
+          "generated_tokens": 33981
+        },
+        {
+          "threshold": 0.9712810209303651,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 61,
+          "generated_tokens": 34160
+        },
+        {
+          "threshold": 0.9791504569469024,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 62,
+          "generated_tokens": 34255
+        },
+        {
+          "threshold": 0.9797803802339248,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 63,
+          "generated_tokens": 34355
+        },
+        {
+          "threshold": 0.9815806165034838,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 64,
+          "generated_tokens": 34546
+        },
+        {
+          "threshold": 0.9822384283647246,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 65,
+          "generated_tokens": 34604
+        },
+        {
+          "threshold": 0.9829034596598423,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 66,
+          "generated_tokens": 34718
+        },
+        {
+          "threshold": 0.9830436750539648,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 67,
+          "generated_tokens": 34840
+        },
+        {
+          "threshold": 0.9863734818739286,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 68,
+          "generated_tokens": 35067
+        },
+        {
+          "threshold": 0.9870195170999928,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 69,
+          "generated_tokens": 35154
+        },
+        {
+          "threshold": 0.9872232405423204,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 70,
+          "generated_tokens": 35277
+        },
+        {
+          "threshold": 0.9878722815261743,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 71,
+          "generated_tokens": 35409
+        },
+        {
+          "threshold": 0.9893735459046039,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 72,
+          "generated_tokens": 35734
+        },
+        {
+          "threshold": 0.9894209069279772,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 73,
+          "generated_tokens": 35928
+        },
+        {
+          "threshold": 0.9909362311740997,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 74,
+          "generated_tokens": 35984
+        },
+        {
+          "threshold": 0.9919402090629263,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 75,
+          "generated_tokens": 36087
+        },
+        {
+          "threshold": 0.9928130683609442,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 76,
+          "generated_tokens": 36124
+        },
+        {
+          "threshold": 0.9935049377137185,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 77,
+          "generated_tokens": 36561
+        },
+        {
+          "threshold": 0.9949260363232783,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 78,
+          "generated_tokens": 36655
+        },
+        {
+          "threshold": 0.9965805714460503,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 79,
+          "generated_tokens": 36717
+        },
+        {
+          "threshold": 0.9967891334227496,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 80,
+          "generated_tokens": 37092
+        },
+        {
+          "threshold": 0.9969850991288548,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 81,
+          "generated_tokens": 37265
+        },
+        {
+          "threshold": 0.9970400225301943,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 82,
+          "generated_tokens": 37526
+        },
+        {
+          "threshold": 0.9971228029647413,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 83,
+          "generated_tokens": 37607
+        },
+        {
+          "threshold": 0.9977444485179087,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 84,
+          "generated_tokens": 37684
+        },
+        {
+          "threshold": 0.9978512832084496,
+          "counts": [
+            46,
+            74,
+            72
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 85,
+          "generated_tokens": 37902
+        },
+        {
+          "threshold": 0.9978596753080835,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 86,
+          "generated_tokens": 38195
+        },
+        {
+          "threshold": 0.9982769891297525,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 87,
+          "generated_tokens": 38371
+        },
+        {
+          "threshold": 0.9983586593528487,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 88,
+          "generated_tokens": 38489
+        },
+        {
+          "threshold": 0.9985862630399696,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 89,
+          "generated_tokens": 38531
+        },
+        {
+          "threshold": 0.998614850769573,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 90,
+          "generated_tokens": 38630
+        },
+        {
+          "threshold": 0.9987480832308855,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 91,
+          "generated_tokens": 38831
+        },
+        {
+          "threshold": 0.9987695300012582,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 92,
+          "generated_tokens": 38972
+        },
+        {
+          "threshold": 0.9990426012658916,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 93,
+          "generated_tokens": 39215
+        },
+        {
+          "threshold": 0.9991988234228926,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 94,
+          "generated_tokens": 39258
+        },
+        {
+          "threshold": 0.9992521029736571,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 95,
+          "generated_tokens": 39355
+        },
+        {
+          "threshold": 0.9993782724269186,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 96,
+          "generated_tokens": 39401
+        },
+        {
+          "threshold": 0.9994167923476084,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 97,
+          "generated_tokens": 39469
+        },
+        {
+          "threshold": 0.9995229325577808,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 98,
+          "generated_tokens": 39791
+        },
+        {
+          "threshold": 0.9995247254858921,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 99,
+          "generated_tokens": 39836
+        },
+        {
+          "threshold": 0.9995781050866239,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 100,
+          "generated_tokens": 39965
+        },
+        {
+          "threshold": 0.9995864801416832,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 101,
+          "generated_tokens": 40060
+        },
+        {
+          "threshold": 0.9995869976963477,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 102,
+          "generated_tokens": 40123
+        },
+        {
+          "threshold": 0.9996857738875627,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 103,
+          "generated_tokens": 40236
+        },
+        {
+          "threshold": 0.9997192981926342,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 104,
+          "generated_tokens": 40397
+        },
+        {
+          "threshold": 0.9997799956198761,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 105,
+          "generated_tokens": 40525
+        },
+        {
+          "threshold": 0.9998100578044197,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 106,
+          "generated_tokens": 40601
+        },
+        {
+          "threshold": 0.9998237578430841,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 107,
+          "generated_tokens": 40670
+        },
+        {
+          "threshold": 0.9998476468266836,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 108,
+          "generated_tokens": 40792
+        },
+        {
+          "threshold": 0.9998872900393194,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 109,
+          "generated_tokens": 41046
+        },
+        {
+          "threshold": 0.9999025867287462,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 110,
+          "generated_tokens": 41130
+        },
+        {
+          "threshold": 0.9999195869778259,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 111,
+          "generated_tokens": 41191
+        },
+        {
+          "threshold": 0.9999310419811607,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 112,
+          "generated_tokens": 41386
+        },
+        {
+          "threshold": 0.9999394513314629,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 113,
+          "generated_tokens": 41524
+        },
+        {
+          "threshold": 0.9999450362049725,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 114,
+          "generated_tokens": 41708
+        },
+        {
+          "threshold": 0.9999489566103686,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 115,
+          "generated_tokens": 41818
+        },
+        {
+          "threshold": 0.9999506021921648,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 116,
+          "generated_tokens": 41918
+        },
+        {
+          "threshold": 0.9999617575977909,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 117,
+          "generated_tokens": 41991
+        },
+        {
+          "threshold": 0.9999649946622986,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 118,
+          "generated_tokens": 42050
+        },
+        {
+          "threshold": 0.9999659344832486,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 119,
+          "generated_tokens": 42123
+        },
+        {
+          "threshold": 0.9999681770795488,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 120,
+          "generated_tokens": 42294
+        },
+        {
+          "threshold": 0.9999871119395091,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 121,
+          "generated_tokens": 42650
+        },
+        {
+          "threshold": 0.9999892108161205,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 122,
+          "generated_tokens": 42747
+        },
+        {
+          "threshold": 0.9999897803914115,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 123,
+          "generated_tokens": 42909
+        },
+        {
+          "threshold": 0.999990178374566,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 124,
+          "generated_tokens": 42947
+        },
+        {
+          "threshold": 0.9999930881156872,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 125,
+          "generated_tokens": 43046
+        },
+        {
+          "threshold": 0.9999959955758944,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 126,
+          "generated_tokens": 43174
+        },
+        {
+          "threshold": 0.999996919528151,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 127,
+          "generated_tokens": 43230
+        },
+        {
+          "threshold": 0.9999971737556903,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 128,
+          "generated_tokens": 43309
+        },
+        {
+          "threshold": 0.9999972052175671,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 129,
+          "generated_tokens": 43367
+        },
+        {
+          "threshold": 0.9999972158277353,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 130,
+          "generated_tokens": 43423
+        },
+        {
+          "threshold": 0.9999973209876843,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 131,
+          "generated_tokens": 43524
+        },
+        {
+          "threshold": 0.9999981993121788,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 132,
+          "generated_tokens": 43592
+        },
+        {
+          "threshold": 0.9999996606728814,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 133,
+          "generated_tokens": 43817
+        },
+        {
+          "threshold": 0.9999998859566337,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 43871
+        },
+        {
+          "threshold": 1.9999998859566337,
+          "counts": [
+            46,
+            74,
+            73
+          ],
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "expansions": 134,
+          "generated_tokens": 43871
+        }
+      ],
+      "selected_feature": "adapted"
+    }
+  },
+  "quality_selection": "Avg3 >= best fixed Avg3; three component counts disclosed; unlike earlier stronger synthetic metricwise floor.",
+  "exit_signal": "Minimum of three source-adequacy probabilities of the selected J/T answer; same hidden feature representation, no extra source pass.",
+  "no_future_answer_used_for_exit": true,
+  "no_cost_claim": true,
+  "previously_inspected_check_not_confirmation": true
+}

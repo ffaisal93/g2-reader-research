@@ -1,0 +1,339 @@
+{
+  "models": {
+    "q3": {
+      "n": 128,
+      "percent": {
+        "joint": [
+          21.09375,
+          38.28125,
+          41.40625
+        ],
+        "text": [
+          26.5625,
+          40.625,
+          47.65625
+        ],
+        "priority": [
+          23.4375,
+          38.28125,
+          42.1875
+        ],
+        "full": [
+          17.1875,
+          28.125,
+          38.28125
+        ],
+        "policy": [
+          26.5625,
+          41.40625,
+          48.4375
+        ]
+      },
+      "avg3": {
+        "joint": 33.59375,
+        "text": 38.28125,
+        "priority": 34.63541666666667,
+        "full": 27.864583333333332,
+        "policy": 38.80208333333333
+      },
+      "repairs_vs_full": [
+        18,
+        26,
+        21
+      ],
+      "harms_vs_full": [
+        6,
+        9,
+        8
+      ],
+      "by_stratum": {
+        "figure_or_table": {
+          "joint": [
+            21.875,
+            37.5,
+            45.3125
+          ],
+          "text": [
+            26.5625,
+            37.5,
+            53.125
+          ],
+          "priority": [
+            25.0,
+            35.9375,
+            51.5625
+          ],
+          "full": [
+            17.1875,
+            28.125,
+            43.75
+          ],
+          "policy": [
+            28.125,
+            40.625,
+            56.25
+          ]
+        },
+        "prose": {
+          "joint": [
+            20.3125,
+            39.0625,
+            37.5
+          ],
+          "text": [
+            26.5625,
+            43.75,
+            42.1875
+          ],
+          "priority": [
+            21.875,
+            40.625,
+            32.8125
+          ],
+          "full": [
+            17.1875,
+            28.125,
+            32.8125
+          ],
+          "policy": [
+            25.0,
+            42.1875,
+            40.625
+          ]
+        }
+      },
+      "policy_config": {
+        "default": "text",
+        "override_threshold": 0.0,
+        "static": false,
+        "head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b280_antisymmetric_source_probe/heads/q3/weights.npz",
+        "head_sha256": "cb7436dea472e1ea47f4e228a80833f61c6e9a1269dd67bc90e223b93d7edbbc"
+      }
+    },
+    "q35": {
+      "n": 128,
+      "percent": {
+        "joint": [
+          25.0,
+          42.96875,
+          42.1875
+        ],
+        "text": [
+          32.03125,
+          42.1875,
+          48.4375
+        ],
+        "priority": [
+          29.6875,
+          42.96875,
+          42.96875
+        ],
+        "full": [
+          29.6875,
+          42.96875,
+          45.3125
+        ],
+        "policy": [
+          32.03125,
+          42.1875,
+          48.4375
+        ]
+      },
+      "avg3": {
+        "joint": 36.71875,
+        "text": 40.88541666666667,
+        "priority": 38.54166666666667,
+        "full": 39.32291666666667,
+        "policy": 40.88541666666667
+      },
+      "repairs_vs_full": [
+        11,
+        12,
+        11
+      ],
+      "harms_vs_full": [
+        8,
+        13,
+        7
+      ],
+      "by_stratum": {
+        "figure_or_table": {
+          "joint": [
+            20.3125,
+            37.5,
+            43.75
+          ],
+          "text": [
+            29.6875,
+            35.9375,
+            54.6875
+          ],
+          "priority": [
+            28.125,
+            40.625,
+            48.4375
+          ],
+          "full": [
+            21.875,
+            37.5,
+            45.3125
+          ],
+          "policy": [
+            29.6875,
+            35.9375,
+            54.6875
+          ]
+        },
+        "prose": {
+          "joint": [
+            29.6875,
+            48.4375,
+            40.625
+          ],
+          "text": [
+            34.375,
+            48.4375,
+            42.1875
+          ],
+          "priority": [
+            31.25,
+            45.3125,
+            37.5
+          ],
+          "full": [
+            37.5,
+            48.4375,
+            45.3125
+          ],
+          "policy": [
+            34.375,
+            48.4375,
+            42.1875
+          ]
+        }
+      },
+      "policy_config": {
+        "default": "text",
+        "override_threshold": null,
+        "static": true,
+        "head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b280_antisymmetric_source_probe/heads/q35/weights.npz",
+        "head_sha256": "4216f06616139498801d6a3bcf8f3f201dc423716e948eb828225a1264ef25ed"
+      }
+    },
+    "gemma4_e4b": {
+      "n": 128,
+      "percent": {
+        "joint": [
+          29.6875,
+          56.25,
+          41.40625
+        ],
+        "text": [
+          28.125,
+          59.375,
+          36.71875
+        ],
+        "priority": [
+          29.6875,
+          59.375,
+          41.40625
+        ],
+        "full": [
+          21.875,
+          50.78125,
+          32.8125
+        ],
+        "policy": [
+          28.90625,
+          57.03125,
+          40.625
+        ]
+      },
+      "avg3": {
+        "joint": 42.44791666666667,
+        "text": 41.40625,
+        "priority": 43.48958333333333,
+        "full": 35.15625,
+        "policy": 42.1875
+      },
+      "repairs_vs_full": [
+        12,
+        19,
+        14
+      ],
+      "harms_vs_full": [
+        3,
+        11,
+        4
+      ],
+      "by_stratum": {
+        "figure_or_table": {
+          "joint": [
+            31.25,
+            56.25,
+            42.1875
+          ],
+          "text": [
+            28.125,
+            57.8125,
+            37.5
+          ],
+          "priority": [
+            31.25,
+            59.375,
+            43.75
+          ],
+          "full": [
+            20.3125,
+            50.0,
+            29.6875
+          ],
+          "policy": [
+            31.25,
+            60.9375,
+            40.625
+          ]
+        },
+        "prose": {
+          "joint": [
+            28.125,
+            56.25,
+            40.625
+          ],
+          "text": [
+            28.125,
+            60.9375,
+            35.9375
+          ],
+          "priority": [
+            28.125,
+            59.375,
+            39.0625
+          ],
+          "full": [
+            23.4375,
+            51.5625,
+            35.9375
+          ],
+          "policy": [
+            26.5625,
+            53.125,
+            40.625
+          ]
+        }
+      },
+      "policy_config": {
+        "default": "joint",
+        "override_threshold": 0.07551204925280328,
+        "static": false,
+        "head": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b280_antisymmetric_source_probe/heads/gemma4_e4b/weights.npz",
+        "head_sha256": "1735dafe3fe81a8076dd90d4c260e76961ef7aa97f08fc32c849578c4524fc2a"
+      }
+    }
+  },
+  "previously_reused_calibration_source_pool": true,
+  "policy_frozen_before_new_reader_outputs": true,
+  "no_new_weights_or_thresholds_fit": true,
+  "no_actual_serving_or_fresh_confirmation_claim": true,
+  "original_primary_metric_labels_unchanged": true
+}

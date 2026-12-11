@@ -1,0 +1,25 @@
+{
+  "unix": 1793568594.1732802,
+  "reason": "Frontend coordinator absent; all generation complete;427 offline judgments remain. Last grader tasks completed cleanly.",
+  "children": [
+    {
+      "pid": 3252025,
+      "command": [
+        "/lustre/orion/lrn088/scratch/faisalf/multilingual_uncertainty/.venv/bin/python",
+        "-B",
+        "-m",
+        "systems.b322_scope_fullbenchmark.workflow"
+      ]
+    },
+    {
+      "pid": 3252028,
+      "command": [
+        "/lustre/orion/lrn088/scratch/faisalf/multilingual_uncertainty/.venv/bin/python",
+        "-B",
+        "analysis/b250_execution_speed/finalize_scope_cost_report.py",
+        "--wait"
+      ]
+    }
+  ],
+  "source_or_policy_changes": false
+}

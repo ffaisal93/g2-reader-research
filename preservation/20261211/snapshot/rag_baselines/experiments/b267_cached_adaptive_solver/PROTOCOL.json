@@ -1,0 +1,18 @@
+{
+  "hypothesis": "Fuse the policy and final corrective generation over retained original visual/text KV, rather than add a selector after a text-only solver.",
+  "difference_from_prior_failed_editor": "Earlier B244 editor saw draft/note/text only. This role retains all original image and text decoder context and uses source-checked dense answer targets plus matched correct/wrong-draft controls.",
+  "student_input": "Question, retained original draft/image/text cache, existing targeted grounding note. No future refined candidate or ground truth.",
+  "teacher_offline_only": true,
+  "actions": "A returns unchanged draft immediately. B generates a concise complete source-supported answer; total decision+answer cap512.",
+  "targets": "Shortest already-source-verified correct expert answer across offline backbones, plus source-verified matched repairs. No invented route-outcome labels; this is ideal-action SFT.",
+  "inference": "Only the final role changes; no extra independent selector call.",
+  "training_prefix": "Frozen-base teacher-forced history for FIT; actual generated prefix for validation/runtime.",
+  "technical_smoke_cap32": true,
+  "actual_quality_experiments_cap512": true,
+  "no_quality_or_cost_win_claim": true,
+  "code_sha256": {
+    "smoke.py": "e9f767ca98bd08190e3c510d88d6eb742cd7e26c1e05d7601e12d820b7522647",
+    "data.py": "94c2dd63313da545fd59ff1f9f8d7ab0679d869771ec0044bc403446cae96934",
+    "core.py": "fa33c480846634d8eb482e9d568d60537214f0563c36c5e16b216f92f921d3f8"
+  }
+}

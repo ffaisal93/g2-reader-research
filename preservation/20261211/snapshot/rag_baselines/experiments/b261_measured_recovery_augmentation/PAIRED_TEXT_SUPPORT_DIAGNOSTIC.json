@@ -1,0 +1,32 @@
+{
+  "families": {
+    "q3": {
+      "n": 26,
+      "mean_original_support": 0.2460339810221623,
+      "mean_corruption_support": 0.7410357060563615,
+      "mean_paired_difference": -0.4950017250341992,
+      "median_absolute_paired_difference": 0.5541649433123504,
+      "original_min_support_higher": 3,
+      "mean_support_differences_over_point01": 22,
+      "original_mean_support_over_point8": 2,
+      "original_mean_support_below_point5": 24
+    },
+    "q35": {
+      "n": 14,
+      "mean_original_support": 0.4819789397689581,
+      "mean_corruption_support": 0.49549826673207825,
+      "mean_paired_difference": -0.013519326963120111,
+      "median_absolute_paired_difference": 0.030963220822545094,
+      "original_min_support_higher": 2,
+      "mean_support_differences_over_point01": 5,
+      "original_mean_support_over_point8": 2,
+      "original_mean_support_below_point5": 7
+    }
+  },
+  "FIT_only": true,
+  "teacher_checks_not_independent_human_validation": true,
+  "textual_support_not_visual_truth": true,
+  "no_router_quality_claim": true,
+  "quarantined_pending_feature_path_audit": true,
+  "interpretation_not_trusted": true
+}

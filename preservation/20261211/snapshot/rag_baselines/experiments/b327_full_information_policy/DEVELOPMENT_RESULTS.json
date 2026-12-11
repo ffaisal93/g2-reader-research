@@ -1,0 +1,1133 @@
+{
+  "models": {
+    "q3": {
+      "incumbent_cal_counts": [
+        47,
+        58,
+        83
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          43,
+          58,
+          73
+        ],
+        "text": [
+          27,
+          33,
+          57
+        ],
+        "refined": [
+          47,
+          60,
+          78
+        ],
+        "fusion": [
+          50,
+          64,
+          77
+        ],
+        "visual": [
+          38,
+          59,
+          67
+        ],
+        "dr_visual": [
+          44,
+          58,
+          78
+        ],
+        "dr_visual_text": [
+          39,
+          50,
+          77
+        ],
+        "visual_expert": [
+          43,
+          56,
+          66
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.012820512820512818,
+            -0.011396011396011397,
+            -0.008547008547008544
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.01,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.01072641509425899,
+            -0.019831005343497382,
+            -0.02600999524484591
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.025,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.009395968676227755,
+            -0.016645906715560644,
+            -0.009496210658812034
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.05,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.025886162002751862,
+            -0.022578798218741442,
+            -0.04108384456941308
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.1,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.04049940371858548,
+            -0.04953554859708055,
+            -0.049904468812244376
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.2,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.02445139221614212,
+            -0.024622867867470078,
+            -0.021494378119994065
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.4,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 0.8,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 1.6,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": 10.0,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        },
+        {
+          "price": null,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [],
+          "counts": [
+            47,
+            58,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 3118.41147612658,
+          "fixed_fusion_generation_work": 4855.176543004223
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion"
+    },
+    "q35": {
+      "incumbent_cal_counts": [
+        47,
+        56,
+        81
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          42,
+          53,
+          75
+        ],
+        "text": [
+          20,
+          25,
+          63
+        ],
+        "refined": [
+          45,
+          59,
+          81
+        ],
+        "fusion": [
+          51,
+          60,
+          71
+        ],
+        "visual": [
+          47,
+          68,
+          80
+        ],
+        "dr_visual": [
+          49,
+          65,
+          79
+        ],
+        "dr_visual_text": [
+          45,
+          60,
+          77
+        ],
+        "visual_expert": [
+          49,
+          61,
+          65
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "chosen_depth": 3,
+          "FIT_grouped_cv_utilities": [
+            0.01994301994301994,
+            0.04273504273504273,
+            0.061253561253561246,
+            0.07122507122507121
+          ],
+          "counts": [
+            54,
+            62,
+            84
+          ],
+          "actions": [
+            43,
+            51,
+            0,
+            9,
+            31
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 5629.31248955738,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.01,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            0.012773749592537444,
+            0.06290624904028562,
+            0.047982820829421666,
+            0.04652117619072877
+          ],
+          "counts": [
+            58,
+            64,
+            86
+          ],
+          "actions": [
+            62,
+            72,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 5144.30833230043,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.025,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            0.0027592640246400044,
+            0.058975024310115816,
+            0.04765478327196488,
+            0.03182060143619384
+          ],
+          "counts": [
+            58,
+            64,
+            86
+          ],
+          "actions": [
+            62,
+            72,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 5144.30833230043,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.05,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            -0.02833678645389585,
+            0.052422983093166085,
+            0.03667183891644355,
+            0.023742157616115513
+          ],
+          "counts": [
+            58,
+            64,
+            86
+          ],
+          "actions": [
+            62,
+            72,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 5144.30833230043,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.1,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            -0.03774798698938075,
+            0.02360331706798923,
+            -0.007297738007225741,
+            -0.00045031861425214666
+          ],
+          "counts": [
+            52,
+            63,
+            86
+          ],
+          "actions": [
+            97,
+            0,
+            0,
+            37,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4365.379573498913,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.2,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.047070393053885405,
+            0.025870599596167547,
+            0.01941059644622098
+          ],
+          "counts": [
+            52,
+            63,
+            86
+          ],
+          "actions": [
+            97,
+            0,
+            0,
+            37,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4365.379573498913,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.4,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.030498955759524618,
+            -0.008653911765444782,
+            -5.592820005093399e-05
+          ],
+          "counts": [
+            52,
+            63,
+            86
+          ],
+          "actions": [
+            97,
+            0,
+            0,
+            37,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4365.379573498913,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 0.8,
+          "chosen_depth": 2,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.012716808846731618,
+            0.012965742313256203,
+            0.012965742313256203
+          ],
+          "counts": [
+            51,
+            59,
+            85
+          ],
+          "actions": [
+            114,
+            0,
+            0,
+            20,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4237.247643300895,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 1.6,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4105.170731639372,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": 10.0,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            47,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4105.170731639372,
+          "fixed_fusion_generation_work": 6538.594436498398
+        },
+        {
+          "price": null,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [],
+          "counts": [
+            47,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4105.170731639372,
+          "fixed_fusion_generation_work": 6538.594436498398
+        }
+      ],
+      "selected": {
+        "price": 0.01,
+        "chosen_depth": 1,
+        "FIT_grouped_cv_utilities": [
+          0.012773749592537444,
+          0.06290624904028562,
+          0.047982820829421666,
+          0.04652117619072877
+        ],
+        "counts": [
+          58,
+          64,
+          86
+        ],
+        "actions": [
+          62,
+          72,
+          0,
+          0,
+          0
+        ],
+        "preserve_scope_every_metric": true,
+        "eligible": true,
+        "reaches_best_fixed_strict_and_exceeds_avg": true,
+        "generation_only_work_proxy_below_fusion": true,
+        "predicted_total_generation_work": 5144.30833230043,
+        "fixed_fusion_generation_work": 6538.594436498398
+      },
+      "status": "promising_requires_fresh_confirmation_and_actual_cost"
+    },
+    "gemma4_e4b": {
+      "incumbent_cal_counts": [
+        38,
+        66,
+        69
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          37,
+          65,
+          72
+        ],
+        "text": [
+          23,
+          60,
+          39
+        ],
+        "refined": [
+          40,
+          68,
+          68
+        ],
+        "fusion": [
+          50,
+          71,
+          77
+        ],
+        "visual": [
+          29,
+          52,
+          55
+        ],
+        "dr_visual": [
+          27,
+          54,
+          53
+        ],
+        "dr_visual_text": [
+          32,
+          52,
+          60
+        ],
+        "visual_expert": [
+          30,
+          47,
+          40
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            0.06837606837606838,
+            0.07407407407407407,
+            0.07264957264957266,
+            0.05413105413105413
+          ],
+          "counts": [
+            52,
+            74,
+            80
+          ],
+          "actions": [
+            48,
+            0,
+            86,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 9986.290754242336,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.01,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.04373011037701983,
+            0.041386776704195695,
+            0.04090014618028039,
+            0.02406365045278695
+          ],
+          "counts": [
+            50,
+            71,
+            77
+          ],
+          "actions": [
+            0,
+            0,
+            134,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": false,
+          "predicted_total_generation_work": 14647.84443112535,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.025,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            -0.02351647653705874,
+            0.019313413875823044,
+            0.005743736250830822,
+            0.008450378646926804
+          ],
+          "counts": [
+            52,
+            74,
+            80
+          ],
+          "actions": [
+            48,
+            0,
+            86,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 9986.290754242336,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.05,
+          "chosen_depth": 1,
+          "FIT_grouped_cv_utilities": [
+            -0.020290438288350452,
+            -0.0030033314243010285,
+            -0.006422468109804653,
+            -0.01395631999864445
+          ],
+          "counts": [
+            50,
+            80,
+            75
+          ],
+          "actions": [
+            48,
+            86,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": true,
+          "reaches_best_fixed_strict_and_exceeds_avg": true,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 4246.575526135698,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.1,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.002779012925143796,
+            -0.0005693347524368699,
+            -0.005564426201450765
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.2,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.02200628003778781,
+            -0.02530098365621964,
+            -0.03294979442804809
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.4,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            -0.00467063230767061,
+            -0.02068031267404285,
+            -0.02068031267404285
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 0.8,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 1.6,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": 10.0,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        },
+        {
+          "price": null,
+          "chosen_depth": 0,
+          "FIT_grouped_cv_utilities": [],
+          "counts": [
+            38,
+            66,
+            69
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "eligible": false,
+          "reaches_best_fixed_strict_and_exceeds_avg": false,
+          "generation_only_work_proxy_below_fusion": true,
+          "predicted_total_generation_work": 1634.3404164936032,
+          "fixed_fusion_generation_work": 13013.504014631744
+        }
+      ],
+      "selected": {
+        "price": 0.0,
+        "chosen_depth": 1,
+        "FIT_grouped_cv_utilities": [
+          0.06837606837606838,
+          0.07407407407407407,
+          0.07264957264957266,
+          0.05413105413105413
+        ],
+        "counts": [
+          52,
+          74,
+          80
+        ],
+        "actions": [
+          48,
+          0,
+          86,
+          0,
+          0
+        ],
+        "preserve_scope_every_metric": true,
+        "eligible": true,
+        "reaches_best_fixed_strict_and_exceeds_avg": true,
+        "generation_only_work_proxy_below_fusion": true,
+        "predicted_total_generation_work": 9986.290754242336,
+        "fixed_fusion_generation_work": 13013.504014631744
+      },
+      "status": "promising_requires_fresh_confirmation_and_actual_cost"
+    }
+  },
+  "all_three_promising": false,
+  "same_recipe_for_every_checkpoint": true,
+  "model_complexity_selected_on_FIT_groups_only": true,
+  "no_future_candidate_gate_inputs": true,
+  "no_new_decoder_calls": true,
+  "no_benchmark_records_loaded": true,
+  "no_verified_quality_or_cost_win": true
+}

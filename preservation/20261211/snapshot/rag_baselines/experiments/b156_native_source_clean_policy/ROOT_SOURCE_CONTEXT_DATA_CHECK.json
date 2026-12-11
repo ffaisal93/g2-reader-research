@@ -1,0 +1,12 @@
+{
+  "checked_root_records": {
+    "text": 865,
+    "visual": 1092,
+    "direct": 640
+  },
+  "text_records_using_complementary_documents": 767,
+  "support_uid_integrity": true,
+  "all_contexts_match_the_actual_root_sources": true,
+  "confirmation_model_answers_included": false,
+  "all_128_native_calibration_text_contexts_match_runtime_BM25_exactly": true
+}

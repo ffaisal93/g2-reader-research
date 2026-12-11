@@ -1,0 +1,17 @@
+{
+  "questions": 2271,
+  "family": "ministral3_3b",
+  "model": "mistralai-Ministral-3-3B-Instruct-2512-BF16",
+  "reader_tokens": 512,
+  "fusion_tokens": 1000,
+  "temperature": 0,
+  "reader_prompts": "unchanged; reuse exact cached raw readers",
+  "fusion_prompt": "unchanged combine_prompt; only parsed input sections corrected",
+  "reference_used_by_generation": false,
+  "arms": [
+    "final_parse_only",
+    "reader_and_final_parse"
+  ],
+  "final_parse_only_nonempty": 2243,
+  "parser_sha256": "393ef6ec1bd6042b7c97f8f792ef7c41601e51ed3f0821428dd7793cd894745b"
+}

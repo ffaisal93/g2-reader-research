@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "system": "Qwen3.5 B98 selector: B47 versus prompt-only B82",
+  "questions": 2271,
+  "threshold": 0.007011796960461977,
+  "prompt_b82_routes": 2172,
+  "b47_routes": 99,
+  "exact_count": 319,
+  "exact_percent": 14.046675473359754,
+  "word_f1_percent": 30.539482561057156,
+  "official_literal_f1_percent": 28.103738271685604,
+  "strict_count": 857,
+  "strict_percent": 37.7366798767063,
+  "factual_count": 1247,
+  "factual_percent": 54.90973139586085,
+  "complete_count": 1043,
+  "complete_percent": 45.92690444738001,
+  "subsets": {
+    "old1514": {
+      "questions": 1514,
+      "prompt_routes": 1450,
+      "strict": 659,
+      "factual": 831,
+      "complete": 814,
+      "exact": 319,
+      "word_f1_sum": 557.5355243861202,
+      "official_f1_sum": 503.1283152792361
+    },
+    "new757": {
+      "questions": 757,
+      "prompt_routes": 722,
+      "strict": 198,
+      "factual": 416,
+      "complete": 229,
+      "exact": 0,
+      "word_f1_sum": 136.01612457548916,
+      "official_f1_sum": 135.1075808707447
+    }
+  },
+  "evaluation_labels_used_for_routing": false
+}

@@ -1,0 +1,50 @@
+{
+  "time": 1793461215.7647095,
+  "models": {
+    "q3": {
+      "completed": 128,
+      "no_exit_grouped_by_reference_first": {
+        "False": {
+          "n": 10,
+          "gpu_difference_percent": -18.09332006638322
+        },
+        "True": {
+          "n": 78,
+          "gpu_difference_percent": 7.182898130845105
+        }
+      }
+    },
+    "q35": {
+      "completed": 78,
+      "no_exit_grouped_by_reference_first": {
+        "False": {
+          "n": 3,
+          "gpu_difference_percent": 0.6221133444186733
+        },
+        "True": {
+          "n": 64,
+          "gpu_difference_percent": 27.505962469660673
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "completed": 0,
+      "no_exit_grouped_by_reference_first": {}
+    }
+  },
+  "prior_protocol": "Cyclically rotate a fixed mode list; reference precedes adaptive in 7/8 Qwen3.5 rotations.",
+  "finding": "No-exit requests show a substantial timing dependence on method order. Prior cost point estimates are confounded and cannot establish an inference-cost win.",
+  "suspected_cause": "Unequal kernel/shape warmup and execution-order effects; causal attribution not yet proven.",
+  "correction": "Warm every method for each query, then measure in independently shuffled order with exactly balanced reference/adaptive precedence.",
+  "scope": "Corrected timing is steady-state kernel-warm service, not cold starts, allocated GPU billing or energy.",
+  "future_cost_claim_requires_corrected_protocol": true,
+  "quality_records_preserved": true,
+  "confirmation_untouched": true,
+  "primary_measurement_reference": "https://docs.pytorch.org/docs/stable/benchmark_utils.html",
+  "balanced_order_cpu_check": {
+    "fusion_reference_first": 64,
+    "fusion_adaptive_first": 64,
+    "full_reference_first": 64,
+    "full_adaptive_first": 64
+  }
+}

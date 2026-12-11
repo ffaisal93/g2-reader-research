@@ -1,0 +1,17 @@
+{
+  "cpu_tests_passed": 5,
+  "syntax_checks_passed": true,
+  "checker_retrained": false,
+  "gpu_smoke_pending": true,
+  "code_sha256": {
+    "systems/b344_check_refine_candidate_pilot/prepare.py": "0644ac49c0115d4730f8216ee1e32dfd9cb9aadd177eca2ed1046139ee8ba447",
+    "systems/b344_check_refine_candidate_pilot/workflow.py": "60443f03ceef41896d00ae3bcbd7f7ec1e6981540dbe9cc6c1774e9461164272",
+    "systems/b344_check_refine_candidate_pilot/run.py": "3390253d0728316fc5ac82bab3444a6d5aceea41aef9e2d84a0f36364f6b2f33",
+    "systems/b344_check_refine_candidate_pilot/grade.py": "8779b447ae43c87825d7cafe68a800554d0433b72507891f51b136dcc75aa006",
+    "systems/b344_check_refine_candidate_pilot/ports.py": "8c8a8d836c3af0845d7419b62f4747b87babef2fdac4f1203533f9025d216ddd",
+    "systems/b344_check_refine_candidate_pilot/launch.py": "45c9b2d993a89dfd1226c993f27daf37a35ab481887656d3bdf1e58865886b06",
+    "systems/b344_check_refine_candidate_pilot/common.py": "0358e795862d35d578bda0f5cfe6429c1cf45da64c9f2b592e22dc13ba1c2657",
+    "systems/b344_check_refine_candidate_pilot/report.py": "f7fbfc59331fb7449c8a2a55d03198178d6012c02636d2775e59c5e4b2561677",
+    "systems/b344_check_refine_candidate_pilot/test_pilot.py": "88fca8f7bfa8d73d12582cc6cc1cd700f795a472e94929acdff38f01084ca84b"
+  }
+}

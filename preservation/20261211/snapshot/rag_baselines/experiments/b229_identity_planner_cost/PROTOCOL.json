@@ -1,0 +1,12 @@
+{
+  "created_unix": 1793493914.3189423,
+  "policy": "Joint draft parallel with direct LOCATE(original question), then visual GROUND and original preserving SOLVE. No SEARCH rewrite. All images, chunks, caps and downstream role prompts fixed.",
+  "calibration_cases": 32,
+  "family": "q35",
+  "sampling": "Fixed question hash without quality selection.",
+  "reference": "Original five-call parallel planning graph",
+  "warmed_measured_repeats": true,
+  "all_answers_must_reproduce_cache": true,
+  "confirmation_used": false,
+  "cost_scope": "Summed generation GPU-event intervals and response latency, two resident replicas; not cold startup, allocation, energy or batched throughput."
+}

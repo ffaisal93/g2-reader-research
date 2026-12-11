@@ -1,0 +1,8 @@
+{
+  "unix": 1793540254.4562693,
+  "set_before_new_CAL_policy_results": true,
+  "primary": "span v2; no swapping to matched control based on validation",
+  "fresh_confirmation_eligibility": "All three primary conditions must qualify under the unchanged B313 calibration rule; each must preserve all three existing B313 CAL counts, with at least one strict-correctness improvement across the families; generated-token budgets must remain below always planning. Compare matched control for attribution. No old CHECK or B318 value is an eligibility input.",
+  "failure_action": "Keep verified B319/B313 baseline; disclose the negative training result and do not consume a new confirmation source reserve for this candidate.",
+  "not_a_population_quality_guarantee": true
+}

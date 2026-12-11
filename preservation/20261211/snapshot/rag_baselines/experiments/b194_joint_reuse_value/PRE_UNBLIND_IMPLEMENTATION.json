@@ -1,0 +1,19 @@
+{
+  "timestamp": 1793481571.7254045,
+  "confirmation_quality_inspected": false,
+  "all_new_fit_cal_counterfactuals_complete": true,
+  "confirmation_generation_still_requires_frozen_head_and_mechanics": true,
+  "code_sha256": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/workflow.py": "74d9f7cf85092bb4ace52e312afba0db53a83ccadd10555d534ebf93801c2eab",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/collect.py": "f74eef2310c1dd49e9c144f1dfbded75b817e8d9da44c1b23526b40a89ad0639",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/grade.py": "4650596cc50448c41a10c2e6f978e6df5b3f14709515375805dc96033032fb0c",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/serve.py": "3df456c572cb21391ff4cb0f3549314a4e6d552b00bfce0d9fc804447a6909b8",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/train.py": "d37a0622e15cbc03c70fee355a9da9b878319afaae7acd9c8940a225d3d72649",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b194_joint_reuse_value/runtime.py": "a0217fa5fcb72fbaa734702c38e616eb2b5d02ee0535d740732dddc90b7a07be"
+  },
+  "constant_controls": [
+    "one-call joint",
+    "joint plus unconditional four-role refinement"
+  ],
+  "primary_rule": "Cost minimization with per-metric1pp constraints against both controls, forecast5% savings versus always-refine; all forecasts require actual measurement."
+}

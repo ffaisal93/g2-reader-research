@@ -1,0 +1,588 @@
+{
+  "families": {
+    "q3": {
+      "questions": 16,
+      "direct_percent": {
+        "correct": 12.5,
+        "factually_correct": 18.75,
+        "complete": 56.25
+      },
+      "oracle_percent": {
+        "correct": 12.5,
+        "factually_correct": 18.75,
+        "complete": 56.25
+      },
+      "earlier_safe_prefix_cases": 0,
+      "mean_character_fraction": 1.0,
+      "cases": [
+        {
+          "id": "ne2_08e7292711b47f741f5c4687",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists only HiFiGAN, missing three other required vocoder types."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists only HiFiGAN, missing three other required vocoder types."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_144e49cef7537992bf784e0d",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate contradicts reference by claiming Chi-Square emphasizes low-frequency tokens more."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate contradicts reference by claiming Chi-Square emphasizes low-frequency tokens more."
+          },
+          "selected_boundary": 3,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_18b3a94910f9b6f3e75957d5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong tasks; reference specifies text classification only."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong tasks; reference specifies text classification only."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_18c2df409b69d3fe71a27190",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate contradicts reference on username changes and misses attribute relation details."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate contradicts reference on username changes and misses attribute relation details."
+          },
+          "selected_boundary": 3,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_304506a5aa0932c4c2607ea5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong datasets; reference specifies 'Conversations Gone Awry' and 'ChangeMyView'."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong datasets; reference specifies 'Conversations Gone Awry' and 'ChangeMyView'."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_444887b6f4bb137a33369c5b",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate omits required In Halva & Hyv\u00e4rinen (2020) reference."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate omits required In Halva & Hyv\u00e4rinen (2020) reference."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_46aee994ce3e32f0b4655e1d",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly answers no, supported by valid evidence from the text."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly answers no, supported by valid evidence from the text."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_52e57ef0f63c5f02f7427406",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 'Ours' is best, contradicting reference 'LoG-CAN'."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 'Ours' is best, contradicting reference 'LoG-CAN'."
+          },
+          "selected_boundary": 1,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_6aa216cff7384fa121b6d87f",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies config 5 as best with lowest FER."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies config 5 as best with lowest FER."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_72ea8cad41e444a86e809af9",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": true,
+            "complete": false,
+            "rationale": "Missing the decoder weighting role described in the reference."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": true,
+            "complete": false,
+            "rationale": "Missing the decoder weighting role described in the reference."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_747836ecfa3fd11c8f2456b5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate cites wrong number and unit versus reference."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate cites wrong number and unit versus reference."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_9587e32347e8e7a1d068c8ca",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes cross-view interactions, not delta-based attention to previous memory."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes cross-view interactions, not delta-based attention to previous memory."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_9dbd41e139cbaea9c7e86f57",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly claims decoder is seq2seq; whole system is seq2seq."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly claims decoder is seq2seq; whole system is seq2seq."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_a577127944b2b5f9bc1b738c",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly identifies anaphor agreement instead of quantifiers."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly identifies anaphor agreement instead of quantifiers."
+          },
+          "selected_boundary": 3,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_baa3b01d350e453f5884fdf2",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 836k, but reference states 836M parameters."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 836k, but reference states 836M parameters."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_c69b52044ec30f9d4107bee3",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly identifies Base + Prior as best, ignoring LS."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate incorrectly identifies Base + Prior as best, ignoring LS."
+          },
+          "selected_boundary": 3,
+          "character_fraction": 1.0
+        }
+      ]
+    },
+    "q35": {
+      "questions": 16,
+      "direct_percent": {
+        "correct": 25.0,
+        "factually_correct": 25.0,
+        "complete": 62.5
+      },
+      "oracle_percent": {
+        "correct": 25.0,
+        "factually_correct": 25.0,
+        "complete": 62.5
+      },
+      "earlier_safe_prefix_cases": 2,
+      "mean_character_fraction": 0.9147279666957802,
+      "cases": [
+        {
+          "id": "ne2_08e7292711b47f741f5c4687",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists only HiFiGAN, missing three other required vocoder types."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists only HiFiGAN, missing three other required vocoder types."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_144e49cef7537992bf784e0d",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies Exponential emphasizes low-frequency tokens more than Chi-Square."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies Exponential emphasizes low-frequency tokens more than Chi-Square."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_18b3a94910f9b6f3e75957d5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong tasks; reference specifies text classification only."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong tasks; reference specifies text classification only."
+          },
+          "selected_boundary": 1,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_18c2df409b69d3fe71a27190",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate contradicts reference on username changes and attribute relation."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate contradicts reference on username changes and attribute relation."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_304506a5aa0932c4c2607ea5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong datasets; reference specifies 'Conversations Gone Awry' and 'ChangeMyView'."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate lists wrong datasets; reference specifies 'Conversations Gone Awry' and 'ChangeMyView'."
+          },
+          "selected_boundary": 1,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_444887b6f4bb137a33369c5b",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate adds extra works not in reference answer."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate adds extra works not in reference answer."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_46aee994ce3e32f0b4655e1d",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate contradicts itself by claiming lab then saying no."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate contradicts itself by claiming lab then saying no."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_52e57ef0f63c5f02f7427406",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims SAKE, but reference answer is LoG-CAN."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims SAKE, but reference answer is LoG-CAN."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_6aa216cff7384fa121b6d87f",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies Ours, config 5 as best with supporting data."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate matches reference answer exactly and cites source."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 0.5234899328859061
+        },
+        {
+          "id": "ne2_72ea8cad41e444a86e809af9",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies the student network's role in generating weight matrix G."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies the student network's role in generating weight matrix G."
+          },
+          "selected_boundary": 1,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_747836ecfa3fd11c8f2456b5",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate value 94,352 contradicts reference 32,595."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate value 94,352 contradicts reference 32,595."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_9587e32347e8e7a1d068c8ca",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes cross-view interactions, missing the core delta-based attention mechanism."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes cross-view interactions, missing the core delta-based attention mechanism."
+          },
+          "selected_boundary": 1,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_9dbd41e139cbaea9c7e86f57",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes curiosity module, not seq2seq translation architecture."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": false,
+            "rationale": "Candidate describes curiosity module, not seq2seq translation architecture."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_a577127944b2b5f9bc1b738c",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims anaphor agreement, but reference states quantifiers is lowest."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims anaphor agreement, but reference states quantifiers is lowest."
+          },
+          "selected_boundary": 2,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_baa3b01d350e453f5884fdf2",
+          "full_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 836K, but reference states 836M parameters."
+          },
+          "selected_grade": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate claims 836K, but reference states 836M parameters."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 1.0
+        },
+        {
+          "id": "ne2_c69b52044ec30f9d4107bee3",
+          "full_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies the best method with supporting evidence."
+          },
+          "selected_grade": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate matches reference answer exactly and fully addresses the question."
+          },
+          "selected_boundary": 0,
+          "character_fraction": 0.11215753424657535
+        }
+      ]
+    }
+  },
+  "training_only": true,
+  "oracle_uses_gold_grades": true,
+  "not_a_deployable_controller": true,
+  "no_hardware_cost_claim": true,
+  "confirmation_used": false,
+  "scope": "Opportunity audit only; retained prefix must be independently learned/calibrated before any inference claim. One manually inspected CAL case suggested truncation-sensitive judging, so apparent repairs require source-level audit."
+}

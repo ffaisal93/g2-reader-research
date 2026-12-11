@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "selection_split": "dev150",
+  "heldout_used": false,
+  "rule": "3*B83 strict + B83 factual + B83 complete; then B82 strict and B83 F1",
+  "winner": "lr5e5",
+  "results": {
+    "lr1e5": {
+      "b82": {
+        "questions": 150,
+        "em": 0.14666666666666667,
+        "word_f1": 0.3646316578539409,
+        "strict": 0.42,
+        "factual": 0.5866666666666667,
+        "complete": 0.6533333333333333,
+        "routes": {
+          "all_b82": 150
+        }
+      },
+      "b83": {
+        "questions": 150,
+        "em": 0.09333333333333334,
+        "word_f1": 0.28577586870014743,
+        "strict": 0.44666666666666666,
+        "factual": 0.5666666666666667,
+        "complete": 0.7466666666666667,
+        "routes": {
+          "direct_default": 131,
+          "b82_calculation": 17,
+          "direct_invalid_b82": 2
+        }
+      }
+    },
+    "lr5e5": {
+      "b82": {
+        "questions": 150,
+        "em": 0.16666666666666666,
+        "word_f1": 0.421736178891254,
+        "strict": 0.47333333333333333,
+        "factual": 0.5933333333333334,
+        "complete": 0.68,
+        "routes": {
+          "all_b82": 150
+        }
+      },
+      "b83": {
+        "questions": 150,
+        "em": 0.10666666666666667,
+        "word_f1": 0.3110249033709817,
+        "strict": 0.4666666666666667,
+        "factual": 0.5866666666666667,
+        "complete": 0.7466666666666667,
+        "routes": {
+          "direct_default": 131,
+          "b82_calculation": 17,
+          "direct_invalid_b82": 2
+        }
+      }
+    }
+  }
+}

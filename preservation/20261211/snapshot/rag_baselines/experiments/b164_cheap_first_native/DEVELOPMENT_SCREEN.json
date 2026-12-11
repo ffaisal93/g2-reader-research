@@ -1,0 +1,79 @@
+{
+  "models": {
+    "q3": {
+      "accepted": 20,
+      "accepted_ids": [
+        "ne2_352e8144eaff8b9208dbc577",
+        "ne2_f14ac1915ed62ec3ff732e51",
+        "ne2_2e4aae145b0b55c1339d8105",
+        "ne2_2ad5fd7ea2d94147f9031fb1",
+        "ne2_3c5e84933effb74f9052e6f8",
+        "ne2_ce3dd08a613efc7ed909a899",
+        "ne2_23b8bf6d8537e2e8b82c2ccc",
+        "ne2_c3e070675335b87122be9b8a",
+        "ne2_8a9fcae6f22eb3423c87f7aa",
+        "ne2_e0de20e36f38f9ad027d65cf",
+        "ne2_b2e330a51f51e88dc2a91e5b",
+        "ne2_5775472e45ccad6470728c1a",
+        "ne2_35ab64b5d1fc9b4be544db3e",
+        "ne2_5d4d48d2ac6cd6011a42545e",
+        "ne2_91a447c8442b01eac4d864f9",
+        "ne2_fa90c016081ed48ae40e3656",
+        "ne2_7af42bf914fd31edb028293e",
+        "ne2_888cbf9b31437e5a85496be4",
+        "ne2_0a9a67ef8c371178ea274aad",
+        "ne2_76544cb7a8a6591eb6f5ab9d"
+      ],
+      "quality_delta_counts": [
+        3,
+        4,
+        2
+      ],
+      "estimated_gpu_reduction_percent": 3.078625942841773,
+      "cheap_stage_total_gpu_seconds": 621.2572847858669,
+      "cost_components_from_separate_runs_not_actual_cascade_measurement": true,
+      "feature_set": "uncertainty",
+      "note": "Conservatively charges captured-feature generation cost even if the chosen head will not require capture. Full reference timings may contain cold-shape costs; not a performance claim."
+    },
+    "q35": {
+      "accepted": 4,
+      "accepted_ids": [
+        "ne2_8665538a38ac2f51bde52766",
+        "ne2_3c5e84933effb74f9052e6f8",
+        "ne2_07493859062e55551e7f8dd1",
+        "ne2_c367e1de6ea22df5ebb2d6fe"
+      ],
+      "quality_delta_counts": [
+        2,
+        2,
+        3
+      ],
+      "estimated_gpu_reduction_percent": -10.691637253028796,
+      "cheap_stage_total_gpu_seconds": 658.8969219824073,
+      "cost_components_from_separate_runs_not_actual_cascade_measurement": true,
+      "feature_set": "metadata",
+      "note": "Conservatively charges captured-feature generation cost even if the chosen head will not require capture. Full reference timings may contain cold-shape costs; not a performance claim."
+    },
+    "gemma4_e4b": {
+      "accepted": 3,
+      "accepted_ids": [
+        "ne2_f14ac1915ed62ec3ff732e51",
+        "ne2_2e9124e668b0dfc671c3708e",
+        "ne2_a3b382792aaf197fd236aabe"
+      ],
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "estimated_gpu_reduction_percent": -3.9678666127799023,
+      "cheap_stage_total_gpu_seconds": 771.2971494778393,
+      "cost_components_from_separate_runs_not_actual_cascade_measurement": true,
+      "feature_set": "state",
+      "note": "Conservatively charges captured-feature generation cost even if the chosen head will not require capture. Full reference timings may contain cold-shape costs; not a performance claim."
+    }
+  },
+  "requires_actual_matched_serving": true,
+  "success_demonstrated": false,
+  "fresh_confirmation_used": false
+}

@@ -1,0 +1,12 @@
+{
+  "policy_heads_changed": false,
+  "source": "all96 reserved synthetic confirmation cases per family",
+  "selection_uses_outcomes": false,
+  "new_generation_before_report_allowed_only_after_primary_point_targets_met": true,
+  "baseline": "same frozen reference pipeline, true parallel scheduling, no cancellation callback or controller features",
+  "controller": "same learned frozen head, simultaneous first branches, cancel unfinished branch on stop",
+  "warmup": "one image-prefill and one text-prefill token, excluded equally",
+  "model_copies": "two identical base models per query, same for fixed and adaptive",
+  "primary_answer_quality": "requires independent grading of actual parallel outputs; sequential labels not assumed valid",
+  "code_sha256": "889aaedf08e6b25ba1018d644b690d6bd53e5ed1fb1db5cb7f25321568a357a9"
+}

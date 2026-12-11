@@ -1,0 +1,68 @@
+{
+  "phase": "pilot_complete",
+  "technical_job": "5832434",
+  "submitted": 1793629505.399844,
+  "expanded_jobs": 3,
+  "pilot_jobs": {
+    "gemma4_e4b": "5832669",
+    "q3": "5832541",
+    "q35": "5832646"
+  },
+  "technical_counts": {
+    "q3": 4,
+    "q35": 4,
+    "gemma4_e4b": 4
+  },
+  "passed": {
+    "q3": true,
+    "q35": true,
+    "gemma4_e4b": true
+  },
+  "counts": {
+    "native": {
+      "q3": 4,
+      "q35": 4,
+      "gemma4_e4b": 4
+    },
+    "split": {
+      "q3": 4,
+      "q35": 4,
+      "gemma4_e4b": 4
+    }
+  },
+  "unix": 1793632513.877183,
+  "max_expanded_jobs": 20,
+  "repaired_jobs": [
+    {
+      "previous": "5832455",
+      "replacement": "5832521",
+      "reason": "Upstream Gemma config compatibility; isolated generator-only Transformers5.14.1 overlay. Repeat native and split on same new host."
+    },
+    {
+      "previous": "5832467",
+      "replacement": "5832541",
+      "reason": "A shell worker was edited while another worker was still reading it, causing a launch-script offset failure. Each new job now stages an immutable local worker copy. Repeat both backends on same host; retain old attempt only as archive."
+    },
+    {
+      "previous": "5832468",
+      "replacement": "5832542",
+      "reason": "Same shared-shell offset failure as Qwen3; stage immutable local worker and repeat whole paired window. No policy/model changes."
+    },
+    {
+      "previous": "5832521",
+      "replacement": "5832615",
+      "reason": "Complete isolated Transformers5.14.1 + tokenizers0.22.2 generator package pair. CPU config preflight now passes with distinct256/512 attention head dimensions. Critic and policy unchanged."
+    },
+    {
+      "previous": "5832542",
+      "replacement": "5832646",
+      "reason": "Warm/measurement answer repeatability failed under hybrid prefix-cache align mode and variable batching. Controlled serving-only diagnostic: max-num-seqs1, prefix caching disabled. Preserve failed outputs, unchanged trained policy/weights/prompts/caps; retain full warm traces for diagnosis."
+    },
+    {
+      "previous": "5832615",
+      "replacement": "5832669",
+      "reason": "An overly strict generated-string assertion stopped collection on a fusion paraphrase. Preserve all closed same-host paired windows; finish interrupted cases. Report all warm text changes and anonymously grade both versions. No policy/model or generated-answer selection changes."
+    }
+  ],
+  "grade_job": "5832821"
+}

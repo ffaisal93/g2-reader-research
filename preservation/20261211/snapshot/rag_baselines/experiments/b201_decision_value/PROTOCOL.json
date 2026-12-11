@@ -1,0 +1,23 @@
+{
+  "created_unix": 1793485277.0226197,
+  "confirmation_loaded": false,
+  "fresh_confirmation_required": true,
+  "features": [
+    "uncertainty35",
+    "support87"
+  ],
+  "learners": [
+    "ridge100",
+    "extra_trees_depth6_leaf8",
+    "hist_gradient100_leaf7_l2_10"
+  ],
+  "weights": [
+    "uniform",
+    "inverse_frequency_of_negative_zero_positive_training_gain"
+  ],
+  "learner_selection": "Max summed three-metric gain from FIT paper-grouped OOF threshold prefixes, every metric nonnegative, at most half routed; ties fewer routes then MSE.",
+  "calibration": "Max summed metric gain with no metric loss vs cheap joint, within1pp of always-refine, >=5% GPU/latency saving vs both full controls; ties lower GPU.",
+  "note": "OOF threshold and learner selection is development selection; not an unbiased policy estimate.",
+  "online_extra_model_forwards": 0,
+  "online_teacher": false
+}

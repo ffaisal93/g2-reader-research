@@ -1,0 +1,24 @@
+{
+  "created_unix": 1793493609.6212344,
+  "families": {
+    "q3": {
+      "records": 512,
+      "keep": 468,
+      "edit": 44
+    },
+    "q35": {
+      "records": 512,
+      "keep": 476,
+      "edit": 36
+    }
+  },
+  "label_rule": "EDIT only when actual generated refinement is independently judged fully correct, factual, complete and lexicographically better than joint; otherwise KEEP. This is relative improvement supervision, not proof that all kept drafts are correct.",
+  "future_refinement_answer_is_target_only": true,
+  "gold_answers_offline_judge_only": true,
+  "confirmation_used": false,
+  "weights": "One uniform-weight example per FIT question; no action-frequency reweighting.",
+  "epoch": 1,
+  "vision_frozen": true,
+  "solver_only_adapter": true,
+  "loss": "Equal weight first-token keep/edit cross-entropy and mean remaining-target-token cross-entropy; same fixed rule for both families."
+}

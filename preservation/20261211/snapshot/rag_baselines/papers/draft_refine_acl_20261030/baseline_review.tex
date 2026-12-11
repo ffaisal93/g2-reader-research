@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\method}{\textsc{Draft-Refine}}
+\newcommand{\drv}{\textsc{DR-V}}
+\newcommand{\drvt}{\textsc{DR-VT}}
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+\usepackage{xcolor}
+\newcommand{\zffcomment}[1]{{\color{red}\bfseries[Comment: #1]}}
+% \title{A Study on Better Utilization of Small-Model Strengths for Document Question Answering...a }
+\title{Towards a methodology on overcoming the weakness of small multimodal models in Document Question Answering}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\section{Baseline Answering Procedures}
+\label{sec:baselines}
+We compare procedures that answer in one call, combine separate text-based and image-based responses or plan several intermediate steps. Each uses evidence from the same question-specific document pool.
+
+\paragraph{Direct-answering baselines.}
+Textual RAG receives the question and the top-$k_t$ retrieved text chunks, while visual RAG receives the question and the top-$k_v$ retrieved page images. Each produces an answer in one generation call, without separate calls for question decomposition, evidence notes or revision. Direct answering therefore refers to a single call, not the absence of reasoning within that call. A joint-answering baseline supplies both the retrieved text and page images in the same call.
+
+\paragraph{VisDoM.}
+We use VisDoM as our modality-fusion baseline~\citep{suri-etal-2025-visdom}. Given a question, the model separately reads the top-$k_t$ retrieved text chunks and the top-$k_v$ retrieved page images to produce textual and visual responses. A final call is instructed to combine these responses, resolve disagreements and fill missing information. Following the original implementation, we retain the instruction to give greater weight to the visual response when both responses are otherwise supported. This comparison tests whether combining separately generated responses improves over direct answering.
+
+\paragraph{G$^2$-Reader.}
+We use G$^2$-Reader as our graph-based planning baseline~\citep{du2026g2reader}. During offline ingestion, it builds a Content Graph that connects document elements, including text, tables and figures. Given a question, the generator decomposes it into smaller questions that form the nodes of a Planning Graph. For each smaller question, the system retrieves relevant nodes and links from the Content Graph and generates an intermediate answer. It then combines these findings, revising the plan if the evidence is insufficient. During answering, both graph retrieval and expansion to neighboring nodes are restricted to the question-specific document pool used by the other baselines. Implementation settings are described later in the manuscript.
+
+\paragraph{Why additional planning may not help.}
+Dividing a question into smaller tasks still requires the model to perform each task correctly. It may omit a needed comparison when forming smaller questions, misread a table value or lose a condition while summarizing evidence. Later steps can then build on an incorrect or incomplete intermediate answer. Revision can also discard information that was correct in the initial response~\citep{shridhar-etal-2024-art}, while sensitivity to instruction formatting adds uncertainty~\citep{sclar2024formatting}. Additional calls incur computation and can increase answering time. These risks motivate retaining useful initial answers, checking candidate answers against the supplied documents and learning when additional steps improve quality enough to justify their cost. The proposed methodology below addresses these decisions.
+
+\bibliography{references}
+\end{document}

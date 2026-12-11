@@ -1,0 +1,47 @@
+{
+  "unix": 1793536173.6256928,
+  "native_questions": 32,
+  "native_unique_target_papers": 32,
+  "native_strata": {
+    "figure_or_table": 16,
+    "prose": 16
+  },
+  "known_chart_questions": 16,
+  "chart_unique_names": 16,
+  "chart_sampling_buckets": 4,
+  "available_before_reservation": {
+    "figure_or_table": {
+      "papers": 36,
+      "questions": 74
+    },
+    "prose": {
+      "papers": 163,
+      "questions": 431
+    }
+  },
+  "blocked_native_document_ids": 2797,
+  "blocked_question_strings": 8845,
+  "source_files": [
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/fit/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/fit/generation.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/calibration/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/calibration/generation.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/confirmation/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/splits/confirmation/generation.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/splits/confirmation/source_questions.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b197_fresh_native_reserve/splits/confirmation/generation.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b309_all_expert_source_critic/inputs/q3.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b309_all_expert_source_critic/inputs/q35.jsonl",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b309_all_expert_source_critic/inputs/gemma4_e4b.jsonl"
+  ],
+  "frozen_common_policy": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b317_shared_adaptive_serving/FROZEN.json",
+  "frozen_policy_sha256": "003a23bcf86ca98242164f043c9c30abcfb1943eef514ffa414428fea93ea1d0",
+  "sampling": "One fixed hash question per source, no student-answer or grade selection. Charts four per broad question-form bucket.",
+  "public_test_used_only_for_frozen_confirmation": true,
+  "all_student_outputs_unconsumed": true,
+  "not_full_visdom_benchmark": true,
+  "chart_is_known_region_curriculum": true,
+  "remaining_native_figure_papers": 20,
+  "byte_duplicate_source_audit_required_before_generation": true,
+  "no_final_success_claim": true
+}

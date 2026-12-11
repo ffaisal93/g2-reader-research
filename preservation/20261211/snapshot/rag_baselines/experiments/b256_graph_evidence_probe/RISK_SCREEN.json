@@ -1,0 +1,176 @@
+{
+  "families": {
+    "q3": {
+      "selected": {
+        "kind": "native",
+        "C": 0.1,
+        "fit_oof_safe_exits": 50,
+        "fit_oof_auc": 0.6383096366508688,
+        "fit_oof_logloss": 0.48019309660987597
+      },
+      "trials": [
+        {
+          "kind": "native",
+          "C": 0.01,
+          "fit_oof_safe_exits": 47,
+          "fit_oof_auc": 0.6513954713006846,
+          "fit_oof_logloss": 0.5221389560581575
+        },
+        {
+          "kind": "native",
+          "C": 0.1,
+          "fit_oof_safe_exits": 50,
+          "fit_oof_auc": 0.6383096366508688,
+          "fit_oof_logloss": 0.48019309660987597
+        },
+        {
+          "kind": "native",
+          "C": 1.0,
+          "fit_oof_safe_exits": 0,
+          "fit_oof_auc": 0.6190626645602949,
+          "fit_oof_logloss": 0.5534138327586491
+        },
+        {
+          "kind": "evidence",
+          "C": 0.01,
+          "fit_oof_safe_exits": 36,
+          "fit_oof_auc": 0.6347551342812006,
+          "fit_oof_logloss": 0.5275660286294348
+        },
+        {
+          "kind": "evidence",
+          "C": 0.1,
+          "fit_oof_safe_exits": 16,
+          "fit_oof_auc": 0.6218272775144813,
+          "fit_oof_logloss": 0.5058217264271389
+        },
+        {
+          "kind": "evidence",
+          "C": 1.0,
+          "fit_oof_safe_exits": 1,
+          "fit_oof_auc": 0.6046603475513428,
+          "fit_oof_logloss": 0.6504767500139046
+        }
+      ],
+      "calibration_selection_cases": 64,
+      "calibration_check_cases": 64,
+      "check_exits": 14,
+      "check_harms": 1,
+      "check_zero_harm": false,
+      "check_strongest_fixed_metric_floor": false,
+      "check_quality_percent": [
+        12.5,
+        17.1875,
+        40.625
+      ],
+      "check_joint_percent": [
+        18.75,
+        26.5625,
+        42.1875
+      ],
+      "check_reference_percent": [
+        12.5,
+        15.625,
+        39.0625
+      ],
+      "full_calibration_quality_percent": [
+        17.96875,
+        29.6875,
+        39.0625
+      ],
+      "full_calibration_exits": 31,
+      "full_calibration_harms": 1,
+      "threshold": 0.09219060202818466,
+      "promising_for_frozen_serving": false,
+      "formal_distribution_free_guarantee_claimed": false
+    },
+    "q35": {
+      "selected": {
+        "kind": "evidence",
+        "C": 1.0,
+        "fit_oof_safe_exits": 36,
+        "fit_oof_auc": 0.6064104352678572,
+        "fit_oof_logloss": 0.4341172379563382
+      },
+      "trials": [
+        {
+          "kind": "native",
+          "C": 0.01,
+          "fit_oof_safe_exits": 2,
+          "fit_oof_auc": 0.49434988839285715,
+          "fit_oof_logloss": 0.4812655166829828
+        },
+        {
+          "kind": "native",
+          "C": 0.1,
+          "fit_oof_safe_exits": 5,
+          "fit_oof_auc": 0.5250418526785714,
+          "fit_oof_logloss": 0.39650476900359277
+        },
+        {
+          "kind": "native",
+          "C": 1.0,
+          "fit_oof_safe_exits": 9,
+          "fit_oof_auc": 0.5383649553571428,
+          "fit_oof_logloss": 0.4264605924527486
+        },
+        {
+          "kind": "evidence",
+          "C": 0.01,
+          "fit_oof_safe_exits": 4,
+          "fit_oof_auc": 0.5708007812499999,
+          "fit_oof_logloss": 0.4758988182965096
+        },
+        {
+          "kind": "evidence",
+          "C": 0.1,
+          "fit_oof_safe_exits": 10,
+          "fit_oof_auc": 0.6093749999999999,
+          "fit_oof_logloss": 0.38392181699948613
+        },
+        {
+          "kind": "evidence",
+          "C": 1.0,
+          "fit_oof_safe_exits": 36,
+          "fit_oof_auc": 0.6064104352678572,
+          "fit_oof_logloss": 0.4341172379563382
+        }
+      ],
+      "calibration_selection_cases": 64,
+      "calibration_check_cases": 64,
+      "check_exits": 15,
+      "check_harms": 0,
+      "check_zero_harm": true,
+      "check_strongest_fixed_metric_floor": true,
+      "check_quality_percent": [
+        26.5625,
+        37.5,
+        45.3125
+      ],
+      "check_joint_percent": [
+        26.5625,
+        37.5,
+        40.625
+      ],
+      "check_reference_percent": [
+        25.0,
+        34.375,
+        43.75
+      ],
+      "full_calibration_quality_percent": [
+        30.46875,
+        44.53125,
+        46.09375
+      ],
+      "full_calibration_exits": 33,
+      "full_calibration_harms": 0,
+      "threshold": 0.019233633641598417,
+      "promising_for_frozen_serving": true,
+      "formal_distribution_free_guarantee_claimed": false
+    }
+  },
+  "calibration_only": true,
+  "confirmation_not_loaded": true,
+  "actual_cost_not_yet_verified": true,
+  "selection_rule": "FIT paper-grouped OOF maximum zero-harm exit coverage, tie lower proper logloss and smaller C. Threshold from one source-group-disjoint CAL half, then fixed check on other half. Individual harms cannot be offset by aggregate repairs. No threshold retuning after check."
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "Auxiliary source-verification TRAIN curriculum only; not a scored retrieval experiment or a new evaluation set.",
+  "questions": 128,
+  "source_chart_always_in_input": true,
+  "distractors": 0,
+  "known_region_training": true,
+  "reason": "Human ChartQA questions often say this chart without a title; adding unrelated charts would make the trusted answer ambiguous. Native VALUE-task training and evaluation retain their original real top-five retrieval.",
+  "no_gold_reference_or_csv_in_student_inputs": true,
+  "student_text": "Tesseract OCR chunks from the actual supplied original chart only.",
+  "unchanged_deployment_evaluation_retrieval": true,
+  "underlying_tables_withheld_from_model": true,
+  "no_new_model_outputs_yet": true,
+  "pre_QA_replacement_of_five_chart_metadata_draft": true
+}

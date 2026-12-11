@@ -1,0 +1,16 @@
+{
+  "uniform": {
+    "training_data_sha256": "41a9777c8955c07ab1f543b8341e413708250c3a0bd17a541f53a75954e7be8d",
+    "training_recipe_identical": true,
+    "checkpoint_source": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b215_balanced_pair_selector/adapters/q35/uniform",
+    "same_one_epoch_checkpoint_reused_without_further_updates": true,
+    "calibration_inputs_identical_to_original_full_pool": true
+  },
+  "balanced": {
+    "training_data_sha256": "206bd2b3351807477f26927996af95eab811676ae46d6ce75e8ac19358ecc457",
+    "training_recipe_identical": true,
+    "checkpoint_source": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b215_balanced_pair_selector/adapters/q35/balanced",
+    "same_one_epoch_checkpoint_reused_without_further_updates": true,
+    "calibration_inputs_identical_to_original_full_pool": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "systems/b266_source_supervised_cached_selector/workflow.py": "c4e208f92351e99c8f11bea013b8e107015868293e1beb826a5e348b781677ff",
+    "systems/b266_source_supervised_cached_selector/report.py": "5ba95b3acd2a588eaf3f11927a40b0272433fbfb451be6cad105d709dfd03bc3",
+    "systems/b266_source_supervised_cached_selector/data.py": "aa0d410add8bc8473f6b1402dafeb0c59cce821d6bcb7be500654d491b68b131",
+    "systems/b266_source_supervised_cached_selector/train.py": "eedbb16d84d93d5543a34a0bb42c941fe33308cee669697d48566f02f25a15e8",
+    "experiments/b266_source_supervised_cached_selector/data/q35.jsonl": "d9a79646a295cf17e3b95aa3181a583134677de73e0a04891cd967cd6d4d3d40",
+    "experiments/b266_source_supervised_cached_selector/data/q3.jsonl": "3866c63d472f3ab808e1953df651278c094aa7d46fb80cb411093e4dd7faaa33"
+  },
+  "natural_fit_per_model": 128,
+  "epoch": 1,
+  "query_only_rank": 8,
+  "learning_rate": 5e-05,
+  "source_checked_interventions_only": true,
+  "calibration_has_been_used_in_prior_development": true,
+  "no_eval_weight_updates": true
+}

@@ -1,0 +1,44 @@
+{
+  "families": {
+    "q3": {
+      "profile": "fixed_scope",
+      "pages": 5,
+      "policy": "public",
+      "threshold": 13.875,
+      "adapter": null,
+      "calibration_percent": {
+        "correct": 24.21875,
+        "factually_correct": 39.0625,
+        "complete": 43.75
+      }
+    },
+    "q35": {
+      "profile": "identity_focus",
+      "pages": 2,
+      "policy": "public",
+      "threshold": 3.0625,
+      "adapter": null,
+      "calibration_percent": {
+        "correct": 32.8125,
+        "factually_correct": 43.75,
+        "complete": 46.875
+      }
+    }
+  },
+  "created_unix": 1793499013.0409822,
+  "precommitted_before_B243_primary_unblinding": true,
+  "secondary_fresh_answers_not_used_for_selection": true,
+  "online_teacher": false,
+  "sha256": {
+    "experiments/b244_supported_raw_text_editor/PRECOMMITTED_PROCEDURE.json": "17ad58334b7374e7c340b69bc137ddeb5dbae4803298ec4fd679185749ddea5a",
+    "experiments/b244_supported_raw_text_editor/RESULTS.json": "55df88d20733add0860e149fedd038c01c610b9172e919b38ac4cd6b6f7e9be3",
+    "experiments/b244_supported_raw_text_editor/DATA_AUDIT.json": "6b3ddb90516a8ea36dced0acf9ebf6b7b25c9689f2f2e1e1906ba6fed3021f49",
+    "systems/b244_supported_raw_text_editor/data.py": "10f6ce8e5997f9ff8034c307350976a8b8de8dc04a86bf2732a2903e7b025ca7",
+    "systems/b244_supported_raw_text_editor/policy.py": "cd5a0cad07e59e3642c538247283278717e294957266bd0d4b2b4a7980b03821",
+    "systems/b244_supported_raw_text_editor/runtime.py": "2bc04d6e4a6c7fdc17065a89ff75c7777928ea89db63f853bd7e750de8cc21af",
+    "experiments/b244_supported_raw_text_editor/adapters/q3/adapter_model.safetensors": "5cffe171c546c602bdfb3a0e8da44f3ff191d8197414ec7099ad141098205ebb",
+    "experiments/b244_supported_raw_text_editor/adapters/q3/adapter_config.json": "ff0f4e3d05436f3999cf9cf03875b7199f5f8a3dc68b18c036a932e2e0ef5431",
+    "experiments/b244_supported_raw_text_editor/adapters/q35/adapter_model.safetensors": "643c6ed561e2a05a19262d2a93ff361c9e250e2793de2c14fad95970943a0119",
+    "experiments/b244_supported_raw_text_editor/adapters/q35/adapter_config.json": "a42236ff698e57b2574ae7dee656219782f088cc2547817fd0ef271b932189d0"
+  }
+}

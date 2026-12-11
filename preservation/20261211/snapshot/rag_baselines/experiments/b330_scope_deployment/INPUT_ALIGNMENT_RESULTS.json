@@ -1,0 +1,31 @@
+{
+  "all_three_passed": true,
+  "total_model_role_question_cases": 60,
+  "families": [
+    {
+      "family": "q3",
+      "fixtures": 20,
+      "exact_actual_generation_ids": true,
+      "job": "5833270",
+      "record": "experiments/b330_scope_deployment/alignment/worker0.json"
+    },
+    {
+      "family": "q35",
+      "fixtures": 20,
+      "exact_actual_generation_ids": true,
+      "job": "5833321",
+      "record": "experiments/b330_scope_deployment/alignment/worker1.json"
+    },
+    {
+      "family": "gemma4_e4b",
+      "fixtures": 20,
+      "exact_actual_generation_ids": true,
+      "job": "5833270",
+      "record": "experiments/b330_scope_deployment/alignment/worker3.json"
+    }
+  ],
+  "quality_evaluation_still_required": true,
+  "no_policy_prompt_or_token_budget_changes": true,
+  "gemma_only_serving_template_whitespace_normalized": true,
+  "unix": 1793636004.1610415
+}

@@ -1,0 +1,31 @@
+{
+  "time_unix": 1793486240.301097,
+  "calibration_inputs_only": true,
+  "models": {
+    "q3": {
+      "questions": 128,
+      "mean_ground_selected_pages": 4.8125,
+      "original_image_presentations_per_question": 14.8125,
+      "fused_image_presentations_per_question": 10.0,
+      "image_presentations_reduction_percent": 32.48945147679325,
+      "locate_all_five_count": 121,
+      "structural_counts_not_gpu_cost": true
+    },
+    "q35": {
+      "questions": 128,
+      "mean_ground_selected_pages": 2.390625,
+      "original_image_presentations_per_question": 12.390625,
+      "fused_image_presentations_per_question": 10.0,
+      "image_presentations_reduction_percent": 19.293820933165197,
+      "locate_all_five_count": 38,
+      "structural_counts_not_gpu_cost": true
+    }
+  },
+  "original": "(joint draft || SEARCH) -> LOCATE -> GROUND(selected pages) -> preserving SOLVE",
+  "fused": "(joint draft || SEARCH) -> GROUND(all5, optionally guided by SEARCH) -> same preserving SOLVE",
+  "same_five_initial_retrieved_pages": true,
+  "extra_retrieved_pages": 0,
+  "same_per_image_pixels": true,
+  "why": "Remove the separate irreversible page-pruning step, retain planned evidence request, and allow grounding to inspect the existing five-page set.",
+  "timing_and_quality_still_require_measurement": true
+}

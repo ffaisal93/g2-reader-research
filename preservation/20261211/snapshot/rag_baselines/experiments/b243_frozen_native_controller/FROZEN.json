@@ -1,0 +1,53 @@
+{
+  "families": {
+    "q3": {
+      "profile": "fixed_scope",
+      "threshold": 1.3125,
+      "pages": 5,
+      "calibration_percent": {
+        "correct": 25.0,
+        "factually_correct": 39.84375,
+        "complete": 42.96875
+      }
+    },
+    "q35": {
+      "profile": "identity_focus",
+      "threshold": -0.96875,
+      "pages": 2,
+      "calibration_percent": {
+        "correct": 32.03125,
+        "factually_correct": 44.53125,
+        "complete": 46.09375
+      }
+    }
+  },
+  "created_unix": 1793497398.849857,
+  "method": "Same public-base order-symmetric comparator and CAL profile/threshold search. Max strict, then sum of three quality counts, then fewer refinements. Every quality metric must meet the stronger of cheap-J and original-R minus1pp; no metric below J and at least one above J. Constant decisions compile away unused operators.",
+  "public_base_only": true,
+  "teacher_offline_only": true,
+  "confirmation_labels_never_opened_for_selection": true,
+  "caps": {
+    "joint": 512,
+    "locate": 192,
+    "ground": 320,
+    "solve": 512,
+    "comparison_input": 8192,
+    "comparison_generated_tokens": 0
+  },
+  "cost_acceptance": "Matched32-case/family active-generation GPU and warm latency savings>=5%, source/host bootstrap lower bounds>0, all cached-answer reproduction checks.",
+  "quality_acceptance": "Fresh200/family: all three counts>=max(J,R-2cases), at least one>J. Blinded paired both orders nondegradation<=1pp. Point criterion is not formal population noninferiority.",
+  "sha256": {
+    "experiments/b240_common_candidate_policy/RESULTS.json": "43fbc3579e1c3ae5f3f971951ea9c1fade07ce7bf30aaf406d8ea76dac73a825",
+    "experiments/b242_compact_location_calibration/RESULTS.json": "3689f12d5072b5e017feb32529bf8759d3b0f68eec845ef81174b440beebe0d6",
+    "experiments/b209_calibrated_page_budget/FIT_SELECTED_PROFILE.json": "1efeba97cae4baa8a2da88086000ee6fcea6674536fde9ef791934cc5363d4b8",
+    "systems/b200_instruct_comparison/data.py": "f835e8aec194fff377f7a74fd240ff8d2df6d0227bcb329efd0c0843a3f4eefd",
+    "systems/b243_frozen_native_controller/collect.py": "fb6ee970b7ad7713455e157691d3a26514db7bed2142cc625787fc42cbdb9e0a",
+    "systems/b243_frozen_native_controller/runtime.py": "d9e8db6ffb39eb311f0e72dc8699304ead902ff866f84c051283d4de8d44e92e",
+    "systems/b243_frozen_native_controller/cost.py": "cb8e8e3b6c03db8c46482ae320e6b086dffc55c2209e6f850e4519448544e9d5",
+    "systems/b243_frozen_native_controller/assess.py": "abc3045555ea9ead1ae2099b2b0b623cf279c8e0a1ab808cf41f4e1b970b2277",
+    "systems/b243_frozen_native_controller/paired.py": "fa2a6a4bbbcd3400b84cd5cf43c60eb67b8a06881973e0beb3cc2a7ed5a46b2e",
+    "experiments/b197_fresh_native_reserve/splits/confirmation/generation.jsonl": "0197cf554d5658aff749579eb1a16e1dc30436b16e2b0847e41f2b28dd4858ec"
+  },
+  "post_unblinding_policy_changes_forbidden": true,
+  "quality_scope": "Native source-disjoint confirmation; not historical full2271 benchmark."
+}

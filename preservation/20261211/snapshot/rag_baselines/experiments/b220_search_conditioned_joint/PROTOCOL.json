@@ -1,0 +1,11 @@
+{
+  "created_unix": 1793491956.5941525,
+  "motivation": "Manual CAL inspection found real request-type errors and irrelevant-document mixing among long joint drafts, plus one truncation-sensitive judge label. Test the existing question-only SEARCH as a guide to the initial answer, avoiding an anchored draft or extra grounding stages.",
+  "change": "Add cached SEARCH request as one field to the existing joint-reader input. Same base models, five images, five scoped chunks and512 output cap.",
+  "online_calls": 2,
+  "search_max_tokens": 160,
+  "answer_max_tokens": 512,
+  "training_panel_each": 32,
+  "confirmation_used": false,
+  "teacher_grades_offline_only": true
+}

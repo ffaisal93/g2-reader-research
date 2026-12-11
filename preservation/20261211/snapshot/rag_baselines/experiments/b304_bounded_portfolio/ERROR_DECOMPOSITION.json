@@ -1,0 +1,200 @@
+{
+  "q3": {
+    "calibration": {
+      "n": 134,
+      "J": [
+        45,
+        62,
+        82
+      ],
+      "best_observed_Avg3_oracle": [
+        74,
+        91,
+        102
+      ],
+      "all_observed_source_ranking": [
+        57,
+        71,
+        87
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        56,
+        71,
+        94
+      ],
+      "predicted_expansion_source_pair_selector": [
+        49,
+        60,
+        87
+      ],
+      "missed_available_improvements": 20,
+      "damaging_pair_replacements": 11,
+      "rejected_beneficial_alternatives": 6,
+      "no_check_used_for_configuration": true
+    },
+    "development_check": {
+      "n": 64,
+      "J": [
+        30,
+        34,
+        48
+      ],
+      "best_observed_Avg3_oracle": [
+        45,
+        51,
+        55
+      ],
+      "all_observed_source_ranking": [
+        32,
+        38,
+        49
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        36,
+        41,
+        50
+      ],
+      "predicted_expansion_source_pair_selector": [
+        29,
+        35,
+        48
+      ],
+      "missed_available_improvements": 12,
+      "damaging_pair_replacements": 5,
+      "rejected_beneficial_alternatives": 3,
+      "no_check_used_for_configuration": true
+    }
+  },
+  "q35": {
+    "calibration": {
+      "n": 134,
+      "J": [
+        57,
+        64,
+        88
+      ],
+      "best_observed_Avg3_oracle": [
+        72,
+        86,
+        97
+      ],
+      "all_observed_source_ranking": [
+        57,
+        71,
+        89
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        62,
+        70,
+        92
+      ],
+      "predicted_expansion_source_pair_selector": [
+        58,
+        66,
+        90
+      ],
+      "missed_available_improvements": 19,
+      "damaging_pair_replacements": 3,
+      "rejected_beneficial_alternatives": 1,
+      "no_check_used_for_configuration": true
+    },
+    "development_check": {
+      "n": 64,
+      "J": [
+        31,
+        35,
+        49
+      ],
+      "best_observed_Avg3_oracle": [
+        38,
+        43,
+        53
+      ],
+      "all_observed_source_ranking": [
+        32,
+        36,
+        50
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        33,
+        38,
+        51
+      ],
+      "predicted_expansion_source_pair_selector": [
+        32,
+        36,
+        51
+      ],
+      "missed_available_improvements": 7,
+      "damaging_pair_replacements": 0,
+      "rejected_beneficial_alternatives": 2,
+      "no_check_used_for_configuration": true
+    }
+  },
+  "gemma4_e4b": {
+    "calibration": {
+      "n": 134,
+      "J": [
+        41,
+        74,
+        66
+      ],
+      "best_observed_Avg3_oracle": [
+        64,
+        96,
+        82
+      ],
+      "all_observed_source_ranking": [
+        52,
+        78,
+        75
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        47,
+        81,
+        70
+      ],
+      "predicted_expansion_source_pair_selector": [
+        44,
+        73,
+        68
+      ],
+      "missed_available_improvements": 24,
+      "damaging_pair_replacements": 4,
+      "rejected_beneficial_alternatives": 5,
+      "no_check_used_for_configuration": true
+    },
+    "development_check": {
+      "n": 64,
+      "J": [
+        27,
+        32,
+        46
+      ],
+      "best_observed_Avg3_oracle": [
+        38,
+        42,
+        54
+      ],
+      "all_observed_source_ranking": [
+        32,
+        37,
+        48
+      ],
+      "predicted_expansion_perfect_pair_selector": [
+        32,
+        36,
+        49
+      ],
+      "predicted_expansion_source_pair_selector": [
+        32,
+        36,
+        49
+      ],
+      "missed_available_improvements": 8,
+      "damaging_pair_replacements": 0,
+      "rejected_beneficial_alternatives": 0,
+      "no_check_used_for_configuration": true
+    }
+  }
+}

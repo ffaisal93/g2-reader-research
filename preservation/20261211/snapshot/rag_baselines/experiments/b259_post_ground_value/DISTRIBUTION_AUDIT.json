@@ -1,0 +1,159 @@
+{
+  "development_only": true,
+  "origin_and_question_modality_confounded": true,
+  "cannot_infer_causal_domain_shift_from_this_audit": true,
+  "cells": {
+    "q3::fit::figure_or_table": {
+      "n": 256,
+      "origins": [
+        "public_dataset_synthetic"
+      ],
+      "joint_percent": [
+        31.640625,
+        37.109375,
+        70.3125
+      ],
+      "full_percent": [
+        34.765625,
+        40.234375,
+        76.171875
+      ],
+      "any_repair": 54,
+      "any_harm": 32,
+      "strict_pareto_repair": 51
+    },
+    "q3::fit::prose": {
+      "n": 256,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        37.109375,
+        48.046875,
+        55.859375
+      ],
+      "full_percent": [
+        34.375,
+        45.3125,
+        55.078125
+      ],
+      "any_repair": 36,
+      "any_harm": 41,
+      "strict_pareto_repair": 33
+    },
+    "q3::calibration::figure_or_table": {
+      "n": 64,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        25.0,
+        35.9375,
+        51.5625
+      ],
+      "full_percent": [
+        17.1875,
+        28.125,
+        43.75
+      ],
+      "any_repair": 6,
+      "any_harm": 14,
+      "strict_pareto_repair": 6
+    },
+    "q3::calibration::prose": {
+      "n": 64,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        21.875,
+        40.625,
+        32.8125
+      ],
+      "full_percent": [
+        17.1875,
+        28.125,
+        32.8125
+      ],
+      "any_repair": 6,
+      "any_harm": 10,
+      "strict_pareto_repair": 6
+    },
+    "q35::fit::figure_or_table": {
+      "n": 256,
+      "origins": [
+        "public_dataset_synthetic"
+      ],
+      "joint_percent": [
+        38.671875,
+        43.359375,
+        74.609375
+      ],
+      "full_percent": [
+        38.671875,
+        44.140625,
+        76.171875
+      ],
+      "any_repair": 28,
+      "any_harm": 21,
+      "strict_pareto_repair": 27
+    },
+    "q35::fit::prose": {
+      "n": 256,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        42.1875,
+        50.78125,
+        60.15625
+      ],
+      "full_percent": [
+        45.3125,
+        52.734375,
+        66.015625
+      ],
+      "any_repair": 36,
+      "any_harm": 22,
+      "strict_pareto_repair": 35
+    },
+    "q35::calibration::figure_or_table": {
+      "n": 64,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        28.125,
+        40.625,
+        48.4375
+      ],
+      "full_percent": [
+        21.875,
+        37.5,
+        45.3125
+      ],
+      "any_repair": 5,
+      "any_harm": 8,
+      "strict_pareto_repair": 5
+    },
+    "q35::calibration::prose": {
+      "n": 64,
+      "origins": [
+        "human"
+      ],
+      "joint_percent": [
+        31.25,
+        45.3125,
+        37.5
+      ],
+      "full_percent": [
+        37.5,
+        48.4375,
+        45.3125
+      ],
+      "any_repair": 6,
+      "any_harm": 2,
+      "strict_pareto_repair": 6
+    }
+  }
+}

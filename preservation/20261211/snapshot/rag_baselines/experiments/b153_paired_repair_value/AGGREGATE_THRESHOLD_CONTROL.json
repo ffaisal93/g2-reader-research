@@ -1,0 +1,2386 @@
+{
+  "models": {
+    "q3": {
+      "alternatives": [
+        {
+          "variant": "base",
+          "selected": {
+            "margin": 1.4140230177872581e-06,
+            "accepted": 72,
+            "net_metric_counts": [
+              0,
+              0,
+              1
+            ],
+            "saving_forecast_percent": 19.422544428111767,
+            "admitted_individual_harms": 3
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.1605074305918667,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 1.4140230177872581e-06,
+              "accepted": 72,
+              "net_metric_counts": [
+                0,
+                0,
+                1
+              ],
+              "saving_forecast_percent": 19.422544428111767,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 2.3313275505643105e-06,
+              "accepted": 70,
+              "net_metric_counts": [
+                0,
+                0,
+                1
+              ],
+              "saving_forecast_percent": 18.912233124325596,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 3.843703211714455e-06,
+              "accepted": 67,
+              "net_metric_counts": [
+                0,
+                0,
+                1
+              ],
+              "saving_forecast_percent": 18.12540484210879,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 5.4646343414788134e-06,
+              "accepted": 65,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 17.55328692988602,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 7.016718427621527e-06,
+              "accepted": 64,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 17.325082489574335,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 9.009626865008613e-06,
+              "accepted": 63,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 17.04101870432373,
+              "admitted_individual_harms": 3
+            },
+            {
+              "margin": 4.291347795515321e-05,
+              "accepted": 52,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 14.165072604884855,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 6.656874575128313e-05,
+              "accepted": 51,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 13.89283950803259,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.00011664122212096117,
+              "accepted": 49,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 13.301581467572229,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.0002468931779731065,
+              "accepted": 47,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 12.758526847987635,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.000382953614462167,
+              "accepted": 46,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 12.474091545640254,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.0004916678444715217,
+              "accepted": 43,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 11.699090675600809,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.0006312245095614344,
+              "accepted": 42,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 11.414175899904384,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.0009395903034601361,
+              "accepted": 40,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 11.011897537401099,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.0036214104620739818,
+              "accepted": 29,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 7.910184076647071,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.005381494527682662,
+              "accepted": 28,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 7.471136717968443,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.007635167799890041,
+              "accepted": 27,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 7.264370595387192,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.009782213717699051,
+              "accepted": 25,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 6.773221637706089,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.014486576430499554,
+              "accepted": 24,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 6.63033999514582,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.02364922035485506,
+              "accepted": 23,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 6.278526950116672,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.03331955708563328,
+              "accepted": 20,
+              "net_metric_counts": [
+                1,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 5.4417772508192455,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.7051186561584473,
+              "accepted": 5,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 1.3810770934551795,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8418163657188416,
+              "accepted": 3,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.6091983506753904,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9576236009597778,
+              "accepted": 2,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.3599988207998045,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9698478579521179,
+              "accepted": 1,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.11470626395480175,
+              "admitted_individual_harms": 0
+            }
+          ]
+        },
+        {
+          "variant": "trained",
+          "selected": {
+            "margin": 0.7981870770454407,
+            "accepted": 7,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 1.7042088280137608,
+            "admitted_individual_harms": 1
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.28225334439766053,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.7981870770454407,
+              "accepted": 7,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 1.7042088280137608,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.8078806698322296,
+              "accepted": 6,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 1.4192940523173363,
+              "admitted_individual_harms": 1
+            }
+          ]
+        }
+      ],
+      "best": {
+        "variant": "base",
+        "selected": {
+          "margin": 1.4140230177872581e-06,
+          "accepted": 72,
+          "net_metric_counts": [
+            0,
+            0,
+            1
+          ],
+          "saving_forecast_percent": 19.422544428111767,
+          "admitted_individual_harms": 3
+        },
+        "feasible_calibration_thresholds": [
+          {
+            "margin": "inf",
+            "accepted": 0,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.1605074305918667,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 1.4140230177872581e-06,
+            "accepted": 72,
+            "net_metric_counts": [
+              0,
+              0,
+              1
+            ],
+            "saving_forecast_percent": 19.422544428111767,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 2.3313275505643105e-06,
+            "accepted": 70,
+            "net_metric_counts": [
+              0,
+              0,
+              1
+            ],
+            "saving_forecast_percent": 18.912233124325596,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 3.843703211714455e-06,
+            "accepted": 67,
+            "net_metric_counts": [
+              0,
+              0,
+              1
+            ],
+            "saving_forecast_percent": 18.12540484210879,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 5.4646343414788134e-06,
+            "accepted": 65,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 17.55328692988602,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 7.016718427621527e-06,
+            "accepted": 64,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 17.325082489574335,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 9.009626865008613e-06,
+            "accepted": 63,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 17.04101870432373,
+            "admitted_individual_harms": 3
+          },
+          {
+            "margin": 4.291347795515321e-05,
+            "accepted": 52,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 14.165072604884855,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 6.656874575128313e-05,
+            "accepted": 51,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 13.89283950803259,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.00011664122212096117,
+            "accepted": 49,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 13.301581467572229,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.0002468931779731065,
+            "accepted": 47,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 12.758526847987635,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.000382953614462167,
+            "accepted": 46,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 12.474091545640254,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.0004916678444715217,
+            "accepted": 43,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 11.699090675600809,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.0006312245095614344,
+            "accepted": 42,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 11.414175899904384,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.0009395903034601361,
+            "accepted": 40,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 11.011897537401099,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.0036214104620739818,
+            "accepted": 29,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 7.910184076647071,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.005381494527682662,
+            "accepted": 28,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 7.471136717968443,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.007635167799890041,
+            "accepted": 27,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 7.264370595387192,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.009782213717699051,
+            "accepted": 25,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 6.773221637706089,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.014486576430499554,
+            "accepted": 24,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 6.63033999514582,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.02364922035485506,
+            "accepted": 23,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 6.278526950116672,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.03331955708563328,
+            "accepted": 20,
+            "net_metric_counts": [
+              1,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 5.4417772508192455,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.7051186561584473,
+            "accepted": 5,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 1.3810770934551795,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.8418163657188416,
+            "accepted": 3,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.6091983506753904,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9576236009597778,
+            "accepted": 2,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.3599988207998045,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9698478579521179,
+            "accepted": 1,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.11470626395480175,
+            "admitted_individual_harms": 0
+          }
+        ]
+      }
+    },
+    "q35": {
+      "alternatives": [
+        {
+          "variant": "base",
+          "selected": {
+            "margin": "inf",
+            "accepted": 0,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.5302046726585021,
+            "admitted_individual_harms": 0
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.5302046726585021,
+              "admitted_individual_harms": 0
+            }
+          ]
+        },
+        {
+          "variant": "trained",
+          "selected": {
+            "margin": 0.8870532214641571,
+            "accepted": 45,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 5.774399889358441,
+            "admitted_individual_harms": 2
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.5213032918028985,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8870532214641571,
+              "accepted": 45,
+              "net_metric_counts": [
+                0,
+                1,
+                3
+              ],
+              "saving_forecast_percent": 5.774399889358441,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.8989799618721008,
+              "accepted": 44,
+              "net_metric_counts": [
+                0,
+                1,
+                3
+              ],
+              "saving_forecast_percent": 5.383261946127113,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9097757339477539,
+              "accepted": 42,
+              "net_metric_counts": [
+                0,
+                1,
+                3
+              ],
+              "saving_forecast_percent": 5.08093036117455,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9195213913917542,
+              "accepted": 41,
+              "net_metric_counts": [
+                0,
+                1,
+                3
+              ],
+              "saving_forecast_percent": 4.982087926201596,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9241418540477753,
+              "accepted": 39,
+              "net_metric_counts": [
+                0,
+                1,
+                3
+              ],
+              "saving_forecast_percent": 4.852135060262758,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9282975792884827,
+              "accepted": 38,
+              "net_metric_counts": [
+                0,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 4.837557462514252,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9395249783992767,
+              "accepted": 37,
+              "net_metric_counts": [
+                0,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 4.545369983157484,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.9495854079723358,
+              "accepted": 33,
+              "net_metric_counts": [
+                0,
+                0,
+                3
+              ],
+              "saving_forecast_percent": 3.9376598750647536,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.9552432000637054,
+              "accepted": 32,
+              "net_metric_counts": [
+                0,
+                0,
+                3
+              ],
+              "saving_forecast_percent": 3.817634079070682,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.9602926671504974,
+              "accepted": 31,
+              "net_metric_counts": [
+                0,
+                0,
+                3
+              ],
+              "saving_forecast_percent": 3.7453079844176558,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.9985648989677429,
+              "accepted": 11,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.9130274739735702,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9988991320133209,
+              "accepted": 10,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.7922231358172958,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9990283846855164,
+              "accepted": 9,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.5372813703154529,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9993292391300201,
+              "accepted": 7,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.16952925198838628,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9995947182178497,
+              "accepted": 6,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.02631711204457129,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9996620118618011,
+              "accepted": 5,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.10673890874456224,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9997503161430359,
+              "accepted": 4,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.20938161641059216,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9998283684253693,
+              "accepted": 3,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.28592488657104576,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999193549156189,
+              "accepted": 1,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.48043318638649163,
+              "admitted_individual_harms": 0
+            }
+          ]
+        }
+      ],
+      "best": {
+        "variant": "trained",
+        "selected": {
+          "margin": 0.8870532214641571,
+          "accepted": 45,
+          "net_metric_counts": [
+            0,
+            1,
+            3
+          ],
+          "saving_forecast_percent": 5.774399889358441,
+          "admitted_individual_harms": 2
+        },
+        "feasible_calibration_thresholds": [
+          {
+            "margin": "inf",
+            "accepted": 0,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.5213032918028985,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.8870532214641571,
+            "accepted": 45,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 5.774399889358441,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.8989799618721008,
+            "accepted": 44,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 5.383261946127113,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9097757339477539,
+            "accepted": 42,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 5.08093036117455,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9195213913917542,
+            "accepted": 41,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 4.982087926201596,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9241418540477753,
+            "accepted": 39,
+            "net_metric_counts": [
+              0,
+              1,
+              3
+            ],
+            "saving_forecast_percent": 4.852135060262758,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9282975792884827,
+            "accepted": 38,
+            "net_metric_counts": [
+              0,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 4.837557462514252,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9395249783992767,
+            "accepted": 37,
+            "net_metric_counts": [
+              0,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 4.545369983157484,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.9495854079723358,
+            "accepted": 33,
+            "net_metric_counts": [
+              0,
+              0,
+              3
+            ],
+            "saving_forecast_percent": 3.9376598750647536,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.9552432000637054,
+            "accepted": 32,
+            "net_metric_counts": [
+              0,
+              0,
+              3
+            ],
+            "saving_forecast_percent": 3.817634079070682,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.9602926671504974,
+            "accepted": 31,
+            "net_metric_counts": [
+              0,
+              0,
+              3
+            ],
+            "saving_forecast_percent": 3.7453079844176558,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.9985648989677429,
+            "accepted": 11,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.9130274739735702,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9988991320133209,
+            "accepted": 10,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.7922231358172958,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9990283846855164,
+            "accepted": 9,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.5372813703154529,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9993292391300201,
+            "accepted": 7,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.16952925198838628,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9995947182178497,
+            "accepted": 6,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.02631711204457129,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9996620118618011,
+            "accepted": 5,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.10673890874456224,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9997503161430359,
+            "accepted": 4,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.20938161641059216,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9998283684253693,
+            "accepted": 3,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.28592488657104576,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999193549156189,
+            "accepted": 1,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.48043318638649163,
+            "admitted_individual_harms": 0
+          }
+        ]
+      }
+    },
+    "gemma4_e4b": {
+      "alternatives": [
+        {
+          "variant": "base",
+          "selected": {
+            "margin": 0.3198183625936508,
+            "accepted": 34,
+            "net_metric_counts": [
+              1,
+              3,
+              0
+            ],
+            "saving_forecast_percent": 11.907746783956302,
+            "admitted_individual_harms": 2
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.13328466793203017,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.3198183625936508,
+              "accepted": 34,
+              "net_metric_counts": [
+                1,
+                3,
+                0
+              ],
+              "saving_forecast_percent": 11.907746783956302,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.4533070772886276,
+              "accepted": 33,
+              "net_metric_counts": [
+                1,
+                3,
+                0
+              ],
+              "saving_forecast_percent": 11.609277303539168,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.5000000298023224,
+              "accepted": 32,
+              "net_metric_counts": [
+                1,
+                2,
+                0
+              ],
+              "saving_forecast_percent": 11.26933606206837,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.5768343806266785,
+              "accepted": 31,
+              "net_metric_counts": [
+                1,
+                2,
+                0
+              ],
+              "saving_forecast_percent": 10.955949126941492,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.6369071304798126,
+              "accepted": 30,
+              "net_metric_counts": [
+                1,
+                2,
+                0
+              ],
+              "saving_forecast_percent": 10.572119291882453,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.6785699725151062,
+              "accepted": 28,
+              "net_metric_counts": [
+                1,
+                2,
+                1
+              ],
+              "saving_forecast_percent": 9.955150750181962,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.7303500175476074,
+              "accepted": 27,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 9.572663693817523,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.7862447500228882,
+              "accepted": 26,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 9.252444194311787,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8347636163234711,
+              "accepted": 25,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 8.817290158842395,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8663748800754547,
+              "accepted": 24,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 8.34848171160553,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8870532214641571,
+              "accepted": 22,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 7.730320372681038,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8989799618721008,
+              "accepted": 18,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 6.4576961632591035,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9143961668014526,
+              "accepted": 17,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 6.145312132579334,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9320275783538818,
+              "accepted": 15,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 5.498157065750087,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9432550072669983,
+              "accepted": 14,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 5.114873909285892,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9522544741630554,
+              "accepted": 12,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 4.388653046818468,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9624131619930267,
+              "accepted": 11,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 3.9468307791163233,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9688009023666382,
+              "accepted": 7,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 2.369833936492154,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9751777052879333,
+              "accepted": 6,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 2.074488820398908,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9828020334243774,
+              "accepted": 4,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 1.2801077817801403,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9867523610591888,
+              "accepted": 3,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 1.0049953061955814,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9889299273490906,
+              "accepted": 2,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.6897409229802478,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.991357147693634,
+              "accepted": 1,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.2770975890387942,
+              "admitted_individual_harms": 0
+            }
+          ]
+        },
+        {
+          "variant": "trained",
+          "selected": {
+            "margin": 0.15628182888031006,
+            "accepted": 47,
+            "net_metric_counts": [
+              0,
+              2,
+              2
+            ],
+            "saving_forecast_percent": 16.181233335257684,
+            "admitted_individual_harms": 2
+          },
+          "feasible_calibration_thresholds": [
+            {
+              "margin": "inf",
+              "accepted": 0,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": -0.21262981468556094,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.15628182888031006,
+              "accepted": 47,
+              "net_metric_counts": [
+                0,
+                2,
+                2
+              ],
+              "saving_forecast_percent": 16.181233335257684,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.20480073988437653,
+              "accepted": 46,
+              "net_metric_counts": [
+                0,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 15.841292093786885,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.2570132240653038,
+              "accepted": 45,
+              "net_metric_counts": [
+                0,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 15.358482798959262,
+              "admitted_individual_harms": 2
+            },
+            {
+              "margin": 0.38447071611881256,
+              "accepted": 44,
+              "net_metric_counts": [
+                0,
+                2,
+                2
+              ],
+              "saving_forecast_percent": 14.972268190871365,
+              "admitted_individual_harms": 1
+            },
+            {
+              "margin": 0.6155292987823486,
+              "accepted": 43,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 14.634853658824365,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.8418163657188416,
+              "accepted": 42,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 14.212102375855947,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9661208987236023,
+              "accepted": 41,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 13.898601239309686,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9818806350231171,
+              "accepted": 40,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 13.463447203840294,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9850150048732758,
+              "accepted": 39,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 13.068988470905934,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.988679438829422,
+              "accepted": 38,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 12.793875995321374,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9941248893737793,
+              "accepted": 37,
+              "net_metric_counts": [
+                1,
+                2,
+                3
+              ],
+              "saving_forecast_percent": 12.5395117215507,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9974502623081207,
+              "accepted": 36,
+              "net_metric_counts": [
+                1,
+                2,
+                2
+              ],
+              "saving_forecast_percent": 12.260139221367027,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9984518587589264,
+              "accepted": 35,
+              "net_metric_counts": [
+                1,
+                2,
+                2
+              ],
+              "saving_forecast_percent": 11.876309386307987,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9988991320133209,
+              "accepted": 33,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 11.11522520053838,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.999207466840744,
+              "accepted": 32,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 10.80284116985861,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9995083212852478,
+              "accepted": 30,
+              "net_metric_counts": [
+                1,
+                1,
+                2
+              ],
+              "saving_forecast_percent": 10.22167570327143,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9996170699596405,
+              "accepted": 29,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 9.936689141519997,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9997170865535736,
+              "accepted": 28,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 9.532409207315528,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9997950196266174,
+              "accepted": 27,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 9.13070826344697,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9998485743999481,
+              "accepted": 26,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 8.886491076909182,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9998838305473328,
+              "accepted": 25,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 8.63600131640927,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999125003814697,
+              "accepted": 24,
+              "net_metric_counts": [
+                1,
+                1,
+                1
+              ],
+              "saving_forecast_percent": 8.388362170226253,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999378323554993,
+              "accepted": 22,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 7.739933009837867,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999481439590454,
+              "accepted": 20,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 7.091054968050671,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.999955952167511,
+              "accepted": 18,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 6.429083746818746,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999620318412781,
+              "accepted": 17,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 6.12343508730646,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999744892120361,
+              "accepted": 16,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 5.715290714295347,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999837279319763,
+              "accepted": 14,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 4.920792550971443,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999861121177673,
+              "accepted": 13,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 4.600573051465705,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999887347221375,
+              "accepted": 12,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 4.2571441126593585,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999912977218628,
+              "accepted": 11,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 3.9437571775324827,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999926090240479,
+              "accepted": 10,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 3.498951660482254,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999934434890747,
+              "accepted": 9,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 3.086308326540801,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999945163726807,
+              "accepted": 8,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 2.836303541562935,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999963641166687,
+              "accepted": 7,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 2.494198585448589,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999978542327881,
+              "accepted": 6,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 1.9946284747309786,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999983906745911,
+              "accepted": 5,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 1.5258200274941116,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999987483024597,
+              "accepted": 3,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.8772374550022566,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999991655349731,
+              "accepted": 2,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.435415187300113,
+              "admitted_individual_harms": 0
+            },
+            {
+              "margin": 0.9999996423721313,
+              "accepted": 1,
+              "net_metric_counts": [
+                0,
+                0,
+                0
+              ],
+              "saving_forecast_percent": 0.0858396657315734,
+              "admitted_individual_harms": 0
+            }
+          ]
+        }
+      ],
+      "best": {
+        "variant": "trained",
+        "selected": {
+          "margin": 0.15628182888031006,
+          "accepted": 47,
+          "net_metric_counts": [
+            0,
+            2,
+            2
+          ],
+          "saving_forecast_percent": 16.181233335257684,
+          "admitted_individual_harms": 2
+        },
+        "feasible_calibration_thresholds": [
+          {
+            "margin": "inf",
+            "accepted": 0,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": -0.21262981468556094,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.15628182888031006,
+            "accepted": 47,
+            "net_metric_counts": [
+              0,
+              2,
+              2
+            ],
+            "saving_forecast_percent": 16.181233335257684,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.20480073988437653,
+            "accepted": 46,
+            "net_metric_counts": [
+              0,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 15.841292093786885,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.2570132240653038,
+            "accepted": 45,
+            "net_metric_counts": [
+              0,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 15.358482798959262,
+            "admitted_individual_harms": 2
+          },
+          {
+            "margin": 0.38447071611881256,
+            "accepted": 44,
+            "net_metric_counts": [
+              0,
+              2,
+              2
+            ],
+            "saving_forecast_percent": 14.972268190871365,
+            "admitted_individual_harms": 1
+          },
+          {
+            "margin": 0.6155292987823486,
+            "accepted": 43,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 14.634853658824365,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.8418163657188416,
+            "accepted": 42,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 14.212102375855947,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9661208987236023,
+            "accepted": 41,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 13.898601239309686,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9818806350231171,
+            "accepted": 40,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 13.463447203840294,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9850150048732758,
+            "accepted": 39,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 13.068988470905934,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.988679438829422,
+            "accepted": 38,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 12.793875995321374,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9941248893737793,
+            "accepted": 37,
+            "net_metric_counts": [
+              1,
+              2,
+              3
+            ],
+            "saving_forecast_percent": 12.5395117215507,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9974502623081207,
+            "accepted": 36,
+            "net_metric_counts": [
+              1,
+              2,
+              2
+            ],
+            "saving_forecast_percent": 12.260139221367027,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9984518587589264,
+            "accepted": 35,
+            "net_metric_counts": [
+              1,
+              2,
+              2
+            ],
+            "saving_forecast_percent": 11.876309386307987,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9988991320133209,
+            "accepted": 33,
+            "net_metric_counts": [
+              1,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 11.11522520053838,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.999207466840744,
+            "accepted": 32,
+            "net_metric_counts": [
+              1,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 10.80284116985861,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9995083212852478,
+            "accepted": 30,
+            "net_metric_counts": [
+              1,
+              1,
+              2
+            ],
+            "saving_forecast_percent": 10.22167570327143,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9996170699596405,
+            "accepted": 29,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 9.936689141519997,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9997170865535736,
+            "accepted": 28,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 9.532409207315528,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9997950196266174,
+            "accepted": 27,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 9.13070826344697,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9998485743999481,
+            "accepted": 26,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 8.886491076909182,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9998838305473328,
+            "accepted": 25,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 8.63600131640927,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999125003814697,
+            "accepted": 24,
+            "net_metric_counts": [
+              1,
+              1,
+              1
+            ],
+            "saving_forecast_percent": 8.388362170226253,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999378323554993,
+            "accepted": 22,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 7.739933009837867,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999481439590454,
+            "accepted": 20,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 7.091054968050671,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.999955952167511,
+            "accepted": 18,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 6.429083746818746,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999620318412781,
+            "accepted": 17,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 6.12343508730646,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999744892120361,
+            "accepted": 16,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 5.715290714295347,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999837279319763,
+            "accepted": 14,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 4.920792550971443,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999861121177673,
+            "accepted": 13,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 4.600573051465705,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999887347221375,
+            "accepted": 12,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 4.2571441126593585,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999912977218628,
+            "accepted": 11,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 3.9437571775324827,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999926090240479,
+            "accepted": 10,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 3.498951660482254,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999934434890747,
+            "accepted": 9,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 3.086308326540801,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999945163726807,
+            "accepted": 8,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 2.836303541562935,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999963641166687,
+            "accepted": 7,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 2.494198585448589,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999978542327881,
+            "accepted": 6,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 1.9946284747309786,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999983906745911,
+            "accepted": 5,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 1.5258200274941116,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999987483024597,
+            "accepted": 3,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.8772374550022566,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999991655349731,
+            "accepted": 2,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.435415187300113,
+            "admitted_individual_harms": 0
+          },
+          {
+            "margin": 0.9999996423721313,
+            "accepted": 1,
+            "net_metric_counts": [
+              0,
+              0,
+              0
+            ],
+            "saving_forecast_percent": 0.0858396657315734,
+            "admitted_individual_harms": 0
+          }
+        ]
+      }
+    }
+  },
+  "constraint": "Each aggregate calibration metric no worse than full pipeline; individual wins may offset losses.",
+  "scope": "Reused calibration only; not held-out quality evidence; actual serving required.",
+  "existing_frozen_heads_modified": false,
+  "fresh_evaluation_used": false
+}

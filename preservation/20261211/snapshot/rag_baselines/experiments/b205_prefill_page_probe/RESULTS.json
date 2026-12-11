@@ -1,0 +1,112 @@
+{
+  "models": {
+    "q3": {
+      "learner": {
+        "kind": "prefill",
+        "C": 0.1,
+        "accuracy": 0.849609375,
+        "brier": 0.08180446257682258
+      },
+      "trials": [
+        {
+          "kind": "prefill",
+          "C": 0.1,
+          "accuracy": 0.849609375,
+          "brier": 0.08180446257682258
+        },
+        {
+          "kind": "prefill",
+          "C": 1.0,
+          "accuracy": 0.849609375,
+          "brier": 0.08305376312645192
+        },
+        {
+          "kind": "prefill",
+          "C": 10.0,
+          "accuracy": 0.84765625,
+          "brier": 0.08355276500426263
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 0.1,
+          "accuracy": 0.791015625,
+          "brier": 0.09591945007492723
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 1.0,
+          "accuracy": 0.763671875,
+          "brier": 0.11498705928457353
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 10.0,
+          "accuracy": 0.716796875,
+          "brier": 0.13544855538430164
+        }
+      ],
+      "calibration_exact_action_accuracy": 0.9453125,
+      "accepted_cases": 1,
+      "accepted_action_errors": 0,
+      "threshold": 0.9956307283636308,
+      "confirmation_used": false,
+      "actual_pipeline_not_measured": true,
+      "zero_observed_errors_not_population_guarantee": true
+    },
+    "q35": {
+      "learner": {
+        "kind": "prefill",
+        "C": 0.1,
+        "accuracy": 0.326171875,
+        "brier": 0.2040738241721443
+      },
+      "trials": [
+        {
+          "kind": "prefill",
+          "C": 0.1,
+          "accuracy": 0.326171875,
+          "brier": 0.2040738241721443
+        },
+        {
+          "kind": "prefill",
+          "C": 1.0,
+          "accuracy": 0.326171875,
+          "brier": 0.2042382498663537
+        },
+        {
+          "kind": "prefill",
+          "C": 10.0,
+          "accuracy": 0.326171875,
+          "brier": 0.20425509409825474
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 0.1,
+          "accuracy": 0.30859375,
+          "brier": 0.22336167851895922
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 1.0,
+          "accuracy": 0.28515625,
+          "brier": 0.2507344013715083
+        },
+        {
+          "kind": "prefill_observed",
+          "C": 10.0,
+          "accuracy": 0.263671875,
+          "brier": 0.2693159733838069
+        }
+      ],
+      "calibration_exact_action_accuracy": 0.1484375,
+      "accepted_cases": 0,
+      "accepted_action_errors": 0,
+      "threshold": 1.000001,
+      "confirmation_used": false,
+      "actual_pipeline_not_measured": true,
+      "zero_observed_errors_not_population_guarantee": true
+    }
+  },
+  "verified_success": false,
+  "confirmation_used": false
+}

@@ -1,0 +1,17 @@
+{
+  "collect_jobs": [
+    "5817451"
+  ],
+  "grade_jobs": [
+    "5817496"
+  ],
+  "phase": "CAL_complete_no_test_launched",
+  "no_B318_or_old_CHECK_outputs_requested": true,
+  "counts": {
+    "q3": 134,
+    "q35": 134,
+    "gemma4_e4b": 134
+  },
+  "unix": 1793538334.9091,
+  "labels_remaining": 0
+}

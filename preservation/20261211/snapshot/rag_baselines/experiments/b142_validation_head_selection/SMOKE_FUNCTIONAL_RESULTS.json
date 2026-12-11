@@ -1,0 +1,37 @@
+{
+  "purpose": "original scheduler functional check only; final benchmark uses shared critical-path-first DAG",
+  "cases": [
+    {
+      "family": "q3",
+      "id": "original_603bcc92b26f64c672d34354",
+      "full_exact": true,
+      "first_exact": true,
+      "expected_exit": "early",
+      "actual_exit": "early"
+    },
+    {
+      "family": "q35",
+      "id": "original_c7bd613e30272bfd3100de3e",
+      "full_exact": true,
+      "first_exact": true,
+      "expected_exit": "early",
+      "actual_exit": "early"
+    },
+    {
+      "family": "gemma4_e4b",
+      "id": "original_36c3ab231db85de393f1f33d",
+      "full_exact": true,
+      "first_exact": true,
+      "expected_exit": "join",
+      "actual_exit": "join"
+    },
+    {
+      "family": "q35",
+      "id": "original_acc21d83f26d16f778999aff",
+      "full_exact": true,
+      "first_exact": true,
+      "expected_exit": "join",
+      "actual_exit": "join"
+    }
+  ]
+}

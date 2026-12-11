@@ -1,0 +1,11 @@
+{
+  "time_unix": 1793485861.3725896,
+  "issue": "Slurm text array expansion omitted the parent task, so the resume coordinator mistook pending task30 for an inactive task.",
+  "canceled_pending_duplicates": [
+    "5809586_30",
+    "5809593_30"
+  ],
+  "duplicates_canceled_before_running": true,
+  "fix": "Shared queue reads squeue JSON and explicitly expands unmaterialized array ranges; coordinator restarted.",
+  "policy_weights_and_prompts_changed": false
+}

@@ -1,0 +1,12 @@
+{
+  "confirmation_array": "5804902",
+  "tasks": 18,
+  "nodes_per_task": 1,
+  "gpus_per_task": 8,
+  "user_job_count_before_submission": 0,
+  "submitted_unix": 1793414655.139487,
+  "generation_arrays": [
+    "5804902"
+  ],
+  "judge_job": "5805048"
+}

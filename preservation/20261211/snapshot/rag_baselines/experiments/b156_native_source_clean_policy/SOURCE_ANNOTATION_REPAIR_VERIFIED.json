@@ -1,0 +1,15 @@
+{
+  "primary_grades_unchanged": true,
+  "primary_bank_sha256": "f0f3a138a6713427f3ee1dc258c20b75af47981e58f7ce14cc5b05fdc4830965",
+  "source_records": 2706,
+  "counts": {
+    "rejected": 2448,
+    "supported": 258,
+    "span_checks": 535,
+    "format_rejections": 0
+  },
+  "all_excerpts_reextracted_and_exact": true,
+  "primary_positive_contexts_uniformly_rechecked": true,
+  "synthetic_preflight_wrong_example_not_in_fit": true,
+  "fresh_confirmation_model_answers": 0
+}

@@ -1,0 +1,10 @@
+{
+  "change": "Paired preference loss only; same B152 data and base initialization, LoRA targets, rank, learning rate, batch order, one epoch, and calibration protocol.",
+  "paired_target": "For the identical question and evidence notes, corrected draft should receive greater KEEP score than the replay-verified wrong draft.",
+  "loss": "Replay-verified synthetic B: mean of binary CE and pairwise two-way CE; all other examples unchanged binary CE. Class balancing derived only from FIT.",
+  "weights_tuned_on_calibration": false,
+  "extra_training_prefills": "One corrected-example prefill per verified synthetic mistake; report as additional training compute.",
+  "additional_inference_calls": 0,
+  "new_evaluation_used": false,
+  "parent_data_audit": "../b152_repair_coverage/DATA_AUDIT.json"
+}

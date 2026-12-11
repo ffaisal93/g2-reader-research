@@ -1,0 +1,33 @@
+{
+  "attempts": [
+    {
+      "job": "5807607",
+      "states": [
+        "TIMEOUT",
+        "TIMEOUT",
+        "TIMEOUT",
+        "TIMEOUT",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "TIMEOUT",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ]
+    }
+  ],
+  "counts": {
+    "q3": 128,
+    "q35": 78,
+    "gemma4_e4b": 20
+  },
+  "serve_job": "5807689",
+  "phase": "measuring_actual_matched_cost_and_cheap_controls"
+}

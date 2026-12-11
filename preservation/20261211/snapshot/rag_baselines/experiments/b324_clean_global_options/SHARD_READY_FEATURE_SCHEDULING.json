@@ -1,0 +1,8 @@
+{
+  "unix": 1793575646.773538,
+  "old_sha256": "dc625720e4dabc303f2befe2be3ea3ced6d45f8db3ca1943489b4433a43e8391",
+  "new_sha256": "88f83775a1cf45784ea9d80dae403c475022d0a0f9dc6e23f82222ddaf737bb9",
+  "change": "Feature owners start only when every assigned actor is complete, without waiting for other owners/families. All owners retain disjoint fixed 48-shard partition.",
+  "no_method_input_label_or_feature_changes": true,
+  "max_expanded_jobs": 20
+}

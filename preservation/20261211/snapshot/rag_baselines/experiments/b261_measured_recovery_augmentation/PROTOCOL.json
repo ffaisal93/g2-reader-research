@@ -1,0 +1,18 @@
+{
+  "training_only": true,
+  "interventions": 40,
+  "source_questions": 23,
+  "teacher_checked_corruptions": true,
+  "new_human_questions": false,
+  "fallback": "Run original frozen512-token SOLVE with corrupted draft and unchanged cachedG. G sees Q/images only, so exact reuse is causal.",
+  "labels": "Anonymous standard three-metric teacher grades for corrupted draft and actual new continuation. Never infer routing benefit from corruption alone.",
+  "fit_augmentation": "Natural512FIT/model plus interventions from same training papers; paper-grouped CV keeps variants together. Existing128CAL weights untouched.",
+  "selection": "Same B260 grid and fixed source-disjoint64/64 development split, already reused development not fresh.",
+  "online_teacher": false,
+  "anticipated_failure": "Wrong or insufficient grounding may fail to repair the corruption; measure before treating it as positive data.",
+  "code_sha256": {
+    "workflow.py": "0fccff49995f5aec199a6551cdc3377c7d390176c38dd6c9b6c87f076d16abd7",
+    "train.py": "76cf13acb6ba135a005d82f9da1920ebdfcdc0f66d50961f8bc5a96871c279d9",
+    "run.py": "1ef8826d55cf9e4214d5920ceb0da84349275cde1ced5681b34408ea8f4ef579"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "n": 70,
+  "models": 3,
+  "all_actual_sources_disjoint_from_critic_fit_and_current_check": true,
+  "fit_source_documents": 209,
+  "extra_calibration_documents": 100,
+  "check_source_documents": 93,
+  "public_train_dev_only": true,
+  "public_test_and_unknown_eval_sources_excluded": true,
+  "known_defective_questions_excluded": true,
+  "normalized_question_overlap_with_critic_fit_and_validation_excluded": true,
+  "prior_project_development_use": true,
+  "not_fresh_confirmation": true,
+  "all_source_heads_already_frozen": true,
+  "no_new_weight_updates": true,
+  "no_question_or_quality_selected_subset": true,
+  "purpose": "Reduce selection noise using all eligible existing source-disjoint train/dev calibration questions; do not pick a configuration retrospectively on CHECK.",
+  "new_generations": "Matched512-cap fusion plus missing Gemma planning controls only.",
+  "new_features": "Frozen B292 adapter and base features; reuse fitted B297 heads without fitting.",
+  "online_teacher": false,
+  "main_table_changes": false
+}

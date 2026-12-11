@@ -1,0 +1,100 @@
+{
+  "models": {
+    "q3": {
+      "arms": {
+        "original": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 59.375
+        },
+        "answer_first_complete": {
+          "strict": 25.0,
+          "factual": 31.25,
+          "complete": 56.25
+        },
+        "answer_bearing_only": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 59.375
+        },
+        "answer_and_evidence": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 56.25
+        }
+      },
+      "quality_delta_counts": [
+        -1,
+        0,
+        -1
+      ],
+      "gains": [
+        0,
+        1,
+        0
+      ],
+      "harms": [
+        1,
+        1,
+        1
+      ],
+      "paired_text_stage_mean_gpu_seconds": {
+        "full_answer_first": 14.632737335205078,
+        "answer_and_evidence": 11.56254525756836
+      },
+      "paired_text_stage_saving_percent": 20.981666022597878,
+      "point_quality_nondecreasing": false,
+      "text_answer_identity_cases": 27
+    },
+    "gemma4_e4b": {
+      "arms": {
+        "original": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 40.625
+        },
+        "answer_first_complete": {
+          "strict": 40.625,
+          "factual": 53.125,
+          "complete": 46.875
+        },
+        "answer_bearing_only": {
+          "strict": 28.125,
+          "factual": 56.25,
+          "complete": 34.375
+        },
+        "answer_and_evidence": {
+          "strict": 37.5,
+          "factual": 56.25,
+          "complete": 46.875
+        }
+      },
+      "quality_delta_counts": [
+        2,
+        3,
+        2
+      ],
+      "gains": [
+        3,
+        3,
+        4
+      ],
+      "harms": [
+        1,
+        0,
+        2
+      ],
+      "paired_text_stage_mean_gpu_seconds": {
+        "full_answer_first": 30.12505029296875,
+        "answer_and_evidence": 20.16249564361572
+      },
+      "paired_text_stage_saving_percent": 33.07066561704068,
+      "point_quality_nondecreasing": true,
+      "text_answer_identity_cases": 32
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "whole_program_timing_still_required": true,
+  "quality_cost_success": false
+}

@@ -1,0 +1,60 @@
+{
+  "hypothesis": "Move Answer before Evidence and Chain of Thought within the same 512-token textual reader budget; test completion and primary quality, not just formatting.",
+  "fit_questions": 32,
+  "strata": {
+    "figure_or_table": 16,
+    "prose": 16
+  },
+  "question_ids": [
+    "ne2_08e7292711b47f741f5c4687",
+    "ne2_144e49cef7537992bf784e0d",
+    "ne2_18b3a94910f9b6f3e75957d5",
+    "ne2_18c2df409b69d3fe71a27190",
+    "ne2_1a41db156fec6ebd17dfc9a4",
+    "ne2_304506a5aa0932c4c2607ea5",
+    "ne2_3260debb121a050ff94fde4b",
+    "ne2_35da5e28333834e8d52c6c0a",
+    "ne2_444887b6f4bb137a33369c5b",
+    "ne2_46aee994ce3e32f0b4655e1d",
+    "ne2_4ccc27f657a53a8bfcc5b814",
+    "ne2_4dcd1cc32d541188c7dc0bb0",
+    "ne2_52e57ef0f63c5f02f7427406",
+    "ne2_5cd2eb9831155f4f033cf344",
+    "ne2_6aa216cff7384fa121b6d87f",
+    "ne2_6cca238ee6e2fe2461e6ba15",
+    "ne2_72ea8cad41e444a86e809af9",
+    "ne2_747836ecfa3fd11c8f2456b5",
+    "ne2_78bd0231ea4d08d34df463ec",
+    "ne2_8e073c82af06c60ef9d954c4",
+    "ne2_9587e32347e8e7a1d068c8ca",
+    "ne2_99575d34b175a3cdb98bf894",
+    "ne2_99d67811eba93167d270ba0a",
+    "ne2_9dbd41e139cbaea9c7e86f57",
+    "ne2_9dfd73361d1dc0bf81e7b074",
+    "ne2_a577127944b2b5f9bc1b738c",
+    "ne2_baa3b01d350e453f5884fdf2",
+    "ne2_c69b52044ec30f9d4107bee3",
+    "ne2_c8bd731311afa66f04b3ebbb",
+    "ne2_cf274dd1a72295416f8f1f4c",
+    "ne2_d2a3dafca36c6608994ce082",
+    "ne2_d60443f3298a8af81104031a"
+  ],
+  "selection": "16 per stratum using SHA256(answer-first-v1 + question_id), training partition only",
+  "no_changes_to_b159_readers_or_cached_roots": true,
+  "calibration_and_confirmation_used": false,
+  "prompt_token_count_checks": {
+    "q3": {
+      "min_delta": 0,
+      "max_delta": 0
+    },
+    "q35": {
+      "min_delta": 0,
+      "max_delta": 0
+    },
+    "gemma4_e4b": {
+      "min_delta": 0,
+      "max_delta": 0
+    }
+  },
+  "absolute_gpu_cost_success_not_claimed": true
+}

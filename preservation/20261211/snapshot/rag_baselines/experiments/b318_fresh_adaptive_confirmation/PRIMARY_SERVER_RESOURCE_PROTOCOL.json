@@ -1,0 +1,9 @@
+{
+  "unix": 1793537330.4626815,
+  "applies_to_future_grade_allocations_only": true,
+  "change": "Allow zero image items in this text-only offline primary grader, avoiding unused vision encoder profiling.",
+  "same_model_precision_TP8_and_greedy_text_rubric": true,
+  "no_prompt_token_cap_or_quality_policy_change": true,
+  "current_running_servers_unchanged": true,
+  "no_online_teacher": true
+}

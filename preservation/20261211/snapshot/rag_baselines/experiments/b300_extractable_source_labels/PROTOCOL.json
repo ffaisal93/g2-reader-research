@@ -1,0 +1,16 @@
+{
+  "unique_requests": 232,
+  "old_group_candidate_links": 232,
+  "fit_only": true,
+  "no_new_questions": true,
+  "no_held_source_labels": true,
+  "only_old_invalid_annotations_rejudged": true,
+  "old_valid_labels_unchanged": true,
+  "old_labels_and_invalidity_reason_absent_from_prompt": true,
+  "no_automatic_negative_label": true,
+  "exact_original_sentence_substrings_projected_then_original_validator_applied": true,
+  "max_tokens": 512,
+  "mandatory_adversarial_reference_preflight": true,
+  "no_online_teacher_or_format_change": true,
+  "teacher_not_human_gold": true
+}

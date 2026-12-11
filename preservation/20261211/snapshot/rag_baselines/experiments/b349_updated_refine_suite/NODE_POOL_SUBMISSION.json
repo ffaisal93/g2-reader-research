@@ -1,0 +1,25 @@
+{
+  "job": "6085180",
+  "cancelled_pending": [
+    "6084956_175",
+    "6084956_174",
+    "6084956_173",
+    "6084956_172",
+    "6084956_171",
+    "6084956_170",
+    "6084956_169",
+    "6084956_168",
+    "6084956_167",
+    "6084956_166"
+  ],
+  "nodes": 10,
+  "workers_per_node": 2,
+  "global_batching_unchanged": true,
+  "old_extended_job": "6084961_176",
+  "status": "running_10_node_pool_with_cooperative_question_claims",
+  "unix": 1796432288.0482829,
+  "completed_32b_answers_before_replacing_one_node_job": 36,
+  "updated_unix": 1796432324.929941,
+  "started_confirmed_unix": 1796432476.9197881,
+  "cross_node_locks_verified": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b349_updated_refine_suite/CROSS_NODE_LOCK_TEST.json"
+}

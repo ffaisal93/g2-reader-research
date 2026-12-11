@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "prefix/fit/q3": {
+      "records": 512,
+      "empty_extracted_answer": 89,
+      "hit_cap": 126,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix/calibration/q3": {
+      "records": 128,
+      "empty_extracted_answer": 22,
+      "hit_cap": 27,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix/fit/q35": {
+      "records": 512,
+      "empty_extracted_answer": 0,
+      "hit_cap": 28,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix/calibration/q35": {
+      "records": 128,
+      "empty_extracted_answer": 0,
+      "hit_cap": 0,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix/fit/gemma4_e4b": {
+      "records": 512,
+      "empty_extracted_answer": 251,
+      "hit_cap": 303,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix/calibration/gemma4_e4b": {
+      "records": 128,
+      "empty_extracted_answer": 69,
+      "hit_cap": 79,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix_text/fit/q3": {
+      "records": 512,
+      "empty_extracted_answer": 438,
+      "hit_cap": 464,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix_text/calibration/q3": {
+      "records": 128,
+      "empty_extracted_answer": 111,
+      "hit_cap": 118,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix_text/fit/gemma4_e4b": {
+      "records": 512,
+      "empty_extracted_answer": 347,
+      "hit_cap": 395,
+      "explicit_final_answer_ignored": 0
+    },
+    "prefix_text/calibration/gemma4_e4b": {
+      "records": 128,
+      "empty_extracted_answer": 84,
+      "hit_cap": 96,
+      "explicit_final_answer_ignored": 0
+    }
+  },
+  "raw_outputs_preserved": true,
+  "no_unfinished_analysis_reinterpreted_as_an_answer": true,
+  "confirmation_outputs_examined": 0
+}

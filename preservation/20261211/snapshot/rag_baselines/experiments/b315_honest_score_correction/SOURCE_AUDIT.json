@@ -1,0 +1,17 @@
+{
+  "q3": {
+    "critic_fit_documents": 207,
+    "meta_pool_documents": 152,
+    "overlap": 0
+  },
+  "q35": {
+    "critic_fit_documents": 206,
+    "meta_pool_documents": 152,
+    "overlap": 0
+  },
+  "gemma4_e4b": {
+    "critic_fit_documents": 207,
+    "meta_pool_documents": 152,
+    "overlap": 0
+  }
+}

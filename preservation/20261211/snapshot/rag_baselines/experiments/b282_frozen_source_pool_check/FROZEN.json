@@ -1,0 +1,10 @@
+{
+  "code_sha256": "747fe937dabff8f9af96b86323f0cd329e60df6ad2491c71c1776b22fb228f1c",
+  "policies": {
+    "q3": "87f4825b171cb9bcdff210b799607a14ed3a1944503dc83ceffa7ddffaf154d8",
+    "q35": "f43eb7c5d9667d92273a6c1e417462183f486482a9b500643e099bdd8892a85f",
+    "gemma4_e4b": "5261c31f265cf2d772ab5f43ac454c0ef473960e3a2eecb97748e4408c6c997d"
+  },
+  "inputs_sha256": "ddf6a46ddb70ae4086070be5cd7b46e2c3c8d27059b4e1783c5224900ed0f2a3",
+  "frozen_before_new_corpus_outputs": true
+}

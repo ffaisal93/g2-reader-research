@@ -1,0 +1,22 @@
+{
+  "hypothesis": "Small learned cached policy suffix can rank actual continuation benefit better than post-hoc linear states.",
+  "trainable_parameters": "16 x backbone hidden size, ~33K-41K float32 embedding deltas",
+  "foundation_weights_frozen": true,
+  "training": "One epoch512 FIT questions,64 updates,global batch8; AdamW lr.01 weight_decay.01,clipnorm1; standard full-vocabulary CE A=continue/B=return.",
+  "labels": "Continue iff unchanged full program improves any of strict/factual/complete over the actual same cheap text draft;512 FIT only. No teacher route guesses.",
+  "parameterization": "16 policy-suffix embedding deltas normalized by per-query embedding RMS; original draft prefix unchanged.",
+  "calibration": "128 source-disjoint development questions,threshold only; no weight updates; original per-metric tolerance and actual5percent cost target.",
+  "smoke": "First16 FIT training records,2 updates;different16 FIT records scored; not accuracy or generalization evidence.",
+  "cost_scope": "Cached short policy forward includes input preparation,soft embedding transform,AB score export; diagnostic zero-prompt control excluded.",
+  "source_protocol": "FIT source groups disjoint from calibration and untouched confirmation; retrieved distractor contexts may overlap within grouped FIT folds.",
+  "online_teacher": false,
+  "confirmation_used": false,
+  "max_total_jobs": 20,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "quality_cost_success_demonstrated": false,
+  "full_training_batch_order": "FIT cheap-output-token length buckets of8, hash-shuffled batch order; each512 FIT item seen once. No held-out lengths or outcomes used."
+}

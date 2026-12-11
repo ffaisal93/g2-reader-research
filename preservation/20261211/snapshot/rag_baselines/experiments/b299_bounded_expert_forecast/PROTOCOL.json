@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Choosing one useful alternative can reduce both generation cost and the selection errors caused by exposing an imperfect judge to every candidate.",
+  "input": "The cached-source assessment hidden vector for the actually observed J draft only; no unobserved alternative answer or future feature.",
+  "fitting": "Same234 eligible FIT questions, actual source-valid paired T/J, R/J, F/J Avg3 differences; Ridge alpha1 with RMS vector-norm scaling. Ties are retained as zero gain; no6/4/3 reward weights. Primary-rubric targets on identical masks are an ablation only.",
+  "online_program": "(J || SEARCH) -> cached-source J assessment plus tiny gain head -> STOP or exactly one of TEXT/PLAN/FUSION -> if nonempty alternative differs, cached-source assessment -> return best supported observed J/alternative.",
+  "generation_bound": "Initial J and speculative SEARCH are both charged. TEXT adds1 call; PLAN adds LOCATE/GROUND/SOLVE3 calls; FUSION adds visual/text/fusion3 calls. At most5 generation calls, same count ceiling as the full planning reference. Cached-source assessment forwards generate zero tokens and still cost compute.",
+  "cost_claim": "A call-count bound is not a GPU-time or latency guarantee. Use FIT-observed token-work proxies for screening, then matched actual conditional serving with all cache/query/discarded work charged.",
+  "selection": "Use only clean train/dev calibration and the already frozen source readout-selection procedure. At most one cost-tradeoff scalar; derive candidate breakpoints from calibration predictions/costs, rather than hand reward weights. Existing CHECK remains development, not independent confirmation.",
+  "feature_choice": "Use the same adapted/frozen feature stream required by the source-quality head; no extra online model pass for action-gain prediction.",
+  "controls": "Source-label versus unchanged-primary-label gains on identical masks; constant FIT-mean gain control distinguishes a dynamic state policy from model-wide expert preference.",
+  "status": "Prepared; no adaptive quality or cost success claimed. No new GPU generation or teacher requests needed for fitting."
+}

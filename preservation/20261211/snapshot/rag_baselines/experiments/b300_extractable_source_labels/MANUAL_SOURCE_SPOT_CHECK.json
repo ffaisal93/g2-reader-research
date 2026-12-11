@@ -1,0 +1,18 @@
+{
+  "fit_only": true,
+  "not_an_error_prevalence_estimate": true,
+  "decided_before_any_student_fit_on_repairs": true,
+  "cases": [
+    {
+      "id": "ne2_249c059cbe718d54417e45bf",
+      "source": "2011.07805/page_0005.png",
+      "finding": "Theorem2 formula14 and following prose explicitly say the Hamming guarantee for Ah is independent of c. The actual J claims O(sqrt(c)). Repaired negative points to the authentic LaTeX sentence; raw-old and rejudged semantic labels agree, so retain."
+    },
+    {
+      "id": "ne2_076e925d845b46f6e57eebbe",
+      "source": "2002.08202/page_0009.png",
+      "finding": "Figure1 partial-span recovery has the shallow784->80->[] architecture strongest/fastest. The proposed answer cites moderate/high-width FULL-span recovery (Figure2) and does not identify the requested partial-span architecture. Its rejudged all-positive label is a source-reading mistake. The generic semantic-agreement gate withholds this flip, along with every other disagreement; no case-specific negative is fabricated."
+    }
+  ],
+  "new_gate": "Repair only if all3 semantic flags agree across old and rejudged presentations and the new extractive citation passes the original literal-substring/source-ID validator. Disagreements stay unknown. Repeated judgments use the same teacher, so they are not independent accuracy certification."
+}

@@ -1,0 +1,8 @@
+{
+  "consumed_questions": 200,
+  "source_sha256": "6585c68d1ed2155f5709b719738ca787534aa6482a32759a856e9a2695e3786b",
+  "negative_result_sha256": "fba5005d445b4a23d59b0cf0f38c70f750edfbca0994a8797441a5559770d5e7",
+  "status": "Consumed independent test; permanently excluded from subsequent FIT/calibration/test sources.",
+  "old_answers_labels_or_question_cases_used_for_new_training": false,
+  "old_result_will_not_be_overwritten": true
+}

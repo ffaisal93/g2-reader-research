@@ -1,0 +1,9 @@
+{
+  "unix": 1793570535.066871,
+  "old_sha256": "9d44b544dc8f81970719720bab175c04be0407c52362f5cad5ce86ccef6928f8",
+  "new_sha256": "dee8a4aa769509652f07291986b5c58f81cf3c45ef2e2545adeab8d370ae628b",
+  "cause": "Literal Unicode line separators inside JSON strings must not split JSONL records.",
+  "input_bytes_unchanged": true,
+  "all_2271_inputs_parsed": true,
+  "no_GPU_generation_started": true
+}

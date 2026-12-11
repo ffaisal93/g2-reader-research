@@ -1,0 +1,133 @@
+{
+  "created_unix": 1793500174.679925,
+  "families": {
+    "q3": {
+      "original": {
+        "search": {
+          "tokens": 2367,
+          "normal_decode_calls": 2239,
+          "target_calls": 1550,
+          "target_token_work": 4497,
+          "copied_tokens": 741,
+          "proposal_blocks": 478,
+          "rejected_blocks": 405,
+          "recurrent_replays": 0,
+          "target_call_reduction_percent": 30.77266636891469,
+          "proposal_rejection_fraction": 0.8472803347280334
+        },
+        "solve": {
+          "tokens": 5547,
+          "normal_decode_calls": 5419,
+          "target_calls": 2291,
+          "target_token_work": 10091,
+          "copied_tokens": 3208,
+          "proposal_blocks": 1088,
+          "rejected_blocks": 778,
+          "recurrent_replays": 0,
+          "target_call_reduction_percent": 57.72282708986898,
+          "proposal_rejection_fraction": 0.7150735294117647
+        }
+      },
+      "consensus": {
+        "search": {
+          "tokens": 2367,
+          "normal_decode_calls": 2239,
+          "target_calls": 2026,
+          "target_token_work": 2322,
+          "copied_tokens": 253,
+          "proposal_blocks": 81,
+          "rejected_blocks": 21,
+          "recurrent_replays": 0,
+          "target_call_reduction_percent": 9.513175524787854,
+          "proposal_rejection_fraction": 0.25925925925925924
+        },
+        "solve": {
+          "tokens": 5547,
+          "normal_decode_calls": 5419,
+          "target_calls": 3121,
+          "target_token_work": 6454,
+          "copied_tokens": 2365,
+          "proposal_blocks": 479,
+          "rejected_blocks": 207,
+          "recurrent_replays": 0,
+          "target_call_reduction_percent": 42.40634803469274,
+          "proposal_rejection_fraction": 0.4321503131524008
+        }
+      }
+    },
+    "q35": {
+      "original": {
+        "search": {
+          "tokens": 18903,
+          "normal_decode_calls": 18775,
+          "target_calls": 17861,
+          "target_token_work": 55824,
+          "copied_tokens": 5264,
+          "proposal_blocks": 4683,
+          "rejected_blocks": 4326,
+          "recurrent_replays": 4326,
+          "target_call_reduction_percent": 4.868175765645811,
+          "proposal_rejection_fraction": 0.9237668161434978
+        },
+        "solve": {
+          "tokens": 7796,
+          "normal_decode_calls": 7668,
+          "target_calls": 5862,
+          "target_token_work": 19565,
+          "copied_tokens": 3261,
+          "proposal_blocks": 1647,
+          "rejected_blocks": 1419,
+          "recurrent_replays": 1419,
+          "target_call_reduction_percent": 23.552425665101715,
+          "proposal_rejection_fraction": 0.8615664845173042
+        }
+      },
+      "consensus": {
+        "search": {
+          "tokens": 18903,
+          "normal_decode_calls": 18775,
+          "target_calls": 16628,
+          "target_token_work": 19118,
+          "copied_tokens": 2223,
+          "proposal_blocks": 744,
+          "rejected_blocks": 71,
+          "recurrent_replays": 71,
+          "target_call_reduction_percent": 11.435419440745676,
+          "proposal_rejection_fraction": 0.09543010752688172
+        },
+        "solve": {
+          "tokens": 7796,
+          "normal_decode_calls": 7668,
+          "target_calls": 6027,
+          "target_token_work": 10314,
+          "copied_tokens": 1984,
+          "proposal_blocks": 532,
+          "rejected_blocks": 316,
+          "recurrent_replays": 316,
+          "target_call_reduction_percent": 21.40062597809077,
+          "proposal_rejection_fraction": 0.5939849624060151
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "fit_only_proposals": true,
+  "cached_target_used_only_for_simulated_acceptance_not_proposal_choice": true,
+  "not_hardware_speed_measurement": true,
+  "actual_decode_not_tested": true,
+  "fixed_rule": {
+    "static_minimum_support": 3,
+    "static_joint_prefix_probability": 0.95,
+    "minimum_draft_tokens": 2,
+    "runtime_anchor_lengths": [
+      8,
+      6
+    ],
+    "static_anchor_lengths": [
+      12,
+      8,
+      6,
+      4
+    ]
+  }
+}

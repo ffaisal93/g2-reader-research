@@ -1,0 +1,38 @@
+{
+  "generation_array": "5804579",
+  "jobs_before": 2,
+  "jobs_added": 18,
+  "max_total_jobs": 20,
+  "submitted_unix": 1793410292.4604104,
+  "defer_reason": "another independent project submitted after this array admission; deferred one own pending task to maintain user total20",
+  "pending_qwen_short_runtime_jobs": [
+    "5804579_4",
+    "5804579_5",
+    "5804579_6",
+    "5804579_7",
+    "5804579_8",
+    "5804579_9",
+    "5804579_10",
+    "5804579_11"
+  ],
+  "generation_retries": [
+    {
+      "job": "5804600",
+      "indices": [
+        17
+      ]
+    }
+  ],
+  "short_gemma_split_array": "5804703",
+  "replaced_pending_jobs": [
+    "5804579_15",
+    "5804579_16",
+    "5804600_17"
+  ],
+  "split_coverage_verified": true,
+  "judge_array": "5804724",
+  "short_teacher_jobs": [
+    "5804724_0",
+    "5804724_1"
+  ]
+}

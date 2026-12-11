@@ -1,0 +1,789 @@
+{
+  "status": "complete",
+  "models": {
+    "q3": {
+      "frozen": {
+        "family": "q3",
+        "selection_questions": 64,
+        "selection_scores": {
+          "preserve": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 33,
+              "percent": 51.5625
+            },
+            "factually_correct": {
+              "count": 35,
+              "percent": 54.6875
+            },
+            "complete": {
+              "count": 50,
+              "percent": 78.125
+            },
+            "average": 61.458333333333336
+          },
+          "evidence_first": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 33,
+              "percent": 51.5625
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 56.25
+            },
+            "complete": {
+              "count": 51,
+              "percent": 79.6875
+            },
+            "average": 62.5
+          },
+          "conservative": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 31,
+              "percent": 48.4375
+            },
+            "factually_correct": {
+              "count": 34,
+              "percent": 53.125
+            },
+            "complete": {
+              "count": 52,
+              "percent": 81.25
+            },
+            "average": 60.9375
+          }
+        },
+        "selection_winner": "evidence_first",
+        "paired_selection_delta_pp": 1.0416666666666667,
+        "paired_selection_interval": [
+          -3.645833333333333,
+          6.25
+        ],
+        "selected_policy": "preserve",
+        "prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+        "benchmark_outcomes_used": false,
+        "confirmation_outcomes_used": false,
+        "deployment_extra_calls": 0
+      },
+      "confirmation": {
+        "preserve": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 35,
+            "percent": 54.6875
+          },
+          "factually_correct": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "complete": {
+            "count": 55,
+            "percent": 85.9375
+          },
+          "average": 65.625
+        },
+        "evidence_first": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "factually_correct": {
+            "count": 38,
+            "percent": 59.375
+          },
+          "complete": {
+            "count": 55,
+            "percent": 85.9375
+          },
+          "average": 67.1875
+        },
+        "conservative": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 35,
+            "percent": 54.6875
+          },
+          "factually_correct": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "complete": {
+            "count": 53,
+            "percent": 82.8125
+          },
+          "average": 64.58333333333333
+        }
+      },
+      "confirmation_best": "evidence_first",
+      "confirmation_best_policies": [
+        "evidence_first"
+      ],
+      "selected_confirmation_delta_pp": 0.0,
+      "selected_confirmation_interval": [
+        0.0,
+        0.0
+      ],
+      "confirmation_policy_deltas": {
+        "preserve": {
+          "delta_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_first": {
+          "delta_pp": 1.5624999999999993,
+          "interval": [
+            -4.6875,
+            7.291666666666666
+          ]
+        },
+        "conservative": {
+          "delta_pp": -1.0416666666666667,
+          "interval": [
+            -6.770833333333332,
+            4.687499999999999
+          ]
+        }
+      },
+      "selection_winner_matches_confirmation_best": true
+    },
+    "q35": {
+      "frozen": {
+        "family": "q35",
+        "selection_questions": 64,
+        "selection_scores": {
+          "preserve": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 34,
+              "percent": 53.125
+            },
+            "factually_correct": {
+              "count": 35,
+              "percent": 54.6875
+            },
+            "complete": {
+              "count": 55,
+              "percent": 85.9375
+            },
+            "average": 64.58333333333333
+          },
+          "evidence_first": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 34,
+              "percent": 53.125
+            },
+            "factually_correct": {
+              "count": 35,
+              "percent": 54.6875
+            },
+            "complete": {
+              "count": 58,
+              "percent": 90.625
+            },
+            "average": 66.14583333333333
+          },
+          "conservative": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 32,
+              "percent": 50.0
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 56.25
+            },
+            "complete": {
+              "count": 53,
+              "percent": 82.8125
+            },
+            "average": 63.020833333333336
+          }
+        },
+        "selection_winner": "evidence_first",
+        "paired_selection_delta_pp": 1.5624999999999998,
+        "paired_selection_interval": [
+          -1.0416666666666665,
+          4.166666666666666
+        ],
+        "selected_policy": "preserve",
+        "prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+        "benchmark_outcomes_used": false,
+        "confirmation_outcomes_used": false,
+        "deployment_extra_calls": 0
+      },
+      "confirmation": {
+        "preserve": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 38,
+            "percent": 59.375
+          },
+          "factually_correct": {
+            "count": 41,
+            "percent": 64.0625
+          },
+          "complete": {
+            "count": 54,
+            "percent": 84.375
+          },
+          "average": 69.27083333333333
+        },
+        "evidence_first": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 39,
+            "percent": 60.9375
+          },
+          "factually_correct": {
+            "count": 41,
+            "percent": 64.0625
+          },
+          "complete": {
+            "count": 53,
+            "percent": 82.8125
+          },
+          "average": 69.27083333333333
+        },
+        "conservative": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 37,
+            "percent": 57.8125
+          },
+          "factually_correct": {
+            "count": 41,
+            "percent": 64.0625
+          },
+          "complete": {
+            "count": 51,
+            "percent": 79.6875
+          },
+          "average": 67.1875
+        }
+      },
+      "confirmation_best": "preserve / evidence_first",
+      "confirmation_best_policies": [
+        "preserve",
+        "evidence_first"
+      ],
+      "selected_confirmation_delta_pp": 0.0,
+      "selected_confirmation_interval": [
+        0.0,
+        0.0
+      ],
+      "confirmation_policy_deltas": {
+        "preserve": {
+          "delta_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_first": {
+          "delta_pp": 2.220446049250313e-16,
+          "interval": [
+            -5.208333333333332,
+            5.208333333333333
+          ]
+        },
+        "conservative": {
+          "delta_pp": -2.083333333333333,
+          "interval": [
+            -7.812499999999999,
+            3.6458333333333335
+          ]
+        }
+      },
+      "selection_winner_matches_confirmation_best": true
+    },
+    "gemma3_4b": {
+      "frozen": {
+        "family": "gemma3_4b",
+        "selection_questions": 64,
+        "selection_scores": {
+          "preserve": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 20,
+              "percent": 31.25
+            },
+            "factually_correct": {
+              "count": 23,
+              "percent": 35.9375
+            },
+            "complete": {
+              "count": 39,
+              "percent": 60.9375
+            },
+            "average": 42.708333333333336
+          },
+          "evidence_first": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 19,
+              "percent": 29.6875
+            },
+            "factually_correct": {
+              "count": 23,
+              "percent": 35.9375
+            },
+            "complete": {
+              "count": 38,
+              "percent": 59.375
+            },
+            "average": 41.666666666666664
+          },
+          "conservative": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 21,
+              "percent": 32.8125
+            },
+            "factually_correct": {
+              "count": 24,
+              "percent": 37.5
+            },
+            "complete": {
+              "count": 39,
+              "percent": 60.9375
+            },
+            "average": 43.75
+          }
+        },
+        "selection_winner": "conservative",
+        "paired_selection_delta_pp": 1.0416666666666665,
+        "paired_selection_interval": [
+          0.0,
+          3.1249999999999996
+        ],
+        "selected_policy": "preserve",
+        "prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+        "benchmark_outcomes_used": false,
+        "confirmation_outcomes_used": false,
+        "deployment_extra_calls": 0
+      },
+      "confirmation": {
+        "preserve": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 20,
+            "percent": 31.25
+          },
+          "factually_correct": {
+            "count": 27,
+            "percent": 42.1875
+          },
+          "complete": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "average": 43.229166666666664
+        },
+        "evidence_first": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 20,
+            "percent": 31.25
+          },
+          "factually_correct": {
+            "count": 29,
+            "percent": 45.3125
+          },
+          "complete": {
+            "count": 37,
+            "percent": 57.8125
+          },
+          "average": 44.791666666666664
+        },
+        "conservative": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 20,
+            "percent": 31.25
+          },
+          "factually_correct": {
+            "count": 28,
+            "percent": 43.75
+          },
+          "complete": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "average": 43.75
+        }
+      },
+      "confirmation_best": "evidence_first",
+      "confirmation_best_policies": [
+        "evidence_first"
+      ],
+      "selected_confirmation_delta_pp": 0.0,
+      "selected_confirmation_interval": [
+        0.0,
+        0.0
+      ],
+      "confirmation_policy_deltas": {
+        "preserve": {
+          "delta_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_first": {
+          "delta_pp": 1.5625,
+          "interval": [
+            -3.1249999999999996,
+            6.770833333333332
+          ]
+        },
+        "conservative": {
+          "delta_pp": 0.5208333333333333,
+          "interval": [
+            -1.0416666666666665,
+            2.083333333333333
+          ]
+        }
+      },
+      "selection_winner_matches_confirmation_best": false
+    },
+    "gemma4_e4b": {
+      "frozen": {
+        "family": "gemma4_e4b",
+        "selection_questions": 64,
+        "selection_scores": {
+          "preserve": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 33,
+              "percent": 51.5625
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 56.25
+            },
+            "complete": {
+              "count": 48,
+              "percent": 75.0
+            },
+            "average": 60.9375
+          },
+          "evidence_first": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 32,
+              "percent": 50.0
+            },
+            "factually_correct": {
+              "count": 38,
+              "percent": 59.375
+            },
+            "complete": {
+              "count": 47,
+              "percent": 73.4375
+            },
+            "average": 60.9375
+          },
+          "conservative": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 33,
+              "percent": 51.5625
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 56.25
+            },
+            "complete": {
+              "count": 47,
+              "percent": 73.4375
+            },
+            "average": 60.416666666666664
+          }
+        },
+        "selection_winner": "preserve",
+        "paired_selection_delta_pp": 0.0,
+        "paired_selection_interval": [
+          0.0,
+          0.0
+        ],
+        "selected_policy": "preserve",
+        "prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+        "benchmark_outcomes_used": false,
+        "confirmation_outcomes_used": false,
+        "deployment_extra_calls": 0
+      },
+      "confirmation": {
+        "preserve": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 31,
+            "percent": 48.4375
+          },
+          "factually_correct": {
+            "count": 35,
+            "percent": 54.6875
+          },
+          "complete": {
+            "count": 48,
+            "percent": 75.0
+          },
+          "average": 59.375
+        },
+        "evidence_first": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 31,
+            "percent": 48.4375
+          },
+          "factually_correct": {
+            "count": 35,
+            "percent": 54.6875
+          },
+          "complete": {
+            "count": 48,
+            "percent": 75.0
+          },
+          "average": 59.375
+        },
+        "conservative": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 30,
+            "percent": 46.875
+          },
+          "factually_correct": {
+            "count": 33,
+            "percent": 51.5625
+          },
+          "complete": {
+            "count": 46,
+            "percent": 71.875
+          },
+          "average": 56.770833333333336
+        }
+      },
+      "confirmation_best": "preserve / evidence_first",
+      "confirmation_best_policies": [
+        "preserve",
+        "evidence_first"
+      ],
+      "selected_confirmation_delta_pp": 0.0,
+      "selected_confirmation_interval": [
+        0.0,
+        0.0
+      ],
+      "confirmation_policy_deltas": {
+        "preserve": {
+          "delta_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_first": {
+          "delta_pp": 0.0,
+          "interval": [
+            -3.645833333333333,
+            3.645833333333333
+          ]
+        },
+        "conservative": {
+          "delta_pp": -2.604166666666666,
+          "interval": [
+            -5.729166666666666,
+            0.0
+          ]
+        }
+      },
+      "selection_winner_matches_confirmation_best": true
+    },
+    "smolvlm2_22b": {
+      "frozen": {
+        "family": "smolvlm2_22b",
+        "selection_questions": 64,
+        "selection_scores": {
+          "preserve": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 17,
+              "percent": 26.5625
+            },
+            "factually_correct": {
+              "count": 17,
+              "percent": 26.5625
+            },
+            "complete": {
+              "count": 48,
+              "percent": 75.0
+            },
+            "average": 42.708333333333336
+          },
+          "evidence_first": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 16,
+              "percent": 25.0
+            },
+            "factually_correct": {
+              "count": 17,
+              "percent": 26.5625
+            },
+            "complete": {
+              "count": 43,
+              "percent": 67.1875
+            },
+            "average": 39.583333333333336
+          },
+          "conservative": {
+            "n": 64,
+            "validation_overrides": {},
+            "correct": {
+              "count": 17,
+              "percent": 26.5625
+            },
+            "factually_correct": {
+              "count": 18,
+              "percent": 28.125
+            },
+            "complete": {
+              "count": 40,
+              "percent": 62.5
+            },
+            "average": 39.0625
+          }
+        },
+        "selection_winner": "preserve",
+        "paired_selection_delta_pp": 0.0,
+        "paired_selection_interval": [
+          0.0,
+          0.0
+        ],
+        "selected_policy": "preserve",
+        "prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+        "benchmark_outcomes_used": false,
+        "confirmation_outcomes_used": false,
+        "deployment_extra_calls": 0
+      },
+      "confirmation": {
+        "preserve": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 20,
+            "percent": 31.25
+          },
+          "factually_correct": {
+            "count": 23,
+            "percent": 35.9375
+          },
+          "complete": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "average": 41.145833333333336
+        },
+        "evidence_first": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 21,
+            "percent": 32.8125
+          },
+          "factually_correct": {
+            "count": 24,
+            "percent": 37.5
+          },
+          "complete": {
+            "count": 37,
+            "percent": 57.8125
+          },
+          "average": 42.708333333333336
+        },
+        "conservative": {
+          "n": 64,
+          "validation_overrides": {},
+          "correct": {
+            "count": 20,
+            "percent": 31.25
+          },
+          "factually_correct": {
+            "count": 24,
+            "percent": 37.5
+          },
+          "complete": {
+            "count": 36,
+            "percent": 56.25
+          },
+          "average": 41.666666666666664
+        }
+      },
+      "confirmation_best": "evidence_first",
+      "confirmation_best_policies": [
+        "evidence_first"
+      ],
+      "selected_confirmation_delta_pp": 0.0,
+      "selected_confirmation_interval": [
+        0.0,
+        0.0
+      ],
+      "confirmation_policy_deltas": {
+        "preserve": {
+          "delta_pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence_first": {
+          "delta_pp": 1.5624999999999998,
+          "interval": [
+            -1.5624999999999998,
+            5.208333333333332
+          ]
+        },
+        "conservative": {
+          "delta_pp": 0.5208333333333335,
+          "interval": [
+            -3.645833333333333,
+            5.208333333333333
+          ]
+        }
+      },
+      "selection_winner_matches_confirmation_best": false
+    }
+  },
+  "questions": 128,
+  "confirmation_used_for_selection": false
+}

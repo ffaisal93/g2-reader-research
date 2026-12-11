@@ -1,0 +1,7 @@
+#!/bin/bash
+# Slurm sets ROCR in the step; Ray requires HIP instead. Normalize in the child.
+set -euo pipefail
+export HIP_VISIBLE_DEVICES=${SLURM_STEP_GPUS:-${ROCR_VISIBLE_DEVICES:-${HIP_VISIBLE_DEVICES:-0,1,2,3,4,5,6,7}}}
+export APPTAINERENV_HIP_VISIBLE_DEVICES=$HIP_VISIBLE_DEVICES
+unset ROCR_VISIBLE_DEVICES APPTAINERENV_ROCR_VISIBLE_DEVICES MASTER_ADDR MASTER_PORT
+exec "$@"

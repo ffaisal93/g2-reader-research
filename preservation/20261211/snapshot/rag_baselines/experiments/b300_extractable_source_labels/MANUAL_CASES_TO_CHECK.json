@@ -1,0 +1,278 @@
+[
+  {
+    "family": "q35",
+    "id": "ne2_249c059cbe718d54417e45bf",
+    "old_uid": "01b5c49a11615010a7535afadce717ce953bc186cd3ff51a690231c15c25bb6b",
+    "old_candidate_id": "A",
+    "new_uid": "4eb48a9213c185b2c827d278b187caeeb277601ae7695ff5120317b9674d2ffd",
+    "new_candidate_id": "A",
+    "arms": [
+      "joint"
+    ],
+    "prior_invalid_raw_label": {
+      "id": "A",
+      "label_valid": true,
+      "correct": false,
+      "factually_correct": false,
+      "complete": true,
+      "errors": [
+        {
+          "span": "This bound depends on O(sqrt(c))",
+          "source_id": "image_5"
+        }
+      ]
+    },
+    "rejudged_label": {
+      "id": "A",
+      "label_valid": true,
+      "correct": false,
+      "factually_correct": false,
+      "complete": true,
+      "errors": [
+        {
+          "span": "This bound depends on $O(\\sqrt{c})$ (where $c$ is the number of labels).",
+          "source_id": "image_5",
+          "sentence_id": "A_s4",
+          "start": 443,
+          "end": 515
+        }
+      ]
+    },
+    "candidate_text": "Based on the provided document evidence, specifically **Theorem 2** in Section 4.1 (Page 6) and the comparison in **Section 4.3 (Page 6)**:\n\n*   **Theorem 2** states that the learning guarantee for Algorithm $\\mathcal{A}^h$ (Optimize Hamming Loss) with respect to Hamming Loss is given by the bound:\n    $$R_{0/1}^h(sgn \\circ f) \\le \\hat{R}_S^h(f) + 2\\sqrt{2}\\rho\\sqrt{\\frac{\\Lambda^2r^2}{n}} + 3B\\sqrt{\\frac{\\log \\frac{2}{\\delta}}{2n}}$$\n    This bound depends on $O(\\sqrt{c})$ (where $c$ is the number of labels).\n\n*   **Section 4.3 (Comparisons)** explicitly states: \"For Hamming Loss, comparing the bounds for $\\mathcal{A}^h$ (i.e. InEq.(35) in Theorem 3) and $\\mathcal{A}^s$ (i.e. InEq.(39) in Theorem 5), we can conclude that $\\mathcal{A}^h$ has **tighter bound** than $\\mathcal{A}^s$.\"\n\nTherefore, the algorithm with the tightest bound with respect to Hamming Loss is **$\\mathcal{A}^h$**.",
+    "question": "Which algorithm has the tightest bound with respect to the Hamming Loss?",
+    "candidate_pages": [
+      {
+        "id": "image_1",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2011.07805/page_0014.png",
+        "sha256": "954c8d864d27c75c2d64929370960ac87a1959d969b602cf982d3d1635303972",
+        "document_id": "2011.07805",
+        "page_index": 14
+      },
+      {
+        "id": "image_2",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2011.07805/page_0015.png",
+        "sha256": "6544b04ee8487e965bbca80431e80067e32433bbbdaf8c2af457b93d4b98fb5f",
+        "document_id": "2011.07805",
+        "page_index": 15
+      },
+      {
+        "id": "image_3",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2011.07805/page_0000.png",
+        "sha256": "3c6210323575ecabc05b177e5dbb3416fc9948c6406428497e341fd9fe3e5679",
+        "document_id": "2011.07805",
+        "page_index": 0
+      },
+      {
+        "id": "image_4",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2011.07805/page_0018.png",
+        "sha256": "6c36c7099145ee4128eced11cafa1213110735986c5679ecab4d40571b1d9238",
+        "document_id": "2011.07805",
+        "page_index": 18
+      },
+      {
+        "id": "image_5",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2011.07805/page_0005.png",
+        "sha256": "2f53971c057e68a8a393765127c4b7679ee763b99c46eb9840ea1ff19be1f538",
+        "document_id": "2011.07805",
+        "page_index": 5
+      }
+    ],
+    "policy_chunks": [
+      {
+        "chunk_id": "all::2011.07805::chunk-8",
+        "document": "all::2011.07805",
+        "document_id": "2011.07805",
+        "family_id": "native-source::2011.07805",
+        "dataset": "all",
+        "text": "--- Page 5 ---\nAssumption 2 (For the ranking-based algorithms) .For the ranking-based classi\ufb01er H(x) =t\u25e6f(x),\nassume the thresholding function t(f)splits the label list into two parts based on the score functi on\nin the non-ascending order. Besides, let the oracle optimal thresholding function be t\u2217(f), which\ngets the best Hamming Loss for a given score function.\nNext, we analyze the Lipschitz constant and upper bound of th e surrogate loss function in the fol-\nlowing lemma, which is used for the subsequent analysis.\nLemma 1 (The property of the surrogate loss function; full proof in A ppendix A.2.) .Assume that the\nbase loss function \u2113(u)is\u03c1-Lipschitz continuous and bounded by B. Then, the surrogate Hamming\nLoss (2)is\u03c1\u221ac-Lipschitz, the surrogate Ranking Loss (6)is\u03c1-Lipschitz, and the surrogate Subset\nLoss (4)is\u03c1-Lipschitz w.r.t. the \ufb01rst argument. Besides, they are all b ounded by B.\nFurthermore, we give the base theorem used in the subsequent generalization analysis, as follows.\nTheorem 1 (The base theorem for generalization analysis; full proof i n Appendix A.3) .Assume\nthe loss function L:Rc\u00d7 {\u22121,+1}c\u2192R+is\u00b5-Lipschitz continuous w.r.t. the \ufb01rst argument\nand bounded by M. Besides, (1) and (2) in Assumption 1 are satis\ufb01ed. Then, for any \u03b4 >0, with\nprobability at least 1\u2212\u03b4over the draw of an i.i.d. sample Sof sizen, the following generalization\nbound holds for all f\u2208 F:\nR(f)\u2264\u02c6RS(f)+2\u221a\n2\u00b5/radicalbigg\nc\u039b2r2\nn+3M/radicalBigg\nlog2\n\u03b4\n2n. (8)\nLast, for the clarity of subsequent discussions, we introdu ce the learning algorithms which directly\noptimize the measures of Hamming Loss, Subset Loss, and Rank ing Loss with their corresponding\nsurrogate loss functions, denoted by Ah,As, andArrespectively as follows:\nAh: min\nW1\nnn/summationdisplay\ni=1Lh(f(xi),yi)+\u03bb/ba\u2207dblW/ba\u2207dbl2, (9)\nAs: min\nW1\nnn/summationdisplay\ni=1Ls(f(xi),yi)+\u03bb/ba\u2207dblW/ba\u2207dbl2, (10)\nAr: min\nW1\nnn/summationdisplay\ni=1Lr(f(xi),yi)+\u03bb/ba\u2207dblW/ba\u2207dbl2. (11)\n4 Learning guarantees between Hamming and Subset Loss\nIn this section, we \ufb01rst analyze the relationships between H amming and Subset Loss. Then, we\nanalyze the leaning guarantees of algorithm Ahw.r.t. the measures of Hamming and Subset Loss.\nLast, we analyze the learning guarantees of algorithm Asw.r.t. these two measures.\nFirst, we analyze the relationship between them, which is sh own as follows.\nLemma 2 (The relationship between Hamming and Subset Loss) .For the classi\ufb01er H(x) =sgn\u25e6\nf(x), the following inequalities hold:\nL0/1\nh(H(x),y)\u2264L0/1\ns(H(x),y)\u2264Ls(f(x),y), (12)\nL0/1\ns(H(x),y)\u2264cL0/1\nh(H(x),y)\u2264cLh(f(x),y). (13)\nThe proof is similar to [6]. For completeness, we add it to App endix B.1. From this lemma, we can\nobserve that when optimizing Subset Loss with its surrogate loss, it actually also optimizes an upper\nbound of Hamming Loss. Besides, when optimizing Hamming Los s with its surrogate loss, it also\noptimizes an upper bound for Subset Loss which depends on O(c). This can be used to provide the\nlearning guarantees between them.\n5",
+        "rank_in_document": 8,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 1,
+        "score": 35.31281979254035
+      },
+      {
+        "chunk_id": "all::2011.07805::chunk-9",
+        "document": "all::2011.07805",
+        "document_id": "2011.07805",
+        "family_id": "native-source::2011.07805",
+        "dataset": "all",
+        "text": "--- Page 6 ---\n4.1 Learning guarantees of Algorithm Ah\nThe learning guarantee of Ahw.r.t. Hamming Loss is shown in the following theorem.\nTheorem 2 (Optimize Hamming Loss, Hamming Loss bound) .Assume the loss function L=Lh,\nwhereLhis de\ufb01ned in Eq. (2). Besides, Assumption 1 is satis\ufb01ed. Then, for any \u03b4 >0, with\nprobability at least 1\u2212\u03b4overS, the following generalization bound in terms of Hamming Loss\nholds for all f\u2208 F:\nRh\n0/1(sgn\u25e6f)\u2264\u02c6Rh\nS(f)+2\u221a\n2\u03c1/radicalbigg\n\u039b2r2\nn+3B/radicalBigg\nlog2\n\u03b4\n2n. (14)\nProof. (sketch; full proof in Appendix B.2) The key step is to apply T heorem 2 and Lemma 1.\nBesides, the inequality Rh\n0/1(sgn\u25e6f)\u2264Rh(f)holds.\nThen, we can get the generalization bound for the classical B inary Relevance [4] on Hamming\nLoss, which we defer it in Appendix B.3. From the above theore m, we can observe that Ahhas a\ngood learning guarantee for Hamming Loss independent of c. Besides, [8] has shown it is Bayes\nconsistent for Hamming Loss, which con\ufb01rms its superiority for Hamming Loss. Moreover, Ahalso\nhas a learning guarantee for Subset Loss by the following the orem.\nTheorem 3 (Optimize Hamming Loss, Subset Loss bound) .Assume the loss function L=cLh,\nwhereLhis de\ufb01ned in Eq. (2). Besides, Assumption 1 is satis\ufb01ed. Then, for any \u03b4 >0, with\nprobability at least 1\u2212\u03b4overS, the following generalization bound in terms of Subset Loss holds\nfor allf\u2208 F:\nRs\n0/1(sgn\u25e6f)\u2264cRh\n0/1(sgn\u25e6f)\u2264c\u02c6Rh\nS(f)+2\u221a\n2\u03c1c/radicalbigg\n\u039b2r2\nn+3Bc/radicalBigg\nlog2\n\u03b4\n2n. (15)\nProof. (sketch; full proof in Appendix B.4) The main idea is to apply the Theorem 2, Lemma 1 and\n2. Besides, Rh\n0/1(sgn\u25e6f)\u2264Rh(f).\nFrom the above theorem, we can observe that Ahhas a bound on Subset Loss which depends on\nO(c). Whencis small, its performance for Subset Loss would probably enj oy its good leaning\nguarantee for Hamming Loss.\n4.2 Learning guarantees of Algorithm As\nThe following theorem provides the learning guarantees of Asw.r.t. the measures of Subset and\nHamming Loss. The proof is similar to those for Theorem 3 & 4 in Section 4.1.\nTheorem 4 (Optimize Subset Loss, Subset and Hamming Loss bounds) .Assume the loss function\nL=Ls, whereLsis de\ufb01ned by (4). Besides, Assumption 1 is satis\ufb01ed. Then, for any \u03b4 >0,\nwith probability at least 1\u2212\u03b4overS, the following generalization bounds in terms of Subset and\nHamming Loss hold for all f\u2208 F:\nRh\n0/1(sgn\u25e6f)\u2264Rs\n0/1(sgn\u25e6f)\u2264\u02c6Rs\nS(f)+2\u221a\n2\u03c1/radicalbigg\nc\u039b2r2\nn+3B/radicalBigg\nlog2\n\u03b4\n2n. (16)\nThe full proof is in Appendix B.5. From this theorem, we can ob serveAshas the same bounds for\nSubset and Hamming Loss both depending on O(\u221ac). Intuitively, the learning guarantee of Asfor\nHamming Loss comes from its learning guarantee for Subset Lo ss.\n4.3 Comparisons\nFor the same hypothesis set, \u02c6Rs\nS(f)is usually harder to train than \u02c6Rh\nS(f), which makes \u02c6Rh\nS(f)\nsmaller4. For Hamming Loss, comparing the bounds for Ah(i.e. InEq.(35) in Theorem 3) and As\n(i.e. InEq.(39) in Theorem 5), we can conclude that Ahhas tighter bound than As, thusAhwould",
+        "rank_in_document": 9,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 2,
+        "score": 34.247898643254786
+      },
+      {
+        "chunk_id": "all::2011.07805::chunk-11",
+        "document": "all::2011.07805",
+        "document_id": "2011.07805",
+        "family_id": "native-source::2011.07805",
+        "dataset": "all",
+        "text": "--- Page 7 ---\n4) andAs(i.e. InEq.(39) in Theorem 5), we can conclude that, in the la rge label space case, As\nwould probably perform better than Ah; however, in the small label space case, Ahcan enjoy its\ngood learning guarantee for Hamming Loss while Ascannot, thus Ahwould probably have better\nperformance than As. Experimental results also support our theoretical analys is.\n5 Learning guarantees between Hamming and Ranking Loss\nIn this section, we \ufb01rst analyze the relationships between H amming and Ranking Loss. Then, we\nanalyze the learning guarantee of Ahon the Ranking Loss measure. Last, we analyze the learning\nguarantee of Aron these two measures.\nFirst, we analyze the relationship between Hamming and Rank ing Loss, which is shown as follows.\nLemma 3 (The relationship between Hamming and Ranking Loss) .For the Hamming and Ranking\nLoss, the following inequality holds:\nL0/1\nr(f(x),y)\u2264cL0/1\nh(sgn\u25e6f(x),y)\u2264cLh(f(x),y). (17)\nFurther, if Assumption 2 is satis\ufb01ed, the following inequality holds:\nL0/1\nh(t\u2217\u25e6f(x),y)\u2264cL0/1\nr(f(x),y)\u2264cLr(f(x),y). (18)\nThe full proof is in Appendix C.16. From this lemma, we can observe that Ranking Loss is upper\nbounded by Hamming Loss times the label size7. Similarly, Hamming Loss is upper bounded by\nRanking Loss times the label size. Thus, when optimizing one measure with its surrogate, it also\noptimizes an upper bound for another measure and provides it s learning guarantee.\n5.1 Learning guarantee of Algorithm Ah\nThe learning algorithm Ahhas a learning guarantee w.r.t. Ranking Loss, as shown by the following\ntheorem.\nTheorem 5 (Optimize Hamming Loss, Ranking Loss bound) .Assume the loss function L=cLh,\nwhereLhis de\ufb01ned in Eq. (2). Besides, Assumption 1 is satis\ufb01ed. Then, for any \u03b4 >0, with\nprobability at least 1\u2212\u03b4overS, the following generalization bound in terms of Ranking Loss holds\nfor allf\u2208 F:\nRr\n0/1(f)\u2264cRh\n0/1(sgn\u25e6f)\u2264c\u02c6Rh\nS(f)+2\u221a\n2\u03c1c/radicalbigg\n\u039b2r2\nn+3Bc/radicalBigg\nlog2\n\u03b4\n2n. (19)\nThe full proof is in Appendix C.2. From this theorem, we can ob serve that Ahhas a learning guar-\nantee for Ranking Loss depending on O(c). Whencis small,Ahcan have promising performance\nfor Ranking Loss.\n5.2 Learning guarantee of Algorithm Ar\nThe learning algorithm Arhas a learning guarantee w.r.t. Ranking Loss as follows.\nTheorem 6 (Optimize Ranking Loss, Ranking Loss bound) .Assume the loss function L=Lr,\nwhereLris de\ufb01ned in Eq. (6). Besides, Assumption 1 is satis\ufb01ed. Then, for any \u03b4 >0, with\nprobability at least 1\u2212\u03b4overS, the following generalization bound in terms of Ranking Loss holds\nfor allf\u2208 F:\nRr\n0/1(f)\u2264\u02c6Rr\nS(f)+2\u221a\n2\u03c1/radicalbigg\nc\u039b2r2\nn+3B/radicalBigg\nlog2\n\u03b4\n2n. (20)\n4Although we cannot formally express this, experimental res ults support it.\n5Note that, in practice, it probably makes no sense to directl y compare the absolute values for the bounds\nofAhandAson Subset Loss because the \ufb01rst items of bounds would probabl y be close to or bigger than 1.",
+        "rank_in_document": 11,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 3,
+        "score": 33.50416998387263
+      },
+      {
+        "chunk_id": "all::2011.07805::chunk-0",
+        "document": "all::2011.07805",
+        "document_id": "2011.07805",
+        "family_id": "native-source::2011.07805",
+        "dataset": "all",
+        "text": "--- Page 1 ---\narXiv:2011.07805v1  [cs.LG]  16 Nov 2020Multi-label classi\ufb01cation: do Hamming loss and\nsubset accuracy really con\ufb02ict with each other?\nGuoqiang Wu, Jun Zhu\u2217\nDept. of Comp. Sci. & Tech., Institute for AI, BNRist Center\nTsinghua-Bosch Joint ML Center, THBI Lab, Tsinghua Univers ity, Beijing, 100084 China\nJiangsu Collaborative Innovation Center for Language Abil ity, Jiangsu Normal University, China\nguoqiangwu90@gmail.com ,dcszj@mail.tsinghua.edu.cn\nAbstract\nVarious evaluation measures have been developed for multi- label classi\ufb01cation,\nincluding Hamming Loss (HL), Subset Accuracy (SA) and Ranki ng Loss (RL).\nHowever, there is a gap between empirical results and the exi sting theories: 1)\nan algorithm often empirically performs well on some measur e(s) while poorly\non others, while a formal theoretical analysis is lacking; a nd 2) in small label\nspace cases, the algorithms optimizing HL often have compar able or even better\nperformance on the SA measure than those optimizing SA direc tly, while exist-\ning theoretical results show that SA and HL are con\ufb02icting me asures. This paper\nprovides an attempt to \ufb01ll up this gap by analyzing the learni ng guarantees of the\ncorresponding learning algorithms on both SA and HL measure s. We show that\nwhen a learning algorithm optimizes HL with its surrogate lo ss, it enjoys an er-\nror bound for the HL measure independent of c(the number of labels), while the\nbound for the SA measure depends on at most O(c). On the other hand, when\ndirectly optimizing SA with its surrogate loss, it has learn ing guarantees that de-\npend onO(\u221ac)for both HL and SA measures. This explains the observation th at\nwhen the label space is not large, optimizing HL with its surr ogate loss can have\npromising performance for SA. We further show that our techn iques are applica-\nble to analyze the learning guarantees of algorithms on othe r measures, such as\nRL. Finally, the theoretical analyses are supported by expe rimental results.\n1 Introduction\nMulti-label classi\ufb01cation (MLC) [13] is a fundamental task that deals with the learning problems\nwhere each instance might be associated with multiple label s simultaneously. It has enjoyed applica-\ntions in a wide range of areas, such as text categorization [1 9], image annotation [4], etc. It is more\nchallenging than the multi-class classi\ufb01cation problem wh ere only one label is assigned to each in-\nstance. Due to the complexity of MLC, various measures [29, 2 7] have been developed from diverse\naspects to evaluate its performance, e.g., Hamming Loss (HL ), Subset Accuracy (SA) and Ranking\nLoss (RL). To optimize one or a subset of these measures, plen ty of algorithms [4, 7, 23, 17] have\nbeen proposed. For instance, Binary Relevance (BR) [4] aims to optimize HL while Rank-SVM [7]\naims to optimize RL. For a comprehensive evaluation of diffe rent algorithms, it is a common prac-\ntice to test their performance on various measures and a bett er algorithm is the one which performs",
+        "rank_in_document": 0,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 4,
+        "score": 33.44704323185435
+      },
+      {
+        "chunk_id": "all::2011.07805::chunk-13",
+        "document": "all::2011.07805",
+        "document_id": "2011.07805",
+        "family_id": "native-source::2011.07805",
+        "dataset": "all",
+        "text": "--- Page 8 ---\nThe full proof is in Appendix C.3. Then, we can get the learnin g guarantee of the classical Rank-\nSVM [7] (See Appendix C.4). To the best of our knowledge, this is the \ufb01rst to provide its general-\nization bound on Ranking Loss. From the above theorem, we can observe that Arhas a learning\nguarantee for Ranking Loss depending on O(\u221ac), which illustrates its superiority for large label\nspace compared with Ah. Besides, similar to the analysis between AhandAr, we can also con-\nclude that Arperforms better than Asw.r.t. Ranking Loss. Aralso has a learning guarantee w.r.t.\nHamming Loss (See Appendix C.5).\n6 Experiments\nThe purpose of this paper is to provide a generalization anal ysis of learning algorithms for different\nmeasures and take insights to explain the aforementioned ob servations. Thus, for the experiments0,\nthe goal is to validate our theoretical results rather than i llustrating the performance superiority of our\nproposed algorithm. Therefore, we focus on two algorithms, i.e. optimizing Hamming Loss ( Ah)\nand optimizing Subset Loss ( As), and evaluate them in terms of Subset Accuracy1and Hamming\nLoss on datasets with different label sizes.\nSpeci\ufb01cally, six commonly used benchmark datasets from var ious domains and different label sizes\nare used: image (image, 5), emotions (music, 6), scene (image, 6), enron (text, 53), rcv1-subset1\n(text,101), and bibtex (text, 159), which are downloaded from the open websites2. Besides, for\nthe \ufb01rst three datasets, we normalize the input to mean = 0 and deviation = 1. ForAhandAs,\nwe take the linear models with the hinge base loss function fo r simplicity, and utilize SVRG-BB\n[20] to ef\ufb01ciently train the models3. We conduct 3-fold cross-validation on each dataset, where the\nhyper-parameter \u03bbis searched in {10\u22124,10\u22123,\u00b7\u00b7\u00b7,10}.\nTable 2 reports the results in terms of Hamming Loss. We can ob serveAhperforms better than\nAs. This validates our theoretical analysis that Ahhas tighter generalization bound than Ason\nHamming Loss.\nTable 2: The results of various datasets in terms of Hamming L oss (mean \u00b1std). The smaller the\nvalue, the better. Best results are in bold. The numbers in br ackets represent the label size.\nDataset emotions( 6) image( 5) scene( 6) enron( 53) rcv1-subset1( 101) bibtex( 159)\nAh0.202\u00b10.019 0 .180\u00b10.002 0 .103\u00b10.011 0 .047\u00b10.001 0 .027\u00b10.000 0 .013\u00b10.000\nAs0.224\u00b10.015 0 .214\u00b10.013 0 .142\u00b10.009 0 .055\u00b10.001 0 .032\u00b10.000 0 .015\u00b10.000\nBesides, Table 3 reports the results in terms of Subset Accur acy. We can observe that for small label\nspace datasets, Ahperforms better than As. In contrast, for relatively large label space datasets, As\nperforms better than Ah. This also validates our theoretical analysis results.\nTable 3: The results of various datasets in terms of Subset Ac curacy (mean \u00b1std). The larger the\nvalue, the better. Best results are in bold.\nDataset emotions( 6) image( 5) scene( 6) enron( 53) rcv1-subset1( 101) bibtex( 159)",
+        "rank_in_document": 13,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 5,
+        "score": 30.997806389531846
+      }
+    ],
+    "teacher_not_human_gold": true
+  },
+  {
+    "family": "q35",
+    "id": "ne2_076e925d845b46f6e57eebbe",
+    "old_uid": "06a74d4dba8a3519251350f8bdc0c89f341082a0cb1fc91b65939a0cdcdbf73f",
+    "old_candidate_id": "A",
+    "new_uid": "f7260ecde47249c7661d53c5962800f29c2a8bbeb1c52337183765cc95495b41",
+    "new_candidate_id": "A",
+    "arms": [
+      "joint"
+    ],
+    "prior_invalid_raw_label": {
+      "id": "A",
+      "label_valid": true,
+      "correct": false,
+      "factually_correct": false,
+      "complete": true,
+      "errors": [
+        {
+          "span": "the network architecture that has the best partial span recovery is the one with moderate or high widths",
+          "source_id": "image_1"
+        }
+      ]
+    },
+    "rejudged_label": {
+      "id": "A",
+      "label_valid": true,
+      "correct": true,
+      "factually_correct": true,
+      "complete": true,
+      "errors": []
+    },
+    "candidate_text": "Based on the provided document evidence, the network architecture that has the best partial span recovery is the one with **moderate or high widths**.\n\nThe text in Section 1.1 (\"Our Contributions\") and Section 3 (\"Deep Networks with ReLU activations\") explicitly states:\n> \"For more realistic networks with moderate or high widths, however, full span recovery seems easy and implies a real possibility for attack... we see that realistic network architectures lend themselves easily to full span recovery on both random and trained instances.\"\n\nIn contrast, the text notes that for networks with very small widths (less than 10), span recovery deteriorates and full span recovery is not always possible.\n\nTherefore, the architecture with the best partial span recovery is the one with **moderate or high widths**.",
+    "question": "Which network architecture has the best partial span recovery?",
+    "candidate_pages": [
+      {
+        "id": "image_1",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2002.08202/page_0009.png",
+        "sha256": "cfbb69b497e55d94a4af9ff1637d6d1771f2cbcfa6269f6b0c0d555cdb6d62f9",
+        "document_id": "2002.08202",
+        "page_index": 9
+      },
+      {
+        "id": "image_2",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2002.08202/page_0000.png",
+        "sha256": "9c48c6c74f97fb3ea25d0cd6c83c180f3e9fc2302a1d7e5316ba6bb5d65ee3d5",
+        "document_id": "2002.08202",
+        "page_index": 0
+      },
+      {
+        "id": "image_3",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2002.08202/page_0002.png",
+        "sha256": "9dbbf38de8a3e21d6b515cb4fd88366e858be001199933fb1c8c3d6842485412",
+        "document_id": "2002.08202",
+        "page_index": 2
+      },
+      {
+        "id": "image_4",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2002.08202/page_0004.png",
+        "sha256": "275b17bf08d1a3281eddecb8446932a7acd9796c99400cfe6ffb31f0b87f21e8",
+        "document_id": "2002.08202",
+        "page_index": 4
+      },
+      {
+        "id": "image_5",
+        "path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2002.08202/page_0010.png",
+        "sha256": "e9e8f319af6d4e61ebe434377d851dcc58639527305660373db5e54a654acc9b",
+        "document_id": "2002.08202",
+        "page_index": 10
+      }
+    ],
+    "policy_chunks": [
+      {
+        "chunk_id": "all::2002.08202::chunk-0",
+        "document": "all::2002.08202",
+        "document_id": "2002.08202",
+        "family_id": "native-source::2002.08202",
+        "dataset": "all",
+        "text": "--- Page 1 ---\nSpan Recovery for Deep Neural Networks with Applications to\nInput Obfuscation\nRajesh Jayaram\u0003\nCarnegie Mellon University\nrkjayara@cs.cmu.eduDavid P. Woodru\ufb00\u0003\nCarnegie Mellon University\ndwoodruf@cs.cmu.eduQiuyi Zhang\nGoogle Brain\nqiuyiz@google.com\nFebruary 20, 2020\nAbstract\nThetremendoussuccessofdeepneuralnetworkshasmotivatedtheneedtobetterunderstand\nthe fundamental properties of these networks, but many of the theoretical results proposed have\nonlybeenforshallownetworks. Inthispaper, westudyanimportantprimitiveforunderstanding\nthe meaningful input space of a deep network: span recovery . Fork <n, letA2Rk\u0002nbe the\ninnermost weight matrix of an arbitrary feed forward neural network M:Rn!R, soM(x)\ncan be written as M(x) =\u001b(Ax), for some network \u001b:Rk!R. The goal is then to recover\nthe row span of Agiven only oracle access to the value of M(x). We show that if Mis a multi-\nlayered network with ReLU activation functions, then partial recovery is possible: namely,\nwe can provably recover k=2linearly independent vectors in the row span of Ausing poly (n)\nnon-adaptive queries to M(x). Furthermore, if Mhas di\ufb00erentiable activation functions, we\ndemonstrate that fullspan recovery is possible even when the output is \ufb01rst passed through\na sign or 0=1thresholding function; in this case our algorithm is adaptive. Empirically, we\ncon\ufb01rm that full span recovery is not always possible, but only for unrealistically thin layers.\nFor reasonably wide networks, we obtain full span recovery on both random networks and\nnetworks trained on MNIST data. Furthermore, we demonstrate the utility of span recovery\nas an attack by inducing neural networks to misclassify data obfuscated by controlled random\nnoise as sensical inputs.\n1 Introduction\nConsider the general framework in which we are given an unknown function f:Rn!R, and we\nwantto learn properties aboutthis function given only accessto the value f(x)fordi\ufb00erentinputs x.\nThere are many contexts where this framework is applicable, such as blackbox optimization in which\nwe are learning to optimize f(x)[DKC13], PAC learning in which we are learning to approximate\nf(x)[Den98], adversarial attacks in which we are trying to \ufb01nd adversarial inputs to f(x)[SZS+13],\nor structure recovery in which we are learning the structure of f(x). For example in the case\nwhenf(x)is a neural network, one might want to recover the underlying weights or architecture\n[ABGM14, ZPSR17]. In this work, we consider the setting when f(x) =M(x)is a neural network\nthat admits a latent low-dimensional structure, namely M(x) =\u001b(Ax)where A2Rk\u0002nis a rankk\nmatrix for some k<n, and\u001b:Rk!Ris some neural network. In this setting, we focus primarily\n\u0003The authors Rajesh Jayaram and David Woodru\ufb00 would like to thank the partial support by the National Science\nFoundation under Grant No. CCF-1815840.\n1arXiv:2002.08202v1  [cs.DS]  19 Feb 2020",
+        "rank_in_document": 0,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 1,
+        "score": 23.47285306066935
+      },
+      {
+        "chunk_id": "all::2002.08202::chunk-3",
+        "document": "all::2002.08202",
+        "document_id": "2002.08202",
+        "family_id": "native-source::2002.08202",
+        "dataset": "all",
+        "text": "--- Page 3 ---\nthe network under a \ufb01xed distribution [GKKT17, GK19].\nLearning properties of the network can also lead to so-called model extraction attacks or enhance\nclassical adversarial attacks on neural networks [JCB+19]. Adversarial attacks are often di\ufb00eren-\ntiated into two settings, the whitebox setting where the trained network weights are known or the\nblackbox settingwherethenetworkweightsareunknownbutattackscanstillbeachievedonexternal\ninformation, such as knowledge of the dataset, training algorithm, network architecture, or network\npredictions. Whitebox attacks are well-studied and usually use explicit gradients or optimization\nprocedures to compute adversarial inputs for various tasks such as classi\ufb01cation and reinforcement\nlearning [SZS+13, HPG+17, GSS14]. However, blackbox attacks are more realistic and it is clear\nthat model recovery can enhance these attacks. The work of [PMG+17] attacks practical neural\nnetworks upon observations of predictions of adaptively chosen inputs, trains a substitute neural\nnetwork on the observed data, and applies a whitebox attack on the substitute. This setting, nick-\nnamed the practical blackbox setting [CZS+17], is what we work in, as we only observe adaptively\nchosen predictions without knowledge of the network architecture, dataset, or algorithms. We note\nthat perhaps surprisingly, some of our algorithms are in fact entirely non-adaptive.\n1.1 Our Contributions\nIn this paper, we provably show that span recovery for deep neural networks with high precision\ncan be e\ufb03ciently accomplished with poly (n)function evaluations, even when the networks have\npoly(n)layers and the output of the network is a scalar in some \ufb01nite set. Speci\ufb01cally, for deep\nnetworksM(x) :Rn!Rwith ReLU activation functions, we prove that we can recover a subspace\nV\u001aSpan (A)of dimension at least k=2with polynomially many non-adaptive queries.1First, we\nuse a volume bounding technique to show that a ReLU network has su\ufb03ciently large piece-wise\nlinear sections and that gradient information can be derived from function evaluations. Next, by\nusing a novel combinatorial analysis of the sign patterns of the ReLU network along with facts in\npolynomial algebra, we show that the gradient matrix has su\ufb03cient rank to allow for partial span\nrecovery.\nTheorem 3.4 (informal) Suppose the network is given by\nM(x) =wT\u001e(W1\u001e(W2\u001e(:::Wd\u001e(Ax)):::)\nwhereA2Rk\u0002nis rankk,\u001eis the ReLU and Wi2Rki\u0002ki+1are weight matrices, with kipossibly\nmuch smaller than k. Then, under mild assumptions, there is a non-adaptive algorithm that makes\nO(knlogk)queries toM(x)and returns in poly (n;k)-time a subspace V\u0012span(A)of dimension\nat leastk\n2with probability 1\u0000\u000e.\nWe remark that span recovery of the \ufb01rst weight layer is provably feasible even in the surprising\ncase when the neural network has many \u201cbottleneck\" layers with small O(log(n))width. Because\nthis does not hold in the linear case, this implies that the non-linearities introduced by activations",
+        "rank_in_document": 3,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 2,
+        "score": 19.99136598506156
+      },
+      {
+        "chunk_id": "all::2002.08202::chunk-7",
+        "document": "all::2002.08202",
+        "document_id": "2002.08202",
+        "family_id": "native-source::2002.08202",
+        "dataset": "all",
+        "text": "--- Page 5 ---\nhumanly-undetectable changes in the input. In our case, we attempt the arguably more challenging\nproblem of drastically changing the input without a\ufb00ecting the output of the network.\n2 Preliminaries\nNotation For a vector x2Rk, thesign pattern ofx, denoted sign (x)2f0;1gk, is the indicator\nvector for the non-zero coordinates of x. Namely, sign (x)i= 1ifxi6= 0and sign (x)i= 0otherwise.\nGiven a matrix A2Rn\u0002m, we denote its singular values as \u001bmin(A) =\u001bminfn;mg;:::;\u001b 1(A) =\n\u001bmax(A). Thecondition number ofAis denoted \u0014(A) =\u001bmax(A)=\u001bmin(A). We let In2Rn\u0002n\ndenote the n\u0002nidentity matrix. For a subspace V\u001aRn, we write PV2Rn\u0002nto denote the\northogonal projection matrix onto V. If\u00162Rnand\u00062Rn\u0002nis a PSD matrix, we write N(\u0016;\u0006)\nto denote the multi-variate Gaussian distribution with mean \u0016and covariance \u0006.\nGradient Information For any function f(x) =g(Ax), note thatrf(x) =A>g(Ax)must be\na vector in the row span of A. Therefore, span recovery boils down to understanding the span\nof the gradient matrix as xvaries. Speci\ufb01cally, note that if we can \ufb01nd points x1;::;xksuch that\nfrf(xi)gare linearly independent, then the full span of Acan be recovered using the span of the\ngradients. To our knowledge, previous span recovery algorithms heavily rely on the assumption that\nthe gradient matrix is full rank and in fact well-conditioned. Speci\ufb01cally, for some distribution D, it\nis assumed that Hf=R\nx\u0018Drf(x)rf(x)>dxis a rankkmatrix with a minimum non-zero singular\nvalue bounded below by \u000band the number of gradient or function evaluations needed depends\ninverse polynomially in \u000b. In contrast, in this paper, when f(x)is a neural network, we provably\nshow thatHfis a matrix of su\ufb03ciently high rank or large minimum non-zero singular value under\nmild assumptions, using tools in polynomial algebra.\n3 Deep Networks with ReLU activations\nIn this section, we demonstrate that partial span recovery is possible for deep ReLU networks.\nSpeci\ufb01cally, we consider neural networks M(x) :Rn!Rof the form\nM(x) =wT\u001e(W1\u001e(W2\u001e(:::Wd\u001e(Ax)):::)\nwhere\u001e(x)i= maxfxi;0gis the RELU (applied coordinate-wise to each of its inputs), and Wi2\nRki\u0002ki+1, andw2Rkd, and Ahas rankk. We note that kican be much smaller than k. In order\nto obtain partial span recovery, we make the following assumptions parameterized by a value \r >0\n(our algorithms will by polynomial in 1=\r):\n\u000fAssumption 1: For every sign pattern S2f0;1gk, we have Prg\u0018N(0;In)[sign(\u001e(Ag)) =S]\u0015\n\r=2k.\n\u000fAssumption 2: For anyS1;:::;Sd6=;whereSi\u0012[ki], we havewT\u0010Qd\ni=1(Wi)Si\u0011\n2Rkis\nentry-wise non-zero. Here (Wi)Siis the matrix with the rows j =2Siset equal to 0. Moreover,\nwe assume\nPrg\u0018N(0;Ik)[M(g) = 0]\u0014\r\n8:\nOur \ufb01rst assumption is an assumption on the orthant probabilities of the distribution Ag. Specif-\nically, observe that Ag2Rkfollows a multi-variate Gaussian distribution with covariance matrix\nAAT. Assumption 1then states that the probability that a random vector x\u0018N (0;AAT)lies",
+        "rank_in_document": 7,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 3,
+        "score": 18.841389582226668
+      },
+      {
+        "chunk_id": "all::2002.08202::chunk-6",
+        "document": "all::2002.08202",
+        "document_id": "2002.08202",
+        "family_id": "native-source::2002.08202",
+        "dataset": "all",
+        "text": "for all architectures when the network layer sizes are small. This implies that the standard as-\nsumption that the gradient matrix is full rank does not always hold. However, we see that realistic\nnetwork architectures lend themselves easily to full span recovery on both random and trained in-\nstances. We emphasize that this holds even when the network has many small layers, for example\na ReLU network that has 6 hidden layers with [784;80;40;30;20;10]nodes, in that order, can still\nadmit full span recovery of the rank 80weight matrix.\nFurthermore, we observe that we can e\ufb00ortlessly apply input obfuscation attacks after a success-\nful spanrecovery and cause misclassi\ufb01cations by tricking the network into classifyingnoise as normal\ninputs with high con\ufb01dence. Speci\ufb01cally, we can inject large amounts of noise in the null space of\nAto arbitrarily obfuscate the input without changing the output of the network. We demonstrate\nthe utility of this attack on MNIST data, where we use span recovery to generate noisy images\nthat are classi\ufb01ed by the network as normal digits with high con\ufb01dence. We note that this veers\naway from traditional adversarial attacks, which aim to drastically change the network output with\n4",
+        "rank_in_document": 6,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 4,
+        "score": 17.557847733307696
+      },
+      {
+        "chunk_id": "all::2002.08202::chunk-5",
+        "document": "all::2002.08202",
+        "document_id": "2002.08202",
+        "family_id": "native-source::2002.08202",
+        "dataset": "all",
+        "text": "--- Page 4 ---\nsetting our guarantee will instead be that we recover a subspace of dimension at leastr\n2contained\nwithin the span of A.\nIn contrast with previous papers, we do not assume that the gradient matrix has large rank;\nrather our main focus and novelty is to prove this statement under minimal assumptions. We\nrequire only two mild assumptions on the weight matrices. The \ufb01rst assumption is on the orthant\nprobabilities of the matrix A, namely that the distribution of sign patterns of a vector Ag, where\ng\u0018N (0;In), is not too far from uniform. Two examples of matrices which satisfy this property\nare random matrices and matrices with nearly orthogonal rows. The second assumption is a non-\ndegeneracy condition on the matrices Wi, which enforces that products of rows of the matrices Wi\nresult in vectors with non-zero coordinates.\nOur next result is to show that fullspan recovery is possible for thresholded networks M(x)with\ntwice di\ufb00erentiable activation functions in the inner layers, when the network has a 0=1threshold\nfunction in the last layer and becomes therefore non-di\ufb00erentiable, i.e., M(x)2f0;1g. Since the\nactivation functions can be arbitrarily non-linear, our algorithm only provides an approximation of\nthe true subspace Span (A), although the distance between the subspace we output and Span (A)\ncan be made exponentially small. We need only assume bounds on the \ufb01rst and second derivatives\nof the activation functions, as well as the fact that we can \ufb01nd inputs x2Rnsuch thatM(x)6= 0\nwith good probability, and that the gradients of the network near certain points where the threshold\nevaluates to one are not arbitrarily small. We refer the reader to Section 4 for further details on\nthese assumptions. Under these assumptions, we can apply a novel gradient-estimation scheme to\napproximately recover the gradient of M(x)and the span of A.\nTheorem 4.3 (informal) Suppose we have the network M(x) =\u001c(\u001b(Ax)), where\u001c:R!f0;1g\nis a threshold function and \u001b:Rk!Ris a neural network with twice di\ufb00erentiable activation\nfunctions, and such that Msatis\ufb01es the conditions sketched above (formally de\ufb01ned in Section 4).\nThen there is an algorithm that runs in poly (N)time, making at most poly (N)queries toM(x),\nwhereN=poly(n;k;log(1\n\u000f);log(1\n\u000e)), and returns with probability 1\u0000\u000ea subspace V\u001aRnof\ndimensionksuch that for any x2V, we have\nkPSpan (A)xk2\u0015(1\u0000\u000f)kxk2\nwhere PSpan (A)is the orthogonal projection onto the span of A.\nEmpirically, we verify our theoretical \ufb01ndings by running our span recovery algorithms on ran-\ndomly generated networks and trained networks. First, we con\ufb01rm that full recovery is not possible\nfor all architectures when the network layer sizes are small. This implies that the standard as-\nsumption that the gradient matrix is full rank does not always hold. However, we see that realistic\nnetwork architectures lend themselves easily to full span recovery on both random and trained in-",
+        "rank_in_document": 5,
+        "text_method": "pypdf2_embedded_text",
+        "rank": 5,
+        "score": 16.542696146167952
+      }
+    ],
+    "teacher_not_human_gold": true
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "unix": 1793547596.5134544,
+  "old_shards_per_family": 24,
+  "new_shards_per_family": 96,
+  "four_gpu_pairs_per_node": true,
+  "children_launched_only_after_parent_job_leaves_queue": true,
+  "questions_not_dropped_or_duplicated": true,
+  "exact_partition_proof": [
+    {
+      "parent": 0,
+      "parent_questions": 380,
+      "child_questions": [
+        96,
+        96,
+        96,
+        92
+      ]
+    },
+    {
+      "parent": 1,
+      "parent_questions": 380,
+      "child_questions": [
+        96,
+        96,
+        96,
+        92
+      ]
+    },
+    {
+      "parent": 2,
+      "parent_questions": 380,
+      "child_questions": [
+        96,
+        96,
+        96,
+        92
+      ]
+    },
+    {
+      "parent": 3,
+      "parent_questions": 379,
+      "child_questions": [
+        96,
+        96,
+        95,
+        92
+      ]
+    },
+    {
+      "parent": 4,
+      "parent_questions": 376,
+      "child_questions": [
+        96,
+        96,
+        92,
+        92
+      ]
+    },
+    {
+      "parent": 5,
+      "parent_questions": 376,
+      "child_questions": [
+        96,
+        96,
+        92,
+        92
+      ]
+    }
+  ],
+  "max_expanded_jobs": 20,
+  "priority": "Remaining case counts only, never grades or correctness.",
+  "original_workflow_sha256": "192740f53b402d652921291fc2cff342cfe28d0bd1952156ff8b94daaf04b0ec",
+  "new_workflow_sha256": "c5dc2d17e827c9360815d627d66df4560a4d6d5f047370d1aeb0636881059863",
+  "no_controller_or_QA_change": true
+}

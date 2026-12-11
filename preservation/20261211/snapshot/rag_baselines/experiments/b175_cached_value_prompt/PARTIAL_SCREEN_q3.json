@@ -1,0 +1,46 @@
+{
+  "models": {
+    "q3": {
+      "probability_continue": {
+        "accepted": 4,
+        "accepted_ids": [
+          "ne2_70ab93279e483dbebdee0aee",
+          "ne2_c367e1de6ea22df5ebb2d6fe",
+          "ne2_54069e9b38a48d89a8aec25f",
+          "ne2_827b5073132cc2e80629516c"
+        ],
+        "threshold": 0.2570132240653038,
+        "risk_AUC": 0.551948051948052,
+        "quality_delta_counts": [
+          0,
+          0,
+          0
+        ],
+        "net_gpu_forecast_percent": -8.872854416911421,
+        "actual_cascade_execution_required": true
+      },
+      "zero_prompt_probability_continue": {
+        "accepted": 2,
+        "accepted_ids": [
+          "ne2_70ab93279e483dbebdee0aee",
+          "ne2_54069e9b38a48d89a8aec25f"
+        ],
+        "threshold": 0.03331955708563328,
+        "risk_AUC": 0.5134865134865134,
+        "quality_delta_counts": [
+          0,
+          0,
+          0
+        ],
+        "net_gpu_forecast_percent": -10.619899320882407,
+        "actual_cascade_execution_required": true
+      }
+    }
+  },
+  "success_demonstrated": false,
+  "all_model_screen_promising": false,
+  "confirmation_used": false,
+  "teacher_online": false,
+  "new_teacher_calls": 0,
+  "scope": "Threshold calibration and additive cost forecast only. Actual warmed paired serving, cheap controls, and independent confirmation still required."
+}

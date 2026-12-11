@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793500893.4116755,
+  "hypothesis": "Native small-model decode spends substantial time launching identical one-token operators. Capture only stateless MLP and fixed-size DeltaNet components, preserving native dynamic attention and all original operator math.",
+  "micro": "CAL8/model, five unchanged roles; baseline and graph warm and measured. Every emitted role answer must exactly match native controls. Measured sequential stage sum is a screen, not parallel deployment cost.",
+  "advance": "Only if all bytes match and measured stage GPU/response saving is useful. Then freeze implementation, test all200 existing fresh control outputs and matched warmed two-replica deployment cost without using reference answers as proposals.",
+  "online_auxiliary_model": false,
+  "no_semantic_router_or_token_budget_change": true,
+  "no_precision_or_kernel_fusion_change": true,
+  "linear_states": "Copy exact cached convolution/recurrent state into static graph buffers at request boundaries; native one-token state updates remain in-place."
+}

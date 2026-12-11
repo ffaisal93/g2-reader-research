@@ -1,0 +1,79 @@
+{
+  "questions_per_model": 2271,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "methods": [
+    "visual_rag",
+    "text_rag",
+    "dr_v",
+    "dr_vt"
+  ],
+  "n_shards": 192,
+  "n_tasks": 144,
+  "workers_per_node": 4,
+  "input_sha256": "47bbaea043d3726ebde972ba3e536a7506282d85c7d00ae262ec8d7bcabb0487",
+  "smoke_input_sha256": "92d51d0f8f03ffd2528548c55a276e047df3b030cee79dae0d5c1672cb6160fd",
+  "b330_serving_sha256": "6fba7483307945d383eec8989b495535ca9c55906fed93fccf65eacacf0dbdfd",
+  "profile": {
+    "dtype": "bfloat16",
+    "thinking": false,
+    "greedy": true,
+    "max_model_len": 32768,
+    "image_pixel_cap": 1003520,
+    "vllm_eager": true,
+    "role_caps": "Unchanged SCOPE-C roles; structured readers512, fusion1000; no increased output budgets.",
+    "profiles": {
+      "q3": {
+        "max_num_seqs": 4,
+        "prefix_caching": true
+      },
+      "q35": {
+        "max_num_seqs": 1,
+        "prefix_caching": false
+      },
+      "gemma4_e4b": {
+        "max_num_seqs": 4,
+        "prefix_caching": true,
+        "native_system_template_whitespace_aligned": true,
+        "generator_overlay": "Transformers5.14.1/tokenizers0.22.2; native critic environment unchanged"
+      }
+    }
+  },
+  "retrieval": "Same five fixed pages and original-question top5 for direct RAG; DR-VT retains dataset-local BM25 top5 on its own SEARCH query.",
+  "corpus_sha256": {
+    "experiments/b109_visdom_b47_generic_2271/retrieval/slidevqa/chunks.jsonl": "741c5ca11b9e93becdb7d98eebd0062a55288d2effc702f927a5625bfaaf6db5",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/spiqa/chunks.jsonl": "408cb23378d07ad27cb7b50f31857f658a4398695b2baa72001d3b76b8d37b89",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/scigraphqa/chunks.jsonl": "7d1c4d6de62f085354a57530478e04952a5ffc7624d01221272244e532c26180",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/feta_tab/chunks.jsonl": "cd2aa61623bbe578cbf6d010fa936534a1346944d6b12f58cc729ce4211423e4",
+    "experiments/b109_visdom_b47_generic_2271/retrieval/paper_tab/chunks.jsonl": "61b51ae7be0432892d16515bc652ea5522f94dec457c464409b101339cf10e87"
+  },
+  "caps": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "ground": 320,
+    "text_ground": 512,
+    "solve": 512
+  },
+  "schedule": "Direct draft overlaps SEARCH. After SEARCH, visual LOCATE->GROUND overlaps DR-VT text retrieval/GROUND. SOLVE waits for all required branches.",
+  "timing": "Warm complete method execution, including image preparation, HTTP calls, retrieval and parsing. No generated-stage or answer reuse. Each method uses an independent cache salt. One generator GPU active per worker; second allocated GPU idle to preserve B330 host layout.",
+  "warmup": "All four methods on first assigned input; distinct warm/measurement cache salts. Then one measurement per method per question, fixed shuffled method order.",
+  "no_training_or_policy_changes": true,
+  "no_online_references": true,
+  "comparison": "Add these four rows to completed B330 SCOPE-C/VisDoM; runtime profiles match, allocations are separate, so timings are not fresh same-host pairs with B330.",
+  "code_sha256": {
+    "systems/b331_matched_baselines/report.py": "e8a1e4cbb83405c9d1495c71f151f8b12f112da2575084dab1abd631472a7a10",
+    "systems/b331_matched_baselines/grade.py": "2893efc54e631c789c56e9fd03a2552c6daab3195fe006931baadee44750ba06",
+    "systems/b331_matched_baselines/test_pipeline.py": "24c6e1c9a4179b620fac8978c14bd577ff395eea4bf5c20c7f37ba52178f1e01",
+    "systems/b331_matched_baselines/workflow.py": "24aeef740a473fb41942edc683a2bdec14533e66bd2ba3f64bb444481df744a3",
+    "systems/b331_matched_baselines/run.py": "775280506fe9ecc69eee26370bfc12112fd175ec2a1b6b5c0a56e6f7adfe369f",
+    "experiments/b331_matched_baselines/frontier/grade.sbatch": "563725a59d7d97e8284aef1657aea02006b60daaf7e2230cc5b29455ffc8c4f6",
+    "experiments/b331_matched_baselines/frontier/smoke.sbatch": "12258bbfd379ebbf6f85b732de949823038fa2a1e36417d4c4619c8665253544",
+    "experiments/b331_matched_baselines/frontier/worker.sh": "02f68907360a3ed2e9022a29e243c2b79a82691afa5672967abc9450ea55c1b8",
+    "experiments/b331_matched_baselines/frontier/server_env.sh": "fad3df019d6178b70bb8a3754829a605ddc3e280b8514a36807a06ce8549b8c9",
+    "experiments/b331_matched_baselines/frontier/full.sbatch": "63d8230294c0a7b61fbcc59db7bccf27f8af945b30fa3e770d9fdcc2531e7710"
+  }
+}

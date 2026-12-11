@@ -1,0 +1,19 @@
+{
+  "metadata_only": true,
+  "no_questions_selected": true,
+  "no_new_outputs_generated": true,
+  "earlier_confirmation_documents_additionally_blocked": 200,
+  "available": {
+    "figure_or_table": {
+      "papers": 36,
+      "questions": 74,
+      "two_per_paper_capacity": 45
+    },
+    "prose": {
+      "papers": 171,
+      "questions": 454,
+      "two_per_paper_capacity": 301
+    }
+  },
+  "old_capacity_file_is_pre_extra_exclusion": true
+}

@@ -1,0 +1,52 @@
+{
+  "models": {
+    "q3": {
+      "accepted": 55,
+      "quality_delta_counts": [
+        2,
+        2,
+        3
+      ],
+      "risk_AUC": 0.7789232531500572,
+      "feature_set": "uncertainty",
+      "net_gpu_forecast_percent": 8.557723841416646,
+      "first_token_capture_cost_charged_on_all_cases": true,
+      "rejected_real_integration_will_not_repeat_solver_prefill": true,
+      "actual_integrated_timing_required": true,
+      "conservative_forecast_counts_common_prefill_as_extra_work": true
+    },
+    "q35": {
+      "accepted": 12,
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "risk_AUC": 0.5692901979719942,
+      "feature_set": "state",
+      "net_gpu_forecast_percent": 0.1267173738969495,
+      "first_token_capture_cost_charged_on_all_cases": true,
+      "rejected_real_integration_will_not_repeat_solver_prefill": true,
+      "actual_integrated_timing_required": true,
+      "conservative_forecast_counts_common_prefill_as_extra_work": true
+    },
+    "gemma4_e4b": {
+      "accepted": 2,
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "risk_AUC": 0.571969696969697,
+      "feature_set": "metadata",
+      "net_gpu_forecast_percent": 0.25304480557208564,
+      "first_token_capture_cost_charged_on_all_cases": true,
+      "rejected_real_integration_will_not_repeat_solver_prefill": true,
+      "actual_integrated_timing_required": true,
+      "conservative_forecast_counts_common_prefill_as_extra_work": true
+    }
+  },
+  "all_model_screen_promising": false,
+  "confirmation_used": false,
+  "quality_cost_success_demonstrated": false
+}

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "systems/b275_contextual_case_memory/report.py": "19e1570673c7c41aba7635b89205e5acd1a5bf1897c37dccbaeeb0bac875705e",
+    "systems/b275_contextual_case_memory/run.py": "2dd39f9e379400ee04f90dfa154c6dc1c65dc664982e7b2f8586a060b0c42f0e"
+  },
+  "only_new_factor": "Source-grouped local interpolation of existing contextual vectors instead of a linear head. No new reader outputs or student updates.",
+  "hyperparameter": "k8/16/32/64 selected by five target-paper grouped FIT-only CV MSE; uniform neighbor mean, at most one neighbor per TRAIN paper.",
+  "mode_selection": "Public, previous linear head, or local memory: same source-separated selection half chooses mode/threshold; check half never changes it.",
+  "frozen_before_any_new_memory_calibration_scores": true,
+  "not_a_guarantee_under_domain_shift": true
+}

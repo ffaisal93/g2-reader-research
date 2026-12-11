@@ -1,0 +1,48 @@
+{
+  "phase": "author_code_smoke",
+  "source_commit": "e4d047a756ef9136ea7f0c4dd8ba36eb1b08ec27",
+  "source_tree_clean": true,
+  "model": "Qwen/Qwen3-VL-32B-Instruct",
+  "model_path": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-32B-Instruct",
+  "model_download_experiment": "b337_g2_qwen3vl32b",
+  "plan": "Run author implementation unchanged with machine paths/endpoints supplied as configuration. Keep original decoding, graph evolution, context/trajectory, keyword retrieval, validation, stopping and evaluation behavior.",
+  "released_full_question_counts": {
+    "feta_tab": 307,
+    "paper_tab": 373,
+    "spiqa": 572,
+    "slidevqa": 549,
+    "scigraphvqa": 810
+  },
+  "released_full_total": 2611,
+  "paper_reported_questions": 2271,
+  "embedding_model": "text-embedding-3-small",
+  "released_evaluation_default": "gpt-4o-mini",
+  "paper_evaluation_description": "GPT-4, exact dated endpoint not specified in paper",
+  "available_credential_environment_variables": {
+    "OPENAI_API_KEY": false,
+    "OPENAI_BASE_URL": false,
+    "AZURE_OPENAI_API_KEY": false,
+    "OPENROUTER_API_KEY": false
+  },
+  "released_inference_script_target_exists": false,
+  "actual_inference_entrypoint": "scripts/test_rag.py",
+  "graph_evolution_argument_binding_error": "_call_llm_evolve() got an unexpected keyword argument 'max_tokens'",
+  "graph_evolution_error_handling": "process_memory_single catches the TypeError and returns note_original; unmodified evolution updates therefore fall back instead of making that API call.",
+  "full_reproduction_requirements": [
+    "Working original embedding endpoint/credential configuration for text-embedding-3-small.",
+    "Original judge endpoint/model revision: paper says GPT-4 but code defaults to gpt-4o-mini.",
+    "Authoritative 2,271-question selection or explicit decision to reproduce the 2,611-question released files.",
+    "Original paper-run code/configuration resolving evolution signature mismatch; preserve current release if the goal is literal released-code behavior."
+  ],
+  "not_using_bge_or_our_judge_as_substitute": true,
+  "code_modified": false,
+  "unix": 1796261164.2176054,
+  "user_overrides_resolved": {
+    "embedding": "local BGE-base-en-v1.5",
+    "judge": "our local Qwen3.5-27B rubric",
+    "questions": "same 2271 questions as adapted run"
+  },
+  "services_do_not_require_external_api_credentials": true,
+  "exact_published_score_reproduction": false,
+  "remaining_known_release_issue": "Evolution max_tokens argument mismatch is preserved unchanged; inspect its effect in saved logs."
+}

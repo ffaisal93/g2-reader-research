@@ -1,0 +1,11 @@
+{
+  "unix": 1793582844.1437757,
+  "historical_vllm_files_unchanged": {
+    "data/results.csv": "e80cdc2aef0b3e7f053cb49957ea741eb05df8b9db63d6dee8a47a99feea0bb6",
+    "tables/main_results.tex": "ec59ed907e629148d68068febbcc61bc6f176e1b7cb7463fd99914c7dabe55c7"
+  },
+  "main_results_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/training_packets/qwen35_b40_b47_optimized_20261022/CURRENT_FULL_EVAL_TABLE.md",
+  "paper_compile_passed": true,
+  "portable_zip_rebuilt": true,
+  "actual_target_cost_complete": true
+}

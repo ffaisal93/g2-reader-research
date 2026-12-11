@@ -1,0 +1,7 @@
+{
+  "family": "q3",
+  "questions": 128,
+  "calibration_only": true,
+  "no_confirmation_outcomes_inspected": true,
+  "purpose": "Same stronger one-call candidate pool as Qwen3.5; prevent a false efficiency win against a weak full pipeline."
+}

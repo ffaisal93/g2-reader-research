@@ -1,0 +1,26 @@
+{
+  "models": {
+    "q3": {
+      "equal_nonempty_answers": 0,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "upper_bound_gpu_saving_percent": 0.0,
+      "actual_serving": false
+    },
+    "gemma4_e4b": {
+      "equal_nonempty_answers": 1,
+      "delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "upper_bound_gpu_saving_percent": 0.23225128073188422,
+      "actual_serving": false
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false
+}

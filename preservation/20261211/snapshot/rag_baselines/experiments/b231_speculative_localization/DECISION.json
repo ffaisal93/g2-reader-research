@@ -1,0 +1,6 @@
+{
+  "decision": "Hold speculative page-action bypass until location-format behavior is fixed.",
+  "reason": "Most apparent Q3 all-five actions are fallback after strict parsing finds no IDs. Do not optimize a learned surrogate around this implementation artifact. No runtime jobs launched.",
+  "created_unix": 1793494592.1010203,
+  "confirmation_used": false
+}

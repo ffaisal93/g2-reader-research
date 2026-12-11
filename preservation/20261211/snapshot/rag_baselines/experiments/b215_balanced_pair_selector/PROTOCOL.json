@@ -1,0 +1,24 @@
+{
+  "created_unix": 1793490117.9205394,
+  "motivation": "Prior unweighted2B training collapsed to the keep-draft action. Test inverse-frequency action weighting against a same-data uniform control.",
+  "training": "FIT-only joint/five-call candidates and real visual grounding notes; two display orders; trusted reference text never appears in model input.",
+  "objective": "Primary strict correctness, then factuality, then completeness; ties keep draft. Weighted action loss uses N/(2*N_action), not hand-set6/4-style scores.",
+  "epochs": 1,
+  "rank": 16,
+  "learning_rate": 5e-05,
+  "q3_targets": 112,
+  "q35_targets": 114,
+  "vision_frozen": true,
+  "thinking": false,
+  "controls": [
+    "public prior",
+    "uniform loss",
+    "balanced action loss"
+  ],
+  "inference": "Two short next-token comparisons, same2B backbone plus family-specific LoRA; no online27B.",
+  "calibration_pools": [
+    "original five-call refinement",
+    "cheap independent-grounding refinement"
+  ],
+  "confirmation_used": false
+}

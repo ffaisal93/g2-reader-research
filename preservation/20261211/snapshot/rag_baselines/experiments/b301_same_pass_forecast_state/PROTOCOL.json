@@ -1,0 +1,13 @@
+{
+  "n_per_model": 432,
+  "fit": 234,
+  "old_validation": 128,
+  "clean_extra_calibration": 70,
+  "no_new_questions": true,
+  "no_weight_updates": true,
+  "feature": "Original final language norm prompt/last/mean generation vectors, no uncertainty/logit extraction. Only the actually generated J is an input.",
+  "new_generations": "Only missing J-state replays, requiring byte-exact frozen J answers.",
+  "exact_native_qwen_state_reuse": true,
+  "not_actual_serving_cost": true,
+  "why": "Action-gain prediction can run from the already produced draft state without an extra initial source-verification pass; late source verification remains available after one alternative."
+}

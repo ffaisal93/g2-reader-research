@@ -1,0 +1,7 @@
+Unmatched historical G2 full-run online timing (descriptive only; not used in the main matched comparison).
+Model,N,Mean seconds
+q3,2271,66.49212614860512
+q35,2271,303.7132341956654
+q35_4b,2271,195.4824352339258
+gemma4_e4b,2271,174.25864607069101
+q3vl_32b,2271,149.94728012806863

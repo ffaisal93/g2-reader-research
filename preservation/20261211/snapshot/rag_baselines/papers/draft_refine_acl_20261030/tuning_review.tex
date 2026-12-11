@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\method}{\textsc{Draft-Refine}}
+\newcommand{\drv}{\textsc{DR-V}}
+\newcommand{\drvt}{\textsc{DR-VT}}
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+\usepackage{xcolor}
+\newcommand{\zffcomment}[1]{{\color{red}\bfseries[Comment: #1]}}
+% \title{A Study on Better Utilization of Small-Model Strengths for Document Question Answering...a }
+\title{Towards a methodology on overcoming the weakness of small multimodal models in Document Question Answering}
+\author{Anonymous ACL submission}
+\begin{document}\section{Fine-Tuning Ablation}
+\paragraph{Direct-answer fine-tuning helps the older model, but the gain does not carry through refinement.}
+We fine-tune each 2B Qwen model with LoRA for one epoch on each of three successive 1,000-example sets of document images, questions and target answers. Training progresses from mixed document QA to table-value binding and slide questions, with crop-replacement examples in the final stage. In the matched historical direct-answer comparison, Avg3 rises from 47.69 to 52.94 for Qwen3-VL and from 51.18 to 55.98 for Qwen3.5 (Table~\ref{tab:tuning-ablation}). The tuned older model therefore exceeds the untuned newer model by 1.76 points under that protocol. However, replacing only the draft generator with its tuned version reduces historical visual Draft-Refine from 55.51 to 54.84 and from 61.41 to 60.19 respectively. Training the evidence-collection and editing stages also fails to improve the all-base pipeline. For context, current joint RAG scores 50.68/57.07 and \texttt{DR-VT} scores 57.24/61.05 for the two generators. The tuned older model exceeds the former joint score but remains below \texttt{DR-VT}; the tuned newer model remains below both. These cross-protocol values are reference points, not controlled estimates of a tuning effect: prompts, output limits and evidence settings differ. The matched comparisons support a narrower conclusion: direct-answer tuning can close a generation gap without improving the multistep procedure that uses the tuned answer.
+
+\input{tables/tuning_ablation}
+
+\clearpage\end{document}

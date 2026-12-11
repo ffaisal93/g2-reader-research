@@ -1,0 +1,20 @@
+{
+  "files": {
+    "systems/b273_frozen_context_gain_probe/report.py": "162522fc98641ac9dbf1d0a2ed52b988c5fdf9601c579756167da28414fa35a8",
+    "systems/b273_frozen_context_gain_probe/collect.py": "ed98b53beba432288bad28360a292ee398a23f04dc545766e7ccb769994bac17",
+    "systems/b273_frozen_context_gain_probe/learn.py": "cc1ee1be3665e9dda197d756855f2aa249e37c8f2a68aec073ff47b62be6fb06",
+    "systems/b271_cached_refinement_gain_gate/core.py": "8043315aa63ae550ad3640e380fbcf55cb2cefe98a1abfa8fea3ba3ea7381ee0",
+    "systems/b262_cached_visual_selector/smoke.py": "231285ad8f68047d45d55d8c76020a230b6441671007e52d638dd1a9d52fb008",
+    "systems/b273_frozen_context_gain_probe/workflow.py": "4def138ca5ba06ba45507f2bba3e0f2b0280858cf82ac3a760a577cabbe16d49"
+  },
+  "feature_input": "Actual greedy visual/text draft cache plus observed GROUND note, same query as B271. No future solver answer.",
+  "feature": "Last token final language norm vector from the existing query; hook only reads and copies output.",
+  "fit": "512 FIT sources, five-source-group CV to minimize three-gain MSE over ridge alpha .01/.1/1/10, then fit all512. Calibration never updates coefficients or alpha.",
+  "calibration": "Same source GroupKFold2, individual-metric floors, selection-only mode/threshold choice as the neural gate control. Public query probability vs fitted linear expected-gain score.",
+  "student_weight_updates": 0,
+  "online_teacher": false,
+  "no_extra_model_pass_for_feature_readout": true,
+  "probe_CPU_dot_cost_not_yet_measured": true,
+  "no_success_claim": true,
+  "rowwise_scoring_uses_serialized_float64_weights": true
+}

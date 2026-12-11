@@ -1,0 +1,18 @@
+{
+  "hypothesis": "Before crediting a multi-call controller, test stronger one-call controls using the same visual bitmaps and512-token output caps.",
+  "arms": [
+    "direct visual concise answer",
+    "joint global text, visual priority",
+    "joint source-aligned text, visual priority",
+    "joint global text, balanced support"
+  ],
+  "alignment": "Uses existing retrieved visual document IDs, never outer gold source ID; keep this retrieval condition distinct from global-text comparisons.",
+  "same_question_panel": "Fixed32 FIT questions per model;32 new queries are not selected using any policy wins/losses.",
+  "source_images_unchanged": true,
+  "model_weights_unchanged": true,
+  "no_trained_adapters": true,
+  "no_dataset_specific_prompt": true,
+  "confirmation_used": false,
+  "quality_cost_success": false,
+  "max_total_jobs": 20
+}

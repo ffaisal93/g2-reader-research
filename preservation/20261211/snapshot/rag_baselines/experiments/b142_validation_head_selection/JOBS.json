@@ -1,0 +1,7 @@
+{
+  "smoke": "5804792",
+  "max_total_jobs": 20,
+  "smoke_qos": "debug",
+  "qos_scope": "single short functional diagnostic only; normal queue for full reserved-case run",
+  "smoke_dag": "5804835"
+}

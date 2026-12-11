@@ -1,0 +1,615 @@
+{
+  "models": {
+    "q3": {
+      "n": 8,
+      "complete": true,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            4,
+            5,
+            8
+          ],
+          "avg3_percent": 70.83333333333334
+        },
+        "adaptive": {
+          "counts": [
+            2,
+            3,
+            6
+          ],
+          "avg3_percent": 45.83333333333333
+        },
+        "joint": {
+          "counts": [
+            1,
+            1,
+            7
+          ],
+          "avg3_percent": 37.5
+        }
+      },
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 18.51776678224269,
+          "gpu_seconds": 26.95607933807373
+        },
+        "adaptive": {
+          "wall_seconds": 10.609802107152063,
+          "gpu_seconds": 15.482472459793092
+        },
+        "joint": {
+          "wall_seconds": 8.218386570602888,
+          "gpu_seconds": 7.800103950500488
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 42.70474279152192,
+              "ci95_percent": [
+                27.27220314907369,
+                55.27258186972414
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 42.70474279152192,
+              "ci95_percent": [
+                42.70474279152192,
+                42.70474279152192
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 42.56407890176709,
+              "ci95_percent": [
+                30.445647362428844,
+                52.31157080936312
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 42.56407890176709,
+              "ci95_percent": [
+                42.56407890176709,
+                42.56407890176709
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -29.09835788332533,
+              "ci95_percent": [
+                -141.7450826978397,
+                21.650769458805534
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -29.09835788332533,
+              "ci95_percent": [
+                -29.09835788332533,
+                -29.09835788332533
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -98.49059138243497,
+              "ci95_percent": [
+                -255.1658084794945,
+                -22.551454403043646
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -98.49059138243497,
+              "ci95_percent": [
+                -98.49059138243497,
+                -98.49059138243497
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 4,
+          "counts": {
+            "reference": [
+              2,
+              3,
+              4
+            ],
+            "adaptive": [
+              1,
+              2,
+              3
+            ],
+            "joint": [
+              0,
+              0,
+              3
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              2,
+              2,
+              3
+            ],
+            "adaptive": [
+              1,
+              1,
+              2
+            ],
+            "joint": [
+              1,
+              1,
+              3
+            ]
+          }
+        }
+      },
+      "expansions": 1,
+      "routes": {
+        "1": 5,
+        "0": 2,
+        "2": 1
+      },
+      "source_components": 8,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    },
+    "q35": {
+      "n": 8,
+      "complete": true,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            3,
+            4,
+            8
+          ],
+          "avg3_percent": 62.5
+        },
+        "adaptive": {
+          "counts": [
+            4,
+            5,
+            8
+          ],
+          "avg3_percent": 70.83333333333334
+        },
+        "joint": {
+          "counts": [
+            3,
+            3,
+            8
+          ],
+          "avg3_percent": 58.333333333333336
+        }
+      },
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 23.422034570219694,
+          "gpu_seconds": 34.064872169494635
+        },
+        "adaptive": {
+          "wall_seconds": 22.22813330750796,
+          "gpu_seconds": 33.60259622955322
+        },
+        "joint": {
+          "wall_seconds": 10.355930882506073,
+          "gpu_seconds": 9.940601123809813
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 5.097342244681591,
+              "ci95_percent": [
+                -26.842564735826393,
+                33.27065206943922
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 5.097342244681591,
+              "ci95_percent": [
+                5.097342244681591,
+                5.097342244681591
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 1.3570458671950836,
+              "ci95_percent": [
+                -33.5714413559274,
+                25.053116980544754
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 1.3570458671950836,
+              "ci95_percent": [
+                1.3570458671950836,
+                1.3570458671950836
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -114.64157650044964,
+              "ci95_percent": [
+                -241.16112685852937,
+                -36.381892796210295
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -114.64157650044964,
+              "ci95_percent": [
+                -114.64157650044964,
+                -114.64157650044964
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -238.033845348326,
+              "ci95_percent": [
+                -398.0307637022233,
+                -121.62915084677203
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -238.033845348326,
+              "ci95_percent": [
+                -238.033845348326,
+                -238.033845348326
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 4,
+          "counts": {
+            "reference": [
+              0,
+              1,
+              4
+            ],
+            "adaptive": [
+              1,
+              2,
+              4
+            ],
+            "joint": [
+              0,
+              0,
+              4
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              3,
+              3,
+              3
+            ],
+            "adaptive": [
+              3,
+              3,
+              3
+            ],
+            "joint": [
+              3,
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "expansions": 2,
+      "routes": {
+        "0": 5,
+        "1": 3
+      },
+      "source_components": 8,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    },
+    "gemma4_e4b": {
+      "n": 8,
+      "complete": true,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            2,
+            3,
+            6
+          ],
+          "avg3_percent": 45.83333333333333
+        },
+        "adaptive": {
+          "counts": [
+            3,
+            5,
+            6
+          ],
+          "avg3_percent": 58.333333333333336
+        },
+        "joint": {
+          "counts": [
+            3,
+            3,
+            6
+          ],
+          "avg3_percent": 50.0
+        }
+      },
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 14.883876565349055,
+          "gpu_seconds": 22.869640064239505
+        },
+        "adaptive": {
+          "wall_seconds": 11.875926594308112,
+          "gpu_seconds": 18.600892435073852
+        },
+        "joint": {
+          "wall_seconds": 7.607282874116208,
+          "gpu_seconds": 7.192526336669922
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 20.209452543053942,
+              "ci95_percent": [
+                -4.3018201464153805,
+                38.99732490897699
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 20.209452543053942,
+              "ci95_percent": [
+                20.209452543053942,
+                20.209452543053942
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 18.665565427243212,
+              "ci95_percent": [
+                -19.758636212773517,
+                44.53421740530167
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 18.665565427243212,
+              "ci95_percent": [
+                18.665565427243212,
+                18.665565427243212
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -56.11259356104623,
+              "ci95_percent": [
+                -100.66983097516156,
+                -30.632676752915113
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -56.11259356104623,
+              "ci95_percent": [
+                -56.11259356104623,
+                -56.11259356104623
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -158.61417205023272,
+              "ci95_percent": [
+                -234.6329657031548,
+                -99.4308648912288
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -158.61417205023272,
+              "ci95_percent": [
+                -158.61417205023272,
+                -158.61417205023272
+              ],
+              "clusters": 1,
+              "bootstrap_replicates": 5000
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 4,
+          "counts": {
+            "reference": [
+              1,
+              2,
+              3
+            ],
+            "adaptive": [
+              2,
+              3,
+              3
+            ],
+            "joint": [
+              2,
+              2,
+              3
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              1,
+              1,
+              2
+            ],
+            "adaptive": [
+              1,
+              2,
+              2
+            ],
+            "joint": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "expansions": 1,
+      "routes": {
+        "1": 5,
+        "0": 3
+      },
+      "source_components": 8,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    }
+  },
+  "previously_inspected_development_only": true,
+  "fresh_confirmation": false,
+  "no_main_benchmark_table_change": true,
+  "cost": "Mean actual wall time and sum of CUDA stage intervals, not provisioned GPU-hours, energy or serving throughput.",
+  "scope": "J uses visual pages plus scoped supporting chunks. Text retrieval scoped to retrieved documents. Human chart training curriculum has one known chart. This is not the full VisDoM benchmark.",
+  "confidence": "Paired 5000-replicate actual-source-connected-component and host clustered bootstrap; small cluster counts limit reliability. No outliers removed.",
+  "incomplete": false
+}

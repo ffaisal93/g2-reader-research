@@ -1,0 +1,16 @@
+{
+  "hypothesis": "Forecasting unseen refinement failed. Compare observed draft and refined answer with a small pretrained entailment classifier, replacing an expensive generative selector.",
+  "training": "Existing512FIT/model, no new questions or reference leakage to features. Grouped5fold FIT chooses head; one64CALsource half sets threshold; other64checks unchanged.",
+  "inputs": "Question, both observed answers, raw retrieved passages; no gold or future stages.",
+  "quality": "Allthree metric floors against both constants; avg3 strictly better on separate check. Same search grid both models.",
+  "cost": "All refinement already paid; cannot claim early exit. Include all four small-classifier checks and CPU. Actual serving required; compare against expensive selector separately from no-selector reference.",
+  "candidate_control": "Exact existing joint and full answers, unchanged.",
+  "prior_calibration_used_for_development": true,
+  "untouched_confirmation_required": true,
+  "code_hashes": {
+    "workflow.py": "efbd1b0993df8fbcc91ae2e1ab0da6c6106a65e151197e375ffd137b8ea6a1c9",
+    "features.py": "87f0ffff2d257db34dd29ed0814117a2bb463f7bd2a699b654c5aa3aa19be24f",
+    "train.py": "732b6d52c3c15a54d4b8210969033308ed55d8037ea80dd4f0a03f72c81cca36"
+  },
+  "candidate_field": "reference_answer denotes generated parsed SOLVE candidate, never ground-truth reference; identical parsing to its labels."
+}

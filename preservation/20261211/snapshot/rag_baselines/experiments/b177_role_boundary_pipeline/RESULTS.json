@@ -1,0 +1,128 @@
+{
+  "models": {
+    "q3": {
+      "n": 32,
+      "arms": {
+        "original": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 59.375,
+          "solver_gpu_seconds": 8.506938720703124
+        },
+        "answer_first_complete": {
+          "strict": 25.0,
+          "factual": 31.25,
+          "complete": 56.25,
+          "solver_gpu_seconds": 8.409824188232422
+        },
+        "answer_bearing_only": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 59.375,
+          "solver_gpu_seconds": 7.99322787475586
+        }
+      },
+      "quality_delta_counts": [
+        -1,
+        0,
+        0
+      ],
+      "gains": [
+        0,
+        1,
+        0
+      ],
+      "harms": [
+        1,
+        1,
+        0
+      ],
+      "boundary_text_mean_gpu_seconds": 3.279708631515503,
+      "all_three_quality_point_estimates_nondecreasing": false
+    },
+    "q35": {
+      "n": 32,
+      "arms": {
+        "original": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 46.875,
+          "solver_gpu_seconds": 3.2084170589447023
+        },
+        "answer_first_complete": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 50.0,
+          "solver_gpu_seconds": 2.636304693222046
+        },
+        "answer_bearing_only": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 50.0,
+          "solver_gpu_seconds": 2.628346027374268
+        }
+      },
+      "quality_delta_counts": [
+        1,
+        2,
+        1
+      ],
+      "gains": [
+        1,
+        3,
+        1
+      ],
+      "harms": [
+        0,
+        1,
+        0
+      ],
+      "boundary_text_mean_gpu_seconds": 1.8251544876098633,
+      "all_three_quality_point_estimates_nondecreasing": true
+    },
+    "gemma4_e4b": {
+      "n": 32,
+      "arms": {
+        "original": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 40.625,
+          "solver_gpu_seconds": 35.00768988037109
+        },
+        "answer_first_complete": {
+          "strict": 40.625,
+          "factual": 53.125,
+          "complete": 46.875,
+          "solver_gpu_seconds": 35.270351318359374
+        },
+        "answer_bearing_only": {
+          "strict": 28.125,
+          "factual": 56.25,
+          "complete": 34.375,
+          "solver_gpu_seconds": 28.824606964111325
+        }
+      },
+      "quality_delta_counts": [
+        -1,
+        3,
+        -2
+      ],
+      "gains": [
+        1,
+        5,
+        0
+      ],
+      "harms": [
+        2,
+        2,
+        2
+      ],
+      "boundary_text_mean_gpu_seconds": 6.516336612701416,
+      "all_three_quality_point_estimates_nondecreasing": false
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "quality_cost_success_demonstrated": false,
+  "scope": "Text-stage replacement and downstream solver pilot, not actual full-program timing or independent confirmation."
+}

@@ -1,0 +1,13 @@
+{
+  "time": 1793448957.6207216,
+  "job": "5806888",
+  "counts_at_submission": {
+    "q3": 128,
+    "q35": 128,
+    "gemma4_e4b": 78
+  },
+  "no_grading_until_complete_input_manifest": true,
+  "no_alternate_partition_promotion_before_reader_collection_complete": true,
+  "no_inference_cost_claim": true,
+  "confirmation_used": false
+}

@@ -1,0 +1,30 @@
+{
+  "attempts": [],
+  "counts": {
+    "q3": {
+      "fit": 512,
+      "calibration": 128
+    },
+    "q35": {
+      "fit": 512,
+      "calibration": 128
+    },
+    "gemma4_e4b": {
+      "fit": 512,
+      "calibration": 128
+    }
+  },
+  "collection_job": "5807714",
+  "phase": "development_cost_screen_failed_no_actual_serving_launched",
+  "collection_jobs": [
+    "5807714",
+    "5807775"
+  ],
+  "boosted_families": [
+    "q35",
+    "gemma4_e4b"
+  ],
+  "grade_job": "5807798",
+  "success_demonstrated": false,
+  "fresh_confirmation_used": false
+}

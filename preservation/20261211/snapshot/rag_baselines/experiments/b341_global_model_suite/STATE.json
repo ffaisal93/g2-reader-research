@@ -1,0 +1,11 @@
+{
+  "completed_experiments": [
+    "b340_global_content_graph",
+    "b341_global_qwen3_2b",
+    "b342_global_qwen35_2b",
+    "b343_global_gemma4_e4b"
+  ],
+  "expected": 4,
+  "phase": "complete",
+  "unix": 1796393283.72716
+}

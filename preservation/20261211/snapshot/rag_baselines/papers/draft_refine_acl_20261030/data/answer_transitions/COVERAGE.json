@@ -1,0 +1,106 @@
+{
+  "unique_candidates": 34376,
+  "missing_candidates": 2046,
+  "coverage": {
+    "q3": {
+      "DR-V": {
+        "n": 2271,
+        "paired_labels": 1433,
+        "gate": 2271,
+        "changed": 2044
+      },
+      "Check-and-Refine": {
+        "n": 2271,
+        "paired_labels": 2067,
+        "gate": 991,
+        "changed": 406
+      },
+      "Adaptive-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 0,
+        "changed": 0
+      }
+    },
+    "q35": {
+      "DR-V": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 2271,
+        "changed": 2141
+      },
+      "Check-and-Refine": {
+        "n": 2271,
+        "paired_labels": 2269,
+        "gate": 675,
+        "changed": 285
+      },
+      "Adaptive-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 18,
+        "changed": 16
+      }
+    },
+    "q35_4b": {
+      "DR-V": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 2271,
+        "changed": 1945
+      },
+      "Check-and-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 0,
+        "changed": 0
+      },
+      "Adaptive-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 0,
+        "changed": 0
+      }
+    },
+    "gemma4_e4b": {
+      "DR-V": {
+        "n": 2271,
+        "paired_labels": 2161,
+        "gate": 2271,
+        "changed": 1098
+      },
+      "Check-and-Refine": {
+        "n": 2271,
+        "paired_labels": 2254,
+        "gate": 293,
+        "changed": 92
+      },
+      "Adaptive-Refine": {
+        "n": 2271,
+        "paired_labels": 2253,
+        "gate": 1386,
+        "changed": 1364
+      }
+    },
+    "q3vl_32b": {
+      "DR-V": {
+        "n": 2271,
+        "paired_labels": 1414,
+        "gate": 2271,
+        "changed": 2093
+      },
+      "Check-and-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 0,
+        "changed": 0
+      },
+      "Adaptive-Refine": {
+        "n": 2271,
+        "paired_labels": 2271,
+        "gate": 0,
+        "changed": 0
+      }
+    }
+  }
+}

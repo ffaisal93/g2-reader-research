@@ -1,0 +1,23 @@
+{
+  "questions": 64,
+  "source": "Same64 FIT questions from B269;32 human prose and32 public synthetic figure/table questions,64 source papers.",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "arms": {
+    "joint_visual_priority": "Existing joint image/text reader with visual-priority suffix.",
+    "joint_neutral": "Identical images, text and base instruction; remove visual-priority suffix only.",
+    "text_neutral": "Same base instruction and same textual passages as joint_neutral; remove images only."
+  },
+  "same_sources_and_cap512": true,
+  "thinking": false,
+  "no_reference_or_gold_metadata_in_reader_prompts": true,
+  "no_student_weight_updates": true,
+  "no_evaluation_records": true,
+  "question": "Do alternative source views provide actual complementary correct answers? Measure this before fitting a router over them.",
+  "primary": "Unchanged reference-based three-metric grader; exact canonical answer reuse only.",
+  "no_serving_cost_or_policy_success_claim": true,
+  "selection_bias": "At least one Qwen joint draft fails a FIT metric. Diagnostic hard cohort, not unbiased performance."
+}

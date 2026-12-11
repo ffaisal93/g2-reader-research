@@ -1,0 +1,3 @@
+bootstrap: docker
+from: rocm/vllm:rocm7.14.1_cdna_ubuntu24.04_py3.14_pytorch_2.11_vllm_0.23.0
+

@@ -1,0 +1,7 @@
+{
+  "unix": 1793574244.6432245,
+  "old_sha256": "2462d44f3889ea439c475099e7d737a3c668b2a6670fe9428d99af842d8f04b9",
+  "new_sha256": "543b061b9acb614a384a15b8d4069482b031bd41cc7c25d5c96e09cdfd03d290",
+  "reason": "Prepare grading inputs only when a new immutable actor group completes, not every minute after all groups are ready.",
+  "qa_prompts_scoring_rule_and_saved_results_unchanged": true
+}

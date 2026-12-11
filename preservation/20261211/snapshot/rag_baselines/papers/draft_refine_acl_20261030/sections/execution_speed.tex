@@ -1,0 +1,24 @@
+\section{Exact-Output Execution Optimization}
+\label{app:execution-speed}
+We separately test a serving optimization for the native Hugging Face five-call reference: a joint image--text draft runs in parallel with SEARCH, followed by LOCATE, visual GROUND, and preserving SOLVE. This follow-up uses Qwen3-VL-2B and Qwen3.5-2B; it is separate from the 2,271-question benchmark tables. Captured GPU graphs replay the original one-token language MLP operations and, for Qwen3.5, the original DeltaNet decoding operations. Variable-length operations retain their native execution path. Prompts, weights, precision, token caps, evidence, and logical calls are unchanged. No online teacher or learned router is introduced.
+
+On 200 document questions per checkpoint from a held-source pool, all five stages produce byte-identical text to the frozen native reference. This establishes preservation of those outputs and their answer-quality scores on the measured workload, rather than a semantic improvement. The evaluation cohort was already available from an earlier policy study; it was not used to tune the graph implementation, which was frozen after an eight-question calibration probe per model. Distinct target-paper identifiers do not imply independence of every retrieved evidence source.
+
+\begin{table}[h]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Checkpoint & GPU time saved & Response time saved\\
+\midrule
+Qwen3-VL-2B & 6.07\% & 6.23\%\\
+Qwen3.5-2B & 36.82\% & 36.88\%\\
+\bottomrule
+\end{tabular}
+\caption{Execution savings on a fixed 32-question timing panel per checkpoint, with the actual parallel dependency schedule and two resident GPU replicas. GPU time sums generation CUDA-event intervals.}
+\label{tab:execution-speed}
+\end{table}
+
+Mean response latency changes from 13.56 to 12.71 seconds for Qwen3-VL-2B and from 18.11 to 11.43 seconds for Qwen3.5-2B. Target-paper-clustered bootstrap 95\% intervals for response-time savings are [4.48, 7.84]\% and [35.35, 38.46]\%, respectively; host-clustered intervals are [4.53, 7.40]\% and [34.33, 39.56]\%. The former do not account for overlap in other retrieved documents. Both methods receive warm-up runs and the measurement order is counterbalanced. A check initially compared independent roles in completion order; it was corrected to compare by stage identifier, and affected timing cases were rerun without changing the model or cohort.
+
+These are warm-service measurements: model loading and initial graph capture are excluded. The native Qwen3.5 baseline uses reference PyTorch recurrent and convolution operations; the larger gain therefore does not establish the same advantage over optimized fused kernels or a serving engine such as vLLM. We have not measured energy, continuous-batching throughput, or full-benchmark latency. This optimization is supporting engineering, and does not establish a successful adaptive solver or routing policy.

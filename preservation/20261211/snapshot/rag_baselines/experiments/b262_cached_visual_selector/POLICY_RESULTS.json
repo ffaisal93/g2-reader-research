@@ -1,0 +1,177 @@
+{
+  "families": {
+    "q3": {
+      "public": {
+        "target_B_auc": 0.565014367816092,
+        "development_check": {
+          "threshold": 0.016024918761104345,
+          "check_cases": 64,
+          "check_refined_count": 17,
+          "check_percent": [
+            17.1875,
+            21.875,
+            45.3125
+          ],
+          "check_joint": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "check_full": [
+            12.5,
+            15.625,
+            39.0625
+          ],
+          "check_harms_vs_joint": [
+            2,
+            4,
+            0
+          ],
+          "check_repairs_vs_joint": [
+            1,
+            1,
+            2
+          ],
+          "promising": false,
+          "all_calibration_percent": [
+            22.65625,
+            36.71875,
+            44.53125
+          ]
+        },
+        "mean_query_forward_gpu_seconds": 0.10306343293190004,
+        "mean_query_and_copy_wall_seconds": 0.1082194066084412
+      },
+      "trained": {
+        "target_B_auc": 0.47916666666666663,
+        "development_check": {
+          "threshold": 1e+30,
+          "check_cases": 64,
+          "check_refined_count": 0,
+          "check_percent": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "check_joint": [
+            18.75,
+            26.5625,
+            42.1875
+          ],
+          "check_full": [
+            12.5,
+            15.625,
+            39.0625
+          ],
+          "check_harms_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "check_repairs_vs_joint": [
+            0,
+            0,
+            0
+          ],
+          "promising": false,
+          "all_calibration_percent": [
+            23.4375,
+            38.28125,
+            42.1875
+          ]
+        },
+        "mean_query_forward_gpu_seconds": 0.11215542286634445,
+        "mean_query_and_copy_wall_seconds": 0.11686132340946642
+      }
+    },
+    "q35": {
+      "public": {
+        "target_B_auc": 0.4965034965034965,
+        "development_check": {
+          "threshold": 0.3075181245803833,
+          "check_cases": 64,
+          "check_refined_count": 60,
+          "check_percent": [
+            25.0,
+            34.375,
+            45.3125
+          ],
+          "check_joint": [
+            26.5625,
+            37.5,
+            40.625
+          ],
+          "check_full": [
+            25.0,
+            34.375,
+            43.75
+          ],
+          "check_harms_vs_joint": [
+            2,
+            3,
+            1
+          ],
+          "check_repairs_vs_joint": [
+            1,
+            1,
+            4
+          ],
+          "promising": false,
+          "all_calibration_percent": [
+            29.6875,
+            43.75,
+            46.09375
+          ]
+        },
+        "mean_query_forward_gpu_seconds": 0.13728535932302477,
+        "mean_query_and_copy_wall_seconds": 0.14251710566372822
+      },
+      "trained": {
+        "target_B_auc": 0.3679098679098679,
+        "development_check": {
+          "threshold": 0.36309291422367096,
+          "check_cases": 64,
+          "check_refined_count": 60,
+          "check_percent": [
+            25.0,
+            34.375,
+            43.75
+          ],
+          "check_joint": [
+            26.5625,
+            37.5,
+            40.625
+          ],
+          "check_full": [
+            25.0,
+            34.375,
+            43.75
+          ],
+          "check_harms_vs_joint": [
+            2,
+            3,
+            2
+          ],
+          "check_repairs_vs_joint": [
+            1,
+            1,
+            4
+          ],
+          "promising": false,
+          "all_calibration_percent": [
+            29.6875,
+            42.96875,
+            45.3125
+          ]
+        },
+        "mean_query_forward_gpu_seconds": 0.12651554036140442,
+        "mean_query_and_copy_wall_seconds": 0.1312763881576302
+      }
+    }
+  },
+  "common_method_promising": false,
+  "training_curve_pilot": true,
+  "not_untouched_evaluation": true,
+  "no_end_to_end_cost_claim": true,
+  "actual_both_candidates_already_generated": true
+}

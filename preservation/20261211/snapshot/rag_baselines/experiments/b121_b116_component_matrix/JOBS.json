@@ -1,0 +1,15 @@
+{
+  "generation_array": "5776504",
+  "generation_tasks": "0-7",
+  "judge_num_shards": 24,
+  "judge_waves": [
+    {"job": "5776505", "tasks": "0-6"},
+    {"job": "5776551", "tasks": "7-10"},
+    {"job": "5776571", "tasks": "11-12"},
+    {"job": "5776651", "tasks": "13-19"},
+    {"job": "5776705", "tasks": "20-23"}
+  ],
+  "judge_tasks_remaining_to_submit": "none",
+  "max_total_user_jobs": 15,
+  "concurrent_text_grounding_pilot": {"generation": "5776649", "judgment": "5776650"}
+}

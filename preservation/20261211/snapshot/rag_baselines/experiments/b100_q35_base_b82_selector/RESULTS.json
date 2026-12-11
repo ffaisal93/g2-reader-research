@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "evaluation_outcomes_used_for_training_or_threshold": false,
+  "validation_records": 302,
+  "validation_correct": 183,
+  "validation_switches": 90,
+  "threshold": 0.2598256322295121,
+  "evaluation_records": 1500,
+  "b82_routes": 388,
+  "metrics": {
+    "correct": {
+      "count": 947,
+      "rate": 0.6313333333333333
+    },
+    "factually_correct": {
+      "count": 1054,
+      "rate": 0.7026666666666667
+    },
+    "complete": {
+      "count": 1236,
+      "rate": 0.824
+    }
+  },
+  "base_strict": 0.5753333333333334,
+  "b82_strict": 0.5553333333333333,
+  "oracle_strict": 0.696,
+  "sha256": "8276dca981b5e1fff5ece7308fce28b4ded6656be2d577c7953aa9139eeb4766"
+}

@@ -1,0 +1,122 @@
+{
+  "models": {
+    "q3": {
+      "visual": {
+        "percent": [
+          60.15625,
+          63.28125,
+          96.09375
+        ],
+        "counts": [
+          77,
+          81,
+          123
+        ]
+      },
+      "text": {
+        "percent": [
+          13.28125,
+          18.75,
+          67.96875
+        ],
+        "counts": [
+          17,
+          24,
+          87
+        ]
+      },
+      "joint": {
+        "percent": [
+          62.5,
+          65.625,
+          92.96875
+        ],
+        "counts": [
+          80,
+          84,
+          119
+        ]
+      }
+    },
+    "q35": {
+      "visual": {
+        "percent": [
+          61.71875,
+          64.0625,
+          93.75
+        ],
+        "counts": [
+          79,
+          82,
+          120
+        ]
+      },
+      "text": {
+        "percent": [
+          18.75,
+          22.65625,
+          71.09375
+        ],
+        "counts": [
+          24,
+          29,
+          91
+        ]
+      },
+      "joint": {
+        "percent": [
+          62.5,
+          64.0625,
+          90.625
+        ],
+        "counts": [
+          80,
+          82,
+          116
+        ]
+      }
+    },
+    "gemma4_e4b": {
+      "visual": {
+        "percent": [
+          53.90625,
+          54.6875,
+          92.1875
+        ],
+        "counts": [
+          69,
+          70,
+          118
+        ]
+      },
+      "text": {
+        "percent": [
+          14.0625,
+          27.34375,
+          35.15625
+        ],
+        "counts": [
+          18,
+          35,
+          45
+        ]
+      },
+      "joint": {
+        "percent": [
+          54.6875,
+          56.25,
+          82.8125
+        ],
+        "counts": [
+          70,
+          72,
+          106
+        ]
+      }
+    }
+  },
+  "training_rollout_coverage_only": true,
+  "known_region_chart_curriculum": true,
+  "not_a_retrieval_benchmark_or_evaluation_result": true,
+  "no_new_controller_fitted_yet": true
+}

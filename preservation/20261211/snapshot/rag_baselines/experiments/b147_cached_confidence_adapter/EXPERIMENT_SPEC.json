@@ -1,0 +1,25 @@
+{
+  "created_unix": 1793424977.8756874,
+  "learner": "one-epoch confidence-only rank4 alpha8 LoRA, 384 fit questions, one fixed hash-selected prefix per question",
+  "calibration": "86 existing source-disjoint calibration questions; fixed full-vocabulary P(A), highest-error-safe threshold; no new confirmation outcomes used",
+  "baseline_routing": "Q3/Gemma VisDoM fusion, Q35 full planning, inherited training-only profile selection",
+  "teacher": "Existing offline exact-candidate grades only; no online27B",
+  "comparators": "Matched two-replica full reference and single-call visual/text controls; charge cached confidence and canceled work",
+  "success_requirements": "Each primary quality metric within1pp, >=5% measured GPU savings, positive returned-latency savings; confidence intervals reported",
+  "native_confirmation": "200 fresh human QA from200 new source papers, not official2271 full benchmark; remains untouched until measured calibration passes",
+  "prior_pilot_failures_retained": true,
+  "cpu_tail_selection_control": "B148 tests whether head-selection objective alone explains conservative coverage; separate from LoRA run",
+  "job_limit": 20,
+  "scratch_only": true,
+  "training_code_sha256": "7bcfc98b492a8a409ce911a05c584ecce0fdc9e7d698d0ccc3c6ebef47e51608",
+  "research_inspiration": [
+    {
+      "title": "Learning to Route LLMs with Confidence Tokens",
+      "url": "https://proceedings.mlr.press/v267/chuang25b.html"
+    },
+    {
+      "title": "Language Models (Mostly) Know What They Know",
+      "url": "https://arxiv.org/abs/2207.05221"
+    }
+  ]
+}

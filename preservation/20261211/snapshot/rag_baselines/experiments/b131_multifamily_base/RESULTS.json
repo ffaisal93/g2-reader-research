@@ -1,0 +1,2161 @@
+{
+  "status": "complete",
+  "questions": 2271,
+  "models": {
+    "smolvlm2_22b": "/lustre/orion/lrn088/scratch/faisalf/models/HuggingFaceTB-SmolVLM2-2.2B-Instruct",
+    "ministral3_3b": "/lustre/orion/lrn088/scratch/faisalf/models/mistralai-Ministral-3-3B-Instruct-2512-BF16",
+    "gemma3_4b": "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-3-4b-it",
+    "internvl35_4b": "/lustre/orion/lrn088/scratch/faisalf/models/OpenGVLab-InternVL3_5-4B-HF",
+    "gemma4_e4b": "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it"
+  },
+  "families": {
+    "smolvlm2_22b": {
+      "base": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 620,
+          "percent": 27.300748568912372
+        },
+        "factually_correct": {
+          "count": 842,
+          "percent": 37.07617789520035
+        },
+        "complete": {
+          "count": 1346,
+          "percent": 59.269044473800086
+        },
+        "average": 41.21532364597093,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 83,
+              "percent": 23.714285714285715
+            },
+            "factually_correct": {
+              "count": 122,
+              "percent": 34.857142857142854
+            },
+            "complete": {
+              "count": 186,
+              "percent": 53.142857142857146
+            },
+            "average": 37.23809523809524
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 67,
+              "percent": 17.77188328912467
+            },
+            "factually_correct": {
+              "count": 106,
+              "percent": 28.116710875331567
+            },
+            "complete": {
+              "count": 185,
+              "percent": 49.07161803713528
+            },
+            "average": 31.653404067197172
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 64,
+              "percent": 15.724815724815725
+            },
+            "factually_correct": {
+              "count": 146,
+              "percent": 35.87223587223587
+            },
+            "complete": {
+              "count": 111,
+              "percent": 27.272727272727273
+            },
+            "average": 26.28992628992629
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 212,
+              "percent": 38.475499092558984
+            },
+            "factually_correct": {
+              "count": 244,
+              "percent": 44.28312159709619
+            },
+            "complete": {
+              "count": 414,
+              "percent": 75.13611615245009
+            },
+            "average": 52.63157894736842
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 194,
+              "percent": 33.10580204778157
+            },
+            "factually_correct": {
+              "count": 224,
+              "percent": 38.225255972696246
+            },
+            "complete": {
+              "count": 450,
+              "percent": 76.79180887372014
+            },
+            "average": 49.37428896473265
+          }
+        }
+      },
+      "visdom": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 128
+        },
+        "correct": {
+          "count": 185,
+          "percent": 8.146191105239982
+        },
+        "factually_correct": {
+          "count": 490,
+          "percent": 21.57639806252752
+        },
+        "complete": {
+          "count": 611,
+          "percent": 26.904447380008808
+        },
+        "average": 18.875678849258772,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {
+              "empty_answer": 16
+            },
+            "correct": {
+              "count": 16,
+              "percent": 4.571428571428571
+            },
+            "factually_correct": {
+              "count": 59,
+              "percent": 16.857142857142858
+            },
+            "complete": {
+              "count": 88,
+              "percent": 25.142857142857142
+            },
+            "average": 15.523809523809524
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {
+              "empty_answer": 22
+            },
+            "correct": {
+              "count": 27,
+              "percent": 7.161803713527852
+            },
+            "factually_correct": {
+              "count": 71,
+              "percent": 18.83289124668435
+            },
+            "complete": {
+              "count": 88,
+              "percent": 23.342175066312997
+            },
+            "average": 16.445623342175068
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {
+              "empty_answer": 24
+            },
+            "correct": {
+              "count": 17,
+              "percent": 4.176904176904177
+            },
+            "factually_correct": {
+              "count": 114,
+              "percent": 28.00982800982801
+            },
+            "complete": {
+              "count": 39,
+              "percent": 9.582309582309582
+            },
+            "average": 13.923013923013924
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {
+              "empty_answer": 24
+            },
+            "correct": {
+              "count": 66,
+              "percent": 11.978221415607985
+            },
+            "factually_correct": {
+              "count": 104,
+              "percent": 18.874773139745916
+            },
+            "complete": {
+              "count": 243,
+              "percent": 44.1016333938294
+            },
+            "average": 24.9848759830611
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {
+              "empty_answer": 42
+            },
+            "correct": {
+              "count": 59,
+              "percent": 10.06825938566553
+            },
+            "factually_correct": {
+              "count": 142,
+              "percent": 24.2320819112628
+            },
+            "complete": {
+              "count": 153,
+              "percent": 26.109215017064848
+            },
+            "average": 20.13651877133106
+          }
+        }
+      },
+      "b116_visual": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 627,
+          "percent": 27.60898282694848
+        },
+        "factually_correct": {
+          "count": 897,
+          "percent": 39.49801849405548
+        },
+        "complete": {
+          "count": 1236,
+          "percent": 54.425363276089826
+        },
+        "average": 40.51078819903126,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 77,
+              "percent": 22.0
+            },
+            "factually_correct": {
+              "count": 127,
+              "percent": 36.285714285714285
+            },
+            "complete": {
+              "count": 151,
+              "percent": 43.142857142857146
+            },
+            "average": 33.80952380952381
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 73,
+              "percent": 19.363395225464192
+            },
+            "factually_correct": {
+              "count": 117,
+              "percent": 31.03448275862069
+            },
+            "complete": {
+              "count": 151,
+              "percent": 40.05305039787798
+            },
+            "average": 30.150309460654288
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 65,
+              "percent": 15.97051597051597
+            },
+            "factually_correct": {
+              "count": 163,
+              "percent": 40.04914004914005
+            },
+            "complete": {
+              "count": 105,
+              "percent": 25.798525798525798
+            },
+            "average": 27.27272727272727
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 215,
+              "percent": 39.01996370235935
+            },
+            "factually_correct": {
+              "count": 256,
+              "percent": 46.46098003629764
+            },
+            "complete": {
+              "count": 418,
+              "percent": 75.86206896551724
+            },
+            "average": 53.78100423472474
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 197,
+              "percent": 33.617747440273035
+            },
+            "factually_correct": {
+              "count": 234,
+              "percent": 39.93174061433447
+            },
+            "complete": {
+              "count": 411,
+              "percent": 70.13651877133105
+            },
+            "average": 47.895335608646185
+          }
+        }
+      },
+      "b116_text": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 567,
+          "percent": 24.966974900924704
+        },
+        "factually_correct": {
+          "count": 804,
+          "percent": 35.402906208718626
+        },
+        "complete": {
+          "count": 1198,
+          "percent": 52.7520915896081
+        },
+        "average": 37.70732423308381,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 71,
+              "percent": 20.285714285714285
+            },
+            "factually_correct": {
+              "count": 104,
+              "percent": 29.714285714285715
+            },
+            "complete": {
+              "count": 152,
+              "percent": 43.42857142857143
+            },
+            "average": 31.142857142857142
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 60,
+              "percent": 15.915119363395226
+            },
+            "factually_correct": {
+              "count": 104,
+              "percent": 27.586206896551722
+            },
+            "complete": {
+              "count": 140,
+              "percent": 37.13527851458886
+            },
+            "average": 26.878868258178603
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 53,
+              "percent": 13.022113022113022
+            },
+            "factually_correct": {
+              "count": 137,
+              "percent": 33.66093366093366
+            },
+            "complete": {
+              "count": 97,
+              "percent": 23.832923832923832
+            },
+            "average": 23.505323505323503
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 200,
+              "percent": 36.29764065335753
+            },
+            "factually_correct": {
+              "count": 234,
+              "percent": 42.46823956442831
+            },
+            "complete": {
+              "count": 396,
+              "percent": 71.86932849364791
+            },
+            "average": 50.211736237144585
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 183,
+              "percent": 31.22866894197952
+            },
+            "factually_correct": {
+              "count": 225,
+              "percent": 38.39590443686007
+            },
+            "complete": {
+              "count": 413,
+              "percent": 70.4778156996587
+            },
+            "average": 46.70079635949943
+          }
+        }
+      }
+    },
+    "ministral3_3b": {
+      "base": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 1176,
+          "percent": 51.78335535006605
+        },
+        "factually_correct": {
+          "count": 1410,
+          "percent": 62.087186261558784
+        },
+        "complete": {
+          "count": 1622,
+          "percent": 71.42228093350947
+        },
+        "average": 61.764274181711436,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 226,
+              "percent": 64.57142857142857
+            },
+            "factually_correct": {
+              "count": 258,
+              "percent": 73.71428571428571
+            },
+            "complete": {
+              "count": 260,
+              "percent": 74.28571428571429
+            },
+            "average": 70.85714285714285
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 147,
+              "percent": 38.9920424403183
+            },
+            "factually_correct": {
+              "count": 191,
+              "percent": 50.6631299734748
+            },
+            "complete": {
+              "count": 241,
+              "percent": 63.92572944297082
+            },
+            "average": 51.19363395225465
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 143,
+              "percent": 35.13513513513514
+            },
+            "factually_correct": {
+              "count": 237,
+              "percent": 58.23095823095823
+            },
+            "complete": {
+              "count": 187,
+              "percent": 45.945945945945944
+            },
+            "average": 46.437346437346434
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 341,
+              "percent": 61.88747731397459
+            },
+            "factually_correct": {
+              "count": 381,
+              "percent": 69.1470054446461
+            },
+            "complete": {
+              "count": 428,
+              "percent": 77.67695099818512
+            },
+            "average": 69.57047791893528
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 319,
+              "percent": 54.436860068259385
+            },
+            "factually_correct": {
+              "count": 343,
+              "percent": 58.532423208191126
+            },
+            "complete": {
+              "count": 506,
+              "percent": 86.3481228668942
+            },
+            "average": 66.43913538111491
+          }
+        }
+      },
+      "visdom": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 28
+        },
+        "correct": {
+          "count": 1197,
+          "percent": 52.70805812417437
+        },
+        "factually_correct": {
+          "count": 1361,
+          "percent": 59.92954645530603
+        },
+        "complete": {
+          "count": 1703,
+          "percent": 74.98899163364156
+        },
+        "average": 62.54219873770732,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {
+              "empty_answer": 6
+            },
+            "correct": {
+              "count": 213,
+              "percent": 60.857142857142854
+            },
+            "factually_correct": {
+              "count": 245,
+              "percent": 70.0
+            },
+            "complete": {
+              "count": 268,
+              "percent": 76.57142857142857
+            },
+            "average": 69.14285714285715
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {
+              "empty_answer": 8
+            },
+            "correct": {
+              "count": 160,
+              "percent": 42.44031830238727
+            },
+            "factually_correct": {
+              "count": 193,
+              "percent": 51.19363395225464
+            },
+            "complete": {
+              "count": 251,
+              "percent": 66.57824933687003
+            },
+            "average": 53.40406719717064
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {
+              "empty_answer": 3
+            },
+            "correct": {
+              "count": 169,
+              "percent": 41.52334152334152
+            },
+            "factually_correct": {
+              "count": 207,
+              "percent": 50.85995085995086
+            },
+            "complete": {
+              "count": 231,
+              "percent": 56.75675675675676
+            },
+            "average": 49.713349713349714
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {
+              "empty_answer": 7
+            },
+            "correct": {
+              "count": 326,
+              "percent": 59.16515426497278
+            },
+            "factually_correct": {
+              "count": 370,
+              "percent": 67.15063520871144
+            },
+            "complete": {
+              "count": 438,
+              "percent": 79.49183303085299
+            },
+            "average": 68.60254083484574
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {
+              "empty_answer": 4
+            },
+            "correct": {
+              "count": 329,
+              "percent": 56.14334470989761
+            },
+            "factually_correct": {
+              "count": 346,
+              "percent": 59.044368600682596
+            },
+            "complete": {
+              "count": 515,
+              "percent": 87.8839590443686
+            },
+            "average": 67.69055745164961
+          }
+        }
+      },
+      "b116_visual": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 1214,
+          "percent": 53.45662703654778
+        },
+        "factually_correct": {
+          "count": 1375,
+          "percent": 60.54601497137825
+        },
+        "complete": {
+          "count": 1742,
+          "percent": 76.70629678555703
+        },
+        "average": 63.56964626449436,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 214,
+              "percent": 61.142857142857146
+            },
+            "factually_correct": {
+              "count": 243,
+              "percent": 69.42857142857143
+            },
+            "complete": {
+              "count": 270,
+              "percent": 77.14285714285714
+            },
+            "average": 69.23809523809524
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 161,
+              "percent": 42.705570291777185
+            },
+            "factually_correct": {
+              "count": 189,
+              "percent": 50.13262599469496
+            },
+            "complete": {
+              "count": 267,
+              "percent": 70.82228116710876
+            },
+            "average": 54.55349248452696
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 162,
+              "percent": 39.8034398034398
+            },
+            "factually_correct": {
+              "count": 215,
+              "percent": 52.825552825552826
+            },
+            "complete": {
+              "count": 233,
+              "percent": 57.24815724815725
+            },
+            "average": 49.959049959049956
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 339,
+              "percent": 61.524500907441016
+            },
+            "factually_correct": {
+              "count": 381,
+              "percent": 69.1470054446461
+            },
+            "complete": {
+              "count": 436,
+              "percent": 79.12885662431943
+            },
+            "average": 69.93345432546884
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 338,
+              "percent": 57.67918088737201
+            },
+            "factually_correct": {
+              "count": 347,
+              "percent": 59.215017064846414
+            },
+            "complete": {
+              "count": 536,
+              "percent": 91.46757679180887
+            },
+            "average": 69.45392491467577
+          }
+        }
+      },
+      "b116_text": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 1225,
+          "percent": 53.9409951563188
+        },
+        "factually_correct": {
+          "count": 1365,
+          "percent": 60.10568031704095
+        },
+        "complete": {
+          "count": 1782,
+          "percent": 78.46763540290621
+        },
+        "average": 64.17143695875532,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 217,
+              "percent": 62.0
+            },
+            "factually_correct": {
+              "count": 237,
+              "percent": 67.71428571428571
+            },
+            "complete": {
+              "count": 280,
+              "percent": 80.0
+            },
+            "average": 69.90476190476191
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 161,
+              "percent": 42.705570291777185
+            },
+            "factually_correct": {
+              "count": 190,
+              "percent": 50.39787798408488
+            },
+            "complete": {
+              "count": 272,
+              "percent": 72.14854111405836
+            },
+            "average": 55.08399646330681
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 169,
+              "percent": 41.52334152334152
+            },
+            "factually_correct": {
+              "count": 211,
+              "percent": 51.842751842751845
+            },
+            "complete": {
+              "count": 238,
+              "percent": 58.47665847665848
+            },
+            "average": 50.614250614250615
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 344,
+              "percent": 62.43194192377496
+            },
+            "factually_correct": {
+              "count": 386,
+              "percent": 70.05444646098003
+            },
+            "complete": {
+              "count": 450,
+              "percent": 81.66969147005445
+            },
+            "average": 71.38535995160315
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 334,
+              "percent": 56.996587030716725
+            },
+            "factually_correct": {
+              "count": 341,
+              "percent": 58.19112627986348
+            },
+            "complete": {
+              "count": 542,
+              "percent": 92.4914675767918
+            },
+            "average": 69.226393629124
+          }
+        }
+      }
+    },
+    "gemma3_4b": {
+      "base": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 498,
+          "percent": 21.928665785997357
+        },
+        "factually_correct": {
+          "count": 785,
+          "percent": 34.56627036547776
+        },
+        "complete": {
+          "count": 997,
+          "percent": 43.90136503742845
+        },
+        "average": 33.46543372963452,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 72,
+              "percent": 20.571428571428573
+            },
+            "factually_correct": {
+              "count": 126,
+              "percent": 36.0
+            },
+            "complete": {
+              "count": 135,
+              "percent": 38.57142857142857
+            },
+            "average": 31.71428571428571
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 44,
+              "percent": 11.671087533156498
+            },
+            "factually_correct": {
+              "count": 86,
+              "percent": 22.811671087533156
+            },
+            "complete": {
+              "count": 115,
+              "percent": 30.50397877984085
+            },
+            "average": 21.662245800176834
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 37,
+              "percent": 9.090909090909092
+            },
+            "factually_correct": {
+              "count": 150,
+              "percent": 36.85503685503686
+            },
+            "complete": {
+              "count": 57,
+              "percent": 14.004914004914005
+            },
+            "average": 19.983619983619985
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 214,
+              "percent": 38.83847549909256
+            },
+            "factually_correct": {
+              "count": 244,
+              "percent": 44.28312159709619
+            },
+            "complete": {
+              "count": 401,
+              "percent": 72.77676950998185
+            },
+            "average": 51.96612220205687
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 131,
+              "percent": 22.35494880546075
+            },
+            "factually_correct": {
+              "count": 179,
+              "percent": 30.546075085324233
+            },
+            "complete": {
+              "count": 289,
+              "percent": 49.31740614334471
+            },
+            "average": 34.07281001137657
+          }
+        }
+      },
+      "visdom": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 182
+        },
+        "correct": {
+          "count": 573,
+          "percent": 25.23117569352708
+        },
+        "factually_correct": {
+          "count": 770,
+          "percent": 33.90576838397182
+        },
+        "complete": {
+          "count": 1136,
+          "percent": 50.022016732716864
+        },
+        "average": 36.38632027007192,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {
+              "empty_answer": 67
+            },
+            "correct": {
+              "count": 92,
+              "percent": 26.285714285714285
+            },
+            "factually_correct": {
+              "count": 131,
+              "percent": 37.42857142857143
+            },
+            "complete": {
+              "count": 156,
+              "percent": 44.57142857142857
+            },
+            "average": 36.095238095238095
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {
+              "empty_answer": 31
+            },
+            "correct": {
+              "count": 46,
+              "percent": 12.20159151193634
+            },
+            "factually_correct": {
+              "count": 86,
+              "percent": 22.811671087533156
+            },
+            "complete": {
+              "count": 129,
+              "percent": 34.217506631299734
+            },
+            "average": 23.076923076923077
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {
+              "empty_answer": 15
+            },
+            "correct": {
+              "count": 55,
+              "percent": 13.513513513513514
+            },
+            "factually_correct": {
+              "count": 119,
+              "percent": 29.23832923832924
+            },
+            "complete": {
+              "count": 106,
+              "percent": 26.044226044226043
+            },
+            "average": 22.93202293202293
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {
+              "empty_answer": 40
+            },
+            "correct": {
+              "count": 220,
+              "percent": 39.92740471869328
+            },
+            "factually_correct": {
+              "count": 247,
+              "percent": 44.827586206896555
+            },
+            "complete": {
+              "count": 386,
+              "percent": 70.05444646098003
+            },
+            "average": 51.60314579552329
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {
+              "empty_answer": 29
+            },
+            "correct": {
+              "count": 160,
+              "percent": 27.303754266211605
+            },
+            "factually_correct": {
+              "count": 187,
+              "percent": 31.911262798634812
+            },
+            "complete": {
+              "count": 359,
+              "percent": 61.262798634812285
+            },
+            "average": 40.159271899886235
+          }
+        }
+      },
+      "b116_visual": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 510,
+          "percent": 22.457067371202115
+        },
+        "factually_correct": {
+          "count": 784,
+          "percent": 34.522236900044035
+        },
+        "complete": {
+          "count": 1050,
+          "percent": 46.23513870541612
+        },
+        "average": 34.40481432555409,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 70,
+              "percent": 20.0
+            },
+            "factually_correct": {
+              "count": 119,
+              "percent": 34.0
+            },
+            "complete": {
+              "count": 143,
+              "percent": 40.857142857142854
+            },
+            "average": 31.61904761904762
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 46,
+              "percent": 12.20159151193634
+            },
+            "factually_correct": {
+              "count": 88,
+              "percent": 23.342175066312997
+            },
+            "complete": {
+              "count": 122,
+              "percent": 32.36074270557029
+            },
+            "average": 22.634836427939874
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 37,
+              "percent": 9.090909090909092
+            },
+            "factually_correct": {
+              "count": 146,
+              "percent": 35.87223587223587
+            },
+            "complete": {
+              "count": 61,
+              "percent": 14.987714987714988
+            },
+            "average": 19.983619983619985
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 220,
+              "percent": 39.92740471869328
+            },
+            "factually_correct": {
+              "count": 247,
+              "percent": 44.827586206896555
+            },
+            "complete": {
+              "count": 413,
+              "percent": 74.9546279491833
+            },
+            "average": 53.236539624924376
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 137,
+              "percent": 23.378839590443686
+            },
+            "factually_correct": {
+              "count": 184,
+              "percent": 31.399317406143346
+            },
+            "complete": {
+              "count": 311,
+              "percent": 53.0716723549488
+            },
+            "average": 35.94994311717861
+          }
+        }
+      },
+      "b116_text": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 513,
+          "percent": 22.5891677675033
+        },
+        "factually_correct": {
+          "count": 758,
+          "percent": 33.37736679876706
+        },
+        "complete": {
+          "count": 1073,
+          "percent": 47.2479084103919
+        },
+        "average": 34.40481432555409,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 85,
+              "percent": 24.285714285714285
+            },
+            "factually_correct": {
+              "count": 125,
+              "percent": 35.714285714285715
+            },
+            "complete": {
+              "count": 156,
+              "percent": 44.57142857142857
+            },
+            "average": 34.857142857142854
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 40,
+              "percent": 10.610079575596817
+            },
+            "factually_correct": {
+              "count": 82,
+              "percent": 21.750663129973475
+            },
+            "complete": {
+              "count": 124,
+              "percent": 32.89124668435013
+            },
+            "average": 21.750663129973475
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 41,
+              "percent": 10.073710073710073
+            },
+            "factually_correct": {
+              "count": 133,
+              "percent": 32.67813267813268
+            },
+            "complete": {
+              "count": 71,
+              "percent": 17.444717444717444
+            },
+            "average": 20.065520065520065
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 215,
+              "percent": 39.01996370235935
+            },
+            "factually_correct": {
+              "count": 243,
+              "percent": 44.1016333938294
+            },
+            "complete": {
+              "count": 410,
+              "percent": 74.41016333938293
+            },
+            "average": 52.51058681185723
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 132,
+              "percent": 22.525597269624573
+            },
+            "factually_correct": {
+              "count": 175,
+              "percent": 29.86348122866894
+            },
+            "complete": {
+              "count": 312,
+              "percent": 53.24232081911263
+            },
+            "average": 35.21046643913538
+          }
+        }
+      }
+    },
+    "internvl35_4b": {
+      "base": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 83,
+          "percent": 3.65477763099956
+        },
+        "factually_correct": {
+          "count": 258,
+          "percent": 11.360634081902246
+        },
+        "complete": {
+          "count": 163,
+          "percent": 7.17745486569793
+        },
+        "average": 7.397622192866578,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 4,
+              "percent": 1.1428571428571428
+            },
+            "factually_correct": {
+              "count": 44,
+              "percent": 12.571428571428571
+            },
+            "complete": {
+              "count": 16,
+              "percent": 4.571428571428571
+            },
+            "average": 6.095238095238095
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 3,
+              "percent": 0.7957559681697612
+            },
+            "factually_correct": {
+              "count": 22,
+              "percent": 5.835543766578249
+            },
+            "complete": {
+              "count": 10,
+              "percent": 2.6525198938992043
+            },
+            "average": 3.094606542882405
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 1,
+              "percent": 0.2457002457002457
+            },
+            "factually_correct": {
+              "count": 12,
+              "percent": 2.9484029484029484
+            },
+            "complete": {
+              "count": 4,
+              "percent": 0.9828009828009828
+            },
+            "average": 1.3923013923013923
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 66,
+              "percent": 11.978221415607985
+            },
+            "factually_correct": {
+              "count": 130,
+              "percent": 23.593466424682397
+            },
+            "complete": {
+              "count": 96,
+              "percent": 17.422867513611614
+            },
+            "average": 17.664851784634
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 9,
+              "percent": 1.5358361774744027
+            },
+            "factually_correct": {
+              "count": 50,
+              "percent": 8.532423208191126
+            },
+            "complete": {
+              "count": 37,
+              "percent": 6.313993174061434
+            },
+            "average": 5.460750853242321
+          }
+        }
+      },
+      "visdom": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 1916
+        },
+        "correct": {
+          "count": 26,
+          "percent": 1.1448701012769704
+        },
+        "factually_correct": {
+          "count": 69,
+          "percent": 3.038309114927345
+        },
+        "complete": {
+          "count": 41,
+          "percent": 1.805372082782915
+        },
+        "average": 1.996183766329077,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {
+              "empty_answer": 305
+            },
+            "correct": {
+              "count": 0,
+              "percent": 0.0
+            },
+            "factually_correct": {
+              "count": 6,
+              "percent": 1.7142857142857142
+            },
+            "complete": {
+              "count": 0,
+              "percent": 0.0
+            },
+            "average": 0.5714285714285714
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {
+              "empty_answer": 344
+            },
+            "correct": {
+              "count": 1,
+              "percent": 0.26525198938992045
+            },
+            "factually_correct": {
+              "count": 6,
+              "percent": 1.5915119363395225
+            },
+            "complete": {
+              "count": 4,
+              "percent": 1.0610079575596818
+            },
+            "average": 0.9725906277630415
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {
+              "empty_answer": 332
+            },
+            "correct": {
+              "count": 7,
+              "percent": 1.71990171990172
+            },
+            "factually_correct": {
+              "count": 19,
+              "percent": 4.6683046683046685
+            },
+            "complete": {
+              "count": 9,
+              "percent": 2.211302211302211
+            },
+            "average": 2.8665028665028665
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {
+              "empty_answer": 428
+            },
+            "correct": {
+              "count": 8,
+              "percent": 1.4519056261343013
+            },
+            "factually_correct": {
+              "count": 17,
+              "percent": 3.0852994555353903
+            },
+            "complete": {
+              "count": 11,
+              "percent": 1.9963702359346642
+            },
+            "average": 2.177858439201452
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {
+              "empty_answer": 507
+            },
+            "correct": {
+              "count": 10,
+              "percent": 1.7064846416382253
+            },
+            "factually_correct": {
+              "count": 21,
+              "percent": 3.583617747440273
+            },
+            "complete": {
+              "count": 17,
+              "percent": 2.901023890784983
+            },
+            "average": 2.7303754266211606
+          }
+        }
+      },
+      "b116_visual": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 89,
+          "percent": 3.9189784236019376
+        },
+        "factually_correct": {
+          "count": 359,
+          "percent": 15.808014090708939
+        },
+        "complete": {
+          "count": 175,
+          "percent": 7.705856450902686
+        },
+        "average": 9.144282988404521,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 4,
+              "percent": 1.1428571428571428
+            },
+            "factually_correct": {
+              "count": 50,
+              "percent": 14.285714285714286
+            },
+            "complete": {
+              "count": 15,
+              "percent": 4.285714285714286
+            },
+            "average": 6.571428571428572
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 10,
+              "percent": 2.6525198938992043
+            },
+            "factually_correct": {
+              "count": 37,
+              "percent": 9.814323607427056
+            },
+            "complete": {
+              "count": 20,
+              "percent": 5.305039787798409
+            },
+            "average": 5.923961096374889
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 4,
+              "percent": 0.9828009828009828
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 8.845208845208845
+            },
+            "complete": {
+              "count": 7,
+              "percent": 1.71990171990172
+            },
+            "average": 3.8493038493038494
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 43,
+              "percent": 7.80399274047187
+            },
+            "factually_correct": {
+              "count": 128,
+              "percent": 23.23049001814882
+            },
+            "complete": {
+              "count": 71,
+              "percent": 12.885662431941924
+            },
+            "average": 14.640048396854205
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 28,
+              "percent": 4.778156996587031
+            },
+            "factually_correct": {
+              "count": 108,
+              "percent": 18.43003412969283
+            },
+            "complete": {
+              "count": 62,
+              "percent": 10.580204778156997
+            },
+            "average": 11.262798634812286
+          }
+        }
+      },
+      "b116_text": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 79,
+          "percent": 3.4786437692646413
+        },
+        "factually_correct": {
+          "count": 350,
+          "percent": 15.411712901805371
+        },
+        "complete": {
+          "count": 175,
+          "percent": 7.705856450902686
+        },
+        "average": 8.8654043739909,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 3,
+              "percent": 0.8571428571428571
+            },
+            "factually_correct": {
+              "count": 42,
+              "percent": 12.0
+            },
+            "complete": {
+              "count": 16,
+              "percent": 4.571428571428571
+            },
+            "average": 5.80952380952381
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 9,
+              "percent": 2.387267904509284
+            },
+            "factually_correct": {
+              "count": 36,
+              "percent": 9.549071618037136
+            },
+            "complete": {
+              "count": 18,
+              "percent": 4.774535809018568
+            },
+            "average": 5.570291777188328
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 0,
+              "percent": 0.0
+            },
+            "factually_correct": {
+              "count": 37,
+              "percent": 9.090909090909092
+            },
+            "complete": {
+              "count": 2,
+              "percent": 0.4914004914004914
+            },
+            "average": 3.194103194103194
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 37,
+              "percent": 6.715063520871143
+            },
+            "factually_correct": {
+              "count": 124,
+              "percent": 22.504537205081668
+            },
+            "complete": {
+              "count": 64,
+              "percent": 11.61524500907441
+            },
+            "average": 13.611615245009075
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 30,
+              "percent": 5.1194539249146755
+            },
+            "factually_correct": {
+              "count": 111,
+              "percent": 18.9419795221843
+            },
+            "complete": {
+              "count": 75,
+              "percent": 12.79863481228669
+            },
+            "average": 12.286689419795223
+          }
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "base": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 673,
+          "percent": 29.634522236900043
+        },
+        "factually_correct": {
+          "count": 1119,
+          "percent": 49.27344782034346
+        },
+        "complete": {
+          "count": 1118,
+          "percent": 49.22941435490973
+        },
+        "average": 42.71246147071775,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 124,
+              "percent": 35.42857142857143
+            },
+            "factually_correct": {
+              "count": 167,
+              "percent": 47.714285714285715
+            },
+            "complete": {
+              "count": 186,
+              "percent": 53.142857142857146
+            },
+            "average": 45.42857142857142
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 75,
+              "percent": 19.893899204244033
+            },
+            "factually_correct": {
+              "count": 122,
+              "percent": 32.36074270557029
+            },
+            "complete": {
+              "count": 180,
+              "percent": 47.745358090185675
+            },
+            "average": 33.333333333333336
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 43,
+              "percent": 10.565110565110565
+            },
+            "factually_correct": {
+              "count": 210,
+              "percent": 51.597051597051596
+            },
+            "complete": {
+              "count": 60,
+              "percent": 14.742014742014742
+            },
+            "average": 25.634725634725637
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 274,
+              "percent": 49.72776769509982
+            },
+            "factually_correct": {
+              "count": 346,
+              "percent": 62.79491833030853
+            },
+            "complete": {
+              "count": 388,
+              "percent": 70.41742286751361
+            },
+            "average": 60.98003629764065
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 157,
+              "percent": 26.791808873720136
+            },
+            "factually_correct": {
+              "count": 274,
+              "percent": 46.75767918088737
+            },
+            "complete": {
+              "count": 304,
+              "percent": 51.877133105802045
+            },
+            "average": 41.80887372013652
+          }
+        }
+      },
+      "visdom": {
+        "n": 2271,
+        "validation_overrides": {
+          "empty_answer": 30
+        },
+        "correct": {
+          "count": 1144,
+          "percent": 50.3742844561867
+        },
+        "factually_correct": {
+          "count": 1500,
+          "percent": 66.05019815059445
+        },
+        "complete": {
+          "count": 1453,
+          "percent": 63.98062527520916
+        },
+        "average": 60.13503596066344,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {
+              "empty_answer": 4
+            },
+            "correct": {
+              "count": 213,
+              "percent": 60.857142857142854
+            },
+            "factually_correct": {
+              "count": 254,
+              "percent": 72.57142857142857
+            },
+            "complete": {
+              "count": 252,
+              "percent": 72.0
+            },
+            "average": 68.47619047619047
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {
+              "empty_answer": 7
+            },
+            "correct": {
+              "count": 110,
+              "percent": 29.177718832891248
+            },
+            "factually_correct": {
+              "count": 201,
+              "percent": 53.315649867374006
+            },
+            "complete": {
+              "count": 180,
+              "percent": 47.745358090185675
+            },
+            "average": 43.41290893015031
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 147,
+              "percent": 36.11793611793612
+            },
+            "factually_correct": {
+              "count": 281,
+              "percent": 69.04176904176904
+            },
+            "complete": {
+              "count": 160,
+              "percent": 39.31203931203931
+            },
+            "average": 48.157248157248155
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {
+              "empty_answer": 12
+            },
+            "correct": {
+              "count": 347,
+              "percent": 62.976406533575314
+            },
+            "factually_correct": {
+              "count": 393,
+              "percent": 71.32486388384756
+            },
+            "complete": {
+              "count": 419,
+              "percent": 76.04355716878403
+            },
+            "average": 70.11494252873564
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {
+              "empty_answer": 7
+            },
+            "correct": {
+              "count": 327,
+              "percent": 55.80204778156997
+            },
+            "factually_correct": {
+              "count": 371,
+              "percent": 63.310580204778155
+            },
+            "complete": {
+              "count": 442,
+              "percent": 75.42662116040955
+            },
+            "average": 64.84641638225256
+          }
+        }
+      },
+      "b116_visual": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 708,
+          "percent": 31.175693527080583
+        },
+        "factually_correct": {
+          "count": 1176,
+          "percent": 51.78335535006605
+        },
+        "complete": {
+          "count": 1136,
+          "percent": 50.022016732716864
+        },
+        "average": 44.3270218699545,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 126,
+              "percent": 36.0
+            },
+            "factually_correct": {
+              "count": 178,
+              "percent": 50.857142857142854
+            },
+            "complete": {
+              "count": 192,
+              "percent": 54.857142857142854
+            },
+            "average": 47.23809523809524
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 76,
+              "percent": 20.159151193633953
+            },
+            "factually_correct": {
+              "count": 134,
+              "percent": 35.54376657824934
+            },
+            "complete": {
+              "count": 167,
+              "percent": 44.29708222811671
+            },
+            "average": 33.333333333333336
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 54,
+              "percent": 13.267813267813267
+            },
+            "factually_correct": {
+              "count": 230,
+              "percent": 56.51105651105651
+            },
+            "complete": {
+              "count": 76,
+              "percent": 18.673218673218674
+            },
+            "average": 29.48402948402948
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 267,
+              "percent": 48.457350272232304
+            },
+            "factually_correct": {
+              "count": 335,
+              "percent": 60.798548094373864
+            },
+            "complete": {
+              "count": 372,
+              "percent": 67.51361161524501
+            },
+            "average": 58.92316999395039
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 185,
+              "percent": 31.56996587030717
+            },
+            "factually_correct": {
+              "count": 299,
+              "percent": 51.02389078498293
+            },
+            "complete": {
+              "count": 329,
+              "percent": 56.14334470989761
+            },
+            "average": 46.2457337883959
+          }
+        }
+      },
+      "b116_text": {
+        "n": 2271,
+        "validation_overrides": {},
+        "correct": {
+          "count": 910,
+          "percent": 40.07045354469397
+        },
+        "factually_correct": {
+          "count": 1299,
+          "percent": 57.199471598414796
+        },
+        "complete": {
+          "count": 1351,
+          "percent": 59.48921180096874
+        },
+        "average": 52.25304564802584,
+        "by_dataset": {
+          "feta_tab": {
+            "n": 350,
+            "validation_overrides": {},
+            "correct": {
+              "count": 194,
+              "percent": 55.42857142857143
+            },
+            "factually_correct": {
+              "count": 235,
+              "percent": 67.14285714285714
+            },
+            "complete": {
+              "count": 238,
+              "percent": 68.0
+            },
+            "average": 63.52380952380952
+          },
+          "paper_tab": {
+            "n": 377,
+            "validation_overrides": {},
+            "correct": {
+              "count": 103,
+              "percent": 27.320954907161802
+            },
+            "factually_correct": {
+              "count": 150,
+              "percent": 39.787798408488065
+            },
+            "complete": {
+              "count": 209,
+              "percent": 55.43766578249337
+            },
+            "average": 40.84880636604775
+          },
+          "scigraphqa": {
+            "n": 407,
+            "validation_overrides": {},
+            "correct": {
+              "count": 79,
+              "percent": 19.41031941031941
+            },
+            "factually_correct": {
+              "count": 241,
+              "percent": 59.21375921375921
+            },
+            "complete": {
+              "count": 105,
+              "percent": 25.798525798525798
+            },
+            "average": 34.80753480753481
+          },
+          "slidevqa": {
+            "n": 551,
+            "validation_overrides": {},
+            "correct": {
+              "count": 283,
+              "percent": 51.36116152450091
+            },
+            "factually_correct": {
+              "count": 338,
+              "percent": 61.34301270417423
+            },
+            "complete": {
+              "count": 401,
+              "percent": 72.77676950998185
+            },
+            "average": 61.82698124621899
+          },
+          "spiqa": {
+            "n": 586,
+            "validation_overrides": {},
+            "correct": {
+              "count": 251,
+              "percent": 42.83276450511946
+            },
+            "factually_correct": {
+              "count": 335,
+              "percent": 57.16723549488054
+            },
+            "complete": {
+              "count": 398,
+              "percent": 67.91808873720136
+            },
+            "average": 55.97269624573378
+          }
+        }
+      }
+    }
+  }
+}

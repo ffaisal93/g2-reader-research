@@ -1,0 +1,13 @@
+{
+  "phase": "confirmation_complete",
+  "success_demonstrated": false,
+  "time": 1793432141.9563231,
+  "primary_point_targets": false,
+  "paired_quality_target": false,
+  "dominating_cheap_controls": {
+    "q3": [],
+    "q35": [],
+    "gemma4_e4b": []
+  },
+  "population_noninferiority_proven": false
+}

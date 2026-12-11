@@ -1,0 +1,17 @@
+{
+  "files": {
+    "systems/b271_cached_refinement_gain_gate/train.py": "a8e497a66aa08dda570445b99ef774c26b9d44d4e8f13ee58726c4c16b2846e6",
+    "systems/b271_cached_refinement_gain_gate/data.py": "43963508184273469e16606cee5d5f227dacb049009a195e5182dcda4a72118b",
+    "systems/b271_cached_refinement_gain_gate/core.py": "8043315aa63ae550ad3640e380fbcf55cb2cefe98a1abfa8fea3ba3ea7381ee0",
+    "systems/b271_cached_refinement_gain_gate/evaluate.py": "aa1111c406fb3dc1a8255fd3817b29676b2d34bb5338fa80327bb29353b37452",
+    "experiments/b271_cached_refinement_gain_gate/data/q3.jsonl": "ee1e3b9e7f34d7ae5da8e50f4bb37ca1d33fc0e39f1f5bdf7b996f6bf35678b0",
+    "experiments/b271_cached_refinement_gain_gate/data/q35.jsonl": "579c15ddda65e7a58fe6a1553e7143a5f61dbde6d98d0c4ea7834442fbac5180",
+    "systems/b268_dual_verified_cached_solver/train.py": "019fd6930d51fbbc57800018d39f05111df3c5b5d1d1a2d113dd27f8d5ea2c79",
+    "systems/b262_cached_visual_selector/smoke.py": "231285ad8f68047d45d55d8c76020a230b6441671007e52d638dd1a9d52fb008"
+  },
+  "training": "One epoch512 FIT questions, rank8 alpha16 all language Linear modules, lr5e-5, empirical inverse class weights, seed271.",
+  "unchanged_native_solver": true,
+  "no_new_answer_generation": true,
+  "no_eval_records_in_weight_updates": true,
+  "source_aware_Pareto_labels": true
+}

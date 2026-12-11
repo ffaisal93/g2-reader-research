@@ -1,0 +1,20 @@
+{
+  "unix": 1793573318.9402912,
+  "old_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+    "systems/b324_clean_global_options/run.py": "165ecf73bc0c80ef07db862cb89de8c7af45861f5c3a07fc2e6463e364e865fc",
+    "systems/b324_clean_global_options/primary.py": "b840e53d6746c34c7dc4a48d014c067a6887cd960c68b634f2e66a01c49dae83",
+    "systems/b324_clean_global_options/workflow.py": "f10c66b17c6a7afc6998b3a097d2dc4772721fac77af885ec78754568c026fa8",
+    "systems/b324_clean_global_options/features.py": "835b3eada674a3f9118f9867369c5cd60f86378342e610280c3626ca225479f3"
+  },
+  "new_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+    "systems/b324_clean_global_options/run.py": "165ecf73bc0c80ef07db862cb89de8c7af45861f5c3a07fc2e6463e364e865fc",
+    "systems/b324_clean_global_options/primary.py": "276c23eac49b2cb7d29016dbcc2a5689c04ebe51f94a407f5c4934daf4d97ea7",
+    "systems/b324_clean_global_options/workflow.py": "b37cfd726de7390c734ec3803b72e11b4337f1097b2c94bfc8029cd313b22e02",
+    "systems/b324_clean_global_options/features.py": "835b3eada674a3f9118f9867369c5cd60f86378342e610280c3626ca225479f3"
+  },
+  "scheduling_and_deadline_only": true,
+  "model_weights_prompts_token_limits_grading_rubric_unchanged": true,
+  "reason": "Do not hold GPU allocations waiting for the coordinator lock. Stop grader batches early enough for server shutdown and metadata handoff."
+}

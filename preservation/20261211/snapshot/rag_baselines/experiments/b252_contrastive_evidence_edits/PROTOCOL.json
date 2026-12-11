@@ -1,0 +1,10 @@
+{
+  "training_only": true,
+  "seeds": 64,
+  "per_family_per_stratum": 16,
+  "selection": "Fixed hash among FIT drafts graded correct/factual/complete. No CAL or confirmation rows.",
+  "hypothesis": "Minimal within-question correct/incorrect draft pairs prevent a critic from relying only on question difficulty or model-family priors; train actual evidence binding instead.",
+  "generation": "Offline27B with actual images/text; deterministic single-span editing; second offline support check. No gold references online.",
+  "labels": "Auxiliary adequacy only. Do not label whether the real fallback repairs a corruption without running and grading that fallback.",
+  "not_yet_used_for_student_training": true
+}

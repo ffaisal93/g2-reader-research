@@ -1,0 +1,14 @@
+{
+  "created_unix": 1793493259.5366757,
+  "hypothesis": "SEARCH role should emit an evidence request rather than instructions about rephrasing. Test explicit output-only instruction, without changing160token cap or downstream LOCATE/GROUND/SOLVE.",
+  "training_only": true,
+  "questions_each": 32,
+  "confirmation_used": false,
+  "online_teacher": false,
+  "triggering_development_observation": {
+    "q35_search_cap_hits": 106,
+    "q3_search_cap_hits": 0,
+    "development_questions_each": 128
+  },
+  "other_prompts_images_chunks_and_caps_unchanged": true
+}

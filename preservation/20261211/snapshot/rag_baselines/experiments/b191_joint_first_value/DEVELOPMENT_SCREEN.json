@@ -1,0 +1,170 @@
+{
+  "models": {
+    "q3": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "fit_group_cv_mse": 0.22565731023745875
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.23267201735298718
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.2290429958942893
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.22565731023745875
+        },
+        {
+          "kind": "support",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.2923143843323879
+        },
+        {
+          "kind": "support",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.25549873830409014
+        },
+        {
+          "kind": "support",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.2342455076177147
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.36668466461855137
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.2767219610671741
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.24702862753752952
+        }
+      ],
+      "calibration_continue_cases": 22,
+      "threshold": 0.06068520691235446,
+      "joint_quality_percent": [
+        23.4375,
+        38.28125,
+        42.1875
+      ],
+      "full_quality_percent": [
+        18.75,
+        32.03125,
+        35.15625
+      ],
+      "adaptive_quality_percent": [
+        24.21875,
+        39.0625,
+        42.1875
+      ],
+      "delta_vs_joint_counts": [
+        1,
+        1,
+        0
+      ],
+      "forecast_gpu_saving_vs_full_percent": 66.07101893004548,
+      "forecast_latency_saving_vs_full_percent": 55.87100556316924,
+      "actual_serving_not_done": true,
+      "calibration_feasible": true,
+      "constant_joint_control_must_be_reported": true,
+      "confirmation_records_used": false
+    },
+    "q35": {
+      "configuration": {
+        "kind": "uncertainty",
+        "alpha": 100.0,
+        "fit_group_cv_mse": 0.26343101728457347
+      },
+      "trials": [
+        {
+          "kind": "uncertainty",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.27790400533972986
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.2695937852674415
+        },
+        {
+          "kind": "uncertainty",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.26343101728457347
+        },
+        {
+          "kind": "support",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.30431308896743564
+        },
+        {
+          "kind": "support",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.28982618636118995
+        },
+        {
+          "kind": "support",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.2719272450945471
+        },
+        {
+          "kind": "state",
+          "alpha": 1.0,
+          "fit_group_cv_mse": 0.33938590432487376
+        },
+        {
+          "kind": "state",
+          "alpha": 10.0,
+          "fit_group_cv_mse": 0.30064759758084264
+        },
+        {
+          "kind": "state",
+          "alpha": 100.0,
+          "fit_group_cv_mse": 0.2745924924879836
+        }
+      ],
+      "calibration_continue_cases": 1,
+      "threshold": 0.2337867284395702,
+      "joint_quality_percent": [
+        29.6875,
+        42.96875,
+        42.96875
+      ],
+      "full_quality_percent": [
+        21.09375,
+        34.375,
+        39.0625
+      ],
+      "adaptive_quality_percent": [
+        30.46875,
+        43.75,
+        43.75
+      ],
+      "delta_vs_joint_counts": [
+        1,
+        1,
+        1
+      ],
+      "forecast_gpu_saving_vs_full_percent": 66.46873298292005,
+      "forecast_latency_saving_vs_full_percent": 49.95532210427569,
+      "actual_serving_not_done": true,
+      "calibration_feasible": true,
+      "constant_joint_control_must_be_reported": true,
+      "confirmation_records_used": false
+    }
+  },
+  "verified_cost_quality_success": false,
+  "confirmation_outcomes_used": false
+}

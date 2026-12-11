@@ -1,0 +1,19 @@
+{
+  "fit_only": true,
+  "id": "ne2_b7ae7676997f2c25fc6d274d",
+  "question": "How do they select answer candidates for their QA task?",
+  "reference": "AMS method.",
+  "candidate": "Answer candidates (distractors) are selected from ConceptNet by searching for triples that share the same unmasked concept (either concept1 or concept2) and the same relation as the correct answer. The search uses a wildcard character (*) to match any word or phrase. For each question, four distractors and one correct answer are reserved; if fewer than four distractors exist, the question is discarded, and if more exist, four are randomly selected.",
+  "original_primary": {
+    "correct": false,
+    "factually_correct": false,
+    "complete": false,
+    "rationale": "Candidate describes ConceptNet method, not the referenced AMS method."
+  },
+  "source_chunk_id": "all::1908.06725::chunk-6",
+  "source_excerpt": "--- Page 4 ---\nwords or phrases in ConceptNet as the distractors.\nIn our work, in order to generate more confusing\ndistractors than the random selection approach, we\nselect distractors sharing the same other unmasked\nconcept, i.e., concept 2or concept 1, and the same\nrelation with the correct answer. That is, we search\n(\u0003, relation, concept 2) or (concept 1, relation,\u0003) in\nConceptNet to select distractors, where\u0003is a wild-\ncard character that can match any word or phrase.\nFor each question, we reserve four distractors and\none correct answer. If there are fewer than four\ndistractors, we discard this question. If there are\nmore than four distractors, we randomly select four\ndistractors from them. After applying the AMS\nmethod, we create 16,324,846 multi-choice QA\nsamples and denote this dataset DAMS .\n3.3 Pre-training BERT CS\nWe explore a multi-choice QA task for pre-training\nthe English BERT base and large models on DAMS .\nThe resulting models are denoted BERT CSbase\nand BERT CSlarge, respectively. We then evalu-\nate the performance of \ufb01ne-tuning the BERT CS\nmodels on several NLP task",
+  "source_pdf": "experiments/b156_native_source_clean_policy/pdf/1908.06725.pdf",
+  "manual_assessment": "The candidate describes the SELECT component of the paper's align/mask/select (AMS) method accurately, including same unmasked concept/relation, wildcard search, and four-distractor rule. The retrieved chunk itself explicitly identifies this as AMS. The primary rationale that it is a different ConceptNet method is incorrect; its factual-false verdict is a verified false negative. This is a TRAIN-only diagnostic, not a benchmark error-rate estimate.",
+  "primary_labels_not_modified": true,
+  "not_a_policy_quality_gain": true
+}

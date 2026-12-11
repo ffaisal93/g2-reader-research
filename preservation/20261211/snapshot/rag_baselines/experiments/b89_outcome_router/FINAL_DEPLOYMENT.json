@@ -1,0 +1,192 @@
+{
+  "input_at_route_time": "question text only",
+  "qwen3": {
+    "policy": "(B88 derived taxonomy signal OR B89 grouped-CV outcome signal) AND B82 output guard",
+    "artifacts": {
+      "taxonomy_models": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b88_taxonomy_router/results/qwen3/models",
+      "outcome_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b89_outcome_router/results/qwen3_router_cv.joblib"
+    },
+    "evaluation": {
+      "full1514": {
+        "records": 1514,
+        "routed_b82": 210,
+        "strict_correct": 680,
+        "factually_correct": 806,
+        "complete": 1097,
+        "rates": {
+          "strict": 0.44914134742404227,
+          "factual": 0.5323645970937912,
+          "complete": 0.7245706737120211
+        },
+        "selected_deltas": {
+          "correct": {
+            "gain": 29,
+            "tie": 165,
+            "loss": 16
+          },
+          "factually_correct": {
+            "tie": 158,
+            "gain": 30,
+            "loss": 22
+          },
+          "complete": {
+            "gain": 15,
+            "tie": 185,
+            "loss": 10
+          }
+        }
+      },
+      "development150": {
+        "records": 150,
+        "routed_b82": 19,
+        "strict_correct": 62,
+        "factually_correct": 79,
+        "complete": 98,
+        "rates": {
+          "strict": 0.41333333333333333,
+          "factual": 0.5266666666666666,
+          "complete": 0.6533333333333333
+        },
+        "selected_deltas": {
+          "correct": {
+            "tie": 15,
+            "gain": 2,
+            "loss": 2
+          },
+          "factually_correct": {
+            "tie": 15,
+            "gain": 2,
+            "loss": 2
+          },
+          "complete": {
+            "tie": 19
+          }
+        }
+      },
+      "heldout1364": {
+        "records": 1364,
+        "routed_b82": 191,
+        "strict_correct": 618,
+        "factually_correct": 727,
+        "complete": 999,
+        "rates": {
+          "strict": 0.4530791788856305,
+          "factual": 0.532991202346041,
+          "complete": 0.7324046920821115
+        },
+        "selected_deltas": {
+          "correct": {
+            "gain": 27,
+            "tie": 150,
+            "loss": 14
+          },
+          "factually_correct": {
+            "tie": 143,
+            "gain": 28,
+            "loss": 20
+          },
+          "complete": {
+            "gain": 15,
+            "tie": 166,
+            "loss": 10
+          }
+        }
+      }
+    }
+  },
+  "qwen35": {
+    "policy": "B89 training-selected outcome score threshold AND B82 output guard",
+    "artifacts": {
+      "outcome_model": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b89_outcome_router/results/qwen35_router.joblib"
+    },
+    "evaluation": {
+      "full1514": {
+        "records": 1514,
+        "routed_b82": 1185,
+        "strict_correct": 762,
+        "factually_correct": 878,
+        "complete": 1124,
+        "rates": {
+          "strict": 0.5033025099075297,
+          "factual": 0.5799207397622193,
+          "complete": 0.7424042272126816
+        },
+        "selected_deltas": {
+          "correct": {
+            "tie": 903,
+            "gain": 171,
+            "loss": 111
+          },
+          "factually_correct": {
+            "tie": 870,
+            "loss": 115,
+            "gain": 200
+          },
+          "complete": {
+            "tie": 960,
+            "loss": 114,
+            "gain": 111
+          }
+        }
+      },
+      "development150": {
+        "records": 150,
+        "routed_b82": 114,
+        "strict_correct": 72,
+        "factually_correct": 84,
+        "complete": 113,
+        "rates": {
+          "strict": 0.48,
+          "factual": 0.56,
+          "complete": 0.7533333333333333
+        },
+        "selected_deltas": {
+          "correct": {
+            "tie": 88,
+            "gain": 15,
+            "loss": 11
+          },
+          "factually_correct": {
+            "tie": 85,
+            "gain": 18,
+            "loss": 11
+          },
+          "complete": {
+            "gain": 11,
+            "tie": 91,
+            "loss": 12
+          }
+        }
+      },
+      "heldout1364": {
+        "records": 1364,
+        "routed_b82": 1071,
+        "strict_correct": 690,
+        "factually_correct": 794,
+        "complete": 1011,
+        "rates": {
+          "strict": 0.5058651026392962,
+          "factual": 0.5821114369501467,
+          "complete": 0.7412023460410557
+        },
+        "selected_deltas": {
+          "correct": {
+            "tie": 815,
+            "gain": 156,
+            "loss": 100
+          },
+          "factually_correct": {
+            "tie": 785,
+            "loss": 104,
+            "gain": 182
+          },
+          "complete": {
+            "tie": 869,
+            "loss": 102,
+            "gain": 100
+          }
+        }
+      }
+    }
+  }
+}

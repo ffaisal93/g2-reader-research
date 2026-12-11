@@ -1,0 +1,43 @@
+{
+  "fit_domains": {
+    "fetaqa": 39,
+    "qasper": 29,
+    "scigraphqa": 40,
+    "spiqa": 40,
+    "slidevqa": 124,
+    "spiqa_table_binding": 112
+  },
+  "calibration_domains": {
+    "fetaqa": 20,
+    "qasper": 18,
+    "scigraphqa": 20,
+    "spiqa": 20,
+    "slidevqa": 8
+  },
+  "development_only_label_counts": {
+    "q3": {
+      "fit_identical": 131,
+      "fit_first_harms_any": 56,
+      "fit_first_safe": 197,
+      "calibration_identical": 33,
+      "calibration_first_safe": 45,
+      "calibration_first_harms_any": 8
+    },
+    "q35": {
+      "fit_first_safe": 296,
+      "fit_first_harms_any": 45,
+      "fit_identical": 43,
+      "calibration_first_safe": 61,
+      "calibration_first_harms_any": 11,
+      "calibration_identical": 14
+    },
+    "gemma4_e4b": {
+      "fit_identical": 95,
+      "fit_first_safe": 184,
+      "fit_first_harms_any": 105,
+      "calibration_first_harms_any": 23,
+      "calibration_first_safe": 54,
+      "calibration_identical": 9
+    }
+  }
+}

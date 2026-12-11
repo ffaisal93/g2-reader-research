@@ -1,0 +1,95 @@
+{
+  "jobs": [
+    "5815539"
+  ],
+  "expanded_active_at_submission": 4,
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "dependency": "afterany:5815475_0:5815475_1:5815475_2:5815475_3",
+  "reason": "Reshard remaining exact-UID source requests only after all previous source workers exit; no concurrent duplicate annotation.",
+  "no_automatic_fitting": true,
+  "counts": {
+    "0": {
+      "done": 39,
+      "expected": 39
+    },
+    "1": {
+      "done": 54,
+      "expected": 54
+    },
+    "2": {
+      "done": 33,
+      "expected": 33
+    },
+    "3": {
+      "done": 42,
+      "expected": 42
+    },
+    "4": {
+      "done": 68,
+      "expected": 68
+    },
+    "5": {
+      "done": 39,
+      "expected": 39
+    },
+    "6": {
+      "done": 45,
+      "expected": 45
+    },
+    "7": {
+      "done": 48,
+      "expected": 48
+    },
+    "8": {
+      "done": 39,
+      "expected": 39
+    },
+    "9": {
+      "done": 48,
+      "expected": 48
+    },
+    "10": {
+      "done": 39,
+      "expected": 39
+    },
+    "11": {
+      "done": 36,
+      "expected": 36
+    },
+    "12": {
+      "done": 27,
+      "expected": 27
+    },
+    "13": {
+      "done": 51,
+      "expected": 51
+    },
+    "14": {
+      "done": 54,
+      "expected": 54
+    },
+    "15": {
+      "done": 42,
+      "expected": 42
+    }
+  },
+  "all_attempted": true,
+  "invalid_unknown_not_negative": true
+}

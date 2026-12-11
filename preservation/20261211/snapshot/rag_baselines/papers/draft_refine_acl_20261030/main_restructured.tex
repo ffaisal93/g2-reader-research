@@ -1,0 +1,724 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\method}{\textsc{Draft-Refine}}
+\newcommand{\drv}{\textsc{DR-V}}
+\newcommand{\drvt}{\textsc{DR-VT}}
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+\usepackage{xcolor}
+\newcommand{\zffcomment}[1]{{\color{red}\bfseries[Comment: #1]}}
+% \title{A Study on Better Utilization of Small-Model Strengths for Document Question Answering...a }
+\title{Towards a methodology on overcoming the weakness of small multimodal models in Document Question Answering}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\begin{abstract}
+\zffcomment{motivate from bigger motivation-big model, capability but cost and security issue. higher level staff...need the definition of planning...for small models what are naive ways to do it. but then how to expand. given the feel about the overall improvement (score and time, number of calls). ---what's the genearl expansion to generalize across domains}
+
+
+\zffcomment{e4 is the insight---point out this thing: articulate what is the methodol}
+\zffcomment{e2-plannign is not secondary,---problem: with diff modality, diff capabiloity--so we introuce a recipie/policy}
+Organizations handling sensitive documents can deploy retrieval-augmented generation (RAG) with small multimodal models to keep document content local. Questions requiring evidence across locations or modalities may benefit from planning, but intermediate errors can replace a correct direct answer with an incorrect response. Prompt sensitivity and differences in how models use text and images further limit a fixed answering procedure. We investigate when planning helps and how answering should adapt to each model’s strengths. We evaluate three existing document QA approaches in this setting: direct answering, modality fusion and a constrained adaptation of graph-guided planning. We then propose a procedure that preserves a direct draft while collecting evidence to guide revision. We extend this procedure with learned source checking and model-specific answer-route selection to make it work more consistently across models. Our best approach improves average judged answer quality over the modality-fusion baseline by 1.79–5.78 percentage points across three small multimodal models on VisDoMBench. These findings support evaluating planning within the complete answering procedure and adapting it to small-model capabilities for practical local deployment.
+%Separate fine-tuning experiments show that better direct answering does not necessarily improve the full pipeline.
+
+\end{abstract}
+
+
+
+
+\section{Introduction}
+
+Organizations handling sensitive documents need question-answering systems that can run within their own computing environments. Some require air-gapped operation, with no connection to external networks. Local deployment allows document content to be processed without sending it to an external service~\citep{kulmatycski2025eicassistant}. Small multimodal models, which can read both text and images, offer a practical option when local memory and computing resources are limited~\citep{bai2025qwen3vl}. However, using a smaller model does not by itself make the complete answering procedure efficient or reliable. The steps assigned to that model also matter.
+
+In document question answering, retrieval-augmented generation (RAG) first selects relevant material from the document collection and supplies it to a model to generate an answer~\citep{lewis2020rag}. The form of this evidence matters. Scientific papers and technical reports contain facts in text, tables, charts and figures, and converting everything to text can lose visual relationships. Systems can therefore retrieve page images alongside extracted text to retain information such as chart labels and table structure~\citep{faysse2025colpali}. Our focus is what happens after retrieval: how should a small model use the supplied evidence to produce a correct and complete answer?
+
+The simplest procedure is \emph{direct answering}, where one model call receives the question and retrieved text, page images or both. An existing system for answering questions across visually rich documents, VisDoM, uses separate text-based and image-based answering processes. It then combines their responses into a final answer, a step called modality fusion~\citep{suri-etal-2025-visdom}. A further option is \emph{planning}, which divides answering into narrower tasks performed through separate model calls. For example, one call can select relevant pages, another can extract facts and a final call can assemble the answer. G$^2$-Reader, a graph-based document QA system, organizes this process using two graph data structures: a Content Graph that links document elements and a Planning Graph that connects smaller questions and their dependencies~\citep{du2026g2reader}.
+
+Choosing among these procedures requires understanding where small models need help and where additional steps may introduce errors. We examine three connected challenges. First, direct answering can be incomplete even when the supplied evidence contains the required facts. Prior work shows that a language model can answer individual questions correctly yet fail to combine those facts into an overall answer~\citep{press2023compositionality}. Second, additional steps can introduce errors as well as improvements. An incorrect evidence note can affect later reasoning, and a revision may replace a correct answer with an incorrect one~\citep{shridhar-etal-2024-art}. Sensitivity to instruction formatting adds further uncertainty~\citep{sclar2024formatting}. Third, models differ in their ability to interpret images and reason about their contents~\citep{liu2023mmbench}. A procedure that emphasizes image-derived answers may therefore suit a different model from one that relies more on extracted text. These observations motivate testing the complete procedure for each generator rather than assuming that more planning will help.
+
+Previous work addresses strategy selection and revision. Adaptive-RAG selects answering strategies according to question complexity~\citep{jeong-etal-2024-adaptive}, while ART decides when to refine and compares original and revised answers~\citep{shridhar-etal-2024-art}. Our focus is how these decisions should account for retrieved text and images and for the generator's measured performance. This matters for local deployment because repeatedly invoking a small model can still make answering slow. Additional steps must justify their time through better answers, and the deployed procedure must work without sending documents to a stronger external model.
+
+We therefore introduce a new RAG answering procedure, \texttt{Draft-Refine}, which keeps an initial answer available while planned evidence collection supplies facts for correction and completion. We then make refinement selective through a trained answer checker and learn model-specific rules for selecting among available answering procedures. The checker uses the supplied documents to assess candidate answers, while the route policy learns from how well each generator performs and how long each procedure takes. A locally run stronger model assesses training answers before deployment; it is not required during answering. This progression connects three decisions: how to improve an answer, whether further refinement is needed and which procedure suits the generator's observed strengths.
+
+Our contributions are:
+\begin{enumerate}
+\item We introduce Draft-Refine, which combines an initial answer with planned evidence collection and guided revision. Its revision instruction asks the model to correct errors and complete missing parts while preserving supported information.
+\item We develop two lightweight training stages while keeping the generator's original weights fixed. An answer checker learns to rank candidate answers against document evidence and helps decide whether refinement is needed. A separate decision tree selects among answering procedures using measured answer quality and generation time for each generator.
+\item We evaluate five Qwen and Gemma models on all 2,271 VisDoMBench questions using shared question-specific document pools. We compare answer quality, online response time and generation calls against direct answering, modality fusion and graph-guided planning. Supporting experiments examine whether direct-answer fine-tuning improves the complete answering procedure.
+\end{enumerate}
+
+
+% \section{draft introduction}
+
+
+% \paragraph{rag pipeline and the duality of multimodal data and it's importance in scientific question answering}
+% In retrieval-augmented generation pipeline, there are multiple segments of operation. Given a set of documents and a question, first part is offline ingestion. We ingest all the documents in a structured format followed by indexing all those documents. Now this offline ingestion can utilize textual based chunking or imapge based snapshot. Now given these documents are indexted offline, during online question answering we ask the question. Now if the domain is specifically scientific, then there are multiple possible scenarios to consider. First of all the question could ask about something that could be retrieved from the text or it could ask about some values from a table or chart. So one of the main desing constraint while dealing with scientific data is-the system should be capable enough to deal with multimodal data. Given a question, the model should be able to read the text or preceive the image of the table and figures to retrieve and explain the correct answer. That's why for a rag system that deals with scientific question answering should be capable enough to deal with both text and image modality.
+
+% \paragraph{the need for cost-efficient small language models working as a generator}
+% Now, given we have ingested the documents, the last step a visual question answering system is a generator, which given the retrived top pages or evidence and the question, generate the answer- the size of this genrator model is an important consideration in this cost-efficient rag system design. Because, think about the government fascilities, or secure national labs. They need a system that is air-gapped in house and no data is shared outside. So they just can't use a froniter api based large foundation model. So we need to find a capable small language model that is still capable of dealing with multimodal data but cost-efficient and secure enough to deploy inhouse.
+
+% \paragraph{the sensitiveness of small language models towards image and text data}
+% Now given the evidence and qa, to utilize the capability of small language models, we have a number of choices at hand to consider. Models such as qwen 3.5 2b are now capable of dealing with both text and image but which modality is better for which type of question answering, differs a lot across different family of foundation models. Some models can deal with text better while some model of same size can read image very well and provide higher benefit when the question involves dealing with image data (e.g chart, image).
+
+% \paragraph{the prompt sensetiveness of small language models and the need for planning vs finetuning} Now when we want to deal with small language models, there is another problem- that is they are very much prompt sensitive. This is an important limitation for our task, because this negatively affect the task completion capability. Now consider, if you want to make a robust question ansering system with the aid of some sort of planning such as you get the question, you want to decompose the question to smaller atomic part, then retrive the evidence based on the atomic question. Once that is done and you got the correct evidence for each atomic part, you want the model to generate answer for each atomic part followed by aggregating all parts. Now along the line of work, to achive the laid out planning tasks, often the model needs to generate prompt/partial prompt by itself to fullfil the end to end task. The problem is, in some of these steps, because of the excessive prompt sensitivity, the model gets answer wrong. And then, this error gets propagated to other following steps and provides a wrong answer as a result at the end. On the other hand, we observe if the similar question is just directly being asked, we can get the correct response from the same model. So this is a problem.  
+
+% \paragraph{Different question, different level of planning needed} Now for some question using a small language models, sometime it is beneficial to just directly asking the question. However, for some form of questions such as a bridge question, it is useful to do the planning type orchastration to get the correct answer within the boundary of small language models. But as we already discussed, these models have 2 main constraints at this stage of discussion that we already point out- (1) They are prompt sensitive, so the planning should be done carefully to make sure it works without further breaking (2) The image-text dual capability of these models differ across model family and architecture. So no one fits all solution is there and we need to first figure out and design our solution in a way, so that it is aware about where -which modality prioritizing works better followrd by an exploration with the aim towards finding a better adaptive solution given any small foundation models.
+
+
+% \paragraph{Research Question}
+% Given our hypothesis:
+% - Small language models are prompt-sensitive that hampers the applicability of already proven rag based approaches and small language models as a result needs, further specialized solutions.
+% - The textual and image handling capacity across model families varies. So by utilizing this hint means learns to emphasize on when to focus on which modality while answering a question, we can better adapt a solution.
+% In this study, we ask the following question:
+% \begin{enumerate}
+%     \item RQ1: Can we reliably apply a proven planning based generation method for rag using small language models
+%     \item RQ2: What's the best cost-efficient planning based approach we should opt for, when we need to deploy a small language model for rag based generation for multimodal scientific qa?
+%     \item RQ3: Does domain dependent task tuning positively impact in planning based setting
+%     \item RQ4: What kind of adpatation we need to opt for to generalize a solution across interchangable model families.
+    
+% \end{enumerate}
+
+% As a testbed, we use the following setting:
+% \begin{enumerate}
+% \item scientific question answering
+% \item we primarily use the visdombenchmark that incorporates questions of diverse perspectives. It involves table based qa, slide based qa, scintific publication based qa where to answer a question you need to look at table, chart, figure or written text.
+% \end{enumerate}
+
+
+
+
+% \section{Evaluation Dataset and metrices}
+% We use visdomrag benchmark primarily to evaluate thorughout our experiments. Visdomrag benchmark incroporates five benchmark that involves quesiton answering across diverse domain and modality involves- paper based qa from text, figure, chart, table. QA from slides. The answer length varies from 1/2 word based answer to long sentence based explanatory answers.
+
+% The original evaluation benchamrk paper used word-f1 metric to evaluate the performance. Our experiments suggest, word-f1 rewords shorter answers. We opt for llm-as-a-judge as an evaluator. To evaluate, we ask the judge to evaluate from 3 dimensions- strict correctness, factuality and completeness. The definition of these three are presented below:
+
+% \begin{enumerate}
+%     \item Strict correctness: Rewards the complete matching of the answers. To get better reward, all parts of the answers should be there.
+%     \item Factuality: Rewards the factual correctness. 
+%     \item Completeness: Rewards the completeness of the answer.
+% \end{enumerate}
+
+
+% \section{Task Description}
+% The task is given a set of pdf documents (5 in our case) and a question, we need to find out the relevent and cvorrect answer. This process involves first finding the top-k ranked document pages using the retriever segnment. Then the generation part utilize the top-k retrieved pages (in visual/images or textual chunks) and the question to generate the answer.
+
+
+% \section{Dataset to utilize for training}
+% To simulate the scenario where, we have some domain specific data available, we take some data from the already publicly available training datasets from xtab, etc benchmarks. This dataset does not have any overlap with the evaluation data we used. Additionally, based on these selected
+
+% \section{Experiments}
+% \subsection{Experiment 1: Aim to apply an established solution with small language models}
+% We choose G2-reader as that solution. G2-reader is the best reported system that performs on visdomrag better compared to 5 other related methods. However, we take this g2-reader and implement this with the small-scale setup constraints. 
+% \subsection{Experiment 2: Aim to design a better planning based method utilizing the model modality stength}
+% \subsection{Experiment 3: Aim to generalize the solution across model families-make it adaptive}
+% \subsection{Experiment 4: Task-specific Finetuning}
+
+% \section{Implementation Details}
+% For our main experiments, we primarily use qwen 3.5 2b and Qwen 3 2b model in non-thinking mode. Additionaly, we evaluate x foundation models. For the judge, we use qwen 3.5 27b model. We choose qwen model primarily as it checks our primary requirements: being  a small foundation model and multimodal that can deal with text as well as images.
+
+
+% \section{Findings}
+% In table x we report our primary findings where we show our comparable results across 6 systems: include-visual rag, textual rag, draft refine rage (both textual and visual), scope-c and g2-reader. Based on this results, we provide the perspectives on our research questions. Additionaly we report further results across following sections whenever we feel necessary and essential.
+% \subsection{RQ1: Established solution breaks because of the prompt sensitivity} Looking at the results of g2-reader we can see, how it breaks across models. This is because this planning based system is not suitable for small language models for the following reasons.
+% \subsection{RQ2: Focusing on the speciality of small language models improves the overall}
+% Looking at the draft-refine rag, which utilize the senisitivity of small models-these modesl can directly answer some questions while breaks answering quesittons when it requires some kind of bridging.
+% \subsection{RQ3: Domain dependent task tuning does not positively impact the planning based task} We further finetune the base qwen model on task specific data and as we can see, even though on direct draft qa it improves, on planning based setting, it looses performance.
+% \subsection{RQ4: Adaptation focusing on model based strength improves positively} We further design scope-c where we try to generalize the utilization of models main strength modality while the  other modality in supportive scenario. Our findin suggest the overall improvement following this approach.
+
+
+% \section{Discussion and suggestions}
+% In this section, we aggregate our suggestions based on our findings. We hypothgesize and based on our experiments, establish the fact that in most cases, established high performing solution often overlook the applicability of the solution across broad range of foundation models. This becomes more impactful in the case of small language models as those come with their own unique challenges. So for small language models, not always the fancy one wins. We need to select or design the solution that uniqwely incorporate the strength of that system. Next, not always task-specific fine-tuning work in planning based setting. To perform better in planning based setting, the tuning might need to be focused on that planning task. Besides, your planning needs to incorporate the strenght of the models modality (text vs image, which part to emphesize). Next, to make the solution generalizable across different modeling families, we need to incorporate adapters that focus on the model adaptation part besidfe task solving. 
+
+
+% \newpage
+
+% \appendix
+
+
+
+\section{Task and Dataset}
+\label{sec:task}
+\paragraph{Task.}
+\zffcomment{importance of the task and challenges should be clear}
+Given a question $q$ and an allowed document pool $\mathcal{D}_q$, the task is to produce an answer supported by those documents. A RAG pipeline first indexes documents as page images or text chunks. A retriever then selects top-k evidence relevant to the question and a generator reads that evidence and produces an answer. Our focus is the generation stage: how a small multimodal model identifies useful facts, combines evidence and selects or refines an answer. 
+%We use existing retrieval methods rather than train a new retriever. The retrieval settings and model choices are described in Section~\ref{sec:implementation}.
+
+\paragraph{Benchmark dataset.}
+We use VisDoMBench, the benchmark introduced with VisDoMRAG~\citep{suri-etal-2025-visdom}. It contains 2,271 questions across five subsets: PaperTab, FeTaTab, SciGraphQA, SPIQA, and SlideVQA. These cover text, tables, charts, and presentation slides with relevant evidence located among multiple documents and sometimes spread across pages. This matches our need to study how small models use textual and visual evidence during answer generation. In our benchmark files, each question has 2-18 distinct allowed documents. 
+
+
+
+
+\section{Baseline Answering Procedures}
+\label{sec:baselines}
+We compare direct answering, modality fusion and graph-guided planning using evidence from the same question-specific document pools.
+
+\paragraph{Direct-answering baselines.}
+
+\zffcomment{how is direct answer working--wo reasoning or introducing the further steps}
+We use textual RAG and visual RAG to measure what each small model can answer directly from retrieved evidence. Textual RAG receives the question and the top-$k_t$ retrieved text chunks, while visual RAG receives the question and the top-$k_v$ retrieved page images. Both use evidence from the same question-specific document pool and produce an answer in a single generation call.
+
+\paragraph{VisDoM.}
+This is our modality-fusion baseline~\citep{suri-etal-2025-visdom}. Given a question, the model separately reads the top-$k_t$ retrieved text chunks and the top-$k_v$ retrieved page images to produce textual and visual responses. A final fusion step then combines these responses, reconciles disagreements, and fills missing information to produce an answer. Following the original implementation, we retain the fusion instruction to give greater weight to the visual response when both responses are otherwise supported. 
+%This baseline tests whether combining the two forms of evidence improves over direct answering from either modality alone.
+
+\paragraph{G$^2$-Reader.}
+We adapt G$^2$-Reader as our graph-based planning baseline~\citep{du2026g2reader}. During offline ingestion, it builds a Content Graph that connects document elements, including text, tables, and figures. Given a question, a generator first decomposes the question into atomic subquestions, which form the nodes of the Planning Graph. For each subquestion, the system retrieves a relevant evidence subgraph from the Content Graph and generates an intermediate answer. It then aggregates these findings, refining the plan if the evidence is insufficient. We allow retrieval over the same question-specific document pool used by the other baselines.
+
+% For the small-model adaptation, each model constructs its own Content Graph and performs all online planning and answering roles. We limit online text inputs to their first and last 2,048 tokens and allow an initial execution followed by up to two refinement rounds. Each retrieval returns at most five graph candidates, including neighboring nodes, using our shared text-embedding model with additional keyword retrieval disabled. We also constrain Planning Graph outputs to JSON and validate their structure before execution. These changes make this a constrained adaptation of G$^2$-Reader; the results therefore reflect both the smaller models and the implementation changes, rather than model size alone.
+
+
+
+\paragraph{Limitations of multistep planning.}
+Breaking a question into smaller tasks still requires the model to carry out each task correctly. An omitted subquestion, a misread table value or a missing condition in an evidence note can affect later steps and the final answer. Revision can also discard correct information from an initial response~\citep{shridhar-etal-2024-art}, while sensitivity to prompt formatting adds uncertainty~\citep{sclar2024formatting}. Additional calls incur computation and can increase response time. These risks motivate preserving useful initial answers, checking answers against source evidence and deciding when further processing is worth its cost.
+
+\section{Proposed Methodology}
+\label{sec:experiments}
+\label{sec:methods}
+We introduce \texttt{Draft-Refine} to support an initial answer with planned evidence collection and revision. We then make refinement selective through \texttt{Check-and-Refine} and learn model-specific answering routes through \texttt{Adaptive-Refine}. Section~\ref{sec:implementation} gives the implementation and training details.
+
+\subsection{Draft-Refine: Planning-Assisted Answer Revision}
+\label{sec:method}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/visual-rag.drawio.png}
+\caption{Overview of the proposed answering procedures. \textbf{\texttt{Draft-Refine}}: a direct draft and a question-only evidence request run in parallel; \texttt{Search}, \texttt{Locate} and \texttt{Ground} produce a visual evidence note that \texttt{Edit} uses to revise the draft. \texttt{DR-VT} adds the dashed textual branch. \textbf{\texttt{Check-and-Refine}}: a trained source checker scores the joint and textual drafts; the \texttt{Draft-Refine} refinement chain runs only when the lowest quality score of the higher-ranked draft falls below $\tau$, after which the checker selects among $\mathtt{J}$, $\mathtt{T_d}$ and $\mathtt{R}$. \textbf{\texttt{Adaptive-Refine}}: (a) offline, a route tree is fitted and calibrated separately for each generator; (b) online, the frozen tree selects a route, running \texttt{Check-and-Refine} first only when a rule needs its checker features.}
+\label{fig:method-overview}
+\end{figure*}
+
+This experiment tests the hypothesis that planning can help collect missing evidence while retaining useful parts of a direct answer (RQ2). We propose \texttt{\textbf{Draft-Refine}}, which generates a direct answer and, in parallel, collects evidence to guide its revision. We evaluate two configurations: \texttt{DR-V}, which uses visual evidence, and \texttt{DR-VT}, which adds a textual evidence branch to the same procedure. The configuration is fixed and does not learn whether an individual question needs planning or textual evidence.
+
+\paragraph{Direct draft and evidence collection.}
+We divide the procedural steps into named stages: \texttt{Direct} produces an initial answer, \texttt{Search} identifies the evidence needed, \texttt{Locate} selects relevant pages, \texttt{Ground} extracts facts from those pages, and \texttt{Edit} revises the initial answer using those facts. The same generator model performs each stage using a different instruction prompt.
+
+Let $\mathtt{q}$ be the question, $\mathtt{V}$ the top-$\mathtt{k_v}$ retrieved page images supplied by a fixed retriever, and $\mathtt{M}_\theta$ the generator model. The prompt $\pi_{\texttt{stage}}$ specifies the instruction for each stage. The direct draft $\mathtt{d}$ and question-only evidence request $\mathtt{r}$ are generated in parallel:
+\begin{align}
+\mathtt{d} &=
+\mathtt{M}_\theta(\mathtt{q},\mathtt{V};
+\pi_{\texttt{Direct}}),\\
+\mathtt{r} &=
+\mathtt{M}_\theta(\mathtt{q};
+\pi_{\texttt{Search}}).
+\end{align}
+\texttt{Search} rewrites the question as a request for the needed evidence. \texttt{Locate} receives the question, evidence request, and retrieved page images, then selects the pages likely to contain that evidence. \texttt{Ground} reads the selected pages and extracts the facts needed to answer the question:
+\begin{align}
+\mathtt{L} &=
+\mathtt{M}_\theta(\mathtt{q},\mathtt{r},\mathtt{V};
+\pi_{\texttt{Locate}}),\\
+\mathtt{e_v} &=
+\mathtt{M}_\theta(\mathtt{q},\mathtt{V}_{\mathtt{L}};
+\pi_{\texttt{Ground}}).
+\end{align}
+Here, $\mathtt{L}$ contains the selected page identifiers, $\mathtt{V}_{\mathtt{L}}$ contains those pages, and $\mathtt{e_v}$ is the extracted visual evidence note. If no valid page identifier can be extracted from \texttt{Locate}'s response, the system passes all originally retrieved pages to \texttt{Ground}.
+
+\paragraph{Visual and visual--textual configurations.}
+In \texttt{DR-V}, evidence collection ends with the visual note $\mathtt{e_v}$. In \texttt{DR-VT}, an additional text branch that runs alongside visual evidence collection uses the evidence request $\mathtt{r}$ to retrieve the top-$\mathtt{k_t}$ text chunks and extract relevant facts into a textual note $\mathtt{e_t}$. 
+
+Both configurations finish with \texttt{Edit}, which receives the question, the direct draft, and the collected evidence notes:
+\begin{align}
+\texttt{DR-V}:\quad
+\hat{\mathtt{a}} &=
+\mathtt{M}_\theta(\mathtt{q},\mathtt{d},\mathtt{e_v};
+\pi_{\texttt{Edit-V}}),\\
+\texttt{DR-VT}:\quad
+\hat{\mathtt{a}} &=
+\mathtt{M}_\theta(\mathtt{q},\mathtt{d},\mathtt{e_v},\mathtt{e_t};
+\pi_{\texttt{Edit-VT}}).
+\end{align}
+In both configurations, \texttt{Edit} is instructed to preserve the initial answer unless the visual evidence provides a clear reason to correct it. In \texttt{DR-VT}, the textual note may additionally fill parts of the question left unanswered by both the draft and visual note, but may not replace an already answered visual item. These are prompt instructions, so they do not guarantee that the model follows them. Figure~\ref{fig:method-overview} (left) summarizes the procedure.
+
+
+%\texttt{Edit} receives the draft and evidence notes, not the original images.
+
+\subsection{Check-and-Refine: Selective Answer Refinement}
+\label{sec:scope}
+\label{sec:check-refine}
+In \texttt{Draft-Refine}, every question follows the same refinement sequence. Here, we test whether checking an answer against its sources can help decide when to refine and which answer to retain. We call this procedure \texttt{Check-and-Refine}. It uses a \texttt{source-checker} fitted separately for each generator.
+
+\paragraph{Drafts and source checking.}
+Given question $\mathtt{q}$, retrieved page images $\mathtt{V}$ and text chunks $\mathtt{T}$, the generator produces two answers in parallel:
+\begin{align}
+\mathtt{J} &= \mathtt{M}_\theta(\mathtt{q},\mathtt{V},\mathtt{T};\pi_{\texttt{Joint}}),\\
+\mathtt{T_d} &= \mathtt{M}_\theta(\mathtt{q},\mathtt{T};\pi_{\texttt{Text}}).
+\end{align}
+The joint draft reads images and text together in one call. The textual draft reads only text. For either candidate $\mathtt{a}$, the trained source checker receives the question and both forms of evidence:
+\begin{equation}
+(\mathtt{s_c},\mathtt{s_f},\mathtt{s_m},\mathtt{s_r})
+=\mathtt{C}_\phi(\mathtt{q},\mathtt{V},\mathtt{T},\mathtt{a}).
+\end{equation}
+The checker produces three quality estimates: correctness, factuality and completeness on a 0–1 scale and an unbounded ranking score, where higher values indicate a preferred candidate for the same question. It processes the question and retrieved evidence once and caches the attention keys and values, together with the recurrent state if required by the model (e.g. Qwen 3.5). Each candidate answer is then processed from a separate copy of this cache with an instruction to check whether the evidence supports its claims and whether it answers every part of the question. Trained scoring layers convert the resulting final-token representation into the four scores without generating a written critique. This avoids repeatedly encoding the shared images and text. 
+
+We train the \texttt{source-checker} adapter for each generator using its actual joint, textual, refined and fused answers on a set of development questions. An offline teacher evaluates these candidates against the supplied sources (i.e. question and evidence pages), using the reference answer as an additional check. We train the checker to predict the teacher’s correctness, factuality and completeness labels for each candidate. We also compare candidates for the same question and train a separate ranking layer to give higher scores to answers with better teacher-assessed quality. We train only the added LoRA adapter and linear scoring layers. Three binary classifiers estimate correctness, factuality and completeness, while a separate linear regression score ranks candidate answers. The original model weights remain frozen. During deployment, the checker receives the question, retrieved evidence and candidate answer without reference answers or calls to the teacher.
+
+\paragraph{Conditional refinement.}
+We first choose the higher-ranked draft, excluding an empty textual answer. If the minimum of its three quality scores is below the calibrated threshold $\tau$, we run \texttt{Search}, \texttt{Locate}, \texttt{Ground} and \texttt{Edit}. These follow the visual evidence stages in \texttt{Draft-Refine}. \texttt{Search} receives only the question and runs only after this decision. \texttt{Edit} receives the question, joint draft $\mathtt{J}$ and grounded visual note, even if the textual draft initially ranked higher. Its revised answer becomes candidate $\mathtt{R}$. If no nonempty answer can be extracted from Edit’s output, we use J as candidate $\mathtt{J}$. If the refinement route is selected, the \texttt{source-checker} scores $\mathtt{R}$ and selects the highest-ranked nonempty answer among $\mathtt{J}$, $\mathtt{T_d}$ and $\mathtt{R}$. Each model's checker and $\tau$ are learned from development questions and frozen before deployment. Figure~\ref{fig:method-overview} (center) summarizes the source-checking and conditional-refinement procedure.
+
+% The checker scores $\mathtt{R}$ and selects the highest-ranked nonempty answer among $\mathtt{J}$, $\mathtt{T_d}$ and $\mathtt{R}$. Without refinement, it keeps the selected initial draft. Ties favor $\mathtt{J}$, then $\mathtt{T_d}$, then $\mathtt{R}$; if all are empty, it returns $\mathtt{J}$. Thus, refinement adds a candidate rather than automatically replacing the draft. Each model's checker and $\tau$ are learned from development questions and frozen before evaluation. Section~\ref{sec:implementation} specifies the supervision, losses and calibration rule.
+
+
+
+
+\subsection{Adaptive-Refine: Model-Specific Answer-Route Selection}
+\label{sec:route-policy}
+
+\zffcomment{it is better than graph why? it is adaptive, dynamic}
+\zffcomment{write from the reader's perspective}
+\zffcomment{abletion-finetuning}
+In \texttt{Check-and-Refine}, we introduced source checking and conditional refinement. Given the different available answering routes we identified (e.g DR-V, check-and-refine), we now want to define model-specific preferable answering routes to better utilize each generator's strengths. To do this, we train a small answer-route decision tree separately for each generator and call the complete system \texttt{Adaptive-Refine}. 
+
+\paragraph{Training questions and available routes.}
+We consider five actions: keep the \texttt{Check-and-Refine} answer, use visual answering, use fusion, use \texttt{DR-V} or use \texttt{DR-VT} \zffcomment{show in figure}. We use \texttt{Check-and-Refine} as the reference procedure because it already checks candidate answers and conditionally refines them. \texttt{Adaptive-Refine} tests whether selecting among additional routes improves this procedure. Here, visual answering requests evidence, written reasoning and an answer from the images in one call. Fusion combines separately generated visual and textual responses. We train each generator specific decision tree using the same 234 training and 134 calibration questions.
+
+For each training question, we run all five routes and record their generation times and the offline judge’s correctness, factuality and completeness labels. We also collect 41 input features describing the document sources of the retrieved text and images, \texttt{Check-and-Refine's} checker scores and answer properties. Each question therefore provides one feature vector and five measured route outcomes. The tree uses the features to choose a route; the recorded quality labels and times determine which choices are rewarded during training.
+
+\paragraph{Utility and tree fitting.}
+For training question $\mathtt{i}$ and action $\mathtt{a}$, we define
+\begin{equation}
+\label{eq:policy-utility}
+\mathtt{U_i}(\mathtt{a})=
+\mathtt{Q_i}(\mathtt{a})-\mathtt{Q_i}(\texttt{keep})
+-\lambda\frac{\widehat{\mathtt{t}}_{\mathtt{i}}(\mathtt{a})}
+{\mathtt{t}_{\texttt{scale}}},
+\end{equation}
+where $\mathtt{Q_i}$ is the mean of the judge's three labels. $\mathtt{Q_i}(\mathtt{a})-\mathtt{Q_i}(\texttt{keep})$ measures quality improvement over \texttt{Check-and-Refine}. The time estimate uses average training-stage times, counting additional work beyond stages already completed. Dividing by the mean additional-action time $\mathtt{t}_{\texttt{scale}}$ expresses this cost relative to a typical extra action; $\lambda$ controls its penalty. Keeping \texttt{Check-and-Refine} has zero utility. 
+%An empty optional answer receives the \texttt{Check-and-Refine} quality labels because execution falls back to that answer.
+
+We start with all training questions in one group and choose the route with highest total utility. To improve this choice, we sort each feature's values and test splits at nine percentile positions, from 10\% to 90\%. On each side, we sum the utilities for each route and choose the highest-total route. We keep the feature and split giving the largest improvement over one route for everyone, requiring at least 16 questions per side. The cutoff is the midpoint between adjacent values at the split. This repeats within each child group. Utility compares the splits, so different feature ranges need no rescaling.
+
+For each time penalty, five-fold cross-validation grouped by target source selects depth from zero to three, then we refit on all training questions. Calibration evaluates ten finite-penalty trees plus a constant \texttt{Check-and-Refine} policy. Acceptance requires preserving all three quality scores over \texttt{Check-and-Refine}, reaching the strongest fixed strict correctness, exceeding the strongest fixed average quality and lower estimated generation time than fusion. We choose the highest-quality accepted tree, using lower time to break ties; if none passes, we retain \texttt{Check-and-Refine}. %Appendix~\ref{app:route-features} gives the comparison outputs and exact cost proxy, which excludes checker overhead; measured execution includes it.
+
+\paragraph{Deployment.}
+The frozen tree uses retrieval features immediately. If a rule needs a feature from \texttt{Check-and-Refine}, it runs that procedure once and saves its answer and features before continuing. A \texttt{keep} leaf returns this answer. Other leaves execute their named route. Empty optional answers fall back to \texttt{Check-and-Refine}. Thus, the feature used by a rule determines what must run before the decision and the leaf determines the chosen route (Algorithm~\ref{alg:route-policy}). Figure~\ref{fig:method-overview} (right) separates offline policy fitting (a) from online route execution (b).
+
+\begin{algorithm}[t]
+\small
+\caption{Answer-route adaptation for one generator}
+\label{alg:route-policy}
+\begin{algorithmic}[1]
+\Statex \textbf{Notation:} \texttt{C\&R} denotes \texttt{Check-and-Refine}.
+\Statex \textbf{Offline fitting}
+\State For each training question, record 41 features and the judge labels and generation times of all five routes
+\State $\mathcal{P}\gets\{\text{always use \texttt{C\&R}}\}$
+\For{each of ten time-penalty weights $\lambda$}
+    \State Compute route utilities using Eq.~\ref{eq:policy-utility}
+    \State Select depth 0--3 by source-group (questions from the same target document) cross-validation
+    \State Fit on all training questions, choosing feature cutoffs and leaf routes to maximize utility; add tree to $\mathcal{P}$
+\EndFor
+\State On calibration questions, select the highest-quality tree meeting the quality/time requirements; otherwise retain \texttt{C\&R}
+\Statex \textbf{Online answering}
+\State Follow feature-cutoff rules; run \texttt{C\&R} once if a required feature needs it and save its answer and features
+\State Execute the leaf's route, reusing the saved answer if the route is \texttt{keep}
+\State \Return Route answer; if empty, use \texttt{C\&R}, running it if needed
+\end{algorithmic}
+\end{algorithm}
+
+
+
+% \subsection{\texttt{E5}: Fine-Tuning and Pipeline Transfer}
+% \label{sec:finetuning}
+% This experiment tests whether improving direct answering also improves a multistage document QA pipeline (RQ3). We fine-tune Qwen3-VL-2B and Qwen3.5-2B on document question--answer examples involving prose, tables, figures, and slides, including examples that require matching values to the correct table row or column. We first compare each fine-tuned model with its base model in single-call visual answering. We then evaluate four combinations in the visual Draft-Refine pipeline: a base or fine-tuned direct-drafting model, paired with base or separately trained evidence-collection and editing stages. The later stages are \texttt{Search}, \texttt{Locate}, \texttt{Ground}, and \texttt{Edit}. This comparison separates changes to the initial draft from changes to the stages that collect evidence and revise it. All four combinations use the same preserving editing instruction, a 192-token final-answer limit, and no textual retrieval. These are historical controlled experiments with their own prompts and training checkpoints; their scores are reported separately from the current BGE-based system comparison.
+\section{Evaluation Dataset and Metrics}
+\label{sec:evaluation}
+\paragraph{Evaluation data.}
+We evaluate on all 2,271 VisDoMBench questions: 377 PaperTab, 350 FeTaTab, 407 SciGraphQA, 586 SPIQA and 551 SlideVQA questions~\citep{suri-etal-2025-visdom}. Each question has an allowed pool of 2-18 documents from which methods retrieve evidence. Generators and online policies receive neither reference answers nor gold evidence locations.
+
+\paragraph{Evaluation metrics.}
+A local Qwen3.5-27B judge compares each answer with the reference and question, without the method name. It assigns Boolean scores for strict correctness (correct and complete), factuality (no false claims that contradict the reference or change the answer) and completeness (all requested parts answered). We report their percentages and equal mean (Avg3) across all 2,271 questions. Judged factuality is limited by the reference because the judge does not inspect source documents.
+
+
+\section{Implementation Details}
+\label{sec:implementation}
+
+\subsection{Retrieval and generator models}
+\paragraph{Retrieval.}
+For visual retrieval, we use ColQwen2~\cite{ICLR2025_99e9e141} to retrieve the top five relevant page images. For text, we use \texttt{bge-base-en-v1.5}~\cite{bge_embedding} to retrieve the top seven chunks.
+
+\paragraph{Generators.}
+The main comparison uses Qwen3-VL-2B-Instruct~\citep{bai2025qwen3vl}, Qwen3.5-2B~\citep{qwen3.5} and Gemma-4-E4B-it~\citep{gemmateam2026gemma4}. Qwen3-VL and Qwen3.5 represent two generations of the Qwen family, while Gemma provides a different family. E4B denotes effective size rather than total parameters. We also report results across additional generator families and sizes.
+
+\paragraph{G$^2$-Reader graph-planning adaptation.}
+\label{sec:g2}
+Each generator builds its own G$^2$-Reader Content Graphs. BGE retrieval returns at most five graph candidates including neighbors, with additional keyword retrieval disabled. Online prompts retain their first and last 2,048 tokens. We allow an initial plan and up to two refinement rounds, enforcing and validating JSON planning outputs. These changes make this a constrained adaptation of the published method. Graph retrieval can access documents beyond the five page images supplied to other methods.
+
+\subsection{Source-Checker and Route-Policy training}
+\paragraph{Development data.}
+All three generators use 234 fitting questions (\texttt{split\_fit}: 70 QASPER~\citep{dasigi-etal-2021-dataset}, 100 SPIQA~\citep{pramanick2024spiqa} and 64 ChartQA~\citep{masry-etal-2022-chartqa}) and 134 calibration questions (\texttt{split\_cal}: 65 QASPER, 37 SPIQA and 32 ChartQA) from public training and development sources. The two splits share no target documents or chart images. Within \texttt{split\_fit}, cross-validation folds are also split by target document, but retrieved distractor pages may recur across folds.
+
+\paragraph{Judge model and labels.}
+For each generator, a local Qwen3.5-27B teacher labels its joint, textual, refined and fused answers for correctness, factuality and completeness using the question, sources and reference answer. It could not confidently assess any candidate for three Qwen3 questions and one Qwen3.5 question. Excluding these leaves 231, 233 and 234 checker-training questions for Qwen3, Qwen3.5 and Gemma respectively. Online components receive neither references nor teacher labels.
+
+\paragraph{Source checker.}
+We freeze the base generator and vision encoder and train a rank-8 LoRA adapter (scaling 16) on the language linear layers for four epochs. Each instance contains the question, retrieved images and text and one candidate answer with llm-as-ajudge provided three quality labels. Binary cross-entropy trains the quality estimates. We then freeze the representations and fit logistic-regression quality readouts ($C=1$, at most 2,000 iterations). Ridge regression (penalty 1, no intercept) learns ranking from differences between candidate representations and teacher labels for the same question. 
+
+\paragraph{Answer-route policy.}
+We run the five routes on \texttt{split\_fit} and record their judged quality and generation GPU time. Each question supplies one 41-feature vector from retrieval and \texttt{Check-and-Refine}, plus five route outcomes. We fit the utility-based tree in Section~\ref{sec:route-policy}, testing cutoffs at the 10th through 90th percentiles in 10-point steps, depths 0-3 and at least 16 questions per leaf. Five target-source folds select depth. We train one complete tree for each of ten time-penalty weights. On \texttt{split\_cal}, we select the highest-quality tree meeting the requirements, breaking ties by lower estimated generation time. If none qualifies, every question uses \texttt{Check-and-Refine}. 
+
+
+
+\section{Results and Findings}
+\label{sec:results}
+Table~\ref{tab:current} compares answer quality and mean online response time across the three generators. We first examine graph-guided planning with small models (RQ1), then whether planning-assisted refinement improves direct answering (RQ2) and finally whether learned adaptation improves quality and response time across models (RQ3). Blank cells indicate results not yet available.
+
+\input{tables/current_comparison}
+
+
+\paragraph{RQ1: Graph-guided planning struggles under the small-model adaptation.}
+\label{sec:results-rq1}
+
+
+We used an adpated versiion of the G2-Reader. The published study mention about creating the offline global content graph first and then during online qa, a quesiton can find similar node to qa and answer from there. However, in their setup they create a seperate content graph fro the 5 document pool for each quesiton, where [give the avg time needed for creating 1 content graph in our gpu experiemnt comapred to encode docs in other method and the number of model calls] Which is not practical, because then you need to seperately create offline content graph for each quesiton [that wil requires x gpu time in our setup of x quesitons, eachi having this documnet and on 330 qustion seed drun it took this time on avg per qquesition specific content graph..so the estimated time si...] whereas, for all the other mehtod, you can simply embed/process the documents and use the relevent document identifier to have the reduce search space. So we reproduce the experimental setup, where you build the full content graph concerning all 1261 documents but when the quesiotn searchs for similar nodes. you limit the search space to the nodes coming from relevent documents only to keep the comparison fair. Besides, we did create 1 seperate version, where 1 content graph is created perdocument as a result it cant connect node between papers but keep the overall construciton time managable.
+
+
+
+Now if we compare the performance of G2-reader while comparing our other modality fusion baseline we see the following difference while using the 4 small models[qwen3.54b results will be uploaded...leave it for now]. It receives overall x to x percentage lower performance overall across models. Which signify the fact that this solution evaluated over bigger models is unable to carry it's improvement to small model based generators. And ever after our updates to reduce the cost and time of this method, it takes x to x more time in the offline ingestion stage compared to the combined time require for visual and text based offline ingestion. However, that is a one time cost, so we can ignor it. For online answering time, it is x to x more time while comapring with the modality fusion baseline. In table 2 we report the findings while further inspecting what are the main errors that happen through out the stages of g2-reader. We considered 3 main pain points and see the finding s across models. Those are: planning faliure manse decomposing the quesiton into further subquesitons. The checker reasoner reads the retrieved evidence to answer the subquesitons and the checker stage assess whether further reasoning or planning is needed or not. As we can see, Qwen modelss perform lot worse in each fo these stages compared to gemma . [write about the comparison between 3 models and how it reflects in the table 1 result and whats the takeway.]
+
+\input{tables/g2_step_diagnostics}
+
+\paragraph{RQ2: Draft refinement helps selected models.}
+Planning-assisted refinement improves Avg3 over both direct-answering baselines for all three generators, but its advantage over modality fusion depends on the model (Table~\ref{tab:current}). \texttt{DR-VT} improves over fusion by 1.39 points for Qwen3-VL and 3.98 points for Qwen3.5, while reducing it by 9.79 points for Gemma. Adding text improves over \texttt{DR-V} for every model, including a 9.10-point gain for Gemma. However, Gemma's direct textual answer is stronger than its visual answer, while both refinement variants start from a visual draft. Their preserving instruction can retain an incorrect visual answer, and \texttt{DR-VT} mainly allows text to fill missing items. Fusion instead combines independently generated textual and visual responses, potentially making better use of Gemma's stronger textual response. This is consistent with the observed scores but requires a controlled editing comparison to confirm. Thus, preserving a direct draft can help, but the draft modality and revision rules need to suit the model.
+
+\paragraph{RQ3: Model-specific adaptation improves average quality and response time over fusion.}
+The source checker scores candidate answers against the retrieved evidence. Its quality estimates decide whether refinement is needed, while its ranking score selects among the initial and refined answers. Refinement therefore adds an alternative rather than automatically replacing the draft. However, checking and refining drafts still follows a predefined procedure. We introduce \texttt{Adaptive-Refine} to additionally choose an answering route suited to each generator. The learned policy retains check-and-refine for Qwen3-VL, uses document-overlap information to choose between check-and-refine and visual answering for Qwen3.5 and uses checker scores to choose between check-and-refine and fusion for Gemma.
+
+\texttt{Adaptive-Refine} achieves the highest measured Avg3 for all three generators, exceeding fusion by 4.02, 5.78 and 1.79 points respectively. Mean response times are 13.43, 17.95 and 33.15 seconds, below fusion and G$^2$-Reader for every model. Checking and route selection generally take longer than fixed draft refinement, although Qwen3.5 remains faster than \texttt{DR-VT}. The gains are not uniform across every metric: Qwen3-VL's judged factuality remains below fusion. Thus, adaptation improves average quality while keeping response time below fusion, but standalone \texttt{Check-and-Refine} results are still needed to separate the contribution of source checking from route selection.
+
+
+\section{Ablation Studies}
+\label{sec:ablations}
+
+\paragraph{Fine-tuning improves direct answers but not the full pipeline.}
+We fine-tune Qwen3-VL-2B and Qwen3.5-2B on document QA examples and test whether the gains carry over to visual Draft-Refine. We compare base and tuned drafting models with base or separately trained \texttt{Search}, \texttt{Locate}, \texttt{Ground} and editing stages (Table~\ref{tab:tuning-ablation}). Fine-tuning improves direct-answer Avg3 by 5.25 and 4.80 points respectively. However, replacing only the drafting model reduces pipeline Avg3 from 55.51 to 54.84 for Qwen3-VL and from 61.41 to 60.19 for Qwen3.5. Training the later stages also fails to exceed the all-base pipeline. These historical comparisons use fixed evidence, editing instructions and output limits within the component experiment and are separate from the main BGE comparison. The takeaway is that better direct answering does not guarantee a better pipeline; tuning needs to be evaluated within the complete answering procedure.
+
+\input{tables/tuning_ablation}
+
+\paragraph{Changing text retrieval gives mixed gains.}
+We replace lexical BM25 top-five retrieval with embedding-based BGE top-seven retrieval while keeping the question-specific document pools, chunk collection, visual pages, prompts and model and policy weights fixed (Table~\ref{tab:retriever}). BGE changes \texttt{Adaptive-Refine}'s Avg3 by +0.06, +1.16 and +0.13 points for Qwen3-VL, Qwen3.5 and Gemma respectively. However, Qwen3-VL's \texttt{DR-VT} loses 1.31 points and Qwen3.5's Text RAG loses 0.16 points. Thus, BGE does not improve every model or procedure, although \texttt{Adaptive-Refine} retains the highest Avg3 under both retrieval settings. This comparison changes both the retriever and the number of chunks, so it does not isolate the effect of embeddings alone.
+
+\input{tables/retriever_sensitivity}
+
+
+\section{Discussion}
+\label{sec:discussion}
+The results suggest starting with direct answering and adding steps when they improve the complete procedure. Direct textual and visual RAG are the fastest measured options, making them useful when response time is the main constraint and their answer quality is sufficient for the application. When additional evidence is needed, refinement can improve the answer, but the original draft should remain available for comparison rather than be replaced automatically.
+
+The choice of draft and evidence should be validated for each model. Visual-first refinement works better for the Qwen models than for Gemma in our comparison. Gemma benefits more from combining separately generated textual and visual responses. This suggests using refinement when a useful draft can be completed and fusion when combining the two responses works better on development questions. 
+%However, the proposed explanation for Gemma's weaker refinement results still needs a controlled test of the draft modality and editing rules.
+
+More complex planning should earn its additional cost. Our G$^2$-Reader adaptation makes more calls and takes longer without exceeding fusion quality. Invalid plans and responses reaching token limits identify steps to inspect before adding further planning rounds. These findings support checking whether each intermediate step produces usable output; they do not show that graph-guided planning is unsuitable for every small model or question.
+
+Fine-tuning and retrieval changes also need to be tested within the full pipeline. Better direct-answer scores do not guarantee better refinement, and BGE top-seven retrieval does not consistently outperform BM25 top-five retrieval. We therefore recommend retaining an unchanged pipeline comparison when replacing a trained component or retriever, rather than selecting it from its standalone performance alone.
+
+When development data and additional model memory are available, learned checking and route selection offer a way to adapt the procedure. Each new generator needs its own fitted and calibrated components; our results do not establish transfer of one policy to an unseen model. Deployment should count the work needed to obtain checker features and the memory of the resident checker. The missing standalone \texttt{Check-and-Refine} results also need to be completed before attributing the gains separately to checking and route selection.
+
+% Begin sections/conclusion.tex (inlined)
+\section{Conclusion}
+We study document QA as evidence-supported revision of a direct answer rather than mandatory replacement through a compressed evidence bottleneck. On seven Qwen checkpoints, the visual--text procedure improves the reported composite over a shared-instruction fusion adaptation, and a 4B pipeline exceeds a 9B direct visual baseline. Cross-family diagnostics reveal why that result is conditional: localization can remove needed evidence, text-grounding formats can fail, and preservation can protect an incorrect draft. The practical lesson is to measure what intermediate representations retain and which answer components an editor changes. Untouched-test validation, stronger compute-matched controls, and human calibration are the next steps needed to establish the method's generality.
+% End sections/conclusion.tex
+
+% Begin sections/limitations.tex (inlined)
+\section*{Limitations}
+The current benchmark informed prompt development, so the reported scores are exploratory rather than an untouched estimate of generalization. A final submission needs a frozen method evaluated on a disjoint document/source split or independent benchmark. Model-family conclusions are limited by the number and scale of checkpoints and by known runtime/protocol failures. Source pixel caps are matched, but vision tokenization, numerical precision, and native context handling differ across architectures.
+
+The main systems differ in call counts, output budgets, retrieval queries, and evidence modalities. The 4B-versus-9B result does not establish compute or latency efficiency. We have not measured a deployment latency distribution, dollar cost, energy, or total input/output-token trade-off. The supplied dependency schedule is not an amortized-cost measurement.
+
+Evaluation uses one reference-conditioned LLM judge. Source spot checks have exposed material grading errors: an extra numerical value assigned to the wrong table row was marked factual even though the short reference did not contain that value. Small factuality differences therefore require source-aware or human confirmation; this observation is not an estimate of judge error prevalence. We lack a completed blinded human audit and independent-judge agreement study. Strict correctness and completeness overlap semantically, so their arithmetic mean with factuality must not be interpreted as three independent measurements. Paired confidence estimates and per-dataset reporting should accompany submission-level claims. Synthetic training questions, even when previously checked for visible support, can introduce style and label biases.
+
+Finally, generated evidence references are not certified region annotations, and preservation is a prompt policy rather than a verified constraint. The system does not execute crop tools in its main pipeline. Missing evidence, wrong bindings, or truncated intermediate outputs can survive into the final answer. Supplementary text may contain OCR errors, and a rule that prevents it from correcting a visual draft can harm accuracy.
+
+\section*{Ethical Considerations}
+This study uses existing document QA resources and model checkpoints. Dataset licenses, redistribution restrictions, benchmark contamination risks, and model terms must be checked before any public artifact release. Outputs should not be treated as independently verified facts, particularly in scientific, legal, medical, or financial applications. References and extracted text can expose document content; deployment therefore requires the same access controls as the underlying corpus. We report model and method failures rather than omitting unfavorable families from the research tables.
+% End sections/limitations.tex
+
+\bibliography{references}
+\appendix
+% Begin sections/appendix.tex (inlined)
+\section{Reproducibility and Interpretation}
+The local draft contains a generated ledger for twelve base checkpoints and five systems. Displayed means come from validated aggregate reports, not means recomputed from rounded percentages. Exported source files are recorded with SHA-256 hashes. The main benchmark ledger uses existing outputs; Appendix~\ref{app:execution-speed} reports a separate follow-up execution experiment. The visual retriever and ingestion are shared infrastructure: the method does not change visual retrieval, execute a crop tool, train a router, or use the 27B evaluator at inference.
+
+\subsection{Generation Budgets}
+\begin{center}\small
+\begin{tabular}{lr}\toprule
+Role & Output cap\\\midrule
+Direct visual / textual answer & 256\\
+Question-only evidence request & 160\\
+Visual localization & 192\\
+Visual grounding & 320\\
+Text grounding & 512\\
+Preserving final editor & 512\\
+Fusion baseline: each reader & 512\\
+Fusion baseline: final fusion & 1,000\\\bottomrule
+\end{tabular}\end{center}
+Temperature is zero and thinking is disabled. Generation replicas and tensor-parallel judging improve experimental throughput, but do not change the logical inference dependency schedule. Model-specific context and numerical-precision settings should be retained when reproducing the measured instances.
+
+\subsection{Preservation Is an Instruction}
+The visual rule permits an explicitly supported correction and asks the editor to preserve other requested information. The text rule permits only missing requested items. Neither is a formal theorem, deterministic edit constraint, or automatic verification of evidence truth. A complete-looking draft can still be false.
+
+\section{Exact Instruction Snapshots}
+\label{app:prompts}
+The following instructions are exported from the implementation. Questions and retrieved evidence are separate user content; reference answers are excluded from generation requests.
+\input{data/prompts_tex}
+
+\section{Additional Judged Metrics}
+\input{tables/appendix_qwen_metrics}
+\input{tables/appendix_other_metrics}
+
+\section{Submission-Stage Work}
+Essential remaining work is to freeze the method, evaluate an untouched document/source split, add blinded human and independent-judge checks, report paired uncertainty and repair/harm transitions, and compare against call- and token-budget-matched baselines. Timing, total token usage, and per-dataset results should accompany deployment claims. The fine-tuned reader needs a complete data-exposure and checkpoint-selection audit. A final submission must replace provisional framing with completed controls rather than treating exploratory development results as an untouched test.
+% End sections/appendix.tex
+
+% Begin sections/execution_speed.tex (inlined)
+\section{Exact-Output Execution Optimization}
+\label{app:execution-speed}
+We separately test a serving optimization for the native Hugging Face five-call reference: a joint image--text draft runs in parallel with SEARCH, followed by LOCATE, visual GROUND, and preserving SOLVE. This follow-up uses Qwen3-VL-2B and Qwen3.5-2B; it is separate from the 2,271-question benchmark tables. Captured GPU graphs replay the original one-token language MLP operations and, for Qwen3.5, the original DeltaNet decoding operations. Variable-length operations retain their native execution path. Prompts, weights, precision, token caps, evidence, and logical calls are unchanged. No online teacher or learned router is introduced.
+
+On 200 document questions per checkpoint from a held-source pool, all five stages produce byte-identical text to the frozen native reference. This establishes preservation of those outputs and their answer-quality scores on the measured workload, rather than a semantic improvement. The evaluation cohort was already available from an earlier policy study; it was not used to tune the graph implementation, which was frozen after an eight-question calibration probe per model. Distinct target-paper identifiers do not imply independence of every retrieved evidence source.
+
+\begin{table}[h]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Checkpoint & GPU time saved & Response time saved\\
+\midrule
+Qwen3-VL-2B & 6.07\% & 6.23\%\\
+Qwen3.5-2B & 36.82\% & 36.88\%\\
+\bottomrule
+\end{tabular}
+\caption{Execution savings on a fixed 32-question timing panel per checkpoint, with the actual parallel dependency schedule and two resident GPU replicas. GPU time sums generation CUDA-event intervals.}
+\label{tab:execution-speed}
+\end{table}
+
+Mean response latency changes from 13.56 to 12.71 seconds for Qwen3-VL-2B and from 18.11 to 11.43 seconds for Qwen3.5-2B. Target-paper-clustered bootstrap 95\% intervals for response-time savings are [4.48, 7.84]\% and [35.35, 38.46]\%, respectively; host-clustered intervals are [4.53, 7.40]\% and [34.33, 39.56]\%. The former do not account for overlap in other retrieved documents. Both methods receive warm-up runs and the measurement order is counterbalanced. A check initially compared independent roles in completion order; it was corrected to compare by stage identifier, and affected timing cases were rerun without changing the model or cohort.
+
+These are warm-service measurements: model loading and initial graph capture are excluded. The native Qwen3.5 baseline uses reference PyTorch recurrent and convolution operations; the larger gain therefore does not establish the same advantage over optimized fused kernels or a serving engine such as vLLM. We have not measured energy, continuous-batching throughput, or full-benchmark latency. This optimization is supporting engineering, and does not establish a successful adaptive solver or routing policy.
+% End sections/execution_speed.tex
+
+% Begin sections/adaptive_policy.tex (inlined)
+\section{Adaptive Source-Verification Pilot}
+\label{app:adaptive-source-policy}
+Confidence-only deferral can fail with heterogeneous specialists or distribution
+shift \citep{jitkrittum2023deferral}. Cascade execution and quality selection are
+also distinct design choices \citep{narasimhan2024speculative}; our whole-answer
+selection does not inherit token-level speculative-decoding guarantees.
+We investigate a shared adaptive computation rule rather than assigning a
+different solver preference manually to each checkpoint. This pilot is separate
+from the main benchmark. Let $J$ be a joint image--text draft, $T$ a text-only
+proposal, and $R$ the preserving planning route. We generate $J$ and $T$ in
+parallel. A source-conditioned verifier ranks the observed
+proposals. If the chosen proposal's minimum predicted correctness, factuality,
+and completeness falls below a calibration threshold, we execute SEARCH, LOCATE,
+visual GROUND, and preserving SOLVE, then rank the observed $J,T,R$ proposals.
+Otherwise we return the selected $J$ or $T$. SEARCH can be deferred because
+this pilot's textual proposal uses the original question and cached chunks,
+not the rewritten search request. This dependency optimization preserves the
+policy and does not apply unchanged when retrieval depends on SEARCH.
+Unobserved answers never supply
+scores. Identical proposal strings reuse a source query.
+
+The verifier uses the checkpoint's own cached source prefix, with an r8 LoRA
+adapter enabled only for the appended verification suffix. Base QA weights and
+the source prefix remain unchanged. Four fixed training epochs cover unique
+actual direct, textual, planned, and fused proposals from an eligible pool of
+234 training questions; available supervision gives 231, 233, and 234 effective
+contexts for Qwen3, Qwen3.5, and Gemma, respectively. A linear readout predicts
+three source-adequacy probabilities; an antisymmetric within-question
+difference readout ranks proposals. The representation and exit threshold are
+selected on 134 separate public train/dev calibration questions. Each model
+uses its own fitted weights and threshold, but the computation rule is shared.
+No 27B model is used online. Offline teacher judgments are supervision, not
+human-certified source truth.
+
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Checkpoint & Fixed Avg3 & Adaptive Avg3 & Latency saved & GPU time saved\\
+\midrule
+Qwen3-VL-2B & 47.92 & 54.17 & 11.66\% & 25.26\%\\
+Qwen3.5-2B & 50.69 & 50.69 & 34.91\% & 42.73\%\\
+Gemma4-E4B & 56.25 & 56.25 & 21.98\% & 13.75\%\\
+\bottomrule
+\end{tabular}
+\caption{Prospective 48-question pilot per checkpoint, with the policy frozen
+before metadata-only source reservation. Quality is graded offline by the
+same anonymous teacher rubric. The demand-driven execution repeat preserves
+every prospective answer, route, and source score; it is not a second
+independent quality sample.
+Fixed Avg3 is the strongest fixed actor's equal mean of strict correctness,
+factuality, and completeness, in percent. Savings are relative to always
+planning with its fully overlapped dependency schedule, not relative to the
+cheapest fixed actor. These are separate from the main benchmark.}
+\label{tab:adaptive-prospective}
+\end{table*}
+
+Actual warm serving uses two resident replicas, counterbalanced execution
+orders, and four hosts per checkpoint. All 144 prospective comparisons preserve the
+expected QA text, route choices, and source scores. Timings include cache
+snapshots, verification suffixes, and both readouts. No graph replay is enabled
+in this measurement. Relative to the original eager adaptive schedule,
+deferring SEARCH saves a further 6.00\%, 25.49\%, and 8.76\% summed CUDA
+stage time. Both source-component and host-clustered 95\% bootstrap intervals
+exclude zero for these incremental CUDA savings. Overall response-time
+savings for Qwen3 remain uncertain, and Gemma's overall CUDA-saving host
+interval crosses zero. Four host clusters limit hardware uncertainty
+estimates. Loading, energy, provisioned GPU-hours, and
+continuous-batch throughput are not measured.
+
+The strongest fixed control is reported among joint, textual, planned, and
+matched fusion answers; it is never an online oracle. No prospective label
+enters fitting, threshold choice, or policy selection. The 48 independently
+reserved questions comprise 16 native figure/table papers, 16 native prose
+papers, and 16 unused human-TRAIN chart images. Exclusions cover prior actual
+retrieved pages and textual sources, rather than only target document IDs.
+However, retrieval overlap connects the 32 native questions into one source
+component, leaving 17 components including the charts. This small pilot does
+not establish population non-inferiority. Nor does Avg3 equality preserve
+every metric: Qwen3.5 has 17 strict successes versus matched fusion's 19,
+while completeness rises from 29 to 32; Gemma has 28 complete answers versus
+the joint draft's 29. Native inputs are retrieved from
+the target paper plus nine hashed distractor papers; textual retrieval is
+scoped to visually retrieved document IDs. Chart questions use one known
+original human-TRAIN chart. Thus these aligned inputs do not silently replace
+historical global textual retrieval. A strongest fixed actor can also be
+cheaper than the adaptive policy. The observed average-quality/cost tradeoff
+therefore supports further study, not a universal cross-model guarantee or a
+claim about the full benchmark.
+
+As a separate training-only ablation, localized error supervision is motivated
+by textual hallucination-detection work \citep{niu2024ragtruth}. We reuse 953
+uniquely located false-span annotations from the same FIT teacher feedback,
+with one additional context epoch and a matched detached-auxiliary control.
+No external hallucination corpus is used. A train-only error head supervises
+false-span endpoints and verified-factual candidate tokens; the deployed
+source query and readout recipe remain unchanged. This continuation fails a
+predeclared calibration-only promotion gate requiring all three existing
+metric counts to be preserved for every checkpoint and a strict-correctness
+gain somewhere. It is not promoted or tested on another fresh source
+reserve. Localized supervision alone therefore does not establish a better
+adaptive policy in this experiment.
+
+
+% SCOPE NATIVE FULL START
+\paragraph{Frozen full-suite transfer.}
+We name the verified shared rule SCOPE (Source-Conditioned Optional Planning
+and Exit) and freeze it before running the established full 2,271-question
+suite. Table~\ref{tab:scope-native-full} includes the previously omitted
+original DR-VT algorithm, restored with its SEARCH-based retrieval and
+missing-only solver. This is a separate native-HF BF16/SDPA experiment,
+not a silent replacement for the historical vLLM main-table scores.
+It retains the same source page bitmaps and pixel cap, while the direct
+text instruction and fusion source labels differ from the historical setup.
+SCOPE's QA weights are frozen base weights; its verifier is trained, so
+SCOPE is not a training-free prompting baseline. Global BM25 text is also
+a disclosed shift from the visually scoped pilot text. No full-suite
+outcome enters this controller's weights or threshold selection, but the
+established suite has been inspected in earlier research and is not an
+untouched test.
+
+\input{tables/scope_native_full}
+
+SCOPE improves strict correctness and Avg3 over matched fusion for both
+Qwen checkpoints, but does not uniformly preserve the strongest fixed
+system. Qwen3 factuality is 54.82 versus fusion's 56.89, and its completeness
+is 74.86 versus DR-VT's 76.13. For Qwen3.5, visual-only DR-V remains ahead of
+SCOPE on strict correctness and Avg3. Gemma's matched fusion remains ahead
+by 107 strict successes and 3.36 Avg3 points. In retrospective Gemma
+accounting, fusion is correct on 245 questions where all J/T/R proposals
+are wrong; 104 cases contain an actually observed correct proposal that
+SCOPE fails to select. These diagnostic sets explain distinct coverage and
+selection gaps and are not online oracle features or training examples.
+
+A fixed 100-question paired timing panel per checkpoint (20 per dataset)
+measures all attempted source-verification and snapshot work with two warmed
+resident replicas. Summed CUDA-stage time savings over always-planned
+joint-draft refinement are 17.93\%, 18.43\%, 15.40\%, respectively; both
+source-component and host-clustered intervals exclude zero for these CUDA
+comparisons. This reference is not the visual-only DR-V pipeline. Qwen3's
+response-time interval versus that reference crosses zero. GPU-stage savings
+over matched fusion1000 are 44.70\%, 54.67\%, 83.57\%, but Gemma's quality deficit
+precludes calling this a quality-preserving win. These are warm paired-panel
+measurements, not full-suite latency, energy, or serving-throughput results.
+The following separately frozen strong-option extension studies this gap.
+% SCOPE NATIVE FULL END
+
+% Begin sections/compiled_policy.tex (inlined)
+\paragraph{A calibrated optional-expert policy.}
+We extend the frozen SCOPE incumbent with a common full-feedback policy
+learner, SCOPE-C. Separate source-clean data provide 234 FIT and 134 CAL
+questions per checkpoint. On FIT, all optional actors are actually executed;
+anonymous reference-based judgments supply their realized strict,
+factuality, and completeness outcomes. A small policy tree maximizes
+realized Avg3 gain minus a fixed cost price. Five target-source-group FIT
+folds select depth from zero to three, with at least 16 examples per leaf.
+CAL selects a price from a fixed grid and requires preservation of all three
+incumbent counts, strongest-fixed strict correctness, higher strongest-fixed
+Avg3, and lower generation-work proxy than fusion. This proxy excludes
+verification overhead and is used only for development screening. Actual
+serving is measured separately. CAL was reused across development
+hypotheses; it is not an untouched evaluation set.
+
+The same learner and promotion rule apply to each checkpoint. If no new
+branch passes CAL, the incumbent is retained, as happens for Qwen3.
+Qwen3.5 learns a retrieval-provenance predicate selecting between SCOPE and
+the structured visual reader; Gemma learns a source-ranking predicate
+selecting between SCOPE and matched fusion. The ranking score is a learned
+readout value, not a calibrated correctness probability. Decision inputs
+contain supplied-source metadata or already observed source checks;
+references and future answers never enter the online policy. The small
+trees add no generated router call. QA base weights remain frozen, while
+the existing source critic is trained.
+
+\paragraph{Compile the observation dependencies.}
+We evaluate a predicate as soon as its required observations exist. A
+retrieval-only predicate can request its reader before running SCOPE;
+a source-ranking predicate first requires SCOPE's observed source state.
+An empty optional answer returns to the incumbent. Actual eager and
+compiled executions must produce identical answers, decisions, and empty
+fallback behavior. Twelve branch-oriented FIT controls and all 144 fresh
+model--question comparisons pass these checks. This changes scheduling
+and avoided work without changing the frozen answer-selection function.
+
+\paragraph{Independent and historical transfer.}
+Policy files are frozen before reserving 48 unused source questions:
+16 native figure/table papers, 16 native prose papers, and 16 human-TRAIN
+ChartQA images. Native visual retrieval uses each target plus nine
+hash-selected distractor papers; the text corpus spans all 48 sources.
+Chart inputs use one known image. Thus this is a source-held transfer
+check with a small retrieval pool, rather than the full retrieval benchmark.
+Avg3 for SCOPE-C versus fusion is 59.03 versus 49.31 for Qwen3,
+62.50 versus 56.94 for Qwen3.5, and 58.33 versus 58.33 for Gemma.
+Gemma's tie exchanges one additional factual success for one lost complete
+answer. These point estimates and the small cohort do not establish
+population non-inferiority on every metric.
+
+The frozen historical full-suite transfer gives Avg3 improvements over
+matched fusion of 3.93, 8.13, and 2.03 points, respectively. SCOPE-C also has
+higher Avg3 than the fixed DR-V and DR-VT controls for each checkpoint.
+Qwen3's output remains exactly the incumbent's. Qwen3.5 still trails DR-V
+strict correctness, 51.12 versus 51.48, and loses two complete answers
+relative to SCOPE. Accordingly, this is an Avg3 result, not uniform
+metric dominance. No full-suite outcome selects these policies, and the
+historically inspected suite remains distinct from the fresh check and
+the original vLLM main-table results.
+
+\input{tables/scope_compiled_full}
+
+The target-suite cost panel uses 20 fixed questions per checkpoint, four per dataset from the original outcome-independent timing panel. All eight algorithms run on the same host with per-input component warmup and counterbalanced measurement order. Two warmed replicas execute the actual calls, including every source check, cache operation, and attempted fallback. The records include warmup separately. Five host clusters limit hardware-uncertainty estimates; these are warm panel measurements, not energy, provisioned GPU-hours, or continuous-batch throughput. Paired intervals and byte-level output checks accompany the released results.
+
+
+% GEMMA COST REPLICATION
+\paragraph{Independent cost replication.}
+The initial 20-question Gemma cost panel has positive mean work saving but an interval containing zero. We therefore freeze a single independent replication on all 80 remaining questions of the original outcome-independent 100-question panel. The policy is unchanged; the initial 20 are not pooled into this interval. Both algorithms execute again on two warmed replicas, with counterbalanced order and all attempted verification and fallback work charged. Every output reproduces its frozen full-suite quality answer byte for byte. Mean CUDA-work saving is 20.06\%, with a host-clustered 95\% interval of [10.16, 30.32]\%. The actual-source-component interval is [10.04, 30.95]\% across 51 components. Both clustered intervals support positive GPU-work saving. These are average savings: 51/80 adaptive requests are slower; observed response-time p95 is 123.65s versus fusion's 94.58s. Cold loading and separately recorded warmup are excluded; these intervals concern warm CUDA work, not energy or provisioned node-hours.
+% End sections/compiled_policy.tex
+% End sections/adaptive_policy.tex
+
+\end{document}

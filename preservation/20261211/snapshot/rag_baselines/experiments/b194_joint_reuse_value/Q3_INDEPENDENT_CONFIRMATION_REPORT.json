@@ -1,0 +1,256 @@
+{
+  "families": {
+    "q3": {
+      "questions": 200,
+      "source_groups": 200,
+      "hardware_hosts": 19,
+      "continued": 0,
+      "all_parity_pass": true,
+      "methods": {
+        "always_full": {
+          "primary_percent": {
+            "correct": 22.0,
+            "factually_correct": 35.0,
+            "complete": 44.0
+          },
+          "mean_gpu_seconds": 17.50839760421753,
+          "mean_response_seconds": 13.076607894764747,
+          "mean_calls": 5.0
+        },
+        "always_joint": {
+          "primary_percent": {
+            "correct": 26.0,
+            "factually_correct": 36.0,
+            "complete": 42.0
+          },
+          "mean_gpu_seconds": 6.639502770080567,
+          "mean_response_seconds": 7.251180232448387,
+          "mean_calls": 1.0
+        },
+        "adaptive": {
+          "primary_percent": {
+            "correct": 26.0,
+            "factually_correct": 36.0,
+            "complete": 42.0
+          },
+          "mean_gpu_seconds": 6.649971039182543,
+          "mean_response_seconds": 7.2646913890040015,
+          "mean_calls": 1.0
+        }
+      },
+      "comparisons": {
+        "adaptive_vs_always_full": {
+          "delta_pp": {
+            "correct": 4.0,
+            "factually_correct": 1.0,
+            "complete": -2.0
+          },
+          "delta_source_cluster95_pp": {
+            "correct": [
+              -0.5,
+              8.5
+            ],
+            "factually_correct": [
+              -5.0,
+              7.000000000000001
+            ],
+            "complete": [
+              -7.012499999999997,
+              3.0
+            ]
+          },
+          "gains": [
+            15,
+            21,
+            11
+          ],
+          "harms": [
+            7,
+            19,
+            15
+          ],
+          "gpu_saving_percent": 62.01839146273067,
+          "gpu_saving_source_cluster95": [
+            59.4820679514145,
+            64.4763429150557
+          ],
+          "latency_saving_percent": 44.4451386210606,
+          "latency_saving_source_cluster95": [
+            40.41967366738705,
+            48.46883491220399
+          ]
+        },
+        "adaptive_vs_always_joint": {
+          "delta_pp": {
+            "correct": 0.0,
+            "factually_correct": 0.0,
+            "complete": 0.0
+          },
+          "delta_source_cluster95_pp": {
+            "correct": [
+              0.0,
+              0.0
+            ],
+            "factually_correct": [
+              0.0,
+              0.0
+            ],
+            "complete": [
+              0.0,
+              0.0
+            ]
+          },
+          "gains": [
+            0,
+            0,
+            0
+          ],
+          "harms": [
+            0,
+            0,
+            0
+          ],
+          "gpu_saving_percent": -0.1576664618493595,
+          "gpu_saving_source_cluster95": [
+            -0.2402748281198408,
+            -0.07111580181421215
+          ],
+          "latency_saving_percent": -0.18633044721676484,
+          "latency_saving_source_cluster95": [
+            -0.28892079272032634,
+            -0.08296699935696371
+          ]
+        },
+        "always_joint_vs_always_full": {
+          "delta_pp": {
+            "correct": 4.0,
+            "factually_correct": 1.0,
+            "complete": -2.0
+          },
+          "delta_source_cluster95_pp": {
+            "correct": [
+              -0.5,
+              8.5
+            ],
+            "factually_correct": [
+              -5.0,
+              7.000000000000001
+            ],
+            "complete": [
+              -7.012499999999997,
+              3.0
+            ]
+          },
+          "gains": [
+            15,
+            21,
+            11
+          ],
+          "harms": [
+            7,
+            19,
+            15
+          ],
+          "gpu_saving_percent": 62.078181452303774,
+          "gpu_saving_source_cluster95": [
+            59.54396918724628,
+            64.53285541571185
+          ],
+          "latency_saving_percent": 44.54846172032569,
+          "latency_saving_source_cluster95": [
+            40.51042999292441,
+            48.562616486024844
+          ]
+        }
+      },
+      "hardware_cluster95": {
+        "adaptive_vs_always_full": {
+          "gpu": [
+            60.05263791277665,
+            64.12748436153836
+          ],
+          "latency": [
+            41.3486777941326,
+            47.77380569402155
+          ]
+        },
+        "adaptive_vs_always_joint": {
+          "gpu": [
+            -0.2665355831950833,
+            -0.06577123339881528
+          ],
+          "latency": [
+            -0.3141005184535717,
+            -0.07261589747585281
+          ]
+        },
+        "always_joint_vs_always_full": {
+          "gpu": [
+            60.10325046846083,
+            64.2119587866838
+          ],
+          "latency": [
+            41.441248129041526,
+            47.901294688003404
+          ]
+        }
+      },
+      "blinded_paired": {
+        "adaptive_vs_always_full": {
+          "delta_pp_by_order": {
+            "False": {
+              "correct": 3.0,
+              "factually_correct": 2.0,
+              "complete": 1.5
+            },
+            "True": {
+              "correct": 3.5000000000000004,
+              "factually_correct": 0.5,
+              "complete": 2.0
+            }
+          },
+          "both_orders_point_nondegradation_1pp": true
+        },
+        "adaptive_vs_always_joint": {
+          "delta_pp_by_order": {
+            "False": {
+              "correct": 0.0,
+              "factually_correct": 0.0,
+              "complete": 0.0
+            },
+            "True": {
+              "correct": 0.0,
+              "factually_correct": 0.0,
+              "complete": 0.0
+            }
+          },
+          "both_orders_point_nondegradation_1pp": true
+        },
+        "always_joint_vs_always_full": {
+          "delta_pp_by_order": {
+            "False": {
+              "correct": 3.0,
+              "factually_correct": 2.0,
+              "complete": 1.5
+            },
+            "True": {
+              "correct": 3.5000000000000004,
+              "factually_correct": 0.5,
+              "complete": 2.0
+            }
+          },
+          "both_orders_point_nondegradation_1pp": true
+        }
+      },
+      "adaptive_empirical_cost_quality_criterion_vs_full": false,
+      "joint_empirical_cost_quality_criterion_vs_full": false,
+      "adaptive_dominated_by_always_joint": true,
+      "quality_population_1pp_nondegradation_ci_pass": false
+    }
+  },
+  "policy_frozen_before_confirmation": true,
+  "confirmation_quality_used_for_tuning": false,
+  "online_teacher": false,
+  "scope": "Native source-disjoint study with five provided visual pages and split-local corpus retrieval. Warmed active GPU-generation intervals and response latency with two resident replicas, not billed allocation, energy, continuous-batch throughput or the full original VisDoM benchmark.",
+  "caveat": "Visual retrieval uses target paper plus nine hash distractor papers; textual BM25 uses all papers in the split. FIT includes synthetic SPIQA, confirmation is human. Point quality criteria do not establish population noninferiority."
+}

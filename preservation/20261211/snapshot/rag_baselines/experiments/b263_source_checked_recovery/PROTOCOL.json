@@ -1,0 +1,12 @@
+{
+  "training_only": true,
+  "groups": 23,
+  "source_questions": 23,
+  "candidate_order": "Text-hash anonymized; no model/method/positive-negative identity given to teacher.",
+  "reason": "Reference-only labels accepted manually source-checked wrong-row substitutions. Source adjudication changes TRAIN supervision only.",
+  "reference_only_experiment": "B261 remains a separate control.",
+  "evaluation_protocol_unchanged": true,
+  "online_teacher": false,
+  "acceptance": "Original positive draft must be independently fully valid/correct/factual/complete; corrupted and real-refined candidates must each have valid source judgments; corruption must actually fail a primary metric.",
+  "code_sha256": "aeac7bc041afa686c1450d8230e5913ce2dc406687313f0c045662a24029d335"
+}

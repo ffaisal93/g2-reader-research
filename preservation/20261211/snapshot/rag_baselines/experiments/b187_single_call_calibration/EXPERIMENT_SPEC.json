@@ -1,0 +1,15 @@
+{
+  "family": "q35",
+  "calibration_only": true,
+  "questions": 128,
+  "arms": [
+    "direct_visual_512",
+    "joint_global_visual_priority",
+    "joint_aligned_visual_priority",
+    "joint_global_balanced"
+  ],
+  "unchanged_native_bitmaps_and_chunks": true,
+  "one_call_each": true,
+  "confirmation_used": false,
+  "reason": "FIT32 joint aligned reading improved all aggregate primary metrics; validate against stronger cheap controls before promoting a controller."
+}

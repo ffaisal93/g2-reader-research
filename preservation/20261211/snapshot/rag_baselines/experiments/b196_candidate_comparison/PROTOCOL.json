@@ -1,0 +1,22 @@
+{
+  "created_unix": 1793484107.3874905,
+  "training_questions": 512,
+  "calibration_questions": 128,
+  "confirmation_loaded": false,
+  "old_confirmation_already_unblinded": true,
+  "new_independent_confirmation_required": true,
+  "feature_grid": [
+    "support",
+    "text_support"
+  ],
+  "ridge_alphas": [
+    1,
+    10,
+    100
+  ],
+  "selection": "Five-fold FIT paper-grouped signed three-metric MSE",
+  "switch_rule": "mean predicted(full quality minus joint quality)>0, otherwise retain joint",
+  "online_teacher": false,
+  "online_extra_llm_calls": 0,
+  "raw_source_identifiers_encoded": false
+}

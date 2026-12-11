@@ -1,0 +1,17 @@
+{
+  "epoch": 1,
+  "rank": 8,
+  "alpha": 16,
+  "lr": 5e-05,
+  "seed": 262,
+  "loss": "Empirically class-balanced decision CE plus EDIT-only mean token CE normalized by N/N_EDIT; no fitted metric weights.",
+  "files": {
+    "systems/b267_cached_adaptive_solver/train.py": "cbddaaaf930acc9bb4a4c1f8cd6306d81a1d953d9d9a4ac52ad32fffa9c7e632",
+    "systems/b267_cached_adaptive_solver/smoke.py": "e9f767ca98bd08190e3c510d88d6eb742cd7e26c1e05d7601e12d820b7522647",
+    "systems/b267_cached_adaptive_solver/data.py": "94c2dd63313da545fd59ff1f9f8d7ab0679d869771ec0044bc403446cae96934",
+    "systems/b267_cached_adaptive_solver/core.py": "fa33c480846634d8eb482e9d568d60537214f0563c36c5e16b216f92f921d3f8",
+    "experiments/b267_cached_adaptive_solver/data/q3.jsonl": "51911b1cacbaf9b91efd3c8b0ab5f3a9412606e2ca08134ebce600323d40c8fc",
+    "experiments/b267_cached_adaptive_solver/data/q35.jsonl": "1a0d3eafc82a7a2bbb3f6a4e64a5279d2a39865107a593a1d5ceab3a702f7d7b"
+  },
+  "no_calibration_weight_updates": true
+}

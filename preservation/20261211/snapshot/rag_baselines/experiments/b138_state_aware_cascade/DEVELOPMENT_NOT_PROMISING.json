@@ -1,0 +1,123 @@
+{
+  "models": {
+    "q3": {
+      "family": "q3",
+      "fit": 160,
+      "calibration": 64,
+      "fallback": "fusion",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "state_probe",
+      "alpha": 10.0,
+      "group_cv_mse": 0.2522307394652271,
+      "stop_margin": 0.4,
+      "repair_margin": 0.4,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.5625,
+        0.609375,
+        0.859375
+      ],
+      "calibration_routed_metrics": [
+        0.5625,
+        0.59375,
+        0.859375
+      ],
+      "calibration_logical_calls": 3.84375,
+      "calibration_routes": {
+        "direct": 2,
+        "text_repair": 2,
+        "fusion": 60
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 3.1125,
+      "strongest_calibration_strict": 0.5625,
+      "strongest_calibration_average": 0.6770833333333334,
+      "promising_before_confirmation": false
+    },
+    "q35": {
+      "family": "q35",
+      "fit": 160,
+      "calibration": 64,
+      "fallback": "b108_priority",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "uncertainty_context",
+      "alpha": 1000.0,
+      "group_cv_mse": 0.18293033863262145,
+      "stop_margin": 10.0,
+      "repair_margin": 10.0,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.46875,
+        0.5625,
+        0.8125
+      ],
+      "calibration_routed_metrics": [
+        0.46875,
+        0.5625,
+        0.8125
+      ],
+      "calibration_logical_calls": 6.0,
+      "calibration_routes": {
+        "direct": 0,
+        "text_repair": 0,
+        "b108_priority": 64
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 1.00625,
+      "strongest_calibration_strict": 0.59375,
+      "strongest_calibration_average": 0.7083333333333334,
+      "promising_before_confirmation": false
+    },
+    "gemma4_e4b": {
+      "family": "gemma4_e4b",
+      "fit": 160,
+      "calibration": 64,
+      "fallback": "fusion",
+      "fallback_chosen_on": "source-group fitting split only; strict then three-metric mean then lower cost",
+      "kind": "state_uncertainty_context",
+      "alpha": 100.0,
+      "group_cv_mse": 0.27310696500478504,
+      "stop_margin": 0.2,
+      "repair_margin": 0.2,
+      "shared_margin_to_limit_calibration_search": true,
+      "calibration_full_metrics": [
+        0.703125,
+        0.71875,
+        0.90625
+      ],
+      "calibration_routed_metrics": [
+        0.703125,
+        0.71875,
+        0.90625
+      ],
+      "calibration_logical_calls": 4.0,
+      "calibration_routes": {
+        "direct": 0,
+        "text_repair": 0,
+        "fusion": 64
+      },
+      "confirmation_used": false,
+      "latency_claim": "none; logical calls do not measure latency",
+      "trained_from_actual_HF_drafts": true,
+      "selection_candidates": 13,
+      "calibration_threshold_pairs": 9,
+      "selection_objective": "source-group OOF quality-constrained routing cost; prediction MSE is only a tie-breaker",
+      "group_cv_logical_calls": 3.4125,
+      "strongest_calibration_strict": 0.703125,
+      "strongest_calibration_average": 0.7760416666666666,
+      "promising_before_confirmation": false
+    }
+  },
+  "action": "Expand or improve training using development sources; do not spend the reserved96 confirmation labels on an unpromising gate",
+  "confirmation_labels_read": false
+}

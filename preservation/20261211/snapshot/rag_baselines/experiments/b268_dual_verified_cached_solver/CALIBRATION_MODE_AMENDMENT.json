@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-01",
+  "primary_judgments_available_when_rule_recorded": 0,
+  "rule": "Apply the same selection algorithm to both readers: compare public and trained final-role modes only on the selection half. Maximize primary sum3 subject to individual-metric floors, then forecast cost, then fewer EDITs; public wins exact ties. Freeze mode and threshold before the check-half report. No mode chosen from check performance.",
+  "primary_grade_files_at_amendment": 0,
+  "source_audit_selected_mode_only": true,
+  "no_weight_or_generation_changes": true,
+  "report_sha256": "6a8f09928302fd974e3416e4dcde7dc8c764ecf0df32c7008ffc2be9ed4bf163"
+}

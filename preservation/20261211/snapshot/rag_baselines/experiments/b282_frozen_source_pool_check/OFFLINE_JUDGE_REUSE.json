@@ -1,0 +1,5 @@
+{
+  "scope": "Offline annotation efficiency only; not inference speed.",
+  "rule": "After completing its frozen B282 primary shard, the same stateless27B server may annotate independent B283 human TRAIN outcomes with identical rubric. Question-index ownership prevents duplicate writers. No evaluator context, calibration grades, or weights are used to fit the already-frozen B282 policy.",
+  "fallback": "B283 standalone grading starts only after all parent judge jobs exit. All datasets keep separate manifests, UIDs, raw outputs and labels."
+}

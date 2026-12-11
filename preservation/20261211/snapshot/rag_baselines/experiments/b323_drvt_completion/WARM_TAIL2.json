@@ -1,0 +1,15 @@
+{
+  "unix": 1793574433.711412,
+  "pending_owner": "5823381_0",
+  "running_teacher_job": "5823345",
+  "requests": 2,
+  "same_primary_prompt_model_and_rubric": true,
+  "disjoint_from_running_owner3": true,
+  "phase": "completed_on_existing_teacher",
+  "client_sha256": "80c2692f5d07dde68b5382049dd29c0186d03d780fec3ba3a9b6826a742c88a1",
+  "validated_prompt_hashes": true,
+  "judgments_completed": 2,
+  "queued_cold_start_cancelled": "5823381_0",
+  "extra_GPU_allocations": 0,
+  "no_scoring_or_QA_change": true
+}

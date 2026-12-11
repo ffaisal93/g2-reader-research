@@ -1,0 +1,236 @@
+{
+  "syntax_checks": {
+    "systems/b152_repair_coverage/workflow.py": "01eccaef44a7f4c3e077acee31e194b33906d93749333ce288a9aff83945ce54",
+    "systems/b152_repair_coverage/calibrate.py": "f494ce017de2b27c2a2beb65888ebc6d66b05074bc012c254ef2285854d2d877",
+    "systems/b152_repair_coverage/build.py": "80611f767603985bc0ed81a14f8068e6b7658bc78177645a798922e1aaccf63c",
+    "systems/b152_repair_coverage/train.py": "f0dc5a28b1a638ff0e9fddc0a582ace1c2b1b5698184385d363e2b71571aa817",
+    "systems/b152_repair_coverage/smoke.py": "e5b9eef5a33bed56e79e193920d3ce32eecdb220ddd333380814f63034ceaff6",
+    "systems/b152_repair_coverage/normalize.py": "a9689060e58f6b8063588fdb642197211a637c332b11beb9dff659b9478f3795",
+    "systems/b152_repair_coverage/replay.py": "6f6019af0c0b6b73cf43858547143985710e9b8f59babcce0b9947e11d382008",
+    "systems/b152_repair_coverage/prepare.py": "74e0cc2e33662dd1d62e6b4b19ce031c39514e9b5824dc5bf2a4c65f06f9421e",
+    "systems/b152_repair_coverage/runtime.py": "96fd693b5827a892a21123329b1e97673e480a517efd1b5455ab573514861218",
+    "systems/b152_repair_coverage/teacher.py": "914ea15cd28bce0a8c6dc908a3afe748a17cbfcb5a03aa48dadd39e14c90e7a1",
+    "systems/b152_repair_coverage/labels.py": "e53a23e450b121475b37165a22fbb8bf7dc979a42ed9c336bce4371b27c461d3"
+  },
+  "training_parents": 192,
+  "all_parents_fit_only_and_verified_full_answers": true,
+  "policy_input_fields": [
+    "question",
+    "draft",
+    "visual",
+    "text"
+  ],
+  "full_solver_answer_not_added_as_separate_policy_feature": true,
+  "synthetic_corrected_draft_origin_explicit": true,
+  "teacher_is_offline_only": true,
+  "selection_calibration_reused_across_development_attempts": true,
+  "calibration_scores_are_not_unbiased_generalization_estimates": true,
+  "fresh_native_confirmation_must_follow_frozen_selection": true,
+  "no_success_claim_from_training_or_forecast": true,
+  "limits": {
+    "max_user_jobs": 20,
+    "gpus_per_node": 8,
+    "allowed_partitions": [
+      "batch",
+      "extended",
+      "service"
+    ]
+  },
+  "actual_matched_timing_and_primary_grading_required": true,
+  "adapter_reload_smoke": [
+    {
+      "rank": 0,
+      "family": "q3",
+      "id": "original_9b0cc6426ef19af41173797f",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.9241418242454529,
+        "input_tokens": 944,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.4310029296875,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.4354049898684025,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.4310029296875,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 196,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 1,
+      "family": "q35",
+      "id": "original_9b0cc6426ef19af41173797f",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.8807970285415649,
+        "input_tokens": 298,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.15468113708496095,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.15761114517226815,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.15468113708496095,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 186,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 2,
+      "family": "gemma4_e4b",
+      "id": "original_9b0cc6426ef19af41173797f",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.8175745010375977,
+        "input_tokens": 882,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.6106472778320312,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.6152476477436721,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.6106472778320312,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 342,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 3,
+      "family": "q3",
+      "id": "original_1f5d40b63e3bd0fa5931ce33",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.9525741338729858,
+        "input_tokens": 964,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.45605413818359375,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.46034289011731744,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.45605413818359375,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 196,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 4,
+      "family": "q35",
+      "id": "original_1f5d40b63e3bd0fa5931ce33",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "B",
+        "policy_score": 0.2689414322376251,
+        "input_tokens": 729,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.20512738037109374,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.20879255468025804,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.20512738037109374,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 186,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 5,
+      "family": "gemma4_e4b",
+      "id": "original_1f5d40b63e3bd0fa5931ce33",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.7549153566360474,
+        "input_tokens": 929,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.6249835815429687,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.6295990329235792,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.6249835815429687,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 342,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 6,
+      "family": "q3",
+      "id": "original_db3b5d6b7699f53ad9cd1a66",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.9399133324623108,
+        "input_tokens": 1187,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.4660419616699219,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.4709420590661466,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.4660419616699219,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 196,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    },
+    {
+      "rank": 7,
+      "family": "q35",
+      "id": "original_db3b5d6b7699f53ad9cd1a66",
+      "success": true,
+      "base_visual_answer_identity": true,
+      "original_linear_modules_restored": true,
+      "policy": {
+        "answer": "A",
+        "policy_score": 0.9465967416763306,
+        "input_tokens": 469,
+        "output_tokens": 0,
+        "generation_gpu_seconds": 0.16370973205566405,
+        "feature_gpu_seconds": 0.0,
+        "wall_seconds": 0.1666622539050877,
+        "classification_forward_only": true,
+        "policy_gpu_seconds": 0.16370973205566405,
+        "reading_base_modules_restored": true,
+        "adapter_linear_modules": 186,
+        "score_definition": "two-class softmax over A/B label logits; discriminative classifier, not generative format compliance"
+      },
+      "fit_only": true
+    }
+  ],
+  "policy_base_modules_restore_passed": true,
+  "historical_lessons_retained": [
+    "All language decoder linear projections adapted, including hybrid gating; no reuse of the old incomplete Qwen3.5 attention-only LoRA mapping.",
+    "No answer truncation relabeled as an answer; parser preserves unfinished evidence but does not manufacture a final answer.",
+    "Teacher-generated errors are not route labels until same-solver replay demonstrates repair.",
+    "One shared algorithm and augmentation budget across model families; family-specific weights reflect family-specific outcomes.",
+    "No evaluation-informed taxonomy rules or official evaluation outcomes in this training augmentation.",
+    "Quality and cost measured together; all classification overhead charged; generated-call count reported separately from classifier forwards.",
+    "Earlier consumed pilots remain development evidence, never become fresh confirmation."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "training_only": true,
+  "confirmation_used": false,
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "full": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 59.375
+        },
+        "reuse": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        }
+      },
+      "reuse_vs_joint_delta_counts": [
+        1,
+        1,
+        2
+      ],
+      "reuse_vs_joint_gains": [
+        2,
+        3,
+        3
+      ],
+      "reuse_vs_joint_harms": [
+        1,
+        2,
+        1
+      ]
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "full": {
+          "correct": 28.125,
+          "factually_correct": 40.625,
+          "complete": 46.875
+        },
+        "reuse": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        }
+      },
+      "reuse_vs_joint_delta_counts": [
+        1,
+        5,
+        -1
+      ],
+      "reuse_vs_joint_gains": [
+        2,
+        6,
+        0
+      ],
+      "reuse_vs_joint_harms": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "not_a_cost_quality_success_claim": true
+}

@@ -1,0 +1,17 @@
+{
+  "blocked_papers": 2597,
+  "available": {
+    "figure_or_table": {
+      "papers": 136,
+      "questions": 254
+    },
+    "prose": {
+      "papers": 331,
+      "questions": 854
+    }
+  },
+  "metadata_only": true,
+  "answers_generated_or_inspected": false,
+  "old_native_all_three_splits_excluded": true,
+  "note": "Capacity audit only. No new confirmation selected; no corpus downloaded or scored."
+}

@@ -1,0 +1,212 @@
+{
+  "updated": 1793474022.1557994,
+  "active": [
+    {
+      "experiment": "b178",
+      "hypothesis": "Reuse the ordinary final-solver prefill to decide whether to stop; rejected generations retain the same KV cache.",
+      "phase": "Frozen Qwen3 independent200 confirmation launched; CAL128 actual GPU saving9.99185%, latency14.69131%; blind order-sensitivity passed.",
+      "success_demonstrated": false
+    },
+    {
+      "experiment": "b186",
+      "hypothesis": "Predict signed metric-specific refinement gains using same-pass visual uncertainty; allow beneficial and harmful refinements to balance under separate metric constraints.",
+      "phase": "Qwen3.5 same-pass runtime smoke resubmitted after fixing missing cheap-control handler; no actual savings yet.",
+      "success_demonstrated": false
+    },
+    {
+      "experiment": "b187",
+      "hypothesis": "Test whether a strong one-call joint reader dominates a costly controller.",
+      "phase": "Qwen3.5 CAL128 evaluation submitted after positive FIT32 aligned-context screen.",
+      "success_demonstrated": false
+    }
+  ],
+  "conditional_next": [
+    {
+      "if": "Text-first learning fails to identify enough safe exits.",
+      "hypothesis": "Use decoder states and uncertainty from the original VISUAL draft generation itself, rather than the additional text/source-entailment forward tried in B159.",
+      "reason": "The original visual generation observes perception difficulty and the question. Its confidence can be captured in the same pass, without a second model call. B159 full features were source/NLI states, not these visual-generation states.",
+      "data": "Existing native FIT/CAL root answers and full counterfactual grades can be reused after exact generation parity checks. No new teacher route guesses.",
+      "implemented": true,
+      "result": "B179/B180 completed, failed net savings."
+    },
+    {
+      "if": "FIT source-group heldouts show insufficient coverage of continuation-needed cases.",
+      "hypothesis": "Use the offline27B teacher to generate source-grounded variants of FIT-OOF failure types, only from existing FIT papers.",
+      "labels": "Run each actual cheap/full reader pair and judge the resulting answers against the verified new reference; teacher predictions about which route should win are not labels.",
+      "exclusions": "Teacher augmentation sees neither development nor confirmation questions or sources. Keep source groups together and remove duplicate question/source overlaps.",
+      "implemented": false
+    },
+    {
+      "if": "Quality-safe exits exist but expensive cases are ranked poorly for savings.",
+      "hypothesis": "Predict remaining GPU-service work from FIT-only observable generation/retrieval features, then rank expected quality risk per saved unit of work.",
+      "constraints": "Original per-metric quality tolerance and5percent actual cost target remain unchanged. No hand-chosen6/4/3 utility weights or new online model call.",
+      "implemented": false
+    }
+  ],
+  "not_allowed_as_success": [
+    "Forecast GPU savings",
+    "Training accuracy alone",
+    "More nonempty answers alone",
+    "Policy selected on test outcomes"
+  ],
+  "confirmation_used": false,
+  "completed_cpu_screen": {
+    "experiment": "b161_lexical_refinement_value",
+    "result": "Lexical extension did not improve Qwen3 or Gemma development forecasts over the metadata-only controller; small Qwen3.5 forecast difference does not justify a new all-model serving run yet.",
+    "quality_cost_success": false,
+    "decision": "Do not replace the currently measured B159 heads.",
+    "b165": {
+      "finding": "Risk-tail CV on old metadata gives CAL exits42/10/8 versus40/13/7 for B159. No uniform improvement.",
+      "new_generations": 0,
+      "promoted_to_serving": false
+    },
+    "b166": {
+      "hypothesis": "Use the original aggregate1pp per-metric quality budget rather than requiring every calibration exit to be individually nonharmful.",
+      "result": "Rejected for promotion: source-heldout calibration quality fails the same original1pp tolerance in all3 families.",
+      "heldout_delta_counts": {
+        "q3": [
+          -2,
+          -5,
+          0
+        ],
+        "q35": [
+          0,
+          1,
+          -3
+        ],
+        "gemma4_e4b": [
+          -3,
+          0,
+          -4
+        ]
+      },
+      "new_gpu_generations": 0,
+      "serving_heads_changed": false
+    }
+  },
+  "format_boundary_replay": {
+    "experiment": "b160_answer_first_pilot",
+    "finding": "First-answer extraction differs from final parsed answers on 5/32 Qwen3 and 3/32 Qwen3.5 cases; a naive heading stop cannot be assumed to preserve quality.",
+    "next": "Actual fixed-budget boundary measurement and anonymous grading required before adoption."
+  },
+  "b160_training_only_finding": {
+    "q3_strict_gain_pp": 15.625,
+    "q35_strict_gain_pp": 28.125,
+    "gemma_strict_gain_pp": 18.75,
+    "no_observed_metric_harms_in_32_fit_questions_each": true,
+    "interpretation": "Improves completion under a finite budget; not evidence that intrinsic reasoning improved or that the adaptive full system now succeeds."
+  },
+  "b162_matched_stage_pilot": {
+    "questions_per_family": 32,
+    "fit_only": true,
+    "per_case_primary_metric_vectors_unchanged_boundary_vs_completed": true,
+    "full_system_win_demonstrated": false
+  },
+  "retired_candidates": [
+    {
+      "hypothesis": "Predict benefit of refinement instead of absolute draft correctness",
+      "experiment": "b159",
+      "controlled_ablation": "Same source-state features and grouped-CV learner, absolute correctness+support target versus continuation-benefit target",
+      "required_evidence": "Actual paired quality and GPU/latency measurement, then untouched confirmation"
+    },
+    {
+      "hypothesis": "Existing generation/retrieval metadata can make a useful stop decision without a source prefill",
+      "experiment": "b159",
+      "controlled_ablation": "Same FIT continuation-benefit labels and grouped-CV learner, full states versus 11 already-observed features",
+      "required_evidence": "Useful quality-preserving exits after overhead is measured"
+    }
+  ],
+  "historical_active_entries": [
+    {
+      "hypothesis": "Obtain a short, answer-first text draft before launching any visual work; FIT-trained continuation-value gate either returns it or dispatches the unchanged full program.",
+      "experiment": "b164",
+      "evidence_for_promotion": "B162 matched32 FIT questions per family: boundary preserves all per-case three-metric vectors versus completed answer-first text; stage GPU savings77.3/73.2/78.6 percent.",
+      "controlled_comparison": "Metadata11 versus same-pass uncertainty25+metadata versus hidden-state+uncertainty+metadata; source-group FIT CV only. Cheap-only and direct-only controls.",
+      "required_evidence": "Actual warmed, balanced paired cascade GPU/latency costs and blinded quality checks, then untouched independent confirmation.",
+      "no_online_teacher": true,
+      "success_demonstrated": false
+    },
+    {
+      "hypothesis": "The answer-last budget problem may also affect visual readers. Test answer-first and actual answer-boundary stop with identical retrieved images, prompts apart from section order, and512-token caps.",
+      "experiment": "b167",
+      "scope": "Same32 fixed FIT questions per family as text pilot; every arm actually measured after equal warmup, offline anonymous grading, no full-pipeline change or confirmation access.",
+      "required_evidence": "Per-case quality and cost against original and completed answer-first visual reader; then consider a stronger cheap control or fallback.",
+      "success_demonstrated": false
+    }
+  ],
+  "new_completed_screens": {
+    "b164": {
+      "outcome": "Failed development cost forecast; no actual cascade run.",
+      "net_gpu_forecast_percent": {
+        "q3": 3.0786,
+        "q35": -10.6916,
+        "gemma4_e4b": -3.9679
+      }
+    },
+    "b167": {
+      "outcome": "Visual answer-boundary shortcut loses Qwen completeness; not a universal safe transfer."
+    },
+    "b168": {
+      "outcome": "Retrieved-visual-source aligned text improves Qwen3 training pilot, mixed Qwen3.5/Gemma; no universal promotion."
+    },
+    "b169": {
+      "outcome": "Source-heldout calibration checks fail original per-metric quality budget for all three; no relaxed-threshold promotion."
+    },
+    "b172": {
+      "outcome": "PCA whitening does not meet cost target; no actual cascade run.",
+      "net_gpu_forecast_percent": {
+        "q3": 1.8966,
+        "q35": -10.0036,
+        "gemma4_e4b": -4.2465
+      }
+    },
+    "b173_b174": {
+      "outcome": "Cached policy forward preserves draft answers and avoids image re-encoding; tiny suffix gradients feasible across all three after training-only Q35 cache fix.",
+      "quality_cost_win": false
+    }
+  },
+  "prior_active_history": [
+    {
+      "experiment": "b175",
+      "hypothesis": "Train only16 policy-suffix embedding deltas against actual FIT refinement-benefit labels, reusing cached draft context.",
+      "phase": "real-label training smoke submitted",
+      "no_online_teacher": true,
+      "no_new_base_parameters": true,
+      "success_demonstrated": false
+    }
+  ],
+  "completed_new_screens": {
+    "b175": {
+      "result": "Learned cached text-first suffix prompt retired: Q3 and Gemma fail net savings; Q35 full training not promoted.",
+      "path": "experiments/b175_cached_value_prompt/RETIREMENT_SCREEN.json"
+    },
+    "b179_b180": {
+      "result": "Actual visual decoder and cached reflection probes failed >=5% savings screens; no serving promotion.",
+      "path": "experiments/b179_visual_decoder_value/DEVELOPMENT_SCREEN.json"
+    },
+    "b181": {
+      "result": "Answer+Evidence boundary positive Gemma32 FIT screen; Q3 loses strict/completeness; no universal rollout.",
+      "path": "experiments/b181_answer_evidence_boundary/RESULTS.json"
+    },
+    "b182": {
+      "result": "System-only compact locator increases its stage GPU time56.96%; fails cost criterion.",
+      "path": "experiments/b182_compact_location/RESULTS.json"
+    },
+    "b184": {
+      "result": "Evidence-footer stopping preserves mechanical inputs but8-case actual cost reduction3.02% misses5% target; final quality not established.",
+      "path": "experiments/b184_ground_evidence_boundary/integrated_smoke/q35"
+    },
+    "b185": {
+      "result": "User-end compact locator increases stage GPU time66.91%; retired and pending grader cancelled.",
+      "path": "experiments/b185_user_compact_location/RETIREMENT_SCREEN.json"
+    },
+    "b183": {
+      "result": "Stronger cheap controls useful: Q35/Gemma aligned-context single-call positive FIT32; Q3 full reference remains better in completeness.",
+      "path": "experiments/b183_joint_cheap_control/RESULTS.json"
+    }
+  },
+  "confirmation_generation_in_progress_for": [
+    "q3_b178"
+  ],
+  "confirmation_outcomes_used_for_selection": false
+}

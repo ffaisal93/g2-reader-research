@@ -1,0 +1,25 @@
+{
+  "created_unix": 1793497511.1267138,
+  "training_only": true,
+  "confirmation_used": false,
+  "independent_of_B243_fresh_quality": true,
+  "questions_per_family": 512,
+  "teacher_requests": 641,
+  "existing_training_questions_only": true,
+  "no_synthetic_questions_added": true,
+  "targets": "KEEP when joint already fully correct or no fully supported correction exists. Otherwise EDIT to trusted TRAINING reference after teacher verifies all corrections from current draft, ground and the same five existing raw text chunks.",
+  "teacher_offline_only": true,
+  "student_input_never_contains_reference": true,
+  "system": "Use the question, current draft, grounded visual note and retrieved source passages. Preserve correct supported draft content. Correct a draft only when the observations establish a better complete answer with matching entity, date, unit and conditions. The note and passages can contain errors; do not infer a correction merely from a conflict. If no supported improvement is established, output only A (KEEP the draft). Otherwise output B on its first line, followed by the corrected concise complete answer. Include every requested item, and give no decision explanation.",
+  "planned_training": {
+    "epoch": 1,
+    "rank": 16,
+    "learning_rate": 5e-05,
+    "vision_frozen": true,
+    "all_language_attention_and_DeltaNet_gate_targets": true,
+    "keep_eos_loss": false,
+    "revision_normalization": "N/N_EDIT",
+    "maximum_context": 8192,
+    "output_cap": 512
+  }
+}

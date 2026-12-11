@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "model": "Qwen3-VL-32B-Instruct",
+  "job": "6062092",
+  "documents": 6,
+  "questions": 2,
+  "question_ids": [
+    "feta_tab_9569",
+    "scgqa_312"
+  ],
+  "nonempty_answers": true,
+  "graph_build_retrieve_plan_check_answer": true,
+  "no_gold_or_teacher_online": true,
+  "unix": 1796262346.9273334,
+  "examples": [
+    {
+      "id": "feta_tab_9569",
+      "answer": "New York Theatre Workshop in 2006 and La Jolla Playhouse in 2008",
+      "calls": 5,
+      "wall_seconds": 60.08277559909038
+    },
+    {
+      "id": "scgqa_312",
+      "answer": "Positive bias values decrease synthetic speech duration, resulting in faster speech, while negative bias values increase synthetic speech duration, resulting in slower speech. This is achieved by modifying the transition probability in the transition agent: positive bias increases the probability of moving forward in attention, speeding up speech, and negative bias decreases it, slowing down speech. Fig. 3 shows a linear, inverse relationship between added bias and duration ratio, with more than 10% speed control achievable.",
+      "calls": 5,
+      "wall_seconds": 95.75960523006506
+    }
+  ]
+}

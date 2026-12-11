@@ -1,0 +1,38 @@
+{
+  "families": {
+    "q3": {
+      "cases": 4,
+      "all_checks_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 22.113333709716798,
+          "controller_mean": 14.462998962402345,
+          "saving_percent": 34.59602630585196
+        },
+        "response_seconds": {
+          "reference_mean": 18.326709080778528,
+          "controller_mean": 11.9567205470521,
+          "saving_percent": 34.75795084458135
+        }
+      }
+    },
+    "q35": {
+      "cases": 4,
+      "all_checks_pass": true,
+      "cost": {
+        "gpu_seconds": {
+          "reference_mean": 30.991320556640623,
+          "controller_mean": 25.17369996261597,
+          "saving_percent": 18.771773804837398
+        },
+        "response_seconds": {
+          "reference_mean": 22.632043866964523,
+          "controller_mean": 19.395665725518484,
+          "saving_percent": 14.299981744777835
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "not_a_full_confirmation_claim": true
+}

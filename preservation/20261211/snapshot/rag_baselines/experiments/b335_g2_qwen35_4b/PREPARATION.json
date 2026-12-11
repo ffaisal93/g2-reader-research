@@ -1,0 +1,24 @@
+{
+  "upstream_commit": "e4d047a756ef9136ea7f0c4dd8ba36eb1b08ec27",
+  "parsed_dataset": "LittleWhite1031/G2-Reader",
+  "parsed_revision": "57d76a6ab4872592dfe47dbf4fae6cd77bcf184b",
+  "documents": 1277,
+  "questions": 2271,
+  "readers": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "shared_embedding_model": "/lustre/orion/lrn088/scratch/faisalf/models/bge-base-en-v1.5",
+  "parsed_content_only": true,
+  "reuse_published_reader_generated_graphs": false,
+  "status": "source_ingestion_preparation; online implementation not yet validated",
+  "required_code_adjustments": [
+    "Released construct_memory defaults to evolve_iters=1; paper says 3. Set explicitly.",
+    "Released online retrieval uses semantic5 plus BM25 extras and fallback top10. Enforce declared top5 candidate budget and log totals.",
+    "Released max_adjust_rounds=3 permits initial round plus three adjustments. Distinguish initial pass from refinements.",
+    "Released config hardcodes external embedding/chat endpoints. Replace with local services and fixed reader-specific profiles.",
+    "Released ingestion can build memories per question. Cache document-only graphs and enforce question-specific access without using answers.",
+    "Keep native graph evolution and planning; do not silently substitute a rule-based Lite graph."
+  ]
+}

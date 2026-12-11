@@ -1,0 +1,225 @@
+{
+  "purpose": "Supplemental transitive project-source audit; original freeze and inference code remain unchanged.",
+  "original_freeze_sha256": "9baaa69c2b84f7607f8c0369e9a2f73e598c58999112ef095a668eba45ba52e7",
+  "source_files": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/workflow.py": {
+      "sha256": "5e7ef060529c15e36cc5c1bb8a9325432db9d9de1cf0294bbf246ca0e9bc9e75",
+      "mtime": 1793430474.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b152_repair_coverage/workflow.py": {
+      "sha256": "01eccaef44a7f4c3e077acee31e194b33906d93749333ce288a9aff83945ce54",
+      "mtime": 1793428766.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b152_repair_coverage/normalize.py": {
+      "sha256": "a9689060e58f6b8063588fdb642197211a637c332b11beb9dff659b9478f3795",
+      "mtime": 1793428766.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/freeze.py": {
+      "sha256": "6e1a25e5acb18b975c78b70fe676f61638f70136aaab2d5520864221a8809c79",
+      "mtime": 1793430273.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/runner.py": {
+      "sha256": "1ebcb9c54d173ea7d49fc9dac6a0a13a08c55273f5a30c40495f3a196d86c160",
+      "mtime": 1793409071.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b23_evidence_family_sft/run.py": {
+      "sha256": "bb7b6316678eec52e4ad729db25d61d826dcc088a4c632ebcabccb7aa4fe98c1",
+      "mtime": 1792539479.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b17_qwen3vl_quote_ablation/core.py": {
+      "sha256": "3e31fb64b138fbcb79ce8df05f60e528dfdc1adbbc3d49530bc93092f30e83ec",
+      "mtime": 1792539479.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/prepare.py": {
+      "sha256": "e1f9413e05a3d6a838a408f7dda309f1893f4bf3e3721fa74c4e473becb77490",
+      "mtime": 1793430049.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/serving_report.py": {
+      "sha256": "c5ea9e5d97eb00a2c3d65237ef87f6388363212de04eeea04f1ece64d4d0b5e7",
+      "mtime": 1793430707.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/canonical.py": {
+      "sha256": "8a305dbaec46428dccc739523c52f62d33de386edbd5f4a433ad3c286c704e31",
+      "mtime": 1793405975.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b152_repair_coverage/prepare.py": {
+      "sha256": "74e0cc2e33662dd1d62e6b4b19ce031c39514e9b5824dc5bf2a4c65f06f9421e",
+      "mtime": 1793428408.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/paired.py": {
+      "sha256": "7263c9223aec85bd16e99669570dbdad0dcbdc6ddab0558f7195c223ffadf84a",
+      "mtime": 1793430180.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/grade.py": {
+      "sha256": "6480f484e44d4ef244a3a3e54ed414866dfd99d3634dcd5ca0c74cb9c16c6626",
+      "mtime": 1793430180.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/confirmation.py": {
+      "sha256": "5dfc6c098ec22d0028ee6bd041fb8a843d4415ce94e7f33e2443efb5eb009650",
+      "mtime": 1793430180.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b136_text_only_rag/run.py": {
+      "sha256": "dff9cb5ece6f1b5f76a5b0871843b5223ea9c0190c717baa48faed8f605d9cfa",
+      "mtime": 1793215379.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b126_b116_text_supplement/run.py": {
+      "sha256": "13582617d2cdd3fc0d1658690b7010b7c6eac1c9c11c40324665478885261bc1",
+      "mtime": 1793192255.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b105_prompt_b82_vt/run_shared_search.py": {
+      "sha256": "90e892193048ea1894e0877f7b8af46ed33edfe2996580a5a96f9c58d3880059",
+      "mtime": 1793066175.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b121_b116_component_matrix/run.py": {
+      "sha256": "bca46fd2cbde8f2e5f6f0f8a028066a54966c8d6800469718977e4e3b5e6173c",
+      "mtime": 1793124303.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b83_qwen35_2b_live_router/scripts/judge.py": {
+      "sha256": "b85299929043ca901e1b4397dc1c415a892554e4c58f7bcace0dc58c86b7e2b3",
+      "mtime": 1793191791.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b139_shared_prefix_controller/run.py": {
+      "sha256": "6b89b3611cfecb7908b838d4cffb6649744baf26fa430988502e59413b38e444",
+      "mtime": 1793408355.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b125_b108_all_b47/run.py": {
+      "sha256": "37762f7e8d92df69564a2da76f272deafa61c6006b7d449e7a717ade164c54fc",
+      "mtime": 1793129085.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b105_prompt_b82_vt/rerun_visual_priority_solve.py": {
+      "sha256": "c706635718a8825097f3beee18804c4c85ec9b0922c430f6f138c58b24899bb9",
+      "mtime": 1793064858.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b82_modular_agent/run_modular_eval.py": {
+      "sha256": "e31ca044a0eb270f1cdb8ae537adf9bd9be39915072efc317b456307e7f1df36",
+      "mtime": 1792629716.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b82_modular_agent/build_datasets.py": {
+      "sha256": "ffbf05501740da3e2cee8184940895ee74d48eabd575ade3abee8b4a785e09c2",
+      "mtime": 1792629624.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b104_visdom_reader/run_visdom.py": {
+      "sha256": "393ef6ec1bd6042b7c97f8f792ef7c41601e51ed3f0821428dd7793cd894745b",
+      "mtime": 1793193773.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/rollout.py": {
+      "sha256": "e78d618db8656fa8243b5895e969678ff135e612433a40c898ca02b60ac5801c",
+      "mtime": 1793405220.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b152_repair_coverage/runtime.py": {
+      "sha256": "96fd693b5827a892a21123329b1e97673e480a517efd1b5455ab573514861218",
+      "mtime": 1793428524.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b151_evidence_value_policy/reader.py": {
+      "sha256": "1b461326d6cfd3e61b1c063c4ec60a3908e809d8e90eff0ca679b530765a06c8",
+      "mtime": 1793427997.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b151_evidence_value_policy/train.py": {
+      "sha256": "44b3b3233e8ef2a72ea64220413dd456863802771735d2728b81401d60550b77",
+      "mtime": 1793427827.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b151_evidence_value_policy/data.py": {
+      "sha256": "d3141093cbf0ca9dd62700a7add324bcad1c61794696444c6bf7ca4d377ac564",
+      "mtime": 1793427263.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b141_join_controller/learn.py": {
+      "sha256": "5ec96df5c83ae160afa8cc373d2c5bbf8a4c3798215012bdfb4f72753701f7ed",
+      "mtime": 1793411625.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b141_join_controller/signals.py": {
+      "sha256": "0d38e9d889844dcea124384cf1e02ae5e8492ce6596fd42681717af9bb99a2cf",
+      "mtime": 1793411072.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b140_broad_coverage_controller/learn.py": {
+      "sha256": "e1ac1abc6ceb26556227ab8c2babedd441cb5a829fbe92ee1a2665e9947835b7",
+      "mtime": 1793411625.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b140_broad_coverage_controller/grade.py": {
+      "sha256": "b7d0a8bc9595d62f6f3791c9a3d3428e5906dbd0ca6d006ad022efea9f2af895",
+      "mtime": 1793411561.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b139_shared_prefix_controller/paired_audit.py": {
+      "sha256": "fa22df9f5d33a5b3ea609fb149f2709c3baadf85839df2fd1d8c4496b59fad47",
+      "mtime": 1793409824.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/signals.py": {
+      "sha256": "61a98437ceb85e1574de824f846a4a57243e3e304b0613b3226564e7abfd9717",
+      "mtime": 1793403943.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/learn.py": {
+      "sha256": "446bc6a68228549c3de985bd8f7af340cd63231ebb84845e83dd3dde82e117e4",
+      "mtime": 1793406652.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b146_cached_confidence_probe/smoke.py": {
+      "sha256": "2cf5e6bd9e6084bd054f517ab3abce810cbbfa6d50b9b19c73fe0264ad920c76",
+      "mtime": 1793418844.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b154_validation_continuation/report.py": {
+      "sha256": "f4e3c14a3da7ef93b0b1e9a3a3afba3227cd3ee8c5d5fc7450ff5e6c59e9510a",
+      "mtime": 1793430273.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b144_primary_aligned_controller/report.py": {
+      "sha256": "b4398fe7869f5c5a5c1491832ff3c2607cab134ce868672bca5ab90524c48caf",
+      "mtime": 1793416130.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b138_state_aware_cascade/report.py": {
+      "sha256": "080ac4cbab7540c3f12037254c817f27522723dedfd8da1c2cb02e4234cfeb9b",
+      "mtime": 1793406278.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b144_primary_aligned_controller/grade.py": {
+      "sha256": "5fc8a52a2682e27822c78d636f0b927b8b09faef68cf65a92cf29db9f53885d5",
+      "mtime": 1793416130.0,
+      "predates_policy_freeze": true
+    },
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b144_primary_aligned_controller/paired.py": {
+      "sha256": "a3ebb072570adf78a15121e09815c900b7e3b5abef37a41bc248b3fae9547f02",
+      "mtime": 1793417759.0,
+      "predates_policy_freeze": true
+    }
+  },
+  "parse_errors": [],
+  "all_source_mtimes_predate_freeze": true,
+  "role_prompt_dependencies_included": true,
+  "policy_changes": false
+}

@@ -1,0 +1,32 @@
+{
+  "families": {
+    "q3": {
+      "prose": {
+        "cases": 32,
+        "correctable_from_available_evidence": 3,
+        "invalid_annotations": 0
+      },
+      "figure_or_table": {
+        "cases": 32,
+        "correctable_from_available_evidence": 2,
+        "invalid_annotations": 0
+      }
+    },
+    "q35": {
+      "prose": {
+        "cases": 32,
+        "correctable_from_available_evidence": 1,
+        "invalid_annotations": 0
+      },
+      "figure_or_table": {
+        "cases": 32,
+        "correctable_from_available_evidence": 3,
+        "invalid_annotations": 0
+      }
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "no_student_quality_improvement_claim": true,
+  "interpretation": "A positive label is an additional candidate training correction, not proof a 2B editor can learn it. Low support implies a grounding bottleneck rather than just insufficient correction supervision."
+}

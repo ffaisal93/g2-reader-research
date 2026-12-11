@@ -1,0 +1,317 @@
+{
+  "models": {
+    "q3": {
+      "reference_primary_percent": {
+        "correct": 18.75,
+        "factually_correct": 32.03125,
+        "complete": 35.15625
+      },
+      "selected": {
+        "name": "joint_aligned_visual_priority",
+        "quality": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "gpu_seconds": 5.714382573127747,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 4.6875,
+          "factually_correct": 6.25,
+          "complete": 7.03125
+        },
+        "quality_feasible": true
+      },
+      "candidates": [
+        {
+          "name": "b178_solver_prefill_value:always_reference",
+          "quality": {
+            "correct": 18.75,
+            "factually_correct": 32.03125,
+            "complete": 35.15625
+          },
+          "gpu_seconds": 35.37544577407837,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": 0.0,
+            "factually_correct": 0.0,
+            "complete": 0.0
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "b178_solver_prefill_value:adaptive",
+          "quality": {
+            "correct": 20.3125,
+            "factually_correct": 33.59375,
+            "complete": 37.5
+          },
+          "gpu_seconds": 31.84078477650881,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": 1.5625,
+            "factually_correct": 1.5625,
+            "complete": 2.34375
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "b178_solver_prefill_value:root_only",
+          "quality": {
+            "correct": 15.625,
+            "factually_correct": 22.65625,
+            "complete": 32.8125
+          },
+          "gpu_seconds": 11.824439735412598,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": -3.125,
+            "factually_correct": -9.375,
+            "complete": -2.34375
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "b178_solver_prefill_value:cheap_text",
+          "quality": {
+            "correct": 17.1875,
+            "factually_correct": 25.78125,
+            "complete": 28.90625
+          },
+          "gpu_seconds": 4.65393630695343,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": -1.5625,
+            "factually_correct": -6.25,
+            "complete": -6.25
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "direct_visual_512",
+          "quality": {
+            "correct": 14.0625,
+            "factually_correct": 28.90625,
+            "complete": 34.375
+          },
+          "gpu_seconds": 2.02808180475235,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": -4.6875,
+            "factually_correct": -3.125,
+            "complete": -0.78125
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "joint_global_visual_priority",
+          "quality": {
+            "correct": 19.53125,
+            "factually_correct": 26.5625,
+            "complete": 38.28125
+          },
+          "gpu_seconds": 5.868335939884185,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 0.78125,
+            "factually_correct": -5.46875,
+            "complete": 3.125
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "joint_aligned_visual_priority",
+          "quality": {
+            "correct": 23.4375,
+            "factually_correct": 38.28125,
+            "complete": 42.1875
+          },
+          "gpu_seconds": 5.714382573127747,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 4.6875,
+            "factually_correct": 6.25,
+            "complete": 7.03125
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "joint_global_balanced",
+          "quality": {
+            "correct": 18.75,
+            "factually_correct": 28.125,
+            "complete": 34.375
+          },
+          "gpu_seconds": 5.637586044311522,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 0.0,
+            "factually_correct": -3.90625,
+            "complete": -0.78125
+          },
+          "quality_feasible": false
+        }
+      ],
+      "selection_used_only_development": true
+    },
+    "q35": {
+      "reference_primary_percent": {
+        "correct": 21.09375,
+        "factually_correct": 34.375,
+        "complete": 39.0625
+      },
+      "selected": {
+        "name": "direct_visual_512",
+        "quality": {
+          "correct": 22.65625,
+          "factually_correct": 39.84375,
+          "complete": 39.0625
+        },
+        "gpu_seconds": 5.543083921432496,
+        "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+        "delta_pp": {
+          "correct": 1.5625,
+          "factually_correct": 5.46875,
+          "complete": 0.0
+        },
+        "quality_feasible": true
+      },
+      "candidates": [
+        {
+          "name": "b186_marginal_metric_value:always_reference",
+          "quality": {
+            "correct": 21.09375,
+            "factually_correct": 34.375,
+            "complete": 39.0625
+          },
+          "gpu_seconds": 25.462368386745453,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": 0.0,
+            "factually_correct": 0.0,
+            "complete": 0.0
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "b186_marginal_metric_value:adaptive",
+          "quality": {
+            "correct": 21.875,
+            "factually_correct": 36.71875,
+            "complete": 39.0625
+          },
+          "gpu_seconds": 22.00297163730115,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": 0.78125,
+            "factually_correct": 2.34375,
+            "complete": 0.0
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "b186_marginal_metric_value:root_only",
+          "quality": {
+            "correct": 18.75,
+            "factually_correct": 39.84375,
+            "complete": 33.59375
+          },
+          "gpu_seconds": 5.135974300384522,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": -2.34375,
+            "factually_correct": 5.46875,
+            "complete": -5.46875
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "b186_marginal_metric_value:cheap_text",
+          "quality": {
+            "correct": 19.53125,
+            "factually_correct": 27.34375,
+            "complete": 36.71875
+          },
+          "gpu_seconds": 4.911874356508255,
+          "cost_kind": "matched_full_execution",
+          "delta_pp": {
+            "correct": -1.5625,
+            "factually_correct": -7.03125,
+            "complete": -2.34375
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "direct_visual_512",
+          "quality": {
+            "correct": 22.65625,
+            "factually_correct": 39.84375,
+            "complete": 39.0625
+          },
+          "gpu_seconds": 5.543083921432496,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 1.5625,
+            "factually_correct": 5.46875,
+            "complete": 0.0
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "joint_global_visual_priority",
+          "quality": {
+            "correct": 24.21875,
+            "factually_correct": 32.8125,
+            "complete": 39.0625
+          },
+          "gpu_seconds": 9.014757875442506,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 3.125,
+            "factually_correct": -1.5625,
+            "complete": 0.0
+          },
+          "quality_feasible": false
+        },
+        {
+          "name": "joint_aligned_visual_priority",
+          "quality": {
+            "correct": 29.6875,
+            "factually_correct": 42.96875,
+            "complete": 42.96875
+          },
+          "gpu_seconds": 8.32650489616394,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 8.59375,
+            "factually_correct": 8.59375,
+            "complete": 3.90625
+          },
+          "quality_feasible": true
+        },
+        {
+          "name": "joint_global_balanced",
+          "quality": {
+            "correct": 22.65625,
+            "factually_correct": 31.25,
+            "complete": 39.0625
+          },
+          "gpu_seconds": 12.364229253768922,
+          "cost_kind": "single_call_measurement; online_retrieval_CPU_not_in_GPU_metric",
+          "delta_pp": {
+            "correct": 1.5625,
+            "factually_correct": -3.125,
+            "complete": 0.0
+          },
+          "quality_feasible": false
+        }
+      ],
+      "selection_used_only_development": true
+    }
+  },
+  "quality_margin_pp": 1.0,
+  "rule": "Cheapest measured generation cost among candidates satisfying all three development quality constraints; identical rule for both backbones.",
+  "confirmation_outcomes_read": false,
+  "confirmation_verification_still_required": true,
+  "verified_success": false
+}

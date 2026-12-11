@@ -1,0 +1,552 @@
+{
+  "status": "PASS",
+  "suite": "complete1514",
+  "records": 1514,
+  "models": {
+    "qwen3_vl_2b": "Qwen/Qwen3-VL-2B-Instruct",
+    "qwen35_2b": "Qwen/Qwen3.5-2B"
+  },
+  "architecture": "B83 router with one unadapted model for every prompt-defined role",
+  "adapters_used": false,
+  "judge": "Qwen3.5-27B",
+  "route_counts": {
+    "qwen3_vl_2b": {
+      "direct_default": 1309,
+      "prompt_agent_calculation": 156,
+      "direct_invalid_candidate": 49
+    },
+    "qwen35_2b": {
+      "direct_default": 1309,
+      "direct_invalid_candidate": 58,
+      "prompt_agent_calculation": 147
+    }
+  },
+  "deterministic": {
+    "all": {
+      "qwen3_vl_2b": {
+        "questions": 1514,
+        "exact_match_count": 62,
+        "exact_match_rate": 0.04095112285336856,
+        "mean_word_f1": 0.18781568320042655
+      },
+      "qwen35_2b": {
+        "questions": 1514,
+        "exact_match_count": 67,
+        "exact_match_rate": 0.04425363276089828,
+        "mean_word_f1": 0.18330201247214747
+      }
+    },
+    "paper_tab": {
+      "qwen3_vl_2b": {
+        "questions": 377,
+        "exact_match_count": 4,
+        "exact_match_rate": 0.010610079575596816,
+        "mean_word_f1": 0.19403394957197573
+      },
+      "qwen35_2b": {
+        "questions": 377,
+        "exact_match_count": 1,
+        "exact_match_rate": 0.002652519893899204,
+        "mean_word_f1": 0.17066419286466447
+      }
+    },
+    "spiqa": {
+      "qwen3_vl_2b": {
+        "questions": 586,
+        "exact_match_count": 8,
+        "exact_match_rate": 0.013651877133105802,
+        "mean_word_f1": 0.2320589121895143
+      },
+      "qwen35_2b": {
+        "questions": 586,
+        "exact_match_count": 7,
+        "exact_match_rate": 0.011945392491467578,
+        "mean_word_f1": 0.20658553747683764
+      }
+    },
+    "slidevqa": {
+      "qwen3_vl_2b": {
+        "questions": 551,
+        "exact_match_count": 50,
+        "exact_match_rate": 0.09074410163339383,
+        "mean_word_f1": 0.13650748245690641
+      },
+      "qwen35_2b": {
+        "questions": 551,
+        "exact_match_count": 59,
+        "exact_match_rate": 0.10707803992740472,
+        "mean_word_f1": 0.16718642688098945
+      }
+    }
+  },
+  "semantic": {
+    "all": {
+      "b47": {
+        "questions": 1514,
+        "correct": {
+          "count": 667,
+          "rate": 0.44055482166446497
+        },
+        "factually_correct": {
+          "count": 798,
+          "rate": 0.5270805812417437
+        },
+        "complete": {
+          "count": 1092,
+          "rate": 0.7212681638044914
+        }
+      },
+      "b83": {
+        "questions": 1514,
+        "correct": {
+          "count": 678,
+          "rate": 0.4478203434610304
+        },
+        "factually_correct": {
+          "count": 810,
+          "rate": 0.535006605019815
+        },
+        "complete": {
+          "count": 1133,
+          "rate": 0.7483487450462352
+        }
+      },
+      "qwen3_vl_2b": {
+        "questions": 1514,
+        "correct": {
+          "count": 562,
+          "rate": 0.3712021136063408
+        },
+        "factually_correct": {
+          "count": 717,
+          "rate": 0.47357992073976224
+        },
+        "complete": {
+          "count": 917,
+          "rate": 0.6056803170409512
+        }
+      },
+      "qwen35_2b": {
+        "questions": 1514,
+        "correct": {
+          "count": 726,
+          "rate": 0.4795244385733157
+        },
+        "factually_correct": {
+          "count": 872,
+          "rate": 0.5759577278731837
+        },
+        "complete": {
+          "count": 1019,
+          "rate": 0.6730515191545574
+        }
+      }
+    },
+    "paper_tab": {
+      "b47": {
+        "questions": 377,
+        "correct": {
+          "count": 111,
+          "rate": 0.29442970822281167
+        },
+        "factually_correct": {
+          "count": 164,
+          "rate": 0.4350132625994695
+        },
+        "complete": {
+          "count": 204,
+          "rate": 0.5411140583554377
+        }
+      },
+      "b83": {
+        "questions": 377,
+        "correct": {
+          "count": 111,
+          "rate": 0.29442970822281167
+        },
+        "factually_correct": {
+          "count": 169,
+          "rate": 0.4482758620689655
+        },
+        "complete": {
+          "count": 211,
+          "rate": 0.5596816976127321
+        }
+      },
+      "qwen3_vl_2b": {
+        "questions": 377,
+        "correct": {
+          "count": 102,
+          "rate": 0.27055702917771884
+        },
+        "factually_correct": {
+          "count": 141,
+          "rate": 0.3740053050397878
+        },
+        "complete": {
+          "count": 183,
+          "rate": 0.4854111405835544
+        }
+      },
+      "qwen35_2b": {
+        "questions": 377,
+        "correct": {
+          "count": 125,
+          "rate": 0.33156498673740054
+        },
+        "factually_correct": {
+          "count": 177,
+          "rate": 0.46949602122015915
+        },
+        "complete": {
+          "count": 190,
+          "rate": 0.5039787798408488
+        }
+      }
+    },
+    "spiqa": {
+      "b47": {
+        "questions": 586,
+        "correct": {
+          "count": 267,
+          "rate": 0.45563139931740615
+        },
+        "factually_correct": {
+          "count": 319,
+          "rate": 0.5443686006825939
+        },
+        "complete": {
+          "count": 431,
+          "rate": 0.735494880546075
+        }
+      },
+      "b83": {
+        "questions": 586,
+        "correct": {
+          "count": 276,
+          "rate": 0.4709897610921502
+        },
+        "factually_correct": {
+          "count": 323,
+          "rate": 0.5511945392491467
+        },
+        "complete": {
+          "count": 462,
+          "rate": 0.78839590443686
+        }
+      },
+      "qwen3_vl_2b": {
+        "questions": 586,
+        "correct": {
+          "count": 228,
+          "rate": 0.3890784982935154
+        },
+        "factually_correct": {
+          "count": 267,
+          "rate": 0.45563139931740615
+        },
+        "complete": {
+          "count": 413,
+          "rate": 0.7047781569965871
+        }
+      },
+      "qwen35_2b": {
+        "questions": 586,
+        "correct": {
+          "count": 288,
+          "rate": 0.49146757679180886
+        },
+        "factually_correct": {
+          "count": 330,
+          "rate": 0.5631399317406144
+        },
+        "complete": {
+          "count": 429,
+          "rate": 0.7320819112627986
+        }
+      }
+    },
+    "slidevqa": {
+      "b47": {
+        "questions": 551,
+        "correct": {
+          "count": 289,
+          "rate": 0.5245009074410163
+        },
+        "factually_correct": {
+          "count": 315,
+          "rate": 0.5716878402903811
+        },
+        "complete": {
+          "count": 457,
+          "rate": 0.8294010889292196
+        }
+      },
+      "b83": {
+        "questions": 551,
+        "correct": {
+          "count": 291,
+          "rate": 0.5281306715063521
+        },
+        "factually_correct": {
+          "count": 318,
+          "rate": 0.5771324863883848
+        },
+        "complete": {
+          "count": 460,
+          "rate": 0.8348457350272233
+        }
+      },
+      "qwen3_vl_2b": {
+        "questions": 551,
+        "correct": {
+          "count": 232,
+          "rate": 0.42105263157894735
+        },
+        "factually_correct": {
+          "count": 309,
+          "rate": 0.5607985480943739
+        },
+        "complete": {
+          "count": 321,
+          "rate": 0.5825771324863884
+        }
+      },
+      "qwen35_2b": {
+        "questions": 551,
+        "correct": {
+          "count": 313,
+          "rate": 0.5680580762250453
+        },
+        "factually_correct": {
+          "count": 365,
+          "rate": 0.662431941923775
+        },
+        "complete": {
+          "count": 400,
+          "rate": 0.7259528130671506
+        }
+      }
+    }
+  },
+  "paired": {
+    "qwen35_2b_vs_qwen3_vl_2b": {
+      "correct": {
+        "left_gains": 298,
+        "left_losses": 134,
+        "ties": 1082,
+        "net": 164
+      },
+      "factually_correct": {
+        "left_gains": 301,
+        "left_losses": 146,
+        "ties": 1067,
+        "net": 155
+      },
+      "complete": {
+        "left_gains": 262,
+        "left_losses": 160,
+        "ties": 1092,
+        "net": 102
+      }
+    },
+    "qwen3_vl_2b_vs_b47": {
+      "correct": {
+        "left_gains": 137,
+        "left_losses": 242,
+        "ties": 1135,
+        "net": -105
+      },
+      "factually_correct": {
+        "left_gains": 167,
+        "left_losses": 248,
+        "ties": 1099,
+        "net": -81
+      },
+      "complete": {
+        "left_gains": 138,
+        "left_losses": 313,
+        "ties": 1063,
+        "net": -175
+      }
+    },
+    "qwen35_2b_vs_b47": {
+      "correct": {
+        "left_gains": 263,
+        "left_losses": 204,
+        "ties": 1047,
+        "net": 59
+      },
+      "factually_correct": {
+        "left_gains": 282,
+        "left_losses": 208,
+        "ties": 1024,
+        "net": 74
+      },
+      "complete": {
+        "left_gains": 170,
+        "left_losses": 243,
+        "ties": 1101,
+        "net": -73
+      }
+    },
+    "qwen3_vl_2b_vs_b83": {
+      "correct": {
+        "left_gains": 128,
+        "left_losses": 244,
+        "ties": 1142,
+        "net": -116
+      },
+      "factually_correct": {
+        "left_gains": 161,
+        "left_losses": 254,
+        "ties": 1099,
+        "net": -93
+      },
+      "complete": {
+        "left_gains": 119,
+        "left_losses": 335,
+        "ties": 1060,
+        "net": -216
+      }
+    },
+    "qwen35_2b_vs_b83": {
+      "correct": {
+        "left_gains": 261,
+        "left_losses": 213,
+        "ties": 1040,
+        "net": 48
+      },
+      "factually_correct": {
+        "left_gains": 279,
+        "left_losses": 217,
+        "ties": 1018,
+        "net": 62
+      },
+      "complete": {
+        "left_gains": 153,
+        "left_losses": 267,
+        "ties": 1094,
+        "net": -114
+      }
+    }
+  },
+  "audit": {
+    "qwen3_vl_2b": {
+      "records": 1514,
+      "adapters_used_true": 0,
+      "reference_used_by_generation_true": 0,
+      "model_values": [
+        "qwen3vl2b_base"
+      ]
+    },
+    "qwen35_2b": {
+      "records": 1514,
+      "adapters_used_true": 0,
+      "reference_used_by_generation_true": 0,
+      "model_values": [
+        "qwen35_2b_base"
+      ]
+    }
+  },
+  "direct_only_baselines": {
+    "qwen3_vl_2b": {
+      "all": {
+        "questions": 1514,
+        "exact_match_count": 62,
+        "exact_match_rate": 0.04095112285336856,
+        "mean_word_f1": 0.19004884200818561,
+        "semantic_valid": 1514,
+        "semantic_strict_correct": 553,
+        "semantic_factually_correct": 694,
+        "semantic_complete": 917
+      },
+      "paper_tab": {
+        "questions": 377,
+        "exact_match_count": 4,
+        "exact_match_rate": 0.010610079575596816,
+        "mean_word_f1": 0.18959442330392542,
+        "semantic_valid": 377,
+        "semantic_strict_correct": 94,
+        "semantic_factually_correct": 129,
+        "semantic_complete": 178
+      },
+      "spiqa": {
+        "questions": 586,
+        "exact_match_count": 5,
+        "exact_match_rate": 0.008532423208191127,
+        "mean_word_f1": 0.2293916205059183,
+        "semantic_valid": 586,
+        "semantic_strict_correct": 216,
+        "semantic_factually_correct": 258,
+        "semantic_complete": 404
+      },
+      "slidevqa": {
+        "questions": 551,
+        "exact_match_count": 53,
+        "exact_match_rate": 0.09618874773139746,
+        "mean_word_f1": 0.14851789400788523,
+        "semantic_valid": 551,
+        "semantic_strict_correct": 243,
+        "semantic_factually_correct": 307,
+        "semantic_complete": 335
+      }
+    },
+    "qwen35_2b": {
+      "all": {
+        "questions": 1514,
+        "exact_match_count": 30,
+        "exact_match_rate": 0.019815059445178335,
+        "mean_word_f1": 0.16297985171049356,
+        "semantic_valid": 1514,
+        "semantic_strict_correct": 610,
+        "semantic_factually_correct": 756,
+        "semantic_complete": 902
+      },
+      "paper_tab": {
+        "questions": 377,
+        "exact_match_count": 1,
+        "exact_match_rate": 0.002652519893899204,
+        "mean_word_f1": 0.17211169774602483,
+        "semantic_valid": 377,
+        "semantic_strict_correct": 113,
+        "semantic_factually_correct": 173,
+        "semantic_complete": 187
+      },
+      "spiqa": {
+        "questions": 586,
+        "exact_match_count": 1,
+        "exact_match_rate": 0.0017064846416382253,
+        "mean_word_f1": 0.21041849253603687,
+        "semantic_valid": 586,
+        "semantic_strict_correct": 280,
+        "semantic_factually_correct": 329,
+        "semantic_complete": 428
+      },
+      "slidevqa": {
+        "questions": 551,
+        "exact_match_count": 28,
+        "exact_match_rate": 0.050816696914700546,
+        "mean_word_f1": 0.10627976191164863,
+        "semantic_valid": 551,
+        "semantic_strict_correct": 217,
+        "semantic_factually_correct": 254,
+        "semantic_complete": 287
+      }
+    }
+  },
+  "prompt_agent_vs_direct_delta": {
+    "qwen3_vl_2b": {
+      "exact_match": 0,
+      "semantic_correct": 9,
+      "factually_correct": 23,
+      "complete": 0
+    },
+    "qwen35_2b": {
+      "exact_match": 37,
+      "semantic_correct": 116,
+      "factually_correct": 116,
+      "complete": 117
+    }
+  }
+}

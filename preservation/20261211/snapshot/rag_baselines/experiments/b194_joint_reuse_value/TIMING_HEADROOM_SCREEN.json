@@ -1,0 +1,44 @@
+{
+  "calibration_only": true,
+  "cold_cached_timings_are_forecasts_not_serving_evidence": true,
+  "results": {
+    "q3": {
+      "joint_gpu_mean": 5.714382573127747,
+      "joint_wall_mean": 6.355288464322257,
+      "refinement_gpu_stage_means": {
+        "search": 0.6069106714725494,
+        "locate": 7.215765184402468,
+        "ground": 3.9126590037345896,
+        "solve": 1.367646995544433
+      },
+      "refinement_wall_stage_means": {
+        "search": 0.6081311783755154,
+        "locate": 7.925430320573469,
+        "ground": 4.5184236449422315,
+        "solve": 1.3700390488656922
+      },
+      "serial_wall_forecast": 20.777312657079165,
+      "parallel_wall_forecast": 15.296826778302602,
+      "late_solve_skip_absolute_gpu_upper_bound_percent": 7.2680050426664
+    },
+    "q35": {
+      "joint_gpu_mean": 8.32650489616394,
+      "joint_wall_mean": 8.96423064220653,
+      "refinement_gpu_stage_means": {
+        "search": 5.332464991569518,
+        "locate": 7.635799520492552,
+        "ground": 8.486964738845822,
+        "solve": 2.3422275006771094
+      },
+      "refinement_wall_stage_means": {
+        "search": 5.334525227852282,
+        "locate": 8.269285487762318,
+        "ground": 8.782519444894206,
+        "solve": 2.3449026868483998
+      },
+      "serial_wall_forecast": 33.695463489563735,
+      "parallel_wall_forecast": 24.94303280402619,
+      "late_solve_skip_absolute_gpu_upper_bound_percent": 7.2912162153612785
+    }
+  }
+}

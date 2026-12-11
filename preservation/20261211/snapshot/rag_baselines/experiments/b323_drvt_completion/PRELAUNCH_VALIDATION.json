@@ -1,0 +1,7 @@
+{
+  "unix": 1793570487.3209367,
+  "previous_manifest_sha256": "2a0c56eda47178dc12124248e371be8599b3d8e18b2d9ab208524af6b3ba91f2",
+  "no_generated_outputs_yet": true,
+  "changes": "Account smoke failures explicitly and ensure allocation-end callbacks execute before shell exit.",
+  "code_and_scripts_fingerprinted": true
+}

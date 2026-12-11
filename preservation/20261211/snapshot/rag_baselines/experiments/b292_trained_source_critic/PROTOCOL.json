@@ -1,0 +1,46 @@
+{
+  "families": {
+    "q3": {
+      "train_contexts": 235,
+      "validation_contexts": 128,
+      "training_candidates": 425,
+      "withheld_unverified_text_positives": 45
+    },
+    "q35": {
+      "train_contexts": 235,
+      "validation_contexts": 128,
+      "training_candidates": 422,
+      "withheld_unverified_text_positives": 48
+    },
+    "gemma4_e4b": {
+      "train_contexts": 235,
+      "validation_contexts": 128,
+      "training_candidates": 451,
+      "withheld_unverified_text_positives": 19
+    }
+  },
+  "same_question_source_split_and_training_rule": true,
+  "known_annotation_defects_excluded_only_from_fit": [
+    "ne2_6a81c826a4265b8e9898d79f",
+    "ne2_81b1b75d54d4d30b6c3e48f8",
+    "ne2_b7ae7676997f2c25fc6d274d"
+  ],
+  "validation_metrics_not_relabelled": true,
+  "base_readers_frozen": true,
+  "role": "Source-prefill-compatible pointwise critic; no own-answer history or candidate origin label. Source context cached by the frozen J prefix.",
+  "training": {
+    "epochs": 4,
+    "rank": 8,
+    "alpha": 16,
+    "lora_lr": 5e-05,
+    "quality_head_lr": 0.001,
+    "seed": 292,
+    "loss": "Mean binary cross entropy for correctness/factuality/completeness, equal weight per source context and available candidate. No arbitrary reward metric weights.",
+    "targets": "Actual reader outputs and unchanged primary quality flags. Known source/primary mismatches removed from FIT. Unverified primary-all3 text positives withheld, not relabeled."
+  },
+  "prefix": "Base disabled for adaptation, including all image encoding. LoRA active only for the short source-conditioned verification suffix.",
+  "no_eval_or_native_calibration_examples": true,
+  "no_online_teacher": true,
+  "source_verification_of_joint_primary_targets_incomplete": true,
+  "required_before_claim": "Held-source policy quality, source audits of selected answers, actual warm serving with critic/cache costs, unchanged reader control, prospective unused sources."
+}

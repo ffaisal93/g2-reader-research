@@ -1,0 +1,17 @@
+{
+  "collection": [
+    "5814835",
+    "5814922"
+  ],
+  "grading": [
+    "5814870",
+    "5815030"
+  ],
+  "phase": "adequacy_training_validation_pilot_complete_no_fresh_or_serving_claim",
+  "complete": {
+    "q3": 640,
+    "q35": 640,
+    "gemma4_e4b": 640
+  },
+  "labels_remaining": 0
+}

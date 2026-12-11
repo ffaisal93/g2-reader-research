@@ -1,0 +1,19 @@
+{
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "questions": 64,
+  "fit_only": true,
+  "cohort_conditioned_on_qwen_errors": true,
+  "why": "B276 observed pair-order flips on60/64 Qwen3 cases. Test independent candidate quality instead of pairwise A/B labels.",
+  "policy": "Same pointwise source-quality question for each observed neutral joint and independent text candidate. Choose text only if its Yes-versus-No logit margin is strictly larger. Ties keep joint. Fixed before outputs.",
+  "sources": "Original actual source-prefill cache, without own assistant draft history.",
+  "collector": "Prefill-only reconstruction for offline speed, with exact storedB276 AB-query logit equality required per case before new query. Not a serving saving.",
+  "cost": "Two short one-forward checks, skip exact duplicate candidates. Control replay is diagnostic overhead, not part of proposed inference policy.",
+  "no_weights_changed": true,
+  "no_new_answer_generations": true,
+  "no_inference_reference": true,
+  "no_confirmed_quality_or_cost_claim": true
+}

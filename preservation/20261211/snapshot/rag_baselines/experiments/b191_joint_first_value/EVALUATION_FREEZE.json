@@ -1,0 +1,12 @@
+{
+  "timestamp": 1793478447.1201754,
+  "files": {
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b191_joint_first_value/assessment.py": "a64db6f480ffbf7ed23828382fcfad88be98dbac7523abf95f8439f916c854b7",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b191_joint_first_value/confirmation_workflow.py": "6da62a13211687a6b1acb0cfb0da74cd389d980ee286e1d4816ba174a36fab52",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b191_joint_first_value/frontier/confirmation.sbatch": "0f5bc335c45c39ae1a214d7fb0848bbb330a72f1ca836e3a0f47ba3fd31eb42a",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b191_joint_first_value/frontier/confirmation_worker.sh": "9234e6f8eabd2f5446f715dffda1ef64dff4c233d3861a861246fa23ce830e0f"
+  },
+  "heldout_quality_inspected": false,
+  "decision_rule": "No tuning after seeing confirmation metrics; always-joint is mandatory competing control; paired judgments in both candidate orders.",
+  "timing_scope": "Warmed active GPU intervals and response latency; not allocation billing or full original benchmark."
+}

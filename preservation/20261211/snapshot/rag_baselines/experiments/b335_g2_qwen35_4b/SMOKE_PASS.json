@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "model": "Qwen3.5-4B",
+  "job": "6058405",
+  "documents": 6,
+  "questions": 2,
+  "question_ids": [
+    "feta_tab_9569",
+    "scgqa_312"
+  ],
+  "nonempty_answers": true,
+  "graph_build_retrieve_plan_check_answer": true,
+  "no_gold_or_teacher_online": true,
+  "unix": 1796242197.6552248,
+  "examples": [
+    {
+      "id": "feta_tab_9569",
+      "answer": "` format.\n</thought>\n\n<output>\nBased on the \"Stage credits\" table in Related Memory [0] and the \"Career\" section in Related Memory [1], Uzo Aduba performed in the play *The Seven* in both years. In 2006, she performed at the New York Theatre Workshop, and in 2008, she performed at the La Jolla Playhouse.",
+      "calls": 5,
+      "wall_seconds": 49.39080004999414
+    },
+    {
+      "id": "scgqa_312",
+      "answer": "Based on the provided context and Figure 3, positive and negative bias values have an inverse impact on the sentence duration ratio in the FA-TA system:\n\n1.  **Positive Bias:** Adding a positive bias increases the transition probability, which leads to faster attention results. Consequently, the synthetic speech duration ratio decreases (e.g., to approximately 0.88 at a bias of +1.0), indicating faster speech.\n2.  **Negative Bias:** Adding a negative bias decreases the transition probability, leading to slower attention results. Consequently, the synthetic speech duration ratio increases (e.g., to approximately 1.12 at a bias of -1.0), indicating slower speech.\n\nIn summary, increasing the added bias value decreases the sentence duration ratio, while decreasing the added bias value increases the ratio.",
+      "calls": 5,
+      "wall_seconds": 93.12544947100105
+    }
+  ]
+}

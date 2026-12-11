@@ -1,0 +1,24 @@
+{
+  "frozen_unix": 1793474779.664454,
+  "selection_code_sha256": "ba9f4e772cc2f5fb99d0e772243e637bafa674feb4445dbcde8f649262e7e824",
+  "selection_code": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/systems/b189_development_policy_selection/run.py",
+  "models": [
+    "q3",
+    "q35"
+  ],
+  "quality_tolerance_pp": 1.0,
+  "objective": "Minimize active-generation GPU seconds subject to each quality constraint independently.",
+  "candidate_pool": [
+    "unchanged full",
+    "development-calibrated controller",
+    "original visual root",
+    "answer-first text-only",
+    "concise visual512",
+    "joint global visual-priority",
+    "joint visual-source-aligned visual-priority",
+    "joint global balanced"
+  ],
+  "no_confirmation_quality_or_reference_used_for_selection": true,
+  "stage_specific_controller": "Q3 final-prefill; Q35 early same-pass visual uncertainty; both already frozen from FIT/CAL.",
+  "models_and_prompt_candidates_frozen_before_confirmation_grading": true
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "kind": "uncertainty",
+    "alpha": 10.0,
+    "exits": 4,
+    "margin": 0.018638947718888334,
+    "conservative_parallel_gpu_reduction_forecast_percent": 1.88743666587625,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "uncertainty",
+    "alpha": 100.0,
+    "exits": 1,
+    "margin": 0.012429068635936347,
+    "conservative_parallel_gpu_reduction_forecast_percent": 0.35728385939393736,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "uncertainty",
+    "alpha": 1000.0,
+    "exits": 3,
+    "margin": -0.029298559133532298,
+    "conservative_parallel_gpu_reduction_forecast_percent": 1.3532028354116676,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "uncertainty_context",
+    "alpha": 10.0,
+    "exits": 24,
+    "margin": 0.014691396821454594,
+    "conservative_parallel_gpu_reduction_forecast_percent": 11.282917640317285,
+    "metric_delta_pp": [
+      1.1363636363636365,
+      1.1363636363636365,
+      1.1363636363636365
+    ]
+  },
+  {
+    "kind": "uncertainty_context",
+    "alpha": 100.0,
+    "exits": 6,
+    "margin": 0.03254251049019691,
+    "conservative_parallel_gpu_reduction_forecast_percent": 2.673093795823667,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "uncertainty_context",
+    "alpha": 1000.0,
+    "exits": 0,
+    "margin": 1000000000.0,
+    "conservative_parallel_gpu_reduction_forecast_percent": 0.0,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "state_uncertainty_context",
+    "alpha": 10.0,
+    "exits": 8,
+    "margin": 0.027273154453237955,
+    "conservative_parallel_gpu_reduction_forecast_percent": 4.020576390831422,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "state_uncertainty_context",
+    "alpha": 100.0,
+    "exits": 8,
+    "margin": 0.02702718892831797,
+    "conservative_parallel_gpu_reduction_forecast_percent": 4.020576390831422,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "state_uncertainty_context",
+    "alpha": 1000.0,
+    "exits": 8,
+    "margin": 0.024655328885992298,
+    "conservative_parallel_gpu_reduction_forecast_percent": 4.020576390831422,
+    "metric_delta_pp": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "kind": "state_probe",
+    "alpha": 10.0,
+    "exits": 18,
+    "margin": 0.07209753153881786,
+    "conservative_parallel_gpu_reduction_forecast_percent": 8.023872032028668,
+    "metric_delta_pp": [
+      1.1363636363636365,
+      1.1363636363636365,
+      1.1363636363636365
+    ]
+  },
+  {
+    "kind": "state_probe",
+    "alpha": 100.0,
+    "exits": 19,
+    "margin": 0.05116182510578922,
+    "conservative_parallel_gpu_reduction_forecast_percent": 8.352745161546663,
+    "metric_delta_pp": [
+      1.1363636363636365,
+      1.1363636363636365,
+      1.1363636363636365
+    ]
+  },
+  {
+    "kind": "state_probe",
+    "alpha": 1000.0,
+    "exits": 28,
+    "margin": -0.037074819614668214,
+    "conservative_parallel_gpu_reduction_forecast_percent": 13.733811092600359,
+    "metric_delta_pp": [
+      2.272727272727273,
+      2.272727272727273,
+      1.1363636363636365
+    ]
+  },
+  {
+    "kind": "context_tree",
+    "alpha": 0.0,
+    "exits": 17,
+    "margin": -0.017524052594802823,
+    "conservative_parallel_gpu_reduction_forecast_percent": 7.841995416398253,
+    "metric_delta_pp": [
+      2.272727272727273,
+      2.272727272727273,
+      1.1363636363636365
+    ]
+  }
+]

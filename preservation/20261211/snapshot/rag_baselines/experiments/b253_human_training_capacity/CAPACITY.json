@@ -1,0 +1,17 @@
+{
+  "available": {
+    "prose": {
+      "questions": 174,
+      "papers": 91
+    },
+    "figure_or_table": {
+      "questions": 4,
+      "papers": 3
+    }
+  },
+  "metadata_only": true,
+  "only_public_training_partition": true,
+  "all_prior_evaluation_documents_excluded": true,
+  "known_SFT_and_official_target_exclusions_retained": true,
+  "existing_FIT_papers_allowed_for_new_training_questions": true
+}

@@ -1,0 +1,371 @@
+{
+  "family": "q3",
+  "questions": 200,
+  "source_groups": 200,
+  "accepted": 74,
+  "all_parity_pass": true,
+  "reference_first": 100,
+  "methods": {
+    "always_reference": {
+      "primary_percent": {
+        "correct": 19.5,
+        "factually_correct": 40.0,
+        "complete": 36.5
+      },
+      "primary_delta_pp": {
+        "correct": 0.0,
+        "factually_correct": 0.0,
+        "complete": 0.0
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          0.0,
+          0.0
+        ],
+        "factually_correct": [
+          0.0,
+          0.0
+        ],
+        "complete": [
+          0.0,
+          0.0
+        ]
+      },
+      "gains": [
+        0,
+        0,
+        0
+      ],
+      "harms": [
+        0,
+        0,
+        0
+      ],
+      "mean_gpu_seconds": 36.192688479003905,
+      "mean_response_seconds": 24.169357450407553,
+      "gpu_saving_percent": 0.0,
+      "gpu_saving_cluster95": [
+        0.0,
+        0.0
+      ],
+      "latency_saving_percent": 0.0,
+      "latency_saving_cluster95": [
+        0.0,
+        0.0
+      ]
+    },
+    "adaptive": {
+      "primary_percent": {
+        "correct": 19.5,
+        "factually_correct": 39.5,
+        "complete": 39.0
+      },
+      "primary_delta_pp": {
+        "correct": 0.0,
+        "factually_correct": -0.5,
+        "complete": 2.5
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -1.5,
+          1.5
+        ],
+        "factually_correct": [
+          -2.0124999999999957,
+          1.0
+        ],
+        "complete": [
+          0.5,
+          5.0
+        ]
+      },
+      "gains": [
+        1,
+        1,
+        5
+      ],
+      "harms": [
+        1,
+        2,
+        0
+      ],
+      "mean_gpu_seconds": 33.086344864521024,
+      "mean_response_seconds": 21.091795511530364,
+      "gpu_saving_percent": 8.582793224341245,
+      "gpu_saving_cluster95": [
+        6.926924583388096,
+        10.270952597736713
+      ],
+      "latency_saving_percent": 12.733321294088828,
+      "latency_saving_cluster95": [
+        10.305415025669,
+        15.18302105431122
+      ]
+    },
+    "root_only": {
+      "primary_percent": {
+        "correct": 17.5,
+        "factually_correct": 33.0,
+        "complete": 33.0
+      },
+      "primary_delta_pp": {
+        "correct": -2.0,
+        "factually_correct": -7.000000000000001,
+        "complete": -3.5000000000000004
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -6.0,
+          1.5
+        ],
+        "factually_correct": [
+          -12.0,
+          -2.5
+        ],
+        "complete": [
+          -9.0,
+          1.5
+        ]
+      },
+      "gains": [
+        5,
+        6,
+        11
+      ],
+      "harms": [
+        9,
+        20,
+        18
+      ],
+      "mean_gpu_seconds": 12.302927917480469,
+      "mean_response_seconds": 12.88704074142457,
+      "gpu_saving_percent": 66.00714554648891,
+      "gpu_saving_cluster95": [
+        65.23741037293736,
+        66.76952126926547
+      ],
+      "latency_saving_percent": 46.68025094226381,
+      "latency_saving_cluster95": [
+        45.092769369328586,
+        48.25171627856193
+      ]
+    },
+    "cheap_text": {
+      "primary_percent": {
+        "correct": 13.5,
+        "factually_correct": 20.0,
+        "complete": 23.5
+      },
+      "primary_delta_pp": {
+        "correct": -6.0,
+        "factually_correct": -20.0,
+        "complete": -13.0
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -11.5,
+          -0.5
+        ],
+        "factually_correct": [
+          -27.0,
+          -12.5
+        ],
+        "complete": [
+          -19.5,
+          -6.5
+        ]
+      },
+      "gains": [
+        10,
+        11,
+        11
+      ],
+      "harms": [
+        22,
+        51,
+        37
+      ],
+      "mean_gpu_seconds": 4.850153132629394,
+      "mean_response_seconds": 4.859752558377368,
+      "gpu_saving_percent": 86.59908026605135,
+      "gpu_saving_cluster95": [
+        84.8632291271549,
+        88.20722628560507
+      ],
+      "latency_saving_percent": 79.89291784711712,
+      "latency_saving_cluster95": [
+        77.22294962836594,
+        82.32139542911905
+      ]
+    },
+    "direct_visual_512": {
+      "primary_percent": {
+        "correct": 20.5,
+        "factually_correct": 35.5,
+        "complete": 40.0
+      },
+      "primary_delta_pp": {
+        "correct": 1.0,
+        "factually_correct": -4.5,
+        "complete": 3.5000000000000004
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -4.5,
+          6.0125000000000455
+        ],
+        "factually_correct": [
+          -11.5,
+          2.5
+        ],
+        "complete": [
+          -3.0,
+          9.5
+        ]
+      },
+      "gains": [
+        16,
+        22,
+        24
+      ],
+      "harms": [
+        14,
+        31,
+        17
+      ],
+      "mean_gpu_seconds": 2.333730375061035,
+      "mean_response_seconds": 2.9175443760387134,
+      "gpu_saving_percent": 93.55192865427811,
+      "gpu_saving_cluster95": [
+        92.44435178188064,
+        94.49119068239058
+      ],
+      "latency_saving_percent": 87.92874662876271,
+      "latency_saving_cluster95": [
+        86.27014960530065,
+        89.3467415399013
+      ]
+    },
+    "joint_aligned_visual_priority": {
+      "primary_percent": {
+        "correct": 26.0,
+        "factually_correct": 36.0,
+        "complete": 42.0
+      },
+      "primary_delta_pp": {
+        "correct": 6.5,
+        "factually_correct": -4.0,
+        "complete": 5.5
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          1.0,
+          12.012500000000045
+        ],
+        "factually_correct": [
+          -11.0,
+          3.0
+        ],
+        "complete": [
+          -0.5,
+          12.0
+        ]
+      },
+      "gains": [
+        23,
+        24,
+        25
+      ],
+      "harms": [
+        10,
+        32,
+        14
+      ],
+      "mean_gpu_seconds": 6.632032927246094,
+      "mean_response_seconds": 7.2233073247162976,
+      "gpu_saving_percent": 81.67576600148546,
+      "gpu_saving_cluster95": [
+        79.82259790833312,
+        83.46814304119117
+      ],
+      "latency_saving_percent": 70.1137800641262,
+      "latency_saving_cluster95": [
+        67.25324635551833,
+        72.83307339399057
+      ]
+    }
+  },
+  "hardware_cluster_sensitivity": {
+    "hardware_hosts": 17,
+    "replicates": 4000,
+    "paired_saving_percent_cluster95": {
+      "always_reference": {
+        "gpu_seconds": [
+          0.0,
+          0.0
+        ],
+        "response_seconds": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive": {
+        "gpu_seconds": [
+          7.185893375183549,
+          10.164620009215717
+        ],
+        "response_seconds": [
+          10.676897695607535,
+          15.031242274540002
+        ]
+      },
+      "root_only": {
+        "gpu_seconds": [
+          65.41431780704998,
+          66.68191516651783
+        ],
+        "response_seconds": [
+          45.3796506772643,
+          48.15058634368071
+        ]
+      },
+      "cheap_text": {
+        "gpu_seconds": [
+          85.33456645358723,
+          87.85846020093187
+        ],
+        "response_seconds": [
+          78.01469069285436,
+          81.75004303528449
+        ]
+      },
+      "direct_visual_512": {
+        "gpu_seconds": [
+          92.59624781425211,
+          94.37916448065515
+        ],
+        "response_seconds": [
+          86.45160898824642,
+          89.19436405587534
+        ]
+      },
+      "joint_aligned_visual_priority": {
+        "gpu_seconds": [
+          79.73761999981127,
+          83.37369671568482
+        ],
+        "response_seconds": [
+          67.25009299426348,
+          72.6315550270059
+        ]
+      }
+    }
+  },
+  "independent_point_quality_cost_criterion_pass": true,
+  "population_1pp_quality_nondegradation_ci_pass": false,
+  "blinded_confirmation_sensitivity_still_required": true,
+  "verified_cost_and_quality_success": false,
+  "final_policy_frozen_before_first_confirmation_answer": true,
+  "online_teacher": false,
+  "scope": "Native source-disjoint cost study, not original full VisDoM benchmark; active warmed generation cost, not billed allocation or throughput."
+}

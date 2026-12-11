@@ -1,0 +1,19 @@
+{
+  "hypothesis": "Train the same small cached visual selector using source-validated natural labels and matched correct/corrupted draft controls, rather than reference-only rewards.",
+  "same_question_pool": "Fixed128FIT plus128training-validation questions from B262; no benchmark test records.",
+  "training": "Oneepoch, rank8, lr5e-5, same target modules and class-balanced CE both families. Unknown-source FIT pairs excluded.",
+  "prefix": "Frozen teacher-forced draft history for TRAIN; actual greedy frozen-base cache for CAL and serving. No claim of byte-identical TRAIN caches or inference acceleration from teacher forcing.",
+  "technical_caveat": "Prefix micro showed Q35 retokenization and BF16 differences; teacher forcing is an explicitly different TRAIN history construction, not a replacement for actual generated inference caches.",
+  "validation": "One source-disjoint64-question half selects one threshold under both full legacy floors and paired source-valid floors; other64checks untouched by that threshold. Reused development, not fresh test.",
+  "selection_objective": "Lexicographic: legacy metric sum, then source-valid metric sum, then fewer refined selections. No fitted arbitrary metric weights.",
+  "unknown_validation": "All128 remain in legacy scores; source-valid paired coverage reported separately.",
+  "source_teacher_not_human_gold": true,
+  "no_online_teacher": true,
+  "no_end_to_end_cost_claim": true,
+  "code_sha256": {
+    "workflow.py": "c4e208f92351e99c8f11bea013b8e107015868293e1beb826a5e348b781677ff",
+    "report.py": "5ba95b3acd2a588eaf3f11927a40b0272433fbfb451be6cad105d709dfd03bc3",
+    "data.py": "aa0d410add8bc8473f6b1402dafeb0c59cce821d6bcb7be500654d491b68b131",
+    "train.py": "eedbb16d84d93d5543a34a0bb42c941fe33308cee669697d48566f02f25a15e8"
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "models": {
+    "q3": {
+      "feature_set": "uncertainty",
+      "calibration_risk_AUC": 0.6748251748251748,
+      "full_calibration_exits": 111,
+      "margin": -0.5052132419169896,
+      "full_calibration_delta_counts": [
+        3,
+        -1,
+        3
+      ],
+      "source_heldout_exits": 108,
+      "source_heldout_delta_counts": [
+        3,
+        -2,
+        3
+      ],
+      "source_heldout_quality_within_original_1pp": false,
+      "full_calibration_net_gpu_forecast_percent": 74.59878277863248,
+      "source_heldout_net_gpu_forecast_percent": 72.11519867453758,
+      "full_calibration_primary_counts": {
+        "reference": [
+          24,
+          41,
+          45
+        ],
+        "adaptive": [
+          27,
+          40,
+          48
+        ],
+        "cheap_only": [
+          22,
+          33,
+          37
+        ],
+        "nonempty_gate": [
+          27,
+          38,
+          48
+        ]
+      },
+      "cheap_controls_that_may_dominate": [],
+      "folds": [
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.5172761563466212,
+          "train_delta": [
+            3,
+            -1,
+            1
+          ],
+          "heldout_delta": [
+            0,
+            -2,
+            2
+          ],
+          "heldout_exits": 22
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.4700330346377492,
+          "train_delta": [
+            4,
+            -1,
+            8
+          ],
+          "heldout_delta": [
+            0,
+            2,
+            -2
+          ],
+          "heldout_exits": 21
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.48734228239732946,
+          "train_delta": [
+            0,
+            -1,
+            2
+          ],
+          "heldout_delta": [
+            4,
+            1,
+            3
+          ],
+          "heldout_exits": 23
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.5172761563466212,
+          "train_delta": [
+            6,
+            1,
+            6
+          ],
+          "heldout_delta": [
+            -3,
+            -4,
+            -3
+          ],
+          "heldout_exits": 23
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.48734228239732946,
+          "train_delta": [
+            2,
+            -1,
+            2
+          ],
+          "heldout_delta": [
+            2,
+            1,
+            3
+          ],
+          "heldout_exits": 19
+        }
+      ],
+      "serving_head": {
+        "family": "q3",
+        "feature_set": "uncertainty",
+        "capture_same_pass_features": true,
+        "value_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b164_cheap_first_native/heads/q3/value.joblib",
+        "value_sha256": "226178b3dcd61059d272f26a163d743d91df97ed2c2246fcec15d97fd1597e85",
+        "margin": -0.5052132419169896,
+        "profile": "fusion",
+        "calibration_used_for_weight_updates": false,
+        "sequential_policy": "Cheap text-only answer and CPU gate first; on rejection run the unchanged full program. No visual read is started before the decision.",
+        "confirmation_used": false,
+        "calibration_rule": "Maximize skipped full-program GPU forecast under the original aggregate1pp per-metric tolerance; source-heldout screening required."
+      }
+    },
+    "q35": {
+      "feature_set": "metadata",
+      "calibration_risk_AUC": 0.5764912280701755,
+      "full_calibration_exits": 73,
+      "margin": -0.32933354304849527,
+      "full_calibration_delta_counts": [
+        4,
+        -1,
+        5
+      ],
+      "source_heldout_exits": 79,
+      "source_heldout_delta_counts": [
+        1,
+        -6,
+        4
+      ],
+      "source_heldout_quality_within_original_1pp": false,
+      "full_calibration_net_gpu_forecast_percent": 43.0625563423456,
+      "source_heldout_net_gpu_forecast_percent": 49.342143146780586,
+      "full_calibration_primary_counts": {
+        "reference": [
+          27,
+          44,
+          50
+        ],
+        "adaptive": [
+          31,
+          43,
+          55
+        ],
+        "cheap_only": [
+          25,
+          35,
+          47
+        ],
+        "nonempty_gate": [
+          26,
+          36,
+          49
+        ]
+      },
+      "cheap_controls_that_may_dominate": [],
+      "folds": [
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.3291608625743781,
+          "train_delta": [
+            3,
+            -1,
+            6
+          ],
+          "heldout_delta": [
+            1,
+            0,
+            -1
+          ],
+          "heldout_exits": 15
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.28711340008910463,
+          "train_delta": [
+            3,
+            -1,
+            5
+          ],
+          "heldout_delta": [
+            1,
+            2,
+            0
+          ],
+          "heldout_exits": 9
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.33110976586253416,
+          "train_delta": [
+            2,
+            -1,
+            2
+          ],
+          "heldout_delta": [
+            1,
+            -1,
+            3
+          ],
+          "heldout_exits": 15
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.3558146512837828,
+          "train_delta": [
+            3,
+            -1,
+            3
+          ],
+          "heldout_delta": [
+            -2,
+            -3,
+            1
+          ],
+          "heldout_exits": 18
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.3624808847331265,
+          "train_delta": [
+            1,
+            -1,
+            3
+          ],
+          "heldout_delta": [
+            0,
+            -4,
+            1
+          ],
+          "heldout_exits": 22
+        }
+      ],
+      "serving_head": {
+        "family": "q35",
+        "feature_set": "metadata",
+        "capture_same_pass_features": false,
+        "value_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b164_cheap_first_native/heads/q35/value.joblib",
+        "value_sha256": "02fbe024457d81e89a5488bf94aaefc3fa803460bf1664613fe30be1eec759c0",
+        "margin": -0.32933354304849527,
+        "profile": "full",
+        "calibration_used_for_weight_updates": false,
+        "sequential_policy": "Cheap text-only answer and CPU gate first; on rejection run the unchanged full program. No visual read is started before the decision.",
+        "confirmation_used": false,
+        "calibration_rule": "Maximize skipped full-program GPU forecast under the original aggregate1pp per-metric tolerance; source-heldout screening required."
+      }
+    },
+    "gemma4_e4b": {
+      "feature_set": "state",
+      "calibration_risk_AUC": 0.6031901041666665,
+      "full_calibration_exits": 50,
+      "margin": -0.38522683883766196,
+      "full_calibration_delta_counts": [
+        -1,
+        -1,
+        -1
+      ],
+      "source_heldout_exits": 38,
+      "source_heldout_delta_counts": [
+        -2,
+        -3,
+        -2
+      ],
+      "source_heldout_quality_within_original_1pp": false,
+      "full_calibration_net_gpu_forecast_percent": 32.75400960240015,
+      "source_heldout_net_gpu_forecast_percent": 23.045165393638158,
+      "full_calibration_primary_counts": {
+        "reference": [
+          33,
+          57,
+          47
+        ],
+        "adaptive": [
+          32,
+          56,
+          46
+        ],
+        "cheap_only": [
+          26,
+          61,
+          31
+        ],
+        "nonempty_gate": [
+          26,
+          61,
+          31
+        ]
+      },
+      "cheap_controls_that_may_dominate": [],
+      "folds": [
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.37776597003011464,
+          "train_delta": [
+            0,
+            -1,
+            0
+          ],
+          "heldout_delta": [
+            -1,
+            0,
+            -1
+          ],
+          "heldout_exits": 11
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.3677052325028145,
+          "train_delta": [
+            -1,
+            1,
+            -1
+          ],
+          "heldout_delta": [
+            0,
+            -2,
+            0
+          ],
+          "heldout_exits": 8
+        },
+        {
+          "train": 102,
+          "heldout": 26,
+          "margin": -0.13831030426034807,
+          "train_delta": [
+            -1,
+            -1,
+            0
+          ],
+          "heldout_delta": [
+            0,
+            0,
+            0
+          ],
+          "heldout_exits": 0
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.37776597003011464,
+          "train_delta": [
+            -1,
+            1,
+            0
+          ],
+          "heldout_delta": [
+            0,
+            -2,
+            -1
+          ],
+          "heldout_exits": 11
+        },
+        {
+          "train": 103,
+          "heldout": 25,
+          "margin": -0.3658024640659472,
+          "train_delta": [
+            0,
+            -1,
+            -1
+          ],
+          "heldout_delta": [
+            -1,
+            1,
+            0
+          ],
+          "heldout_exits": 8
+        }
+      ],
+      "serving_head": {
+        "family": "gemma4_e4b",
+        "feature_set": "state",
+        "capture_same_pass_features": true,
+        "value_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b164_cheap_first_native/heads/gemma4_e4b/value.joblib",
+        "value_sha256": "119e3b931a6549e2c19622d784a8151753853f42c716f63a360961b342b9362f",
+        "margin": -0.38522683883766196,
+        "profile": "fusion",
+        "calibration_used_for_weight_updates": false,
+        "sequential_policy": "Cheap text-only answer and CPU gate first; on rejection run the unchanged full program. No visual read is started before the decision.",
+        "confirmation_used": false,
+        "calibration_rule": "Maximize skipped full-program GPU forecast under the original aggregate1pp per-metric tolerance; source-heldout screening required."
+      }
+    }
+  },
+  "weights_updated": false,
+  "new_teacher_calls": 0,
+  "new_generations": 0,
+  "fresh_confirmation_used": false,
+  "all_model_screen_promising": false,
+  "success_demonstrated": false,
+  "cost_is_separate_run_forecast_only": true,
+  "requires_actual_execution_and_blinded_paired_check": true,
+  "scope": "Development-only source-group threshold cross-validation. Same1pp tolerance; no independent-test or population-risk claim."
+}

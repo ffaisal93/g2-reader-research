@@ -1,0 +1,12 @@
+{
+  "hypothesis": "An always-refine default is inappropriate when the direct expert is better. Select the default from the same training-validation procedure for every backbone, then learn cost-aware safe switches.",
+  "default_rule": "Higher average of strict/factual/complete on the selection half of CAL; ties cheaper joint. No backbone-name rule.",
+  "switch_labels": "Cheaper alternative admissible if no worse in every metric. More expensive alternative admissible only if no worse in every metric and strictly better in at least one.",
+  "inputs": "Native current-answer confidence/retrieval statistics, general question/draft coverage counts, optional frozen entailment features. No gold/future answer or source IDs.",
+  "training": "512 FIT questions/model; paper-grouped5fold OOF chooses feature view and C by safe admissible-switch coverage, tie logloss then smaller C.",
+  "threshold": "One CAL half fixes a zero-inadmissible-switch confidence cutoff; other source-disjoint half is a diagnostic check. No retuning after that check.",
+  "calibration_has_been_used_in_prior_development": true,
+  "untouched_confirmation_required": true,
+  "formal_guarantee": false,
+  "implementation_sha256": "d92fbdaec755b4d4cbea40abb70046a99cb16606153896659c3b81a80a0821af"
+}

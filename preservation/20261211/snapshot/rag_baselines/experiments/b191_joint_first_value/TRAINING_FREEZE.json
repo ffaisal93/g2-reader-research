@@ -1,0 +1,12 @@
+{
+  "registered_unix": 1793476809.0210066,
+  "training_code_sha256": "bb70953405118aa3ce61798f4aeed0f3aa459b985f4f66b8c1e483de0f7b5098",
+  "predictor_grid": "3 feature tiers x alpha1/10/100; FIT source-group5fold MSE",
+  "calibration": "maximize mean3 gain over joint, no aggregate loss in any metric, both GPU and response-time proxies<=95% full",
+  "head_and_live_retrieval_overheads_require_actual_measurement": true,
+  "constant_joint_control_included": true,
+  "empty_joint_always_defers": true,
+  "confirmation_quality_uninspected": true,
+  "structural_guards": "Empty joint always defers; empty full never replaces a nonempty joint answer. No semantic hand-coded routing rules.",
+  "last_pre_training_update_unix": 1793476865.9715137
+}

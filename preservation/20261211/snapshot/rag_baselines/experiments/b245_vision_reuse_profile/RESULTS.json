@@ -1,0 +1,26 @@
+{
+  "families": {
+    "q3": {
+      "cases": 8,
+      "all_readonly_instrumentation_parity": true,
+      "reference_generation_gpu_seconds_mean": 19.351167976379394,
+      "reusable_same_batch_vision_seconds_mean": 0.625605266571045,
+      "upper_bound_gpu_saving_percent": 3.2329070128205037,
+      "cross_reader_locate_only_upper_bound_gpu_percent": 1.7278131256562488,
+      "ground_full_same_batch": 7
+    },
+    "q35": {
+      "cases": 8,
+      "all_readonly_instrumentation_parity": true,
+      "reference_generation_gpu_seconds_mean": 24.16751301574707,
+      "reusable_same_batch_vision_seconds_mean": 0.40528371429443355,
+      "upper_bound_gpu_saving_percent": 1.676977329154054,
+      "cross_reader_locate_only_upper_bound_gpu_percent": 1.3481628506469339,
+      "ground_full_same_batch": 2
+    }
+  },
+  "training_only": true,
+  "actual_caching_not_implemented": true,
+  "latency_and_transfer_overhead_not_measured": true,
+  "point_quality_not_changed_by_timing_probe": true
+}

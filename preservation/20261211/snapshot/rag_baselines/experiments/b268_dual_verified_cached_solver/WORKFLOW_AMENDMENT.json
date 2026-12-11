@@ -1,0 +1,5 @@
+{
+  "reason": "Calibrate each family as soon as its own immutable one-epoch adapter is complete, while the other trains. Scheduling only; no weights, prompts, records, budgets or thresholds changed.",
+  "workflow_sha256": "d6a3ac296c1770e4f52c4f13d992066447fd822dcbe12948c9b3e52a58751d6c",
+  "global_expanded_job_limit": 20
+}

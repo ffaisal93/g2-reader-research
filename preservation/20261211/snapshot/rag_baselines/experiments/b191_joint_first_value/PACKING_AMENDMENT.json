@@ -1,0 +1,7 @@
+{
+  "timestamp": 1793480257.4177206,
+  "source_serving_sha256": "02feddbf2f615c9d4bd13b2dc60382a1e7b78a2641e4721a2bc026d2f6d1d81d",
+  "packed_serving_sha256": "3609cf717dba94a5e5bb89c368c09e18a61b165c6c6118937bbe10ae39d8c39f",
+  "change": "Filter only remaining IDs before shard assignment. Global mode-order ranks, warmups, measurement, generation, policy, reference and checks remain identical. Source original serving module is untouched.",
+  "quality_outcomes_inspected": false
+}

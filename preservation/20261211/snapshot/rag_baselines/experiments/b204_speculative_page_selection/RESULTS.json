@@ -1,0 +1,54 @@
+{
+  "models": {
+    "q3": {
+      "learner": {
+        "kind": "extra",
+        "fit_oof_exact_action_accuracy": 0.87109375
+      },
+      "trials": [
+        {
+          "kind": "extra",
+          "fit_oof_exact_action_accuracy": 0.87109375
+        },
+        {
+          "kind": "forest",
+          "fit_oof_exact_action_accuracy": 0.87109375
+        }
+      ],
+      "calibration_action_accuracy": 0.9453125,
+      "accepted_cases": 14,
+      "accepted_exact_action_accuracy": 1.0,
+      "threshold": 0.9830078125,
+      "accepted_mean_ground_pages": 5.0,
+      "online_extra_model_forwards": 0,
+      "confirmation_used": false,
+      "actual_pipeline_not_yet_measured": true
+    },
+    "q35": {
+      "learner": {
+        "kind": "forest",
+        "fit_oof_exact_action_accuracy": 0.404296875
+      },
+      "trials": [
+        {
+          "kind": "extra",
+          "fit_oof_exact_action_accuracy": 0.39453125
+        },
+        {
+          "kind": "forest",
+          "fit_oof_exact_action_accuracy": 0.404296875
+        }
+      ],
+      "calibration_action_accuracy": 0.2890625,
+      "accepted_cases": 1,
+      "accepted_exact_action_accuracy": 1.0,
+      "threshold": 0.6946676587301588,
+      "accepted_mean_ground_pages": 1.0,
+      "online_extra_model_forwards": 0,
+      "confirmation_used": false,
+      "actual_pipeline_not_yet_measured": true
+    }
+  },
+  "verified_success": false,
+  "confirmation_used": false
+}

@@ -1,0 +1,13 @@
+{
+  "created_unix": 1793489799.4537683,
+  "method": "FIT selects reading page budget; CAL selects one discrete score threshold per model. Public model compares two existing answers in parallel A/B orders, no additional answer rewrite.",
+  "models": [
+    "q3",
+    "q35"
+  ],
+  "online_teacher": false,
+  "model_training": "No adapter; thresholds use source-disjoint calibration labels, never confirmation records.",
+  "primary_quality_gate": "Each metric within1pp of stronger cheap/full control; no metric loss vs cheap joint on calibration; measured GPU and response savings >=5% vs full reference.",
+  "status": "Calibrated candidate only; eight-question actual cost/parity smoke before any fresh confirmation.",
+  "confirmation_used": false
+}

@@ -1,0 +1,23 @@
+{
+  "status": "current",
+  "scope": "question_specific_documents",
+  "questions": 2271,
+  "top_k": 5,
+  "tokenizer": "unchanged whitespace split",
+  "bm25_statistics": "recomputed within allowed question pool",
+  "api": "common.retrieval.current_bm25.CurrentBM25",
+  "command": "python -B current_bm25.py --question-id ID [--query SEARCH_TEXT]",
+  "generated_search_queries": "Use original question ID to scope every SEARCH query; no dataset-wide fallback.",
+  "top5_path": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/runtime/current_bm25/top5.jsonl",
+  "top5_sha256": "c5d5f1bbe75393704f734e06b72054be6a46123cc591eb527baa17e05feead12",
+  "corrected_evaluation_inputs": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b332_question_pool/INPUTS.jsonl",
+  "pool_manifest": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b332_question_pool/POOLS.json",
+  "pool_manifest_sha256": "3fff47dc2483d80fb215289d7d644b54a051e7f5954b191fd29f3c8ef9c56a1b",
+  "audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b332_question_pool/RETRIEVAL_AUDIT.json",
+  "corrected_results": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b332_question_pool/REPORT.md",
+  "historical_experiment_modules": "Archived implementations; retained unchanged, not current entry points.",
+  "code_sha256": {
+    "common/retrieval/current_bm25.py": "1df933e8adc580491ace646d10a38ec09218673c553cd1a89042b135891d23c2",
+    "current_bm25.py": "1b00465f04a538f531fc37acb760f83c813e1b0cecae1540978fbf6247b73e98"
+  }
+}

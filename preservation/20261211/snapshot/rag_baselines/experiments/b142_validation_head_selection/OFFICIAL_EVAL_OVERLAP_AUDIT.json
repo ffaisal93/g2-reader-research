@@ -1,0 +1,17 @@
+{
+  "official_eval_questions": 2271,
+  "controller_development_questions": 484,
+  "normalized_question_overlap_count": 1,
+  "overlaps": [
+    {
+      "id": "original_565a9e02bc6b9a0549c0e843",
+      "split": "fit",
+      "origin": "new_audited_original",
+      "eval_ids": [
+        "feta_tab_18584"
+      ]
+    }
+  ],
+  "evaluation_answers_or_judgments_used": false,
+  "audit_scope": "question text and identifiers only; not semantic paper-alias deduplication"
+}

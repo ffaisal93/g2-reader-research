@@ -1,0 +1,27 @@
+{
+  "families": {
+    "q3": {
+      "questions": 128,
+      "own_joint_source_perfect": 54,
+      "own_full_source_perfect": 48,
+      "own_refinement_any_repair": 10,
+      "own_refinement_any_harm": 16,
+      "source_valid_paired": 88,
+      "own_joint_wrong_other_expert_perfect": 28,
+      "own_joint_unresolved_other_expert_perfect": 0
+    },
+    "q35": {
+      "questions": 128,
+      "own_joint_source_perfect": 66,
+      "own_full_source_perfect": 68,
+      "own_refinement_any_repair": 5,
+      "own_refinement_any_harm": 3,
+      "source_valid_paired": 89,
+      "own_joint_wrong_other_expert_perfect": 15,
+      "own_joint_unresolved_other_expert_perfect": 1
+    }
+  },
+  "FIT_only": true,
+  "no_new_targets_generated": true,
+  "teacher_source_judgments_not_human_gold": true
+}

@@ -1,0 +1,29 @@
+{
+  "historical_B39_B40_B47_known_source_overlap": [
+    "1601.00901",
+    "1601.02543",
+    "1602.08741",
+    "1604.06076",
+    "1606.04631",
+    "1606.08495",
+    "1607.01759",
+    "1609.06791",
+    "1612.05310",
+    "1612.06897",
+    "1702.06589",
+    "1703.08098",
+    "1704.00177",
+    "1705.01991",
+    "1705.03151",
+    "1705.03261",
+    "1803.07771",
+    "1904.07342",
+    "1906.11604",
+    "1909.02776",
+    "1909.05438",
+    "1911.11698"
+  ],
+  "active_reader_weights_in_B154": "Frozen pretrained bases, not historical B39/B40/B47 adapters",
+  "B154_failed_primary_and_paired_results_preserved": true,
+  "scope_correction": "The old source exclusion list did not certify exclusion from every historical reader-training target/source. This does not turn the negative result into a positive one. Its200 sources remain permanently consumed and excluded from all new training/calibration/test data."
+}

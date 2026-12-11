@@ -1,0 +1,21 @@
+{
+  "created_before_feature_collection": true,
+  "hypothesis": "Forecasting an unseen refinement was unreliable; observe actual grounding before estimating SOLVE value.",
+  "observation_point": "After unchanged SEARCH/LOCATE/GROUND; only SOLVE optional.",
+  "inputs": [
+    "question",
+    "existing joint draft",
+    "actual grounding note",
+    "same actual retrieved text",
+    "native same-pass statistics"
+  ],
+  "NLI_cross_entailment_is_agreement_not_truth": true,
+  "teacher_online": false,
+  "target": "Actual three-metric SOLVE-minus-draft outcome differences from existing FIT labels.",
+  "selection": "FIT paper-grouped OOF; one CAL half calibrates one threshold, other half checks it. Aggregate metrics are the objective; repair/harm counts also reported.",
+  "quality_floor": "Each primary metric within1pp of both fixed controls and avg3 at least stronger control.",
+  "cost": "All checker batches/CPU charged. Positive actual paired savings required. Existing graph optimization separate.",
+  "calibration_already_used_in_prior_development": true,
+  "untouched_confirmation_required": true,
+  "implementation_sha256": "180e36985a9d7956af7c51342248b5c0a4ffda0fcee9bbe7c7f325de976c5b9d"
+}

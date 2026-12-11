@@ -1,0 +1,24 @@
+{
+  "scope": "eight calibration-only functional checks; not evidence of predictive quality",
+  "passed": 8,
+  "cached_suffix_only_assertions_passed": true,
+  "all_three_families": [
+    "gemma4_e4b",
+    "q3",
+    "q35"
+  ],
+  "prefixes": [
+    "direct",
+    "text"
+  ],
+  "probe_gpu_seconds_min_median_max": [
+    0.06876547241210937,
+    0.07811137771606445,
+    0.10237883758544922
+  ],
+  "extra_full_context_prefill": false,
+  "extra_cached_decoder_forward": true,
+  "offline_teacher_only": true,
+  "raw_cached_uncached_logits_bitwise_identical": false,
+  "caveat": "Earlier Gemma cached-vs-uncached check changed one near-boundary A/B decision. Train and deploy using identical actual cached protocol; do not call this exact speculative decoding."
+}

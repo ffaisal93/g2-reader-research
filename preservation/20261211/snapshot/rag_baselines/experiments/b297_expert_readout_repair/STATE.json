@@ -1,0 +1,46 @@
+{
+  "feature_jobs": [
+    "5815428",
+    "5815460",
+    "5815495"
+  ],
+  "tasks": [
+    0,
+    1
+  ],
+  "read_only": true,
+  "expanded_active_at_submission": 6,
+  "counts": {
+    "0": {
+      "family": "q3",
+      "complete": 184,
+      "expected": 184
+    },
+    "1": {
+      "family": "q3",
+      "complete": 179,
+      "expected": 179
+    },
+    "2": {
+      "family": "q35",
+      "complete": 184,
+      "expected": 184
+    },
+    "3": {
+      "family": "q35",
+      "complete": 179,
+      "expected": 179
+    },
+    "4": {
+      "family": "gemma4_e4b",
+      "complete": 184,
+      "expected": 184
+    },
+    "5": {
+      "family": "gemma4_e4b",
+      "complete": 179,
+      "expected": 179
+    }
+  },
+  "no_fitting_automatic": true
+}

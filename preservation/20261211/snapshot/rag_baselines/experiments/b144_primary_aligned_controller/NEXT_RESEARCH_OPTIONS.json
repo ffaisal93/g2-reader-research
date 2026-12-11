@@ -1,0 +1,17 @@
+{
+  "status": "Contingencies only; do not change frozen B144 or select on its81 test labels.",
+  "current_experiment": "Dual-rubric, training-only choice between first-answer confidence and continuation value; actual conditional two-GPU serving.",
+  "if_quality_fails": [
+    "Keep81 test out of fitting/calibration and retain all primary/paired scores.",
+    "A cached-prefix learned confidence probe is a possible next test: freeze ordinary draft generation, then activate a tiny decoder adapter only for a short verification suffix using existing KV/recurrent state. Charge the extra cached forward. This is a hypothesis, not implemented or verified.",
+    "Use only existing384 fitting questions and their anonymized candidate answers from all3 models, plus training references, to improve answer/error diversity without using evaluation records.",
+    "Require a genuinely new source-disjoint confirmation set before another final claim. Native QASPER provides additional human-written QA sources outside the1100-question pilot pool; no extra PDFs or dataset were downloaded in this turn."
+  ],
+  "implementation_boundary": "Ordinary Transformers assisted decoding rejects Qwen3.5 because _is_stateful=True; prompt-lookup speculation is not an immediately available common shortcut.",
+  "primary_references": [
+    "https://proceedings.mlr.press/v267/chuang25b.html",
+    "https://research.google/pubs/language-model-cascades-token-level-uncertainty-and-beyond/",
+    "https://aclanthology.org/2021.naacl-main.365/"
+  ],
+  "no_inference_27b": true
+}

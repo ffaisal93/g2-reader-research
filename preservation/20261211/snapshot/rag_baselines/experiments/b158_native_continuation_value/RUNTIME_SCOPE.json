@@ -1,0 +1,14 @@
+{
+  "time": 1793447930.862805,
+  "packages": {
+    "torch": "2.9.1+rocm6.4",
+    "transformers": "5.19.0",
+    "peft": "0.20.0",
+    "tokenizers": "0.23.3"
+  },
+  "visual_backend": "Default MIOpen; identical to native prefix collection. FAST and deterministic overrides were rejected because they changed greedy outputs.",
+  "qwen35_acceleration": "Current frozen HF runtime reports reference PyTorch fallbacks for causal_conv1d and recurrent gated DeltaNet kernels. Do not describe these timings as optimized-engine throughput.",
+  "metric": "Generation/classification GPU event intervals and end-to-end response latency. Not kernel-only utilization, FLOPs, energy or allocated-node billing.",
+  "no_environment_installation_during_collection": true,
+  "no_home_cache_paths": true
+}

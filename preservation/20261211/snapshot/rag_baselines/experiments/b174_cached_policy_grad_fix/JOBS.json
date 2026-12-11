@@ -1,0 +1,6 @@
+{
+  "smoke": "5808027",
+  "previous_launcher_failure": "5808026",
+  "fixed": "Exact experiment module and worker paths corrected before resubmission",
+  "max_total_jobs": 20
+}

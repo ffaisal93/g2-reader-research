@@ -1,0 +1,7 @@
+{
+  "gemma4_template_honors_enable_thinking_false": true,
+  "qwen35_template_explicit_closed_think_with_enable_thinking_false": true,
+  "qwen3vl_instruct_template_no_thinking_channel": true,
+  "configuration_changed": false,
+  "no_baseline_rerun_required_for_this_check": true
+}

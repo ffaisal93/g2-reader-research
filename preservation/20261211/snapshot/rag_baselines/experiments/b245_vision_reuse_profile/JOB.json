@@ -1,0 +1,5 @@
+{
+  "job": "5811023",
+  "training_only": true,
+  "purpose": "Measure the possible saving from reusing an identical vision-encoder batch before implementing cross-reader caching. No prompt or model-policy change."
+}

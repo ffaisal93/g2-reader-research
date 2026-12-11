@@ -1,0 +1,49 @@
+{
+  "frozen_experiment_sha256": "c9b823129089492bf2af6862dfca7f7fa1e5b2a4f4af000bd48a65c943c5443a",
+  "families": {
+    "q3": {
+      "fitted_contexts": 231,
+      "fitted_actual_source_ids": 207,
+      "benchmark_source_ids": 1279,
+      "actual_source_id_overlap": [],
+      "benchmark_questions_with_any_fit_source": [],
+      "normalized_question_matches": [],
+      "no_benchmark_references_or_outcomes_used": true,
+      "threshold_CAL": {
+        "n": 134,
+        "actual_source_id_overlap": [],
+        "normalized_question_string_matches": []
+      }
+    },
+    "q35": {
+      "fitted_contexts": 233,
+      "fitted_actual_source_ids": 206,
+      "benchmark_source_ids": 1279,
+      "actual_source_id_overlap": [],
+      "benchmark_questions_with_any_fit_source": [],
+      "normalized_question_matches": [],
+      "no_benchmark_references_or_outcomes_used": true,
+      "threshold_CAL": {
+        "n": 134,
+        "actual_source_id_overlap": [],
+        "normalized_question_string_matches": []
+      }
+    },
+    "gemma4_e4b": {
+      "fitted_contexts": 234,
+      "fitted_actual_source_ids": 207,
+      "benchmark_source_ids": 1279,
+      "actual_source_id_overlap": [],
+      "benchmark_questions_with_any_fit_source": [],
+      "normalized_question_matches": [],
+      "no_benchmark_references_or_outcomes_used": true,
+      "threshold_CAL": {
+        "n": 134,
+        "actual_source_id_overlap": [],
+        "normalized_question_string_matches": []
+      }
+    }
+  },
+  "normalization": "Arxiv identifier where present; otherwise PDF/document stem. Uses all actually supplied visual pages and text chunks, not only question target.",
+  "not_a_pretraining_contamination_audit": true
+}

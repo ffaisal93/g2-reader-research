@@ -1,0 +1,23 @@
+{
+  "generation_array": "5778231",
+  "tasks": 20,
+  "nodes_per_job": 1,
+  "gpus_per_node": 8,
+  "max_queued_or_running_jobs": 20,
+  "task_mapping": {
+    "0-5": "Qwen3 base solver/text grounding; 48 GPU shards",
+    "6-11": "Qwen3.5 base solver/text grounding; 48 GPU shards",
+    "12-15": "Qwen3 B47 B108 text grounding/solver; 32 GPU shards",
+    "16-19": "Qwen3.5 B47 B108 text grounding/solver; 32 GPU shards"
+  },
+  "configurations_per_family": 5,
+  "questions_per_configuration": 2271,
+  "text_output_limit": 512,
+  "solver_output_limit": 512,
+  "thinking": false,
+  "judge_runtime_minutes": 20,
+  "judge_submission": "After generation frees slots; maximum 20 jobs total",
+  "automatic_workflow_pid": 495297,
+  "automatic_workflow_state": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b128_matched_512/WORKFLOW_STATE.json",
+  "manual_monitoring": "stopped at user request"
+}

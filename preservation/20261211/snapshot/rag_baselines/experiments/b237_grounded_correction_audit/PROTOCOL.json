@@ -1,0 +1,16 @@
+{
+  "created_unix": 1793495503.9670374,
+  "training_only": true,
+  "cases_each": 64,
+  "strata_each": {
+    "prose": 32,
+    "figure_or_table": 32
+  },
+  "selection": "Fixed hash among FIT questions where neither cheap draft nor generated refinement was fully correct, factual and complete.",
+  "hypothesis": "Fully correct model-generated EDIT targets were sparse (Q35 only36/512). Check whether trusted training reference targets can supply additional corrections supported by existing notes, rather than training on missing/incorrect evidence.",
+  "teacher_offline_only": true,
+  "no_student_training_launched": true,
+  "confirmation_used": false,
+  "ground_line_quotes_copied_by_code": true,
+  "preflight": "Positive same-year value correction and negative wrong-year value binding; not training examples."
+}

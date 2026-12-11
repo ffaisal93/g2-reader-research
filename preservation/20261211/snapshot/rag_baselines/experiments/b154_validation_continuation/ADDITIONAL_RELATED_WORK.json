@@ -1,0 +1,24 @@
+{
+  "verified_primary_sources": [
+    {
+      "title": "Confident Adaptive Language Modeling",
+      "url": "https://arxiv.org/abs/2207.07061",
+      "source_claim": "Allocates compute per input and generation timestep using confidence and calibrated exit decisions.",
+      "project_inference": "Our action is pipeline continuation after an existing draft and notes, rather than transformer-layer early exit. Do not claim generic adaptive-compute novelty."
+    },
+    {
+      "title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+      "url": "https://arxiv.org/abs/2110.01052",
+      "source_claim": "Frames statistical calibration as multiple hypothesis testing to provide finite-sample risk control.",
+      "project_inference": "Our empirical threshold search is not LTT and carries no such guarantee; frozen confirmation is essential."
+    },
+    {
+      "title": "Conformal Risk Control",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+      "source_claim": "Controls expected monotone losses with a conformal calibration procedure.",
+      "project_inference": "Net quality gains and harms can vary non-monotonically across routing thresholds. Do not call the current empirical method conformal risk control."
+    }
+  ],
+  "frozen_policy_changed_after_reading_these_sources": false,
+  "paper_main_claims_updated": false
+}

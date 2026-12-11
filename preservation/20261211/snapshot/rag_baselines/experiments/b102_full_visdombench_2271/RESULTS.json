@@ -1,0 +1,503 @@
+{
+  "status": "PASS",
+  "benchmark": "VisDoMBench",
+  "questions": 2271,
+  "primary_metric": "project_multi_reference_word_f1",
+  "official_literal_metric": "VisDoM_eval.py_word_f1",
+  "judge": "Qwen3.5-27B",
+  "official_repo_commit": "2d809ac87360d54b0765e9be1cab75808d37642a",
+  "old1514": {
+    "q3_base": {
+      "questions": 1514,
+      "exact_count": 62,
+      "word_f1_sum": 287.7339468003927,
+      "official_literal_word_f1_sum": 267.88060287951004,
+      "strict_count": 553,
+      "factual_count": 694,
+      "complete_count": 917
+    },
+    "q3_prompt_b82": {
+      "questions": 1514,
+      "exact_count": 274,
+      "word_f1_sum": 559.8296929875975,
+      "official_literal_word_f1_sum": 503.5634277504559,
+      "strict_count": 628,
+      "factual_count": 758,
+      "complete_count": 933
+    },
+    "q3_b47": {
+      "questions": 1514,
+      "exact_count": 311,
+      "word_f1_sum": 666.5174965354671,
+      "official_literal_word_f1_sum": 609.4319539361798,
+      "strict_count": 667,
+      "factual_count": 798,
+      "complete_count": 1092
+    },
+    "q3_trained_b82": {
+      "questions": 1514,
+      "exact_count": 281,
+      "word_f1_sum": 614.4179373987746,
+      "official_literal_word_f1_sum": 563.8407145091369,
+      "strict_count": 617,
+      "factual_count": 764,
+      "complete_count": 1011
+    },
+    "q3_b98": {
+      "questions": 1514,
+      "exact_count": 315,
+      "word_f1_sum": 669.9356658751212,
+      "official_literal_word_f1_sum": 612.2331556838919,
+      "strict_count": 670,
+      "factual_count": 803,
+      "complete_count": 1086
+    },
+    "q35_base": {
+      "questions": 1514,
+      "exact_count": 30,
+      "word_f1_sum": 246.7514954896874,
+      "official_literal_word_f1_sum": 234.69131673044456,
+      "strict_count": 610,
+      "factual_count": 756,
+      "complete_count": 902
+    },
+    "q35_prompt_b82": {
+      "questions": 1514,
+      "exact_count": 321,
+      "word_f1_sum": 548.1048538192883,
+      "official_literal_word_f1_sum": 492.67187705236785,
+      "strict_count": 635,
+      "factual_count": 813,
+      "complete_count": 776
+    },
+    "q35_b47": {
+      "questions": 1514,
+      "exact_count": 210,
+      "word_f1_sum": 500.8948142438803,
+      "official_literal_word_f1_sum": 461.93693417949896,
+      "strict_count": 702,
+      "factual_count": 793,
+      "complete_count": 1127
+    },
+    "q35_trained_b82": {
+      "questions": 1514,
+      "exact_count": 322,
+      "word_f1_sum": 672.6740256601388,
+      "official_literal_word_f1_sum": 607.5577782146188,
+      "strict_count": 766,
+      "factual_count": 891,
+      "complete_count": 1096
+    },
+    "q35_b98": {
+      "questions": 1514,
+      "exact_count": 320,
+      "word_f1_sum": 673.0269786317035,
+      "official_literal_word_f1_sum": 607.4005650250949,
+      "strict_count": 771,
+      "factual_count": 894,
+      "complete_count": 1103
+    }
+  },
+  "missing757": {
+    "q3_base": {
+      "questions": 757,
+      "exact_count": 1,
+      "word_f1_sum": 268.57728353278407,
+      "official_literal_word_f1_sum": 265.32994949976677,
+      "strict_count": 276,
+      "factual_count": 385,
+      "complete_count": 424,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 132.96599130674338,
+          "official_literal_word_f1_sum": 131.80189748099022,
+          "strict_count": 119,
+          "factual_count": 189,
+          "complete_count": 194
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 1,
+          "word_f1_sum": 135.6112922260408,
+          "official_literal_word_f1_sum": 133.52805201877695,
+          "strict_count": 157,
+          "factual_count": 196,
+          "complete_count": 230
+        }
+      }
+    },
+    "q3_prompt_b82": {
+      "questions": 757,
+      "exact_count": 2,
+      "word_f1_sum": 240.70063277844488,
+      "official_literal_word_f1_sum": 237.44698237766676,
+      "strict_count": 264,
+      "factual_count": 417,
+      "complete_count": 347,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 112.18415843000048,
+          "official_literal_word_f1_sum": 109.74479786623594,
+          "strict_count": 111,
+          "factual_count": 207,
+          "complete_count": 146
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 2,
+          "word_f1_sum": 128.5164743484439,
+          "official_literal_word_f1_sum": 127.70218451143046,
+          "strict_count": 153,
+          "factual_count": 210,
+          "complete_count": 201
+        }
+      }
+    },
+    "q3_b47": {
+      "questions": 757,
+      "exact_count": 0,
+      "word_f1_sum": 246.87685568620807,
+      "official_literal_word_f1_sum": 242.59920377574196,
+      "strict_count": 255,
+      "factual_count": 466,
+      "complete_count": 329,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 105.75609434961417,
+          "official_literal_word_f1_sum": 102.81677492773588,
+          "strict_count": 102,
+          "factual_count": 249,
+          "complete_count": 116
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 0,
+          "word_f1_sum": 141.12076133659363,
+          "official_literal_word_f1_sum": 139.78242884800608,
+          "strict_count": 153,
+          "factual_count": 217,
+          "complete_count": 213
+        }
+      }
+    },
+    "q3_trained_b82": {
+      "questions": 757,
+      "exact_count": 1,
+      "word_f1_sum": 230.48809578020803,
+      "official_literal_word_f1_sum": 225.4608069509334,
+      "strict_count": 229,
+      "factual_count": 439,
+      "complete_count": 298,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 95.42357842418937,
+          "official_literal_word_f1_sum": 92.81775734648451,
+          "strict_count": 89,
+          "factual_count": 222,
+          "complete_count": 104
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 1,
+          "word_f1_sum": 135.0645173560187,
+          "official_literal_word_f1_sum": 132.64304960444886,
+          "strict_count": 140,
+          "factual_count": 217,
+          "complete_count": 194
+        }
+      }
+    },
+    "q3_b98": {
+      "questions": 757,
+      "exact_count": 0,
+      "word_f1_sum": 246.90450325939216,
+      "official_literal_word_f1_sum": 242.54443333691282,
+      "strict_count": 254,
+      "factual_count": 467,
+      "complete_count": 328,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 105.42332927210127,
+          "official_literal_word_f1_sum": 102.43698005543027,
+          "strict_count": 104,
+          "factual_count": 250,
+          "complete_count": 115
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 0,
+          "word_f1_sum": 141.48117398729067,
+          "official_literal_word_f1_sum": 140.10745328148252,
+          "strict_count": 150,
+          "factual_count": 217,
+          "complete_count": 213
+        }
+      }
+    },
+    "q35_base": {
+      "questions": 757,
+      "exact_count": 0,
+      "word_f1_sum": 250.01461938818542,
+      "official_literal_word_f1_sum": 249.62591498862682,
+      "strict_count": 323,
+      "factual_count": 429,
+      "complete_count": 467,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 132.2908867223891,
+          "official_literal_word_f1_sum": 132.26783097606963,
+          "strict_count": 157,
+          "factual_count": 222,
+          "complete_count": 243
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 0,
+          "word_f1_sum": 117.72373266579642,
+          "official_literal_word_f1_sum": 117.35808401255727,
+          "strict_count": 166,
+          "factual_count": 207,
+          "complete_count": 224
+        }
+      }
+    },
+    "q35_prompt_b82": {
+      "questions": 757,
+      "exact_count": 0,
+      "word_f1_sum": 124.11372862570651,
+      "official_literal_word_f1_sum": 123.04617817634681,
+      "strict_count": 187,
+      "factual_count": 407,
+      "complete_count": 208,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 46.94021788480303,
+          "official_literal_word_f1_sum": 46.05019011366592,
+          "strict_count": 62,
+          "factual_count": 201,
+          "complete_count": 68
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 0,
+          "word_f1_sum": 77.17351074090338,
+          "official_literal_word_f1_sum": 76.99598806268075,
+          "strict_count": 125,
+          "factual_count": 206,
+          "complete_count": 140
+        }
+      }
+    },
+    "q35_b47": {
+      "questions": 757,
+      "exact_count": 2,
+      "word_f1_sum": 283.8569316020383,
+      "official_literal_word_f1_sum": 281.6725666487895,
+      "strict_count": 312,
+      "factual_count": 436,
+      "complete_count": 444,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 137.00982053686118,
+          "official_literal_word_f1_sum": 135.48621284208974,
+          "strict_count": 141,
+          "factual_count": 207,
+          "complete_count": 215
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 2,
+          "word_f1_sum": 146.8471110651767,
+          "official_literal_word_f1_sum": 146.18635380669954,
+          "strict_count": 171,
+          "factual_count": 229,
+          "complete_count": 229
+        }
+      }
+    },
+    "q35_trained_b82": {
+      "questions": 757,
+      "exact_count": 1,
+      "word_f1_sum": 248.41685572580934,
+      "official_literal_word_f1_sum": 243.584191711372,
+      "strict_count": 298,
+      "factual_count": 455,
+      "complete_count": 389,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 110.08501090055401,
+          "official_literal_word_f1_sum": 107.02019300115576,
+          "strict_count": 121,
+          "factual_count": 221,
+          "complete_count": 175
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 1,
+          "word_f1_sum": 138.33184482525505,
+          "official_literal_word_f1_sum": 136.56399871021623,
+          "strict_count": 177,
+          "factual_count": 234,
+          "complete_count": 214
+        }
+      }
+    },
+    "q35_b98": {
+      "questions": 757,
+      "exact_count": 1,
+      "word_f1_sum": 249.79220384295851,
+      "official_literal_word_f1_sum": 244.97977965764252,
+      "strict_count": 300,
+      "factual_count": 456,
+      "complete_count": 392,
+      "by_dataset": {
+        "scigraphqa": {
+          "questions": 407,
+          "exact_count": 0,
+          "word_f1_sum": 110.48009794373222,
+          "official_literal_word_f1_sum": 107.44567333731943,
+          "strict_count": 124,
+          "factual_count": 221,
+          "complete_count": 177
+        },
+        "feta_tab": {
+          "questions": 350,
+          "exact_count": 1,
+          "word_f1_sum": 139.31210589922597,
+          "official_literal_word_f1_sum": 137.53410632032305,
+          "strict_count": 176,
+          "factual_count": 235,
+          "complete_count": 215
+        }
+      }
+    }
+  },
+  "full2271": {
+    "q3_base": {
+      "questions": 2271,
+      "exact_count": 63,
+      "word_f1_sum": 556.3112303331768,
+      "official_literal_word_f1_sum": 533.2105523792768,
+      "strict_count": 829,
+      "factual_count": 1079,
+      "complete_count": 1341
+    },
+    "q3_prompt_b82": {
+      "questions": 2271,
+      "exact_count": 276,
+      "word_f1_sum": 800.5303257660423,
+      "official_literal_word_f1_sum": 741.0104101281227,
+      "strict_count": 892,
+      "factual_count": 1175,
+      "complete_count": 1280
+    },
+    "q3_b47": {
+      "questions": 2271,
+      "exact_count": 311,
+      "word_f1_sum": 913.3943522216751,
+      "official_literal_word_f1_sum": 852.0311577119217,
+      "strict_count": 922,
+      "factual_count": 1264,
+      "complete_count": 1421
+    },
+    "q3_trained_b82": {
+      "questions": 2271,
+      "exact_count": 282,
+      "word_f1_sum": 844.9060331789826,
+      "official_literal_word_f1_sum": 789.3015214600703,
+      "strict_count": 846,
+      "factual_count": 1203,
+      "complete_count": 1309
+    },
+    "q3_b98": {
+      "questions": 2271,
+      "exact_count": 315,
+      "word_f1_sum": 916.8401691345134,
+      "official_literal_word_f1_sum": 854.7775890208047,
+      "strict_count": 924,
+      "factual_count": 1270,
+      "complete_count": 1414
+    },
+    "q35_base": {
+      "questions": 2271,
+      "exact_count": 30,
+      "word_f1_sum": 496.76611487787284,
+      "official_literal_word_f1_sum": 484.3172317190714,
+      "strict_count": 933,
+      "factual_count": 1185,
+      "complete_count": 1369
+    },
+    "q35_prompt_b82": {
+      "questions": 2271,
+      "exact_count": 321,
+      "word_f1_sum": 672.2185824449948,
+      "official_literal_word_f1_sum": 615.7180552287147,
+      "strict_count": 822,
+      "factual_count": 1220,
+      "complete_count": 984
+    },
+    "q35_b47": {
+      "questions": 2271,
+      "exact_count": 212,
+      "word_f1_sum": 784.7517458459185,
+      "official_literal_word_f1_sum": 743.6095008282884,
+      "strict_count": 1014,
+      "factual_count": 1229,
+      "complete_count": 1571
+    },
+    "q35_trained_b82": {
+      "questions": 2271,
+      "exact_count": 323,
+      "word_f1_sum": 921.0908813859481,
+      "official_literal_word_f1_sum": 851.1419699259908,
+      "strict_count": 1064,
+      "factual_count": 1346,
+      "complete_count": 1485
+    },
+    "q35_b98": {
+      "questions": 2271,
+      "exact_count": 321,
+      "word_f1_sum": 922.8191824746621,
+      "official_literal_word_f1_sum": 852.3803446827375,
+      "strict_count": 1071,
+      "factual_count": 1350,
+      "complete_count": 1495
+    }
+  },
+  "b98_missing757_routes": {
+    "q3": {
+      "status": "PASS",
+      "family": "q3",
+      "records": 757,
+      "threshold": 0.9416541626630937,
+      "b82_routes": 45,
+      "b47_routes": 712
+    },
+    "q35": {
+      "status": "PASS",
+      "family": "q35",
+      "records": 757,
+      "threshold": 0.007011796960461977,
+      "b82_routes": 748,
+      "b47_routes": 9
+    }
+  }
+}

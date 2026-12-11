@@ -1,0 +1,687 @@
+{
+  "models": {
+    "q3": {
+      "n": 8,
+      "complete": true,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            4,
+            5,
+            8
+          ],
+          "avg3_percent": 70.83333333333334
+        },
+        "adaptive": {
+          "counts": [
+            2,
+            3,
+            6
+          ],
+          "avg3_percent": 45.83333333333333
+        },
+        "joint": {
+          "counts": [
+            1,
+            1,
+            7
+          ],
+          "avg3_percent": 37.5
+        }
+      },
+      "fixed_quality_controls": {
+        "joint": {
+          "counts": [
+            1,
+            1,
+            7
+          ],
+          "avg3_percent": 37.5
+        },
+        "text": {
+          "counts": [
+            1,
+            2,
+            5
+          ],
+          "avg3_percent": 33.33333333333333
+        },
+        "refined": {
+          "counts": [
+            4,
+            5,
+            8
+          ],
+          "avg3_percent": 70.83333333333334
+        },
+        "fusion": {
+          "counts": [
+            4,
+            5,
+            6
+          ],
+          "avg3_percent": 62.5
+        }
+      },
+      "best_fixed_avg3": "refined",
+      "adaptive_matches_best_fixed_avg3": false,
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 18.65414561288344,
+          "gpu_seconds": 27.09612872314453
+        },
+        "adaptive": {
+          "wall_seconds": 10.398750085259962,
+          "gpu_seconds": 14.573581521987913
+        },
+        "joint": {
+          "wall_seconds": 8.229260567248275,
+          "gpu_seconds": 7.8024551353454585
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 44.2550181549023,
+              "ci95_percent": [
+                27.3858954341633,
+                58.301922714137355
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 44.2550181549023,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 46.215263180604516,
+              "ci95_percent": [
+                32.681192725889254,
+                57.103167537490584
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 46.215263180604516,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -26.363116106033413,
+              "ci95_percent": [
+                -138.97623596531986,
+                25.369885168045258
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -26.363116106033413,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -86.78199706614089,
+              "ci95_percent": [
+                -239.0550948124172,
+                -9.896040057094398
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -86.78199706614089,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 4,
+          "counts": {
+            "reference": [
+              2,
+              3,
+              4
+            ],
+            "adaptive": [
+              1,
+              2,
+              3
+            ],
+            "joint": [
+              0,
+              0,
+              3
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              2,
+              2,
+              3
+            ],
+            "adaptive": [
+              1,
+              1,
+              2
+            ],
+            "joint": [
+              1,
+              1,
+              3
+            ]
+          }
+        }
+      },
+      "expansions": 1,
+      "routes": {
+        "1": 5,
+        "0": 2,
+        "2": 1
+      },
+      "source_components": 8,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    },
+    "q35": {
+      "n": 7,
+      "complete": false,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            3,
+            4,
+            7
+          ],
+          "avg3_percent": 66.66666666666666
+        },
+        "adaptive": {
+          "counts": [
+            3,
+            4,
+            7
+          ],
+          "avg3_percent": 66.66666666666666
+        },
+        "joint": {
+          "counts": [
+            3,
+            3,
+            7
+          ],
+          "avg3_percent": 61.904761904761905
+        }
+      },
+      "fixed_quality_controls": {
+        "joint": {
+          "counts": [
+            3,
+            3,
+            7
+          ],
+          "avg3_percent": 61.904761904761905
+        },
+        "text": {
+          "counts": [
+            0,
+            1,
+            5
+          ],
+          "avg3_percent": 28.57142857142857
+        },
+        "refined": {
+          "counts": [
+            3,
+            4,
+            7
+          ],
+          "avg3_percent": 66.66666666666666
+        },
+        "fusion": {
+          "counts": [
+            0,
+            1,
+            3
+          ],
+          "avg3_percent": 19.047619047619047
+        }
+      },
+      "best_fixed_avg3": "refined",
+      "adaptive_matches_best_fixed_avg3": true,
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 22.468998153494404,
+          "gpu_seconds": 33.18416559273856
+        },
+        "adaptive": {
+          "wall_seconds": 20.284399009908416,
+          "gpu_seconds": 29.874626926967075
+        },
+        "joint": {
+          "wall_seconds": 10.176814805849322,
+          "gpu_seconds": 9.79802504185268
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 9.72272608089666,
+              "ci95_percent": [
+                -30.688518926728058,
+                51.57235285689104
+              ],
+              "clusters": 7,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 9.72272608089666,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 9.973246597153217,
+              "ci95_percent": [
+                -29.130594006460626,
+                42.857260641904645
+              ],
+              "clusters": 7,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 9.973246597153217,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -99.31972229905925,
+              "ci95_percent": [
+                -228.57091369794725,
+                6.030407373880142
+              ],
+              "clusters": 7,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -99.31972229905925,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -204.90457821200025,
+              "ci95_percent": [
+                -366.84744367869666,
+                -65.46845399287871
+              ],
+              "clusters": 7,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -204.90457821200025,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              0,
+              1,
+              3
+            ],
+            "adaptive": [
+              0,
+              1,
+              3
+            ],
+            "joint": [
+              0,
+              0,
+              3
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              3,
+              3,
+              3
+            ],
+            "adaptive": [
+              3,
+              3,
+              3
+            ],
+            "joint": [
+              3,
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "expansions": 2,
+      "routes": {
+        "0": 5,
+        "1": 2
+      },
+      "source_components": 7,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    },
+    "gemma4_e4b": {
+      "n": 8,
+      "complete": true,
+      "all_parity_checks_pass": true,
+      "quality": {
+        "reference": {
+          "counts": [
+            2,
+            3,
+            6
+          ],
+          "avg3_percent": 45.83333333333333
+        },
+        "adaptive": {
+          "counts": [
+            3,
+            5,
+            6
+          ],
+          "avg3_percent": 58.333333333333336
+        },
+        "joint": {
+          "counts": [
+            3,
+            3,
+            6
+          ],
+          "avg3_percent": 50.0
+        }
+      },
+      "fixed_quality_controls": {
+        "joint": {
+          "counts": [
+            3,
+            3,
+            6
+          ],
+          "avg3_percent": 50.0
+        },
+        "text": {
+          "counts": [
+            1,
+            5,
+            3
+          ],
+          "avg3_percent": 37.5
+        },
+        "refined": {
+          "counts": [
+            2,
+            3,
+            6
+          ],
+          "avg3_percent": 45.83333333333333
+        },
+        "fusion": {
+          "counts": [
+            3,
+            4,
+            5
+          ],
+          "avg3_percent": 50.0
+        }
+      },
+      "best_fixed_avg3": "joint",
+      "adaptive_matches_best_fixed_avg3": true,
+      "mean_timing": {
+        "reference": {
+          "wall_seconds": 14.483188742000493,
+          "gpu_seconds": 21.868349212646486
+        },
+        "adaptive": {
+          "wall_seconds": 11.080560415008222,
+          "gpu_seconds": 16.089981546401976
+        },
+        "joint": {
+          "wall_seconds": 7.587779593501182,
+          "gpu_seconds": 7.17329965209961
+        },
+        "adaptive_vs_reference": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 23.493640714111706,
+              "ci95_percent": [
+                -2.495796118122364,
+                45.57628959169787
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 23.493640714111706,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": 26.423428719086285,
+              "ci95_percent": [
+                -7.457814837924478,
+                50.218512845944446
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": 26.423428719086285,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        },
+        "adaptive_vs_joint": {
+          "wall_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -46.031658912424845,
+              "ci95_percent": [
+                -84.86355386813456,
+                -20.884899094886467
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -46.031658912424845,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          },
+          "gpu_seconds": {
+            "actual_source_component_bootstrap": {
+              "saving_percent": -124.30376990723468,
+              "ci95_percent": [
+                -176.88671110665712,
+                -72.66640361260984
+              ],
+              "clusters": 8,
+              "bootstrap_replicates": 5000
+            },
+            "host_bootstrap": {
+              "saving_percent": -124.30376990723468,
+              "ci95_percent": null,
+              "clusters": 1,
+              "reason": "Fewer than two clusters; interval not identifiable."
+            }
+          }
+        }
+      },
+      "strata": {
+        "prose": {
+          "n": 1,
+          "counts": {
+            "reference": [
+              0,
+              0,
+              1
+            ],
+            "adaptive": [
+              0,
+              0,
+              1
+            ],
+            "joint": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "figure_or_table": {
+          "n": 4,
+          "counts": {
+            "reference": [
+              1,
+              2,
+              3
+            ],
+            "adaptive": [
+              2,
+              3,
+              3
+            ],
+            "joint": [
+              2,
+              2,
+              3
+            ]
+          }
+        },
+        "chart": {
+          "n": 3,
+          "counts": {
+            "reference": [
+              1,
+              1,
+              2
+            ],
+            "adaptive": [
+              1,
+              2,
+              2
+            ],
+            "joint": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "expansions": 1,
+      "routes": {
+        "1": 5,
+        "0": 3
+      },
+      "source_components": 8,
+      "hosts": 1,
+      "warm_two_resident_replicas": true,
+      "all_verification_and_snapshot_work_included": true,
+      "graphs_enabled": false
+    }
+  },
+  "previously_inspected_development_only": true,
+  "fresh_confirmation": false,
+  "no_main_benchmark_table_change": true,
+  "cost": "Mean actual wall time and sum of CUDA stage intervals, not provisioned GPU-hours, energy or serving throughput.",
+  "scope": "J uses visual pages plus scoped supporting chunks. Text retrieval scoped to retrieved documents. Human chart training curriculum has one known chart. This is not the full VisDoM benchmark.",
+  "confidence": "Paired 5000-replicate actual-source-connected-component and host clustered bootstrap; small cluster counts limit reliability. No outliers removed.",
+  "incomplete": true
+}

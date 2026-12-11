@@ -1,0 +1,197 @@
+{
+  "families": {
+    "q3": {
+      "value": {
+        "public": {
+          "target_A_auc": 0.3433908045977011,
+          "best_quality_qualified": {
+            "threshold": -1.0,
+            "keep": 128,
+            "counts": [
+              30,
+              49,
+              54
+            ],
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "quality_qualified": true,
+            "forecast_gpu_saving_percent": -23.167125788578492,
+            "forecast_latency_saving_percent": -10.680495679192425
+          },
+          "any_predicted_cost_quality_gain": false,
+          "joint_percent": {
+            "correct": 23.4375,
+            "factually_correct": 38.28125,
+            "complete": 42.1875
+          },
+          "reference_percent": {
+            "correct": 17.1875,
+            "factually_correct": 28.125,
+            "complete": 38.28125
+          },
+          "mean_policy_gpu_seconds": 5.853214481830598,
+          "mean_policy_wall_seconds": 5.8534410519459925,
+          "thresholds_examined": 41
+        }
+      },
+      "adequacy": {
+        "public": {
+          "target_A_auc": 0.5829931972789114,
+          "best_quality_qualified": {
+            "threshold": -1.0,
+            "keep": 128,
+            "counts": [
+              30,
+              49,
+              54
+            ],
+            "percent": {
+              "correct": 23.4375,
+              "factually_correct": 38.28125,
+              "complete": 42.1875
+            },
+            "delta_vs_joint_counts": [
+              0,
+              0,
+              0
+            ],
+            "delta_vs_reference_counts": [
+              8,
+              13,
+              5
+            ],
+            "quality_qualified": true,
+            "forecast_gpu_saving_percent": -23.039743162895277,
+            "forecast_latency_saving_percent": -10.573616979682864
+          },
+          "any_predicted_cost_quality_gain": false,
+          "joint_percent": {
+            "correct": 23.4375,
+            "factually_correct": 38.28125,
+            "complete": 42.1875
+          },
+          "reference_percent": {
+            "correct": 17.1875,
+            "factually_correct": 28.125,
+            "complete": 38.28125
+          },
+          "mean_policy_gpu_seconds": 5.828550940513611,
+          "mean_policy_wall_seconds": 5.828760524051177,
+          "thresholds_examined": 70
+        }
+      }
+    },
+    "q35": {
+      "value": {
+        "public": {
+          "target_A_auc": 0.47241647241647244,
+          "best_quality_qualified": {
+            "threshold": 0.4380941540002823,
+            "keep": 67,
+            "counts": [
+              39,
+              58,
+              57
+            ],
+            "percent": {
+              "correct": 30.46875,
+              "factually_correct": 45.3125,
+              "complete": 44.53125
+            },
+            "delta_vs_joint_counts": [
+              1,
+              3,
+              2
+            ],
+            "delta_vs_reference_counts": [
+              1,
+              3,
+              -1
+            ],
+            "quality_qualified": true,
+            "forecast_gpu_saving_percent": -16.181616200867932,
+            "forecast_latency_saving_percent": -4.5782753769784135
+          },
+          "any_predicted_cost_quality_gain": false,
+          "joint_percent": {
+            "correct": 29.6875,
+            "factually_correct": 42.96875,
+            "complete": 42.96875
+          },
+          "reference_percent": {
+            "correct": 29.6875,
+            "factually_correct": 42.96875,
+            "complete": 45.3125
+          },
+          "mean_policy_gpu_seconds": 6.595857828140259,
+          "mean_policy_wall_seconds": 6.596102836187129,
+          "thresholds_examined": 101
+        }
+      },
+      "adequacy": {
+        "public": {
+          "target_A_auc": 0.5486842105263158,
+          "best_quality_qualified": {
+            "threshold": 0.531219094991684,
+            "keep": 84,
+            "counts": [
+              38,
+              56,
+              58
+            ],
+            "percent": {
+              "correct": 29.6875,
+              "factually_correct": 43.75,
+              "complete": 45.3125
+            },
+            "delta_vs_joint_counts": [
+              0,
+              1,
+              3
+            ],
+            "delta_vs_reference_counts": [
+              0,
+              1,
+              0
+            ],
+            "quality_qualified": true,
+            "forecast_gpu_saving_percent": -15.39407696290196,
+            "forecast_latency_saving_percent": -3.5802661537672087
+          },
+          "any_predicted_cost_quality_gain": false,
+          "joint_percent": {
+            "correct": 29.6875,
+            "factually_correct": 42.96875,
+            "complete": 42.96875
+          },
+          "reference_percent": {
+            "correct": 29.6875,
+            "factually_correct": 42.96875,
+            "complete": 45.3125
+          },
+          "mean_policy_gpu_seconds": 6.540949394226074,
+          "mean_policy_wall_seconds": 6.541154258587994,
+          "thresholds_examined": 101
+        }
+      }
+    }
+  },
+  "calibration_only": true,
+  "confirmation_loaded": false,
+  "forecasts_not_actual_serving": true,
+  "quality_labels_did_not_update_weights": true,
+  "scheduling_forecast": "Same J parallel SEARCH/LOCATE/GROUND; critic after J on its actor; keep skips SOLVE. Full background planning charged even when kept. Latency max(J+critic,planning)+SOLVE-if-continued. Actual charged cancellation and matched timing still required."
+}

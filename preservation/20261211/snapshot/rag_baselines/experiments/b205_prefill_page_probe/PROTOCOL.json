@@ -1,0 +1,18 @@
+{
+  "created_unix": 1793486915.6000092,
+  "features": "First prompt hidden vector only, optionally pre-draft question/retrieval/page-text features.",
+  "forbidden": "Post-decoding vectors, answer length, answer tokens, future answers and target paper identifiers.",
+  "target": "Actual existing SEARCH+LOCATE page subset from source-clean FIT",
+  "learner": "Five independent regularized logistic page-inclusion probes with within-fold PCA32",
+  "C_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection": "FIT paper-grouped exact subset accuracy, ties Brier loss",
+  "acceptance": "CAL confidence threshold maximizing zero-error exact-subset coverage",
+  "confirmation_used": false,
+  "online_additional_LM_forwards": 0,
+  "runtime_hypothesis": "Keep the original planner running speculatively; cancel its remaining SEARCH/LOCATE work only after a confident prefill page prediction. Late predictions never restart grounding.",
+  "timing_not_yet_measured": true
+}

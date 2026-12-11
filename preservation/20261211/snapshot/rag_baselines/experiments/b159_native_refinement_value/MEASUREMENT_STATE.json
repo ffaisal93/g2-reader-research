@@ -1,0 +1,38 @@
+{
+  "attempts": [
+    {
+      "job": "5807607",
+      "states": [
+        "TIMEOUT",
+        "TIMEOUT",
+        "TIMEOUT",
+        "TIMEOUT",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "TIMEOUT",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ]
+    }
+  ],
+  "counts": {
+    "q3": 128,
+    "q35": 78,
+    "gemma4_e4b": 20
+  },
+  "serve_job": "5807689",
+  "phase": "retired_primary_candidate_for_cost_futility_screen",
+  "automatic_resubmission_stopped": true,
+  "existing_running_jobs_may_finish": true,
+  "reason": "Gemma has7 eligible exits. Even optimistic cached-reference savings that credit all work after its completed answer root total3.6541percent, below the original5percent target before overlap. Cross-run forecast, not a measured impossibility proof. Prioritize the matched answer-boundary cheap-first cascade; preserve every output.",
+  "verified_global_success": false,
+  "confirmation_used": false
+}

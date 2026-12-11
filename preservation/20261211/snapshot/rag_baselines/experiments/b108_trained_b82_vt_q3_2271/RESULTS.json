@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "system": "B108 visual-priority shared-SEARCH trained-B82-VT Qwen3-2B",
+  "full2271": {
+    "questions": 2271,
+    "exact_count": 290,
+    "word_f1": 0.3853817482142785,
+    "official_literal_f1": 0.3558958379301371,
+    "strict_count": 964,
+    "factual_count": 1236,
+    "complete_count": 1482,
+    "empty_answers": 1
+  },
+  "original1514": {
+    "questions": 1514,
+    "exact_count": 289,
+    "word_f1": 0.42349243430408834,
+    "official_literal_f1": 0.382215860478235,
+    "strict_count": 688,
+    "factual_count": 787,
+    "complete_count": 1136,
+    "empty_answers": 1
+  }
+}

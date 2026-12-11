@@ -1,0 +1,24 @@
+{
+  "families": {
+    "q3": {
+      "n": 26,
+      "original_mean_support_higher": 12,
+      "corruption_mean_support_higher": 14,
+      "tied": 0,
+      "mean_difference": 0.023451956442624936,
+      "mean_absolute_difference": 0.054821950647856596
+    },
+    "q35": {
+      "n": 14,
+      "original_mean_support_higher": 10,
+      "corruption_mean_support_higher": 4,
+      "tied": 0,
+      "mean_difference": 0.007071098638907237,
+      "mean_absolute_difference": 0.014111324136331734
+    }
+  },
+  "FIT_only": true,
+  "feature_path": "original standalone fixed-shape classifier, no graph",
+  "not_QA_accuracy": true,
+  "teacher_pairs_not_human_gold": true
+}

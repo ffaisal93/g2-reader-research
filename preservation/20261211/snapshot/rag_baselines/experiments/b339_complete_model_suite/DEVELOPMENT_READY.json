@@ -1,0 +1,9 @@
+{
+  "n": 368,
+  "fit": 234,
+  "cal": 134,
+  "retrieval": "Question-specific BGE@7, or all available chunks for shorter sources",
+  "pool": "Union of originally supplied image documents and originally retrieved text documents; no reference/gold evidence selection",
+  "input_sha256": "61415952af03fb000d3e20d21ebf2df90df9c5c6ae4fc58b1275c0955e70fdac",
+  "unix": 1796393536.3121142
+}

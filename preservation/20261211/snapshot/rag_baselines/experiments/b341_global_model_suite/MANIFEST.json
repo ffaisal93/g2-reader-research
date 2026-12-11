@@ -1,0 +1,27 @@
+{
+  "models": [
+    {
+      "experiment": "b341_global_qwen3_2b",
+      "family": "q3",
+      "model": "Qwen3-VL-2B-Instruct"
+    },
+    {
+      "experiment": "b342_global_qwen35_2b",
+      "family": "q35",
+      "model": "Qwen3.5-2B"
+    },
+    {
+      "experiment": "b343_global_gemma4_e4b",
+      "family": "gemma4_e4b",
+      "model": "Gemma-4-E4B-it"
+    }
+  ],
+  "priority_after": "b340_global_content_graph",
+  "own_graph_per_model": true,
+  "shared_source_nodes": 43325,
+  "shared_raw_documents": 1277,
+  "questions_per_model": 2271,
+  "runs_per_question": 1,
+  "no_32b_generated_graph_reuse": true,
+  "unix": 1796327257.6146991
+}

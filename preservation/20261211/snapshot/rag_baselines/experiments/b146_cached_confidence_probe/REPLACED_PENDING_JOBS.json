@@ -1,0 +1,12 @@
+{
+  "replaced_pending_only": [
+    "5805411",
+    "5805416"
+  ],
+  "reason": "Shorter six-minute generation shards, 15 nodes x 8 GPUs, plus four dependent label nodes; total 19 jobs",
+  "collect": "5805421",
+  "label": "5805422",
+  "shards_per_family": 40,
+  "quoted_functional_check": "8/8 passed with actual cached suffix processing assertions",
+  "submitted_unix": 1793420002.8427632
+}

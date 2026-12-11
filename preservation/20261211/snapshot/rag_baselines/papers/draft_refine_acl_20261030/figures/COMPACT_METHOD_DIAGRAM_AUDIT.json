@@ -1,0 +1,75 @@
+{
+  "checked_utc": "2026-11-18T20:31:47.586113+00:00",
+  "result": "PASS",
+  "outputs": {
+    "draft_refine_column": "234 x 266.4 pts",
+    "adaptive_refine_column": "234 x 305.385 pts",
+    "methods_side_by_side": "486 x 305.385 pts"
+  },
+  "individual_native_inches": {
+    "draft_refine": [
+      3.25,
+      3.7
+    ],
+    "adaptive_refine": [
+      3.25,
+      4.241463414634147
+    ]
+  },
+  "paired_native_inches": [
+    6.75,
+    4.241463414634147
+  ],
+  "latex_panel_width": ".485\\textwidth",
+  "preview": "build/compact_methods_preview.pdf",
+  "target": "Two one-column subfigures, together roughly half a page including the shared caption.",
+  "manuscript_main_edited": false,
+  "original_full_width_pdfs_unchanged": true,
+  "validations": [
+    "Node and diamond label containment",
+    "Visual inspection of separate query and text-index input arrows",
+    "Successful manuscript compilation"
+  ],
+  "note": "Small arrow annotations are about 6 pt; main node titles are roughly 7\u20138 pt at native column size. Do not shrink beyond the supplied one-column layout.",
+  "sha256": {
+    "scripts/draw_compact_method_diagrams.py": "e8d0a1c4af20568d6ad1fffcbd0d0dbbf6cc7b30e9ec1d4142ae39f4cdec2e62",
+    "figures/methods_side_by_side.tex": "c461ee32b84085eaacb2664cab5813a80cbf2c2c74c1bf7ac9c90e49eaa4f6f9",
+    "compact_methods_preview.tex": "de265d8d97607d9d52ada9071a5efc3f64bbf1c92a1b7ed6204028015ed2ca5f",
+    "figures/draft_refine_column.pdf": "dae899885c19cb9d6f10dc6b22b9e3a307c15f308d0ab5e71d5125ba985f4dfd",
+    "figures/draft_refine_column.svg": "131c23534381666cb08882631e1452f4703aa2c5138e1c632e7775eb4c61799d",
+    "figures/draft_refine_column.png": "d0ab50cb7af78c4de0c7d3206ffda9bc25e69a33c3db4d513149c6f3bae46a61",
+    "figures/adaptive_refine_column.pdf": "ca17c96999eac40bd145594f5a47c48c6e6f6558dce42ed51264f8b24c56c534",
+    "figures/adaptive_refine_column.svg": "f605e1ad9edf409a0c2ff50bcb775bef825afa03d9aaae78e7b6412b1b52fd15",
+    "figures/adaptive_refine_column.png": "d3c46895bcc2944389b0e45534bee0071eed3a61443096833990be743a94417d",
+    "figures/methods_side_by_side.pdf": "b9ec6aeefceede738901f514e35dea0e774360929bdcd0a03645398a1b5e0f54",
+    "figures/methods_side_by_side.svg": "2ca040fc5f5a075dade2ad189cab98c14677ad626f0c49a4c7f053c5aeabbde3",
+    "figures/methods_side_by_side.png": "f6b392f5bd682fa6cafcf25daf3620f1ed3cca6ce5627c9c9f922c36c18ad996",
+    "main.tex": "f99924201de80ae286b36067abfdc19a73f9fe05b6f1bd3b8547382357d756cc"
+  },
+  "inserted_in_manuscript": true,
+  "paper_page": 5,
+  "consistent_input_boxes": {
+    "draft_refine": {
+      "x": 0.16,
+      "y": 3.51,
+      "width": 2.96,
+      "height": 0.25
+    },
+    "adaptive_refine": {
+      "x": 0.16,
+      "y": 4.11,
+      "width": 2.96,
+      "height": 0.25
+    }
+  },
+  "replaced_inputs": [
+    "figures/architecture",
+    "figures/scope_overview"
+  ],
+  "validation": "Node and diamond containment checks passed; inspected updated pair and compiled manuscript page 5. Panels top-aligned with a taller Adaptive-Refine panel; no overfull, undefined-reference, or float-size warnings in this build.",
+  "drvt_label_position": "Below dashed textual-evidence box",
+  "text_retrieval_inputs": [
+    "Search evidence request r supplies the query",
+    "Question-specific document pool text index supplies the corpus"
+  ]
+}

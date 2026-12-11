@@ -1,0 +1,470 @@
+[
+  {
+    "id": "ne2_387d5290c274d1772b63f14a",
+    "question": "What is the role of the confidence-rated expert in the reduction process?",
+    "picked": 1,
+    "quality": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "scores": [
+      0.981934021591013,
+      1.0393795335008245,
+      1.0307170458066026,
+      0.8848959972351343
+    ],
+    "answers": [
+      "The confidence-rated expert is a black-box algorithm that is used to provide a confidence score for each action. This confidence score is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce the problem of obtaining long-term memory guarantees to the problem of obtaining switching regret. The confidence-rated expert is used to provide a confidence score for each action, which is used to determine the action that the learner should take. The confidence-rated expert is used to reduce",
+      "The role of the confidence-rated expert in the reduction process is to serve as a bridge between the problem of obtaining long-term memory guarantees and the standard expert problem. Specifically, the confidence-rated expert framework is used to reduce the problem to the standard expert problem, where the expert algorithm is trained to minimize the static regret. The confidence-rated expert is used to provide a way to estimate the confidence in each action, which is then used to determine the sampling distribution of the expert algorithm. This allows the expert algorithm to make decisions based on the confidence in each action, which in turn allows the algorithm to achieve a better regret bound.",
+      "The confidence-rated expert is used to provide confidence to the switching regret problem, which is then used to reduce the problem of obtaining long-term memory guarantee to the confidence-rated expert problem.",
+      "The confidence-rated expert provides confidence to the \"Static Regret\" algorithm, which is used to improve the performance of the \"Static Regret\" algorithm."
+    ]
+  },
+  {
+    "id": "ne2_ba9f5753b77098ef50db4a6c",
+    "question": "What is the impact of using the PCKI method with a learnt KG on the accuracy of the model?",
+    "picked": 3,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "scores": [
+      1.0321263104682623,
+      0.9633793914107516,
+      0.9554224780447879,
+      1.0880179758225321
+    ],
+    "answers": [
+      "The impact of using the PCKI method with a learnt KG on the accuracy of the model is that it significantly improves performance. The results show that the model's accuracy is 82.10% when using the PCKI method with a learnt KG, which is higher than the accuracy of 79.50% when using the PCKI method with a normal KG. This indicates that the use of a learnt KG with the PCKI method leads to better performance.",
+      "Using the PCKI method with a learnt KG significantly improves the accuracy of the model. Specifically, the PCKI method with a learnt KG achieves the highest accuracy among all configurations tested, as shown in Table 3. The performance of the PCKI method with a learnt KG is 82.10%, which is higher than the normal KI method (77.45%) and the normal subgraph (80.45%). The PCKI method with a learnt KG outperforms the Base model by 0.45% and beats other strong baselines by 0.50%-2.90% on average. The PCKI method with a learnt KG also outperforms DANN by 0.39%, which is a non-trivial improvement. The PCKI method with a learnt KG is able to better model the relationships between pivots and non-pivots, and avoids irrelevant knowledge noise. The PCKI method with a learnt KG also dynamically learns the pivots, which improves the performance by a large margin compared to using a set of pre-defined pivots.",
+      "The impact of using the PCKI method with a learnt KG on the accuracy of the model is that it significantly improves performance, with an accuracy of 84.90% compared to 84.40% when using a ConceptNet subgraph. This indicates that the use of a learnt KG with the PCKI method leads to better performance.",
+      "PCKI with a learnt KG improves the model's accuracy compared to other methods."
+    ]
+  },
+  {
+    "id": "ne2_e9b68d1cc6365050072fd6ff",
+    "question": "Which model achieved the highest ROUGE score on the LCSTS abstract summarization task?",
+    "picked": 1,
+    "quality": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "scores": [
+      1.141069502749838,
+      1.4539142090600574,
+      1.1454763431517438,
+      1.1208586147099286
+    ],
+    "answers": [
+      "The highest ROUGE score on the LCSTS abstract summarization task is achieved by the Transformer model, with a score of 44.38 for R-1, 32.26 for R-2, and 41.35 for R-L.",
+      "The model that achieved the highest ROUGE score on the LCSTS abstract summarization task is **OURS**, with a ROUGE-L score of **43.85**.",
+      "The Transformer model achieved the highest ROUGE score on the LCSTS abstract summarization task with a score of 43.85 for R-1.",
+      "The Transformer model achieved the highest ROUGE score on the LCSTS abstract summarization task, with a score of 43.85."
+    ]
+  },
+  {
+    "id": "chart_train_c7f5d56aa38daf0d8400d3aa",
+    "question": "In which year was the difference between the owned and chartered vessels the biggest?",
+    "picked": 1,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "scores": [
+      1.025910541778751,
+      1.0579729363825585,
+      1.025910541778751,
+      1.025910541778751
+    ],
+    "answers": [
+      "2020",
+      "2017",
+      "2020",
+      "2020"
+    ]
+  },
+  {
+    "id": "chart_train_a66c5bf380fc83210b7d2406",
+    "question": "Is the product of two smallest value of orange graph greater than 1000?",
+    "picked": 1,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "scores": [
+      1.0447701803953147,
+      1.2484047792598114,
+      1.0505339028890022,
+      1.176721749876429
+    ],
+    "answers": [
+      "The two smallest values of the orange graph are 34 and 39. The product of these two values is 34 * 39 = 1326. Since 1326 is greater than 1000, the answer is yes.",
+      "No",
+      "The two smallest values of the orange graph are 34 and 46. The product of these two values is 1544, which is greater than 1000. Therefore, the answer is yes.",
+      "Yes"
+    ]
+  },
+  {
+    "id": "chart_train_c3576887bde42ff030facf33",
+    "question": "What does the value 39 in Would Not vote to overturn represent in the chart?",
+    "picked": 2,
+    "quality": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "scores": [
+      0.9387520902079022,
+      0.6977870377704409,
+      0.9889119819770494,
+      0.8486600503109494
+    ],
+    "answers": [
+      "The value 39 in the \"Would NOT vote to overturn\" row represents the percentage of respondents who would not vote to overturn the Roe v. Wade decision.",
+      "The value 39 in the chart represents the percentage of Democrats who would not vote to overturn the Roe v. Wade decision if Kavanaugh were confirmed to sit on the Supreme Court.",
+      "The value 39 in the \"Would Not vote to overturn\" row represents the number of people who would not vote to overturn the Roe v. Wade decision, as shown in the chart.",
+      "The value 39 in the \"Would NOT vote to overturn\" column for the \"Total\" row represents the percentage of the total sample of U.S. adults who would not vote to overturn the Roe v. Wade decision."
+    ]
+  },
+  {
+    "id": "ne2_0bbf042263bc454a6d9dbac7",
+    "question": "Which of the methods shown in the figure produces the most realistic image?",
+    "picked": 1,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "scores": [
+      1.0919705658693366,
+      1.1400453352039157,
+      0.8358720537130063,
+      1.079085422606214
+    ],
+    "answers": [
+      "Based on the provided text, the method that produces the most realistic image is **LGGAN (Ours)**. This conclusion is supported by the following evidence:\n\n1.  **Direct Comparison in the Text**: The document explicitly states that the proposed LGGAN \"outperforms the existing competing methods by a large margin on both mIoU and Acc metrics\" (Rank 2, document all::1912.12215, chunk-5). This indicates superior performance in terms of realism and detail.\n\n2.  **Qualitative Evaluation**: The text describes the results of the proposed LGGAN compared to the leading method, GauGAN [36], in Figure 5. It states that the proposed LGGAN \"generates much better results with fewer visual artifacts than GauGAN\" (Rank 4, document all::1912.12215, chunk-19).\n\n3.  **Specific Metrics**: The text provides quantitative results in Table 3, which shows that the LGGAN method achieves the highest mIoU (mean Intersection-over-Union) score (68.4) and the highest Acc (pixel accuracy) score (83.0) compared to other methods like CRN, SIMS, Pix2pixHD, and GauGAN.\n\n4.  **User Preference**: The text notes that users \"favor our synthesized results on both datasets compared with other competing methods including SIMS\" (Rank 4, document all::1912.12215, chunk-19), which is a strong indicator of visual quality.\n\nTherefore, based on the evidence provided in the document, the LGGAN method produces the most realistic image.",
+      "The method that produces the most realistic image is **LGGAN (Local Class-Specific and Global Image-Level Generative Adversarial Networks)**, as demonstrated in the qualitative evaluation and results presented in the document. Specifically, the results show that:\n\n- The proposed LGGAN outperforms other leading methods (e.g., Pix2pixHD, CRN, SIMS, GauGAN) on metrics such as mIoU, Acc, and FID.\n- The qualitative comparison in Figure 4 (and other figures) shows that LGGAN generates more clear details on objects like cars, buildings, road, and trees compared to SelectionGAN.\n- The LGGAN model combines local class-specific generation with global image-level generation, and the joint learning of both branches leads to more realistic results.\n- The method is superior in both semantic segmentation and image synthesis, with better visual quality and fewer artifacts.\n\nThus, based on the evidence provided in the document, the most realistic image is produced by **LGGAN**.",
+      "The LGGAN (Ours) method produces the most realistic image because it generates a result that is not just a copy of the input image, with fewer visual artifacts compared to other methods like CRN, SIMS, Pix2pixHD, and GauGAN, as shown in the visual evidence.",
+      "The \"LGGAN (Ours)\" method produces the most realistic image."
+    ]
+  },
+  {
+    "id": "ne2_410bb8536b1c62069553b346",
+    "question": "Do the answered questions measure for the usefulness of the answer?",
+    "picked": 1,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "scores": [
+      0.9176382181738937,
+      1.0323729120167184,
+      0.936300345947108,
+      0.8408247021083981
+    ],
+    "answers": [
+      "Based on the provided text, the answer is no.\n\nThe document states that the analysis is based on a dataset of 822,040 unique questions across 80,253 different topics, with a total of 1,833,125 answers. The analysis is conducted on the \"open\" questions, which are questions that have not been answered. The study's goal is to predict whether a question will be answered or not, and the results show that the model achieves an accuracy of 76.26% for a one-month observation period and 68.33% for a three-month observation period. The text also notes that the model's performance is significantly better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that",
+      "Yes, the answered questions are measured for the usefulness of the answer. The study quantifies various linguistic activities that distinguish answered questions from unanswered ones, and these features are shown to be highly discriminative. The model achieves an accuracy of 76.26% (for t=1 month) and 68.33% (for t=3 months), with features representing language use patterns alone accounting for 74.18% accuracy. This indicates that the measured linguistic features are effective in predicting answerability, thus measuring the usefulness of the answer.",
+      "Based on the provided text, the answer is no. The document states that the analysis is based on a dataset of 822,040 unique questions across 80,253 different topics, with a total of 1,833,125 answers. The analysis is conducted on the \"open\" questions, which are questions that have not been answered. The study's goal is to predict whether a question will be answered or not, and the results show that the model achieves an accuracy of 76.26% for a one-month observation period and 68.33% for a three-month observation period. The text also notes that the model's performance is significantly better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text also mentions that the model's performance is better than the baseline methods, which are the standard approaches used in the field. The study's findings are based on the linguistic structure of the question text, which is used to predict the answerability of the question. The text",
+      "Yes, the answered questions are measured for the usefulness of the answer based on linguistic features such as bigrams, trigrams, and 4-grams, which are used in the prediction model to distinguish between answered and unanswered questions."
+    ]
+  },
+  {
+    "id": "ne2_6cca238ee6e2fe2461e6ba15",
+    "question": "Does their model have more parameters than other models?",
+    "picked": 3,
+    "quality": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "scores": [
+      0.7602810004888046,
+      0.8543875981408139,
+      0.9017388465986832,
+      0.9605809428780568
+    ],
+    "answers": [
+      "Based on the provided text, the model described in the document has more parameters than other models. The text states that the model architecture is a \"Bidirectional Long-Short Term Memory (BiLSTM) neural network\" and that the \"convolutional model\" consists of \"11 convolutional layers with batch normalization after each layer.\" The text also mentions that the \"DeepSpeech-like architecture\" consists of \"5-layers\" and \"4-layer bidirectional Gated Recurrent Unit (GRU)\".\n\nThe document does not provide a direct comparison of the number of parameters for the different models. However, it does state that the \"binary classification model\" is the \"overall best model\" in terms of performance, which implies that it has a more complex architecture than the other models. The text also mentions that the \"convolutional model\" has \"11 convolutional layers\" and \"4-layer bidirectional Gated Recurrent Unit (GRU)\".\n\nTherefore, based on the information provided in the text, the model described in the document has more parameters than other models.",
+      "Yes, their model has more parameters than other models.",
+      "The model described in the document has more parameters than other models, as it is a DeepSpeech-like architecture with 11 convolutional layers and 4-layer bidirectional Gated Recurrent Unit (GRU), which are more complex than the other models described, such as the binary classification model with a simpler architecture.",
+      "The DeepSpeech-like model has more parameters than the Wav2Letter model, and the DS-SF model has more parameters than the 6-layer bLSTM model."
+    ]
+  },
+  {
+    "id": "ne2_32a01474c4a96489462386ad",
+    "question": "Do the authors also try the model on other datasets?",
+    "picked": 1,
+    "quality": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "scores": [
+      1.101832679709438,
+      1.3043606868540798,
+      1.1082595129418598,
+      1.1094073156340925
+    ],
+    "answers": [
+      "Based on the provided text, the authors do not try the model on other datasets. The text only mentions that the model is evaluated on the Ubuntu Dialogue Corpus V2, the Douban conversation corpus, and the Russian\u2013English dataset. The paper's focus is on the performance of the model on these specific datasets, and there is no mention of testing the model on other datasets.",
+      "Yes, the authors try the model on other datasets. The document indicates that the authors compare their methods on four different settings: a high-resource German\u2013English system, a medium-resource Russian\u2013English system, and two low-resource French\u2013English and English\u2013French systems. They also evaluate the model on the Ubuntu Dialogue Corpus V2 and the Douban conversation corpus, which are used for response selection and multi-turn context analysis. This demonstrates that the authors apply their model to various datasets to assess its performance and generalization.",
+      "The authors do not try the model on other datasets. The document only mentions that the model was tested on the German-English, French-English, and Russian-English datasets, and no experiments were conducted on other datasets.",
+      "Yes, the authors use the 2010 IWSLT TALK shared task for their medium-resource French-English data."
+    ]
+  },
+  {
+    "id": "ne2_26081f071ae54d949b796382",
+    "question": "What datasets are used for experiments?",
+    "picked": 1,
+    "quality": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "scores": [
+      1.2439297515218197,
+      1.4466090966988547,
+      1.231207284108152,
+      1.1968097817306396
+    ],
+    "answers": [
+      "The datasets used for the experiments are the WMT'14 English-French (En-Fr) and English-German (En-De) datasets, as well as the SimpleQuestions dataset.",
+      "The datasets used for experiments in the provided document are:\n\n1. **CNN/Daily Mail (CNN/DM)** (Hermann et al., 2015)  \n2. **Newsroom** (Grusky et al., 2018)  \n3. **Bytecup2**  \n\nThese datasets are mentioned in the \"Data and Tools\" section of the document, where it states that different models in LeafNATS are tested on these three datasets. The pre-processed CNN/DM data is available online, and tools are provided to preprocess the other two datasets.",
+      "The datasets used for the experiments are the WMT'14 English-French (En-Fr) and English-German (En-De) datasets, and the SimpleQuestions dataset.",
+      "The datasets used for experiments are the SimpleQuestions dataset, the WMT 2014 data, and the GlobalPhone corpus."
+    ]
+  },
+  {
+    "id": "ne2_4e50616e650ab093287dc13a",
+    "question": "What labels are in the dataset?",
+    "picked": 3,
+    "quality": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "scores": [
+      0.9598893555113656,
+      0.9511013002363627,
+      0.9546604477040681,
+      0.9918499384752586
+    ],
+    "answers": [
+      "The labels in the dataset are stress, not stress, not stress, and stress.",
+      "The labels in the dataset are:\n\n- **C-B**: Claim-B (Claim beginning)\n- **C-I**: Claim-I (Claim in the middle)\n- **P-B**: Premise-B (Premise beginning)\n- **P-I**: Premise-I (Premise in the middle)\n- **Reb-B**: Rebuttal-B (Rebuttal beginning)\n- **Reb-I**: Rebuttal-I (Rebuttal in the middle)\n- **Ref-B**: Refutation-B (Refutation beginning)\n- **Ref-I**: Refutation-I (Refutation in the middle)\n- **O**: Other (neutral or non-argumentative)\n- **Bac-B**: Bac-B (Backing beginning)\n- **Bac-I**: Bac-I (Backing in the middle)\n- **Cla-B**: Cla-B (Clause beginning)\n- **Cla-I**: Cla-I (Clause in the middle)\n- **Pre-B**: Pre-B (Premise beginning)\n- **Pre-I**: Pre-I (Premise in the middle)\n- **Reb-B**: Reb-B (Rebuttal beginning)\n- **Reb-I**: Reb-I (Rebuttal in the middle)\n- **Ref-B**: Ref-B (Refutation beginning)\n- **Ref-I**: Ref-I (Refutation in the middle)\n\nAdditionally, the dataset includes **Claim**, **Premise**, **Rebuttal**, **Refutation**, **Backing**, **Bac**, **Cla**, **Pre**, **Reb**, **Ref**, and **O** as the main labels, with **Bac**, **Cla**, **Pre**, **Reb**, **Ref**, and **O** being specific to the argument component types.\n\nThe dataset also includes **Bac-B**, **Bac-I**, **Cla-B**, **Cla-I**, **O**, **Pre-B**, **Pre-I**, **Reb-B**, **Reb-I**, **Ref-B**, **Ref-I** as the labels for the argument components.\n\nThe dataset also includes **Claim**, **Premise**, **Rebuttal**, **Refutation**, **Backing**, **Bac**, **Cla**, **Pre**, **Reb**, **Ref**, and **O** as the main labels.\n\nThe dataset also includes **Bac-B**, **Bac-I**, **Cla-B**, **Cla-I**, **O**, **Pre-B**, **Pre-I**, **Reb-B**, **Reb-I**, **Ref-B**, **Ref-I** as the labels for the argument components",
+      "The labels in the dataset are stress, not stress, and financial.",
+      "The dataset has 177 labels."
+    ]
+  }
+]

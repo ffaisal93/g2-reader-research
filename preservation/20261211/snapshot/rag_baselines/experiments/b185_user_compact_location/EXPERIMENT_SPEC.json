@@ -1,0 +1,8 @@
+{
+  "fit_only": true,
+  "hypothesis": "Instruction at user-turn end enforces page-selection output better than system-only instruction.",
+  "fixed_questions": 32,
+  "parent_system_only_id_contract_failed_cost": true,
+  "other_stages_unchanged": true,
+  "confirmation_used": false
+}

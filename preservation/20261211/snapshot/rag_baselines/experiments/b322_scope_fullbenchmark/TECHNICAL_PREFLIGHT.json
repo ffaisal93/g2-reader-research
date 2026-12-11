@@ -1,0 +1,12 @@
+{
+  "cases_per_family": 8,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "all_actual_adaptive_reference_and_standalone_J_parity": true,
+  "no_quality_grades_used": true,
+  "base_QA_weights_unchanged": true,
+  "policy_weights_and_thresholds_unchanged": true
+}

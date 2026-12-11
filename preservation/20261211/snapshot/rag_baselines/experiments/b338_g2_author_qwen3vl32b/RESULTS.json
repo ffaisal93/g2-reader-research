@@ -1,0 +1,17 @@
+{
+  "models": {
+    "q3vl_32b_author": {
+      "g2_author_run1": {
+        "n": 334,
+        "mean_seconds": 171.95425588546718,
+        "native_failures": 1,
+        "output_parse_failures": 7
+      }
+    }
+  },
+  "aggregate": null,
+  "all_quality_graded": false,
+  "upstream_core_unmodified": true,
+  "user_selected_shared_evaluation": true,
+  "unix": 1796324174.6645172
+}

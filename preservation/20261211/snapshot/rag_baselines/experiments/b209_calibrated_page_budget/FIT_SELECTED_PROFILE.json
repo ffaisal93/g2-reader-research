@@ -1,0 +1,22 @@
+{
+  "profile": {
+    "q3": {
+      "pages": 5,
+      "training_delta_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "q35": {
+      "pages": 2,
+      "training_delta_counts": [
+        0,
+        -1,
+        -1
+      ]
+    }
+  },
+  "selection": "Smallest page count among 1,2,5 with at most one FIT32 case lost in each metric vs five-call refinement. Development heuristic; requires separate calibration and fresh confirmation.",
+  "confirmation_used": false
+}

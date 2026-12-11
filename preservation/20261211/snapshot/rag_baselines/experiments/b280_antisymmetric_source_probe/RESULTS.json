@@ -1,0 +1,239 @@
+{
+  "models": {
+    "q3": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          15.625,
+          28.125,
+          34.375
+        ],
+        "text": [
+          21.875,
+          28.125,
+          43.75
+        ],
+        "training_prior": [
+          21.875,
+          28.125,
+          43.75
+        ],
+        "source_probe": [
+          28.125,
+          40.625,
+          46.875
+        ]
+      },
+      "avg3": {
+        "joint": 26.041666666666668,
+        "text": 31.25,
+        "training_prior": 31.25,
+        "source_probe": 38.54166666666667
+      },
+      "text_routes": 24,
+      "repairs_vs_joint": [
+        5,
+        5,
+        5
+      ],
+      "harms_vs_joint": [
+        1,
+        1,
+        1
+      ],
+      "fit_cv": [
+        {
+          "alpha": 0.01,
+          "mse": 0.40343628790819724
+        },
+        {
+          "alpha": 0.1,
+          "mse": 0.35715274659150115
+        },
+        {
+          "alpha": 1.0,
+          "mse": 0.30512941829099255
+        },
+        {
+          "alpha": 10.0,
+          "mse": 0.3247552174177313
+        },
+        {
+          "alpha": 100.0,
+          "mse": 0.40584047322607114
+        },
+        {
+          "alpha": 1000.0,
+          "mse": 0.44432339099591145
+        }
+      ],
+      "chosen_alpha": 1.0,
+      "training_prior_delta": [
+        0.0967741935483871,
+        0.03225806451612903,
+        0.03225806451612903
+      ],
+      "mean_query_gpu_seconds": 0.18158430409431459,
+      "weight_bytes": 148026,
+      "trained_foundation_parameters": 0
+    },
+    "q35": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          12.5,
+          34.375,
+          50.0
+        ],
+        "text": [
+          25.0,
+          37.5,
+          59.375
+        ],
+        "training_prior": [
+          25.0,
+          37.5,
+          59.375
+        ],
+        "source_probe": [
+          21.875,
+          40.625,
+          56.25
+        ]
+      },
+      "avg3": {
+        "joint": 32.29166666666667,
+        "text": 40.625,
+        "training_prior": 40.625,
+        "source_probe": 39.58333333333333
+      },
+      "text_routes": 23,
+      "repairs_vs_joint": [
+        4,
+        2,
+        4
+      ],
+      "harms_vs_joint": [
+        1,
+        0,
+        2
+      ],
+      "fit_cv": [
+        {
+          "alpha": 0.01,
+          "mse": 0.25875248197799006
+        },
+        {
+          "alpha": 0.1,
+          "mse": 0.25162862670870995
+        },
+        {
+          "alpha": 1.0,
+          "mse": 0.23520231426021226
+        },
+        {
+          "alpha": 10.0,
+          "mse": 0.2508907640485956
+        },
+        {
+          "alpha": 100.0,
+          "mse": 0.35018275338097943
+        },
+        {
+          "alpha": 1000.0,
+          "mse": 0.3966586751914908
+        }
+      ],
+      "chosen_alpha": 1.0,
+      "training_prior_delta": [
+        0.0967741935483871,
+        0.12903225806451613,
+        0.0
+      ],
+      "mean_query_gpu_seconds": 0.21476818394660951,
+      "weight_bytes": 148026,
+      "trained_foundation_parameters": 0
+    },
+    "gemma4_e4b": {
+      "check_cases": 32,
+      "percent": {
+        "joint": [
+          12.5,
+          56.25,
+          18.75
+        ],
+        "text": [
+          9.375,
+          59.375,
+          15.625
+        ],
+        "training_prior": [
+          12.5,
+          56.25,
+          18.75
+        ],
+        "source_probe": [
+          12.5,
+          59.375,
+          21.875
+        ]
+      },
+      "avg3": {
+        "joint": 29.166666666666668,
+        "text": 28.125,
+        "training_prior": 29.166666666666668,
+        "source_probe": 31.25
+      },
+      "text_routes": 11,
+      "repairs_vs_joint": [
+        1,
+        2,
+        2
+      ],
+      "harms_vs_joint": [
+        1,
+        1,
+        1
+      ],
+      "fit_cv": [
+        {
+          "alpha": 0.01,
+          "mse": 0.25388813374736513
+        },
+        {
+          "alpha": 0.1,
+          "mse": 0.21372625501254452
+        },
+        {
+          "alpha": 1.0,
+          "mse": 0.1767158883480338
+        },
+        {
+          "alpha": 10.0,
+          "mse": 0.2031159461081905
+        },
+        {
+          "alpha": 100.0,
+          "mse": 0.2860970745265704
+        },
+        {
+          "alpha": 1000.0,
+          "mse": 0.3681806814987672
+        }
+      ],
+      "chosen_alpha": 1.0,
+      "training_prior_delta": [
+        -0.06451612903225806,
+        -0.16129032258064516,
+        -0.03225806451612903
+      ],
+      "mean_query_gpu_seconds": 0.17716421985626218,
+      "weight_bytes": 184890,
+      "trained_foundation_parameters": 0
+    }
+  },
+  "development_not_fresh_confirmation": true,
+  "source_disjoint_weight_fit_and_native_check_including_distractors": true,
+  "no_actual_serving_or_full_benchmark_claim": true,
+  "method_not_a_new_generic_judge_probe": true
+}

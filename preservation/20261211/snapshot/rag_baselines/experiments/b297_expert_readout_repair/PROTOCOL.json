@@ -1,0 +1,28 @@
+{
+  "status": "prepared; no repaired readout fitted yet",
+  "mechanism": "Score observed proposals against a retained original-source prefix, with a zero-generated-token quality readout. Keep previous proposals available after escalation.",
+  "fitting_data": "235 existing source-disjoint FIT contexts shared by all three readers; actual direct-joint, scoped-text, planning and aligned-fusion proposals; no new question synthesis",
+  "source_labels": "Offline 27B annotation, independently valid per candidate, with exact cited-error spans for factual negatives. Invalid/unknown/unreadable labels are masked, never negative. Four adversarial-reference diagnostic requests must pass under exact rubric/fixture hashes.",
+  "readout_recipe": "Frozen model/adapter, three L2 logistic heads C=1, FIT-centered vectors divided by one FIT-only RMS scalar, tolerance1e-8, max2000 iterations with convergence assertion; each fitting context has equal total weight over its valid distinct proposals.",
+  "ablations": [
+    "12-parameter affine old-logit source-label control",
+    "frozen adapted hidden-vector source-label readout",
+    "frozen base hidden-vector source-label readout",
+    "adapted hidden-vector unchanged-primary-label readout on the identical source-valid mask",
+    "unchanged learned source head"
+  ],
+  "objectives": "Report strict/factual/complete separately. Compare original minimum probability and equal mean probability (expected Avg3); no manual 6/4/3 rewards.",
+  "selection": "Choose readout/reduction using only the existing 64-question SELECT source components; report64 CHECK separately without refitting, also native-paper and known-chart subsets. These are repeatedly inspected development sources, not independent confirmation.",
+  "first_diagnostic": "All four answers actually observed before reranking. This charges every expert and is explicitly NOT a cheap adaptive policy or inference-cost win.",
+  "promotion_gate": "Repair observed-answer ranking first; then freeze a stopping/escalation policy and measure actual execution including all attempts, source snapshots, suffix/cache copies and discarded branches; independent-source confirmation before a broad claim.",
+  "online_teacher": false,
+  "main_benchmark_table_changes": false,
+  "same_general_procedure_for_all_readers": true,
+  "source_adapter_saw_the_fitting_sources": true,
+  "not_an_independent_DFR_reweighting_split": true,
+  "blank_output_feasibility": "An empty/whitespace proposal is not a final answer and is ineligible for reranking; no semantic classifier or source-quality heuristic is used for this structural constraint.",
+  "feature_collection": "Complete363 contexts/model; all file hashes and old held-source probability checks passed for all three readers.",
+  "fit_quality_mask": "One manually discovered FIT condition/baseline ambiguity withheld across all three families and both label controls before fitting;234 eligible contexts from the original235 source contexts. No held-source exclusion.",
+  "deployment_export": "All preprocessing and affine controls folded into a single3-output linear head. Numerical equivalence checked on stored features without using validation labels.",
+  "primary_label_control": "Ablation only, not eligible for selecting the proposed source-repaired readout, because known source/primary contradictions are deliberately retained in that control. This decision precedes any repaired fitting/CHECK outputs."
+}

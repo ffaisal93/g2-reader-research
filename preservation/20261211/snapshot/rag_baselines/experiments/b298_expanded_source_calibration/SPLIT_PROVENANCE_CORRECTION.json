@@ -1,0 +1,9 @@
+{
+  "unix": 1793529548.598926,
+  "cancelled_job": "5815673",
+  "reason": "Older native calibration pool includes68 public QASPER test questions and25 SPIQA testB/testC questions. No quality judgments or selector fitting on this pool; public-test/unknown evaluation sources excluded from future model selection.",
+  "remaining_allowed_old_pool": "25 QASPER train and10 QASPER dev, subject to all source-overlap checks",
+  "no_new_weight_updates": true,
+  "no_quality_based_exclusion": true,
+  "partial_outputs_diagnostic_only_until_clean_source_membership_checked": true
+}

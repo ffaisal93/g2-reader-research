@@ -1,0 +1,22 @@
+{
+  "frozen_scope_c_sha256": "aab4ec8e8d512a8b34998276c5f23190fa9a00d357ad7f812f7ed582ce8f0e56",
+  "inputs_sha256": "58dd192ae90fea392f7df3e1bdca02ed334885db5685bac4631ceaae28c240e7",
+  "n_per_model": 8,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "selection": "First8 pre-existing B328 fixed cost-panel entries, chosen without inspecting outcomes; technical gate uses first4.",
+  "training_or_recalibration": false,
+  "weights_prompts_thresholds_fixed": true,
+  "step1": "Standalone source prefill must reproduce same-candidate source critic scores within 1e-5.",
+  "step2": "Actual native vs split compiled SCOPE-C and matched fusion; identical role prompts/pixels/caps/greedy BF16/thinking off.",
+  "step3": "Report all answer and route changes; independently judge changed answers before claiming retained quality.",
+  "source_prefill": "Same HF generate preparation with cap1, discarded token and source-cache construction fully charged.",
+  "split": "One vLLM generator GPU and one native source-critic GPU; no cross-process KV sharing.",
+  "timing": "Warm per-request end-to-end wall and two-GPU allocated seconds. HTTP durations are not CUDA busy time. No cross-backend busy-GPU/energy claim.",
+  "deployment": "Technical backend port, not a replacement learned policy or a new benchmark quality record.",
+  "technical_gate_tolerance": 1e-05,
+  "max_expanded_jobs": 20
+}

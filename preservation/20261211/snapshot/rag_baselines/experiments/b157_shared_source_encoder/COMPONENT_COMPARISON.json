@@ -1,0 +1,289 @@
+{
+  "models": {
+    "q3": {
+      "methods": {
+        "shared_encoder": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 0,
+          "accepted_ids": [],
+          "mean_earliest_accepted_prefix_seconds": null,
+          "mean_probe_gpu_seconds_per_state": 0.027779423877596857,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.05555884775519373,
+          "forward_executed_states": 123,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "untrained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 0,
+          "accepted_ids": [],
+          "mean_earliest_accepted_prefix_seconds": null,
+          "mean_probe_gpu_seconds_per_state": 0.09005176687240601,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.180103533744812,
+          "forward_executed_states": 123,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "trained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": true,
+              "margin": -0.3125,
+              "exits": 1,
+              "accepted_ids": [
+                "ne2_0d4da0d8fd9eb1a016b29fd5"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": true,
+              "margin": 0.5625,
+              "exits": 4,
+              "accepted_ids": [
+                "ne2_2fed6e0117a3b5fa80bb8bed",
+                "ne2_8a9fcae6f22eb3423c87f7aa",
+                "ne2_370d7019088798305673321a",
+                "ne2_0d4da0d8fd9eb1a016b29fd5"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 4,
+          "accepted_ids": [
+            "ne2_0d4da0d8fd9eb1a016b29fd5",
+            "ne2_2fed6e0117a3b5fa80bb8bed",
+            "ne2_370d7019088798305673321a",
+            "ne2_8a9fcae6f22eb3423c87f7aa"
+          ],
+          "mean_earliest_accepted_prefix_seconds": 10.745281878043897,
+          "mean_probe_gpu_seconds_per_state": 0.13807184946537016,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.27614369893074037,
+          "forward_executed_states": 123,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        }
+      },
+      "shared_encoder_component_dominates_best_2b": false
+    },
+    "q35": {
+      "methods": {
+        "shared_encoder": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "direct": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 0,
+          "accepted_ids": [],
+          "mean_earliest_accepted_prefix_seconds": null,
+          "mean_probe_gpu_seconds_per_state": 0.059019235938787454,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.059019235938787495,
+          "forward_executed_states": 128,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "untrained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "direct": {
+              "enabled": true,
+              "margin": 2.1249990463256836,
+              "exits": 1,
+              "accepted_ids": [
+                "ne2_23b8bf6d8537e2e8b82c2ccc"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 1,
+          "accepted_ids": [
+            "ne2_23b8bf6d8537e2e8b82c2ccc"
+          ],
+          "mean_earliest_accepted_prefix_seconds": 4.780414120759815,
+          "mean_probe_gpu_seconds_per_state": 0.4736923334598542,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.47369233345985406,
+          "forward_executed_states": 128,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "trained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "direct": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 0,
+          "accepted_ids": [],
+          "mean_earliest_accepted_prefix_seconds": null,
+          "mean_probe_gpu_seconds_per_state": 0.5455801389217376,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.5455801389217378,
+          "forward_executed_states": 128,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        }
+      },
+      "shared_encoder_component_dominates_best_2b": false
+    },
+    "gemma4_e4b": {
+      "methods": {
+        "shared_encoder": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": true,
+              "margin": -0.1754608154296875,
+              "exits": 1,
+              "accepted_ids": [
+                "ne2_f14ac1915ed62ec3ff732e51"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 1,
+          "accepted_ids": [
+            "ne2_f14ac1915ed62ec3ff732e51"
+          ],
+          "mean_earliest_accepted_prefix_seconds": 34.565156221040525,
+          "mean_probe_gpu_seconds_per_state": 0.022394864723086355,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.04478972944617272,
+          "forward_executed_states": 103,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "untrained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": false,
+              "margin": 1e+30,
+              "exits": 0,
+              "accepted_ids": [],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": true,
+              "margin": 14.40625,
+              "exits": 1,
+              "accepted_ids": [
+                "ne2_f14ac1915ed62ec3ff732e51"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 1,
+          "accepted_ids": [
+            "ne2_f14ac1915ed62ec3ff732e51"
+          ],
+          "mean_earliest_accepted_prefix_seconds": 34.565156221040525,
+          "mean_probe_gpu_seconds_per_state": 0.20072832930088041,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.40145665860176094,
+          "forward_executed_states": 103,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        },
+        "trained_2b": {
+          "ready": true,
+          "native_calibration_questions": 128,
+          "nodes": {
+            "text": {
+              "enabled": true,
+              "margin": 4.0625,
+              "exits": 1,
+              "accepted_ids": [
+                "ne2_8a9fcae6f22eb3423c87f7aa"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            },
+            "visual": {
+              "enabled": true,
+              "margin": 3.6875,
+              "exits": 2,
+              "accepted_ids": [
+                "ne2_12069048cd4f826f22089cff",
+                "ne2_8a9fcae6f22eb3423c87f7aa"
+              ],
+              "unsafe_observed_calibration_exits": 0
+            }
+          },
+          "safe_exit_questions": 2,
+          "accepted_ids": [
+            "ne2_12069048cd4f826f22089cff",
+            "ne2_8a9fcae6f22eb3423c87f7aa"
+          ],
+          "mean_earliest_accepted_prefix_seconds": 26.211905314587057,
+          "mean_probe_gpu_seconds_per_state": 0.2845509194135666,
+          "probe_gpu_seconds_per_question_if_every_root_checked": 0.5691018388271333,
+          "forward_executed_states": 103,
+          "empirical_calibration_only": true,
+          "full_pipeline_quality_or_cost_demonstrated": false
+        }
+      },
+      "shared_encoder_component_dominates_best_2b": false
+    }
+  },
+  "all_candidates_ready": true,
+  "shared_encoder_component_dominates_all_three": false,
+  "one_shared_parameter_set": true,
+  "same_native_FIT_pool": true,
+  "confirmation_records_used": false,
+  "success_demonstrated": false,
+  "limitation": "Coverage thresholds are fitted on calibration. This is a component screen, not held-out accuracy, actual cancellation savings, or proof of generalization."
+}

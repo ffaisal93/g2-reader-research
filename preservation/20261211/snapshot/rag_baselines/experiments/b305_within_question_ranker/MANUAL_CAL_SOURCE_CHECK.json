@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "id": "ne2_ba9f5753b77098ef50db4a6c",
+      "subset": "calibration only, manually inspected after diagnosis",
+      "source": "experiments/b156_native_source_clean_policy/assets/all/2206.09591/page_0007.png",
+      "finding": "Table3 visually confirms PCKI+learnt82.10, PCKI+subgraph79.50, Base81.65 on A->B. The complete direct draft retains correct values. Planned84.90/84.40 does not match this table. The ranker instead selects generic fused text that drops the quantitative comparison. This is a genuine preservation/completeness failure, not just paraphrase scoring.",
+      "scope": "No blanket approval of the longer text answer: it also borrows claims about other comparisons from surrounding prose.",
+      "candidate_rank_scores": [
+        1.0321263104682623,
+        0.9633793914107516,
+        0.9554224780447879,
+        1.0880179758225321
+      ],
+      "source_sha256": "cc0bcd75c37670ac5d14f5010ba40c4603521f21ff51a6eafbd755eab3accb1c"
+    },
+    {
+      "id": "ne2_387d5290c274d1772b63f14a",
+      "subset": "calibration only",
+      "source": "experiments/b156_native_source_clean_policy/assets/all/1905.12950/page_0003.png",
+      "additional_source": "experiments/b156_native_source_clean_policy/assets/all/1905.12950/page_0001.png",
+      "finding": "Section2 distinguishes receiving confidence scores in the confidence-rated framework from learning those scores with separate two-action expert algorithms. A fluent generic text response conflates these roles; repetition in the direct draft also does not supply a dependable verification signal. The primary grader awards the short planned response, but this manual spot check does not certify every one of its three labels.",
+      "scope": "Direction/role bindings in conceptual prose need source reading, not merely model fluency or answer length.",
+      "source_sha256": "36cc9dedf0253e340fc8fd42e3bf16d945b2190dc30d8b131a09b4ba0b652520"
+    }
+  ],
+  "no_label_changes": true,
+  "no_training_on_calibration": true,
+  "selected_spot_checks_not_error_prevalence": true,
+  "development_only_not_independent_confirmation": true
+}

@@ -1,0 +1,513 @@
+{
+  "remaining_questions": 82,
+  "remaining_questions_by_domain": {
+    "fetaqa": 24,
+    "qasper": 23,
+    "scigraphqa": 17,
+    "slidevqa": 1,
+    "spiqa": 17
+  },
+  "remaining_primary_source_groups_by_domain": {
+    "fetaqa": 24,
+    "qasper": 23,
+    "scigraphqa": 17,
+    "slidevqa": 1,
+    "spiqa": 17
+  },
+  "sources": [
+    {
+      "family_id": "fetaqa::13989",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Micha%C5%82_Haratyk",
+      "source": "micha\u0142 haratyk"
+    },
+    {
+      "family_id": "fetaqa::12314",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/1930_Giro_d'Italia",
+      "source": "1930 giro d'italia"
+    },
+    {
+      "family_id": "fetaqa::17463",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Secret_(Ayumi_Hamasaki_album)",
+      "source": "secret (ayumi hamasaki album)"
+    },
+    {
+      "family_id": "fetaqa::17285",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/2017_League_of_Legends_World_Championship",
+      "source": "2017 league of legends world championship"
+    },
+    {
+      "family_id": "fetaqa::16105",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Kathleen_Rice",
+      "source": "kathleen rice"
+    },
+    {
+      "family_id": "fetaqa::14007",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Terrell_Davis",
+      "source": "terrell davis"
+    },
+    {
+      "family_id": "fetaqa::19060",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Marisol_Ribeiro",
+      "source": "marisol ribeiro"
+    },
+    {
+      "family_id": "fetaqa::11377",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/TT_Pro_League_Golden_Boot",
+      "source": "tt pro league golden boot"
+    },
+    {
+      "family_id": "fetaqa::14223",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/1952_United_States_presidential_election_in_Kansas",
+      "source": "1952 united states presidential election in kansas"
+    },
+    {
+      "family_id": "fetaqa::11458",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/United_Development_Party",
+      "source": "united development party"
+    },
+    {
+      "family_id": "fetaqa::15878",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Andrew_Pearson_(runner)",
+      "source": "andrew pearson (runner)"
+    },
+    {
+      "family_id": "fetaqa::11639",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/2009_NCAA_Women's_Gymnastics_Championship",
+      "source": "2009 ncaa women's gymnastics championship"
+    },
+    {
+      "family_id": "fetaqa::10403",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/International_Botanical_Congress",
+      "source": "international botanical congress"
+    },
+    {
+      "family_id": "fetaqa::13456",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/1981_French_presidential_election",
+      "source": "1981 french presidential election"
+    },
+    {
+      "family_id": "fetaqa::17069",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Derry_Girls",
+      "source": "derry girls"
+    },
+    {
+      "family_id": "fetaqa::7865",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Alpe_d'Huez",
+      "source": "alpe d'huez"
+    },
+    {
+      "family_id": "fetaqa::18045",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/John_O'Shea",
+      "source": "john o'shea"
+    },
+    {
+      "family_id": "fetaqa::12951",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Younger_Than_Yesterday",
+      "source": "younger than yesterday"
+    },
+    {
+      "family_id": "fetaqa::21357",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/BMW_N43",
+      "source": "bmw n43"
+    },
+    {
+      "family_id": "fetaqa::17789",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/1954_Czechoslovak_parliamentary_election",
+      "source": "1954 czechoslovak parliamentary election"
+    },
+    {
+      "family_id": "fetaqa::18514",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Iveta_Mukuchyan",
+      "source": "iveta mukuchyan"
+    },
+    {
+      "family_id": "fetaqa::15816",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/Heroes_(season_2)",
+      "source": "heroes (season 2)"
+    },
+    {
+      "family_id": "fetaqa::21384",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/2015_New_South_Wales_state_election",
+      "source": "2015 new south wales state election"
+    },
+    {
+      "family_id": "fetaqa::20708",
+      "dataset": "fetaqa",
+      "document_id": "http://en.wikipedia.org/wiki/1958_Syrian_United_Arab_Republic_referendum",
+      "source": "1958 syrian united arab republic referendum"
+    },
+    {
+      "family_id": "qasper::f416c6818a7a8acb7ec4682ed424ecdbd7dd6df1",
+      "dataset": "qasper",
+      "document_id": "2003.00639",
+      "source": "2003.00639"
+    },
+    {
+      "family_id": "qasper::dcd6f18922ac5c00c22cef33c53ff5ae08b42298",
+      "dataset": "qasper",
+      "document_id": "1912.00819",
+      "source": "1912.00819"
+    },
+    {
+      "family_id": "qasper::586b7470be91efe246c3507b05e30651ea6b9832",
+      "dataset": "qasper",
+      "document_id": "1910.03891",
+      "source": "1910.03891"
+    },
+    {
+      "family_id": "qasper::bc26eee4ef1c8eff2ab8114a319901695d044edb",
+      "dataset": "qasper",
+      "document_id": "2003.05995",
+      "source": "2003.05995"
+    },
+    {
+      "family_id": "qasper::da068b20988883bc324e55c073fb9c1a5c39be33",
+      "dataset": "qasper",
+      "document_id": "1903.03467",
+      "source": "1903.03467"
+    },
+    {
+      "family_id": "qasper::6b7d76c1e1a2490beb69609ba5652476dde8831b",
+      "dataset": "qasper",
+      "document_id": "1809.01060",
+      "source": "1809.01060"
+    },
+    {
+      "family_id": "qasper::880a76678e92970791f7c1aad301b5adfc41704f",
+      "dataset": "qasper",
+      "document_id": "1805.09959",
+      "source": "1805.09959"
+    },
+    {
+      "family_id": "qasper::03895bc75e4d01c359cd269a9eb3b6ea57039817",
+      "dataset": "qasper",
+      "document_id": "1612.07843",
+      "source": "1612.07843"
+    },
+    {
+      "family_id": "qasper::bb5697cf352dd608edf119ca9b82a6b7e51c8d21",
+      "dataset": "qasper",
+      "document_id": "1707.02377",
+      "source": "1707.02377"
+    },
+    {
+      "family_id": "qasper::7997b9971f864a504014110a708f215c84815941",
+      "dataset": "qasper",
+      "document_id": "1710.01492",
+      "source": "1710.01492"
+    },
+    {
+      "family_id": "qasper::5fb6a21d10adf4e81482bb5c1ec1787dc9de260d",
+      "dataset": "qasper",
+      "document_id": "2001.07209",
+      "source": "2001.07209"
+    },
+    {
+      "family_id": "qasper::99760276cfd699e55b827ceeb653b31b043b9ceb",
+      "dataset": "qasper",
+      "document_id": "2004.02083",
+      "source": "2004.02083"
+    },
+    {
+      "family_id": "qasper::b68d2549431c524a86a46c63960b3b283f61f445",
+      "dataset": "qasper",
+      "document_id": "1904.09545",
+      "source": "1904.09545"
+    },
+    {
+      "family_id": "qasper::d3341eefe4188ee8a68914a2e8c9047334997e84",
+      "dataset": "qasper",
+      "document_id": "1910.12354",
+      "source": "1910.12354"
+    },
+    {
+      "family_id": "qasper::f6380c60e2eb32cb3a9d3bca17cf4dc5ae584eca",
+      "dataset": "qasper",
+      "document_id": "1705.07368",
+      "source": "1705.07368"
+    },
+    {
+      "family_id": "qasper::bb570d4a1b814f508a07e74baac735bf6ca0f040",
+      "dataset": "qasper",
+      "document_id": "1807.05154",
+      "source": "1807.05154"
+    },
+    {
+      "family_id": "qasper::cbbcafffda7107358fa5bf02409a01e17ee56bfd",
+      "dataset": "qasper",
+      "document_id": "2004.03061",
+      "source": "2004.03061"
+    },
+    {
+      "family_id": "qasper::4519afe91b1042876d7c021487d98e2d72a09861",
+      "dataset": "qasper",
+      "document_id": "1606.01433",
+      "source": "1606.01433"
+    },
+    {
+      "family_id": "qasper::37e45a3439b048a80c762418099a183b05772e6a",
+      "dataset": "qasper",
+      "document_id": "1904.03339",
+      "source": "1904.03339"
+    },
+    {
+      "family_id": "qasper::e5a965e7a109ae17a42dd22eddbf167be47fca75",
+      "dataset": "qasper",
+      "document_id": "2001.11268",
+      "source": "2001.11268"
+    },
+    {
+      "family_id": "qasper::827c58f6cab6c6fe7a6c43bdc71150b61ba0eed4",
+      "dataset": "qasper",
+      "document_id": "1909.00338",
+      "source": "1909.00338"
+    },
+    {
+      "family_id": "qasper::8a7bd9579d2783bfa81e055a7a6ebc3935da9d20",
+      "dataset": "qasper",
+      "document_id": "1908.04917",
+      "source": "1908.04917"
+    },
+    {
+      "family_id": "qasper::62736ad71c76a20aee8e003c462869bab4ab4b1e",
+      "dataset": "qasper",
+      "document_id": "2003.03612",
+      "source": "2003.03612"
+    },
+    {
+      "family_id": "scigraphqa::1306.2604v1-Figure2-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1306.2604v1-Figure2-1",
+      "source": "1306.2604"
+    },
+    {
+      "family_id": "scigraphqa::2005.02525v1-Figure3-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "2005.02525v1-Figure3-1",
+      "source": "2005.02525"
+    },
+    {
+      "family_id": "scigraphqa::1812.04380v2-Figure4-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1812.04380v2-Figure4-1",
+      "source": "1812.04380"
+    },
+    {
+      "family_id": "scigraphqa::1906.01876v1-Figure1-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1906.01876v1-Figure1-1",
+      "source": "1906.01876"
+    },
+    {
+      "family_id": "scigraphqa::1508.00106v5-Figure1-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1508.00106v5-Figure1-1",
+      "source": "1508.00106"
+    },
+    {
+      "family_id": "scigraphqa::2006.14769v3-Figure9-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "2006.14769v3-Figure9-1",
+      "source": "2006.14769"
+    },
+    {
+      "family_id": "scigraphqa::1803.05584v1-Figure7-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1803.05584v1-Figure7-1",
+      "source": "1803.05584"
+    },
+    {
+      "family_id": "scigraphqa::1804.03322v2-Figure1.1-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1804.03322v2-Figure1.1-1",
+      "source": "1804.03322"
+    },
+    {
+      "family_id": "scigraphqa::1808.07051v1-Figure10-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1808.07051v1-Figure10-1",
+      "source": "1808.07051"
+    },
+    {
+      "family_id": "scigraphqa::2004.07882v2-FigureC.11-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "2004.07882v2-FigureC.11-1",
+      "source": "2004.07882"
+    },
+    {
+      "family_id": "scigraphqa::2009.07096v1-Figure18-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "2009.07096v1-Figure18-1",
+      "source": "2009.07096"
+    },
+    {
+      "family_id": "scigraphqa::1606.00474v1-Figure5-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1606.00474v1-Figure5-1",
+      "source": "1606.00474"
+    },
+    {
+      "family_id": "scigraphqa::1805.07720v1-Figure5-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1805.07720v1-Figure5-1",
+      "source": "1805.07720"
+    },
+    {
+      "family_id": "scigraphqa::1502.03682v1-Figure5-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1502.03682v1-Figure5-1",
+      "source": "1502.03682"
+    },
+    {
+      "family_id": "scigraphqa::1910.03169v3-Figure4-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1910.03169v3-Figure4-1",
+      "source": "1910.03169"
+    },
+    {
+      "family_id": "scigraphqa::2005.04755v2-Figure10-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "2005.04755v2-Figure10-1",
+      "source": "2005.04755"
+    },
+    {
+      "family_id": "scigraphqa::1405.5574v1-Figure5-1:0",
+      "dataset": "scigraphqa",
+      "document_id": "1405.5574v1-Figure5-1",
+      "source": "1405.5574"
+    },
+    {
+      "family_id": "slidevqa::6981",
+      "dataset": "slidevqa",
+      "document_id": "toptexasretailtrends2016-160125211451_95",
+      "source": "toptexasretailtrends2016-160125211451 95"
+    },
+    {
+      "family_id": "spiqa::2203.14339v1:2",
+      "dataset": "spiqa",
+      "document_id": "2203.14339v1",
+      "source": "2203.14339"
+    },
+    {
+      "family_id": "spiqa::2302.04132v1:6",
+      "dataset": "spiqa",
+      "document_id": "2302.04132v1",
+      "source": "2302.04132"
+    },
+    {
+      "family_id": "spiqa::2302.09780v1:3",
+      "dataset": "spiqa",
+      "document_id": "2302.09780v1",
+      "source": "2302.09780"
+    },
+    {
+      "family_id": "spiqa::1905.09778v2:3",
+      "dataset": "spiqa",
+      "document_id": "1905.09778v2",
+      "source": "1905.09778"
+    },
+    {
+      "family_id": "spiqa::1808.09644v1:8",
+      "dataset": "spiqa",
+      "document_id": "1808.09644v1",
+      "source": "1808.09644"
+    },
+    {
+      "family_id": "spiqa::2208.10679v1:3",
+      "dataset": "spiqa",
+      "document_id": "2208.10679v1",
+      "source": "2208.10679"
+    },
+    {
+      "family_id": "spiqa::2003.05610v1:7",
+      "dataset": "spiqa",
+      "document_id": "2003.05610v1",
+      "source": "2003.05610"
+    },
+    {
+      "family_id": "spiqa::1904.00110v2:0",
+      "dataset": "spiqa",
+      "document_id": "1904.00110v2",
+      "source": "1904.00110"
+    },
+    {
+      "family_id": "spiqa::1711.10337v4:8",
+      "dataset": "spiqa",
+      "document_id": "1711.10337v4",
+      "source": "1711.10337"
+    },
+    {
+      "family_id": "spiqa::2106.00507v2:8",
+      "dataset": "spiqa",
+      "document_id": "2106.00507v2",
+      "source": "2106.00507"
+    },
+    {
+      "family_id": "spiqa::2005.09069v1:12",
+      "dataset": "spiqa",
+      "document_id": "2005.09069v1",
+      "source": "2005.09069"
+    },
+    {
+      "family_id": "spiqa::2106.11303v1:22",
+      "dataset": "spiqa",
+      "document_id": "2106.11303v1",
+      "source": "2106.11303"
+    },
+    {
+      "family_id": "spiqa::1812.00518v2:5",
+      "dataset": "spiqa",
+      "document_id": "1812.00518v2",
+      "source": "1812.00518"
+    },
+    {
+      "family_id": "spiqa::2109.04518v1:9",
+      "dataset": "spiqa",
+      "document_id": "2109.04518v1",
+      "source": "2109.04518"
+    },
+    {
+      "family_id": "spiqa::2105.10441v2:11",
+      "dataset": "spiqa",
+      "document_id": "2105.10441v2",
+      "source": "2105.10441"
+    },
+    {
+      "family_id": "spiqa::2102.05113v1:14",
+      "dataset": "spiqa",
+      "document_id": "2102.05113v1",
+      "source": "2102.05113"
+    },
+    {
+      "family_id": "spiqa::2210.07301v2:2",
+      "dataset": "spiqa",
+      "document_id": "2210.07301v2",
+      "source": "2210.07301"
+    }
+  ],
+  "exclusions": "all previously supplied image hashes for relevant pages; all prior source documents; all official2271 target documents; metadata only",
+  "test_labels_used": false
+}

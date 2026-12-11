@@ -1,0 +1,18 @@
+{
+  "created_unix": 1793487183.3397868,
+  "source": "Same source-clean FIT32 questions per family",
+  "confirmation_loaded": false,
+  "arms": [
+    "top1",
+    "top2",
+    "split_2_3"
+  ],
+  "no_new_prompt_policy": true,
+  "grounding_instruction_unchanged": true,
+  "solver_instruction_unchanged": true,
+  "offline_or_online_extra_retrieved_pages": 0,
+  "all_five_pages_retained_in_split_arm": true,
+  "split_arm_total_output_cap1664_le_original1696": true,
+  "max_images_any_new_ground_call": 3,
+  "reason": "All5 grounding lost Q35 focus; test smaller contexts and full-coverage grouping before further routing models."
+}

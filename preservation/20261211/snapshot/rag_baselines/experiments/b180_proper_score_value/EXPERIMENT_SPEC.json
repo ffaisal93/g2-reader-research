@@ -1,0 +1,11 @@
+{
+  "hypothesis": "Proper held-out log loss can select a more stable value head than maximizing zero-risk coverage in small validation folds.",
+  "exactly_one_change": "Select among the identical already-computed FIT-source-CV trials by mean log loss, with cheaper-feature tie break.",
+  "same_weights_and_data_family_protocol": true,
+  "no_new_CV_or_reader_or_teacher_calls": true,
+  "no_calibration_or_confirmation_model_selection": true,
+  "no_C_tuning_on_calibration": true,
+  "calibration_threshold_only": true,
+  "confirmation_used": false,
+  "success_demonstrated": false
+}

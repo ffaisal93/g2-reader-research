@@ -1,0 +1,4 @@
+{
+  "job": "5806521",
+  "reason": "Wait for the old source-only indexing writer before reading or extending shared source artifacts."
+}

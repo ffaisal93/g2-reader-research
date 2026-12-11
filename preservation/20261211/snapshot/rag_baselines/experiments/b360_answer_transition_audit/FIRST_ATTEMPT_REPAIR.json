@@ -1,0 +1,7 @@
+{
+  "old_job": "6117745",
+  "replacement_job": "6117798",
+  "reason": "Unix IPC socket path exceeded 107 bytes; moved TMPDIR to short node-local path.",
+  "no_research_QA_jobs_changed": true,
+  "time": 1796736358.6994114
+}

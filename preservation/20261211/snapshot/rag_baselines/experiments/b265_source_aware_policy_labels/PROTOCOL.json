@@ -1,0 +1,15 @@
+{
+  "training_pilot_fit": 128,
+  "training_validation": 128,
+  "natural_questions_only": true,
+  "teacher_offline_only": true,
+  "teacher_inputs": "Actual five retrieved bitmaps and same raw source passages; anonymized observed joint/full answers from both backbones; known reference is a check only.",
+  "no_new_student_QA_outputs": true,
+  "purpose": "Audit and improve supervision after two manually verified wrong-row edits passed the reference-only factuality grader.",
+  "rubric_identical_to_source_adjudication_control": true,
+  "validation_never_updates_student_weights": true,
+  "benchmark_evaluation_protocol_unchanged": true,
+  "no_full_benchmark_quality_claim": true,
+  "source_support_unknown_retained_as_unknown_not_false": true,
+  "strict_grade_mapping": "raw correct AND raw complete. Original teacher JSON is retained; benchmark evaluator unchanged."
+}

@@ -1,0 +1,22 @@
+{
+  "unix": 1793572476.4470067,
+  "before_new_train_CAL_generation": true,
+  "no_new_generation_calls": true,
+  "change": "Also grade and score the existing512-token VisDoM visual reader explicit Answer as a one-call fallback. Empty parsed Answer returns incumbent after charging the attempt.",
+  "motivation": "Retrospective SHA-first Gemma fusion-only examples show stronger structured visual reading and localization/coverage failures. Two source images checked manually. Not a prevalence or validation claim; no benchmark example is added to fitting.",
+  "same_change_for_all_models": true,
+  "old_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "aa87f8229d797cee4014307499f48f1f5fc686b498e610e62ecc9229cff384a4",
+    "systems/b324_clean_global_options/run.py": "20e3234fe45c4ae196523659b35edc5d19582df81e92c00856c4e3c0a4b0cfd5",
+    "systems/b324_clean_global_options/primary.py": "b840e53d6746c34c7dc4a48d014c067a6887cd960c68b634f2e66a01c49dae83",
+    "systems/b324_clean_global_options/workflow.py": "f10c66b17c6a7afc6998b3a097d2dc4772721fac77af885ec78754568c026fa8",
+    "systems/b324_clean_global_options/features.py": "835b3eada674a3f9118f9867369c5cd60f86378342e610280c3626ca225479f3"
+  },
+  "new_code_sha256": {
+    "systems/b324_clean_global_options/postfit.py": "e24cd375291f9f41385e4acaec1d72592bcbfca9f14f85d775c188f3950f585a",
+    "systems/b324_clean_global_options/run.py": "165ecf73bc0c80ef07db862cb89de8c7af45861f5c3a07fc2e6463e364e865fc",
+    "systems/b324_clean_global_options/primary.py": "b840e53d6746c34c7dc4a48d014c067a6887cd960c68b634f2e66a01c49dae83",
+    "systems/b324_clean_global_options/workflow.py": "f10c66b17c6a7afc6998b3a097d2dc4772721fac77af885ec78754568c026fa8",
+    "systems/b324_clean_global_options/features.py": "835b3eada674a3f9118f9867369c5cd60f86378342e610280c3626ca225479f3"
+  }
+}

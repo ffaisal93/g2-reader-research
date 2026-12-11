@@ -1,0 +1,21 @@
+{
+  "unix": 1793539505.2921326,
+  "cancelled_primary_tasks": [
+    "5817764_0",
+    "5817764_1",
+    "5817764_2"
+  ],
+  "reason": "Prevent punctuation/position shortcut: supervise all candidate-content tokens as error-free in verified-factual positives, versus annotated false-span endpoints only in negatives.",
+  "before_any_new_validation_readouts_or_scores": true,
+  "no_change_to_teacher_labels_or_candidate_QA": true,
+  "no_eval_or_B318_fitting": true,
+  "legacy_primary_weights_and_code_preserved": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b321_claim_supervision/span_v1_clause_end",
+  "matched_control_reused": "Auxiliary loss is detached. Auxiliary availability and the global coefficient remain identical, so its parameter gradients/optimizer trajectory do not depend on the positive auxiliary target positions. Head computation cost is not claimed exactly equal.",
+  "new_primary_restarts_from_unchanged_B309_parent": true,
+  "legacy_code_capture_note": "The copy completed during the asynchronous cancellation. The two changed code blocks were restored to their pre-amendment implementation from the recorded patch; original v1 data/checkpoints and protocol were preserved unchanged. No v1 validation result is used.",
+  "legacy_code_sha256": {
+    "train.py": "7c28b58f7d5fd65b83a5335153301b6e3010686e7d895da129a5da7ae5605cd9",
+    "core.py": "108cb4247045be831fb5302a6ee5d9c3e19ee210e6ae5c533802831003f5a044",
+    "data.py": "f3cecc86dc9840fd91e9a6a85d10ce91edad1877c540d86353e727b337d27a5b"
+  }
+}

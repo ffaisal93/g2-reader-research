@@ -1,0 +1,11 @@
+{
+  "historical_separate_method_warmup": true,
+  "new_suite_separate_method_warmup": false,
+  "preserve_actual_full_run_timings": true,
+  "small_gap_causal_claim_not_supported": true,
+  "matched_panel": "experiments/b346_matched_warm_timing",
+  "panel_questions": 64,
+  "panel_not_full_benchmark_mean": true,
+  "question_answering_weights_prompts_caps_unchanged": true,
+  "unix": 1796412188.6846359
+}

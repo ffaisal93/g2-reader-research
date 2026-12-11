@@ -1,0 +1,44 @@
+{
+  "questions": 2271,
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "algorithm": "Original B126 regenerated_text512 DR-VT",
+  "inherited": "Exact B322 native visual draft256, SEARCH160, LOCATE192, GROUND320",
+  "new_calls": "Original TEXT_SYSTEM512 then original missing-only preserving SOLVER512",
+  "retrieval": "Original dataset-local BM25 corpus/scorer; each model cached SEARCH query; top5",
+  "backend": "Native HF BF16 SDPA, no adapter; same as B322 controls",
+  "historical_vllm_reproduction": false,
+  "references_only_in_offline_grading": true,
+  "full_benchmark_results_for_diagnosis_only_not_training_or_threshold_selection": true,
+  "source_results_sha256": "71d2cd09d845141110d2f2c322b28f612930856e751f0213c239fce688b0eb35",
+  "inputs_sha256": "3bf7fe6e6bd98a6cc9287254daafb2d9f69a8d4abf3fe256e0cbb5dd96a6e0e4",
+  "prompts": {
+    "text": "6e62514bdb3f82374866f01ede56ee555f1fd3b98c765ae31cb630c0de66066f",
+    "solve": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda"
+  },
+  "corpus_hashes": {
+    "slidevqa": "741c5ca11b9e93becdb7d98eebd0062a55288d2effc702f927a5625bfaaf6db5",
+    "spiqa": "408cb23378d07ad27cb7b50f31857f658a4398695b2baa72001d3b76b8d37b89",
+    "scigraphqa": "7d1c4d6de62f085354a57530478e04952a5ffc7624d01221272244e532c26180",
+    "feta_tab": "cd2aa61623bbe578cbf6d010fa936534a1346944d6b12f58cc729ce4211423e4",
+    "paper_tab": "61b51ae7be0432892d16515bc652ea5522f94dec457c464409b101339cf10e87"
+  },
+  "code_sha256": {
+    "systems/b323_drvt_completion/report.py": "64a6cb34fd965de17f5d8ad55182acf3c8282ccd0c48cb1cdc13359e80b7a9bd",
+    "systems/b323_drvt_completion/workflow.py": "543b061b9acb614a384a15b8d4069482b031bd41cc7c25d5c96e09cdfd03d290",
+    "systems/b323_drvt_completion/run.py": "dee8a4aa769509652f07291986b5c58f81cf3c45ef2e2545adeab8d370ae628b",
+    "systems/b323_drvt_completion/primary.py": "81dc69b5d1b29d4a48f9b6986edead691e3b4c224f00d852f3d37360c64ee47e"
+  },
+  "fixed_nodes_per_family": 6,
+  "workers_per_node": 8,
+  "allocation_minutes": 15,
+  "script_sha256": {
+    "experiments/b323_drvt_completion/frontier/grade.sbatch": "d8b3ed12c518fe540ec19b9473cd078d742d7b65c672eccca321fdce6a7b5186",
+    "experiments/b323_drvt_completion/frontier/teacher_server.sh": "d7024e21d01c68b2985a759e90fd3c3f4847c45236977b0a5ac21de746203f19",
+    "experiments/b323_drvt_completion/frontier/generate.sbatch": "2077e431f8ed25b0c0ffedf132c33dfbe7531ac5b3a111be00fc24b034feef10",
+    "experiments/b323_drvt_completion/frontier/worker.sh": "a9b42c5ccb730503a42d988e1b5767c0d519468cc3ef1374e5f2ac4d1ba2c6fd"
+  }
+}

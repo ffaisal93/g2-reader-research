@@ -1,0 +1,9 @@
+{
+  "affected_job": "5805548_0 (5805549)",
+  "action": "Reuse prepared requests for subsequent graders; attempted requeue was rejected because requeue is disabled for this job",
+  "reason": "Each grader was re-reading and atomically rewriting4230 already-prepared candidate records before server startup, wasting minutes on Lustre metadata operations. Reuse the validated mapping and recompute only missing grade filenames; remove unnecessary heavy inference imports from preparation.",
+  "student_outputs_or_rubric_changed": false,
+  "existing_grades_preserved": true,
+  "time": 1793422905.771359,
+  "requeue_succeeded": false
+}

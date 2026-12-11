@@ -1,0 +1,19 @@
+% Paired method figure used in the manuscript.
+% Uses standard minipages; no additional subfigure package is required.
+\begin{figure*}[t]
+\centering
+\begin{minipage}[t]{0.485\textwidth}
+\vspace{0pt}
+\centering
+\includegraphics[width=\linewidth]{figures/draft_refine_column.pdf}
+\par\smallskip{\small (a)}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\vspace{0pt}
+\centering
+\includegraphics[width=\linewidth]{figures/adaptive_refine_column.pdf}
+\par\smallskip{\small (b)}
+\end{minipage}
+\caption{Online answering procedures. (a) \texttt{Draft-Refine} preserves the draft while collecting evidence; the dashed text branch is used only by \texttt{DR-VT}. (b) \texttt{Adaptive-Refine} conditionally refines drafts, reuses the source checker, and applies a model-specific action-policy. Dark blue marks answer flow, coral refinement, and indigo trained checking and policy components.}
+\label{fig:methods-side-by-side}
+\end{figure*}

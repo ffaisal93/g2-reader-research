@@ -1,0 +1,74 @@
+{
+  "models": {
+    "q3": {
+      "selected": {
+        "configuration": {
+          "dimensions": 8,
+          "C": 0.001,
+          "balanced": false
+        },
+        "safe_fit_cv_coverage": 0.11000000000000001,
+        "fit_cv_log_loss": 0.6734607645921111
+      },
+      "accepted": 18,
+      "calibration_risk_AUC": 0.6453546453546454,
+      "quality_delta_counts": [
+        3,
+        4,
+        2
+      ],
+      "net_gpu_forecast_percent": 1.8965640793519492,
+      "same_underlying_candidates_and_full_counterfactuals_as_B164": true,
+      "actual_cascade_execution_required": true
+    },
+    "q35": {
+      "selected": {
+        "configuration": {
+          "dimensions": 16,
+          "C": 0.01,
+          "balanced": false
+        },
+        "safe_fit_cv_coverage": 0.05552475247524753,
+        "fit_cv_log_loss": 0.6171827840764733
+      },
+      "accepted": 4,
+      "calibration_risk_AUC": 0.5870175438596491,
+      "quality_delta_counts": [
+        1,
+        1,
+        1
+      ],
+      "net_gpu_forecast_percent": -10.003632421160653,
+      "same_underlying_candidates_and_full_counterfactuals_as_B164": true,
+      "actual_cascade_execution_required": true
+    },
+    "gemma4_e4b": {
+      "selected": {
+        "configuration": {
+          "dimensions": 64,
+          "C": 0.001,
+          "balanced": true
+        },
+        "safe_fit_cv_coverage": 0.09579288025889968,
+        "fit_cv_log_loss": 0.6612485170052753
+      },
+      "accepted": 3,
+      "calibration_risk_AUC": 0.5579427083333333,
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "net_gpu_forecast_percent": -4.246546854836192,
+      "same_underlying_candidates_and_full_counterfactuals_as_B164": true,
+      "actual_cascade_execution_required": true
+    }
+  },
+  "success_demonstrated": false,
+  "new_generations": 0,
+  "new_teacher_calls": 0,
+  "confirmation_used": false,
+  "all_model_screen_promising": false,
+  "inspiration": "https://aclanthology.org/2026.acl-industry.153/",
+  "claim": "Geometry ablation only; no transfer of published agent-classification results to QA stopping is assumed."
+}

@@ -1,0 +1,312 @@
+{
+  "families": {
+    "q3": {
+      "selection_fixed_mean_percent": [
+        40.10416666666667,
+        33.33333333333333
+      ],
+      "default": "joint",
+      "selected_profile": {
+        "base": "joint",
+        "alternative": "full",
+        "selected": {
+          "kind": "native",
+          "C": 0.1,
+          "fit_safe_switches": 0,
+          "fit_logloss": 0.4590872824795889
+        },
+        "trials": [
+          {
+            "kind": "native",
+            "C": 0.01,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.5033777125211456
+          },
+          {
+            "kind": "native",
+            "C": 0.1,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.4590872824795889
+          },
+          {
+            "kind": "native",
+            "C": 1.0,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.5831092066482555
+          },
+          {
+            "kind": "evidence",
+            "C": 0.01,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.5080988983661446
+          },
+          {
+            "kind": "evidence",
+            "C": 0.1,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.476263212243792
+          },
+          {
+            "kind": "evidence",
+            "C": 1.0,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.6455843525285573
+          }
+        ],
+        "threshold": -1.0,
+        "selection_switches": 0,
+        "check_switches": 0,
+        "check_harms": 0,
+        "check_quality": [
+          18.75,
+          26.5625,
+          42.1875
+        ],
+        "check_base_quality": [
+          18.75,
+          26.5625,
+          42.1875
+        ],
+        "check_strongest_fixed_floor": true,
+        "full_calibration_quality": [
+          23.4375,
+          38.28125,
+          42.1875
+        ],
+        "full_calibration_switches": 0,
+        "nontrivial_check_gain": 0,
+        "promising": false
+      },
+      "other_direction_diagnostic_only": {
+        "base": "full",
+        "alternative": "joint",
+        "selected": {
+          "kind": "native",
+          "C": 0.01,
+          "fit_safe_switches": 52,
+          "fit_logloss": 0.5222638009755198
+        },
+        "trials": [
+          {
+            "kind": "native",
+            "C": 0.01,
+            "fit_safe_switches": 52,
+            "fit_logloss": 0.5222638009755198
+          },
+          {
+            "kind": "native",
+            "C": 0.1,
+            "fit_safe_switches": 37,
+            "fit_logloss": 0.5007460308761902
+          },
+          {
+            "kind": "native",
+            "C": 1.0,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.6374439500011122
+          },
+          {
+            "kind": "evidence",
+            "C": 0.01,
+            "fit_safe_switches": 21,
+            "fit_logloss": 0.5290228635556098
+          },
+          {
+            "kind": "evidence",
+            "C": 0.1,
+            "fit_safe_switches": 11,
+            "fit_logloss": 0.529295862023523
+          },
+          {
+            "kind": "evidence",
+            "C": 1.0,
+            "fit_safe_switches": 1,
+            "fit_logloss": 0.7406411945534626
+          }
+        ],
+        "threshold": 0.23138681024090196,
+        "selection_switches": 20,
+        "check_switches": 14,
+        "check_harms": 0,
+        "check_quality": [
+          14.0625,
+          18.75,
+          40.625
+        ],
+        "check_base_quality": [
+          12.5,
+          15.625,
+          39.0625
+        ],
+        "check_strongest_fixed_floor": false,
+        "full_calibration_quality": [
+          19.53125,
+          32.03125,
+          39.84375
+        ],
+        "full_calibration_switches": 34,
+        "nontrivial_check_gain": 4,
+        "promising": false
+      },
+      "selected_direction_not_changed_after_check": true,
+      "check_cases": 64,
+      "selection_cases": 64
+    },
+    "q35": {
+      "selection_fixed_mean_percent": [
+        42.1875,
+        44.27083333333333
+      ],
+      "default": "full",
+      "selected_profile": {
+        "base": "full",
+        "alternative": "joint",
+        "selected": {
+          "kind": "evidence",
+          "C": 1.0,
+          "fit_safe_switches": 10,
+          "fit_logloss": 0.46924260303726656
+        },
+        "trials": [
+          {
+            "kind": "native",
+            "C": 0.01,
+            "fit_safe_switches": 8,
+            "fit_logloss": 0.4827070825272289
+          },
+          {
+            "kind": "native",
+            "C": 0.1,
+            "fit_safe_switches": 4,
+            "fit_logloss": 0.40668430657545024
+          },
+          {
+            "kind": "native",
+            "C": 1.0,
+            "fit_safe_switches": 5,
+            "fit_logloss": 0.462930031355038
+          },
+          {
+            "kind": "evidence",
+            "C": 0.01,
+            "fit_safe_switches": 10,
+            "fit_logloss": 0.4780866946404997
+          },
+          {
+            "kind": "evidence",
+            "C": 0.1,
+            "fit_safe_switches": 6,
+            "fit_logloss": 0.39582574746279536
+          },
+          {
+            "kind": "evidence",
+            "C": 1.0,
+            "fit_safe_switches": 10,
+            "fit_logloss": 0.46924260303726656
+          }
+        ],
+        "threshold": 0.023228689856531815,
+        "selection_switches": 19,
+        "check_switches": 23,
+        "check_harms": 2,
+        "check_quality": [
+          26.5625,
+          37.5,
+          42.1875
+        ],
+        "check_base_quality": [
+          25.0,
+          34.375,
+          43.75
+        ],
+        "check_strongest_fixed_floor": false,
+        "full_calibration_quality": [
+          31.25,
+          46.09375,
+          44.53125
+        ],
+        "full_calibration_switches": 42,
+        "nontrivial_check_gain": 2,
+        "promising": false
+      },
+      "other_direction_diagnostic_only": {
+        "base": "joint",
+        "alternative": "full",
+        "selected": {
+          "kind": "evidence",
+          "C": 1.0,
+          "fit_safe_switches": 2,
+          "fit_logloss": 0.46788050438478174
+        },
+        "trials": [
+          {
+            "kind": "native",
+            "C": 0.01,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.4789906946194664
+          },
+          {
+            "kind": "native",
+            "C": 0.1,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.4032220899125559
+          },
+          {
+            "kind": "native",
+            "C": 1.0,
+            "fit_safe_switches": 1,
+            "fit_logloss": 0.46112711295855013
+          },
+          {
+            "kind": "evidence",
+            "C": 0.01,
+            "fit_safe_switches": 0,
+            "fit_logloss": 0.47385600873605604
+          },
+          {
+            "kind": "evidence",
+            "C": 0.1,
+            "fit_safe_switches": 1,
+            "fit_logloss": 0.39173314683833393
+          },
+          {
+            "kind": "evidence",
+            "C": 1.0,
+            "fit_safe_switches": 2,
+            "fit_logloss": 0.46788050438478174
+          }
+        ],
+        "threshold": 0.12167210626837421,
+        "selection_switches": 1,
+        "check_switches": 0,
+        "check_harms": 0,
+        "check_quality": [
+          26.5625,
+          37.5,
+          40.625
+        ],
+        "check_base_quality": [
+          26.5625,
+          37.5,
+          40.625
+        ],
+        "check_strongest_fixed_floor": false,
+        "full_calibration_quality": [
+          30.46875,
+          43.75,
+          43.75
+        ],
+        "full_calibration_switches": 1,
+        "nontrivial_check_gain": 0,
+        "promising": false
+      },
+      "selected_direction_not_changed_after_check": true,
+      "check_cases": 64,
+      "selection_cases": 64
+    }
+  },
+  "common_method_promising": false,
+  "development_only": true,
+  "no_actual_serving_cost_yet": true,
+  "no_untouched_evaluation_claim": true
+}

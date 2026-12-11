@@ -1,0 +1,84 @@
+{
+  "models": {
+    "q3": {
+      "direct": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 28,
+        "pareto_nonharm_including_imperfect": 60,
+        "fully_tied_imperfect": 20,
+        "some_metric_harmed": 26
+      },
+      "text": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 16,
+        "pareto_nonharm_including_imperfect": 47,
+        "fully_tied_imperfect": 22,
+        "some_metric_harmed": 39
+      },
+      "reference_prefix": {
+        "total": 86,
+        "eligible": 74,
+        "intrinsically_perfect": 26,
+        "pareto_nonharm_including_imperfect": 62,
+        "fully_tied_imperfect": 31,
+        "some_metric_harmed": 12
+      }
+    },
+    "q35": {
+      "direct": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 35,
+        "pareto_nonharm_including_imperfect": 75,
+        "fully_tied_imperfect": 34,
+        "some_metric_harmed": 11
+      },
+      "text": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 11,
+        "pareto_nonharm_including_imperfect": 43,
+        "fully_tied_imperfect": 30,
+        "some_metric_harmed": 43
+      },
+      "reference_prefix": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 31,
+        "pareto_nonharm_including_imperfect": 68,
+        "fully_tied_imperfect": 32,
+        "some_metric_harmed": 18
+      }
+    },
+    "gemma4_e4b": {
+      "direct": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 24,
+        "pareto_nonharm_including_imperfect": 61,
+        "fully_tied_imperfect": 29,
+        "some_metric_harmed": 25
+      },
+      "text": {
+        "total": 86,
+        "eligible": 86,
+        "intrinsically_perfect": 19,
+        "pareto_nonharm_including_imperfect": 57,
+        "fully_tied_imperfect": 31,
+        "some_metric_harmed": 29
+      },
+      "reference_prefix": {
+        "total": 86,
+        "eligible": 64,
+        "intrinsically_perfect": 25,
+        "pareto_nonharm_including_imperfect": 50,
+        "fully_tied_imperfect": 21,
+        "some_metric_harmed": 14
+      }
+    }
+  },
+  "scope": "Oracle training/calibration label diagnostic, not achievable learned performance; no labels/thresholds/models modified",
+  "evaluation_records_used": false
+}

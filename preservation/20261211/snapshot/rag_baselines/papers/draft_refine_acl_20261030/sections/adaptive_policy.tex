@@ -1,0 +1,149 @@
+\section{Adaptive Source-Verification Pilot}
+\label{app:adaptive-source-policy}
+Confidence-only deferral can fail with heterogeneous specialists or distribution
+shift \citep{jitkrittum2023deferral}. Cascade execution and quality selection are
+also distinct design choices \citep{narasimhan2024speculative}; our whole-answer
+selection does not inherit token-level speculative-decoding guarantees.
+We investigate a shared adaptive computation rule rather than assigning a
+different solver preference manually to each checkpoint. This pilot is separate
+from the main benchmark. Let $J$ be a joint image--text draft, $T$ a text-only
+proposal, and $R$ the preserving planning route. We generate $J$ and $T$ in
+parallel. A source-conditioned verifier ranks the observed
+proposals. If the chosen proposal's minimum predicted correctness, factuality,
+and completeness falls below a calibration threshold, we execute SEARCH, LOCATE,
+visual GROUND, and preserving SOLVE, then rank the observed $J,T,R$ proposals.
+Otherwise we return the selected $J$ or $T$. SEARCH can be deferred because
+this pilot's textual proposal uses the original question and cached chunks,
+not the rewritten search request. This dependency optimization preserves the
+policy and does not apply unchanged when retrieval depends on SEARCH.
+Unobserved answers never supply
+scores. Identical proposal strings reuse a source query.
+
+The verifier uses the checkpoint's own cached source prefix, with an r8 LoRA
+adapter enabled only for the appended verification suffix. Base QA weights and
+the source prefix remain unchanged. Four fixed training epochs cover unique
+actual direct, textual, planned, and fused proposals from an eligible pool of
+234 training questions; available supervision gives 231, 233, and 234 effective
+contexts for Qwen3, Qwen3.5, and Gemma, respectively. A linear readout predicts
+three source-adequacy probabilities; an antisymmetric within-question
+difference readout ranks proposals. The representation and exit threshold are
+selected on 134 separate public train/dev calibration questions. Each model
+uses its own fitted weights and threshold, but the computation rule is shared.
+No 27B model is used online. Offline teacher judgments are supervision, not
+human-certified source truth.
+
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Checkpoint & Fixed Avg3 & Adaptive Avg3 & Latency saved & GPU time saved\\
+\midrule
+Qwen3-VL-2B & 47.92 & 54.17 & 11.66\% & 25.26\%\\
+Qwen3.5-2B & 50.69 & 50.69 & 34.91\% & 42.73\%\\
+Gemma4-E4B & 56.25 & 56.25 & 21.98\% & 13.75\%\\
+\bottomrule
+\end{tabular}
+\caption{Prospective 48-question pilot per checkpoint, with the policy frozen
+before metadata-only source reservation. Quality is graded offline by the
+same anonymous teacher rubric. The demand-driven execution repeat preserves
+every prospective answer, route, and source score; it is not a second
+independent quality sample.
+Fixed Avg3 is the strongest fixed actor's equal mean of strict correctness,
+factuality, and completeness, in percent. Savings are relative to always
+planning with its fully overlapped dependency schedule, not relative to the
+cheapest fixed actor. These are separate from the main benchmark.}
+\label{tab:adaptive-prospective}
+\end{table*}
+
+Actual warm serving uses two resident replicas, counterbalanced execution
+orders, and four hosts per checkpoint. All 144 prospective comparisons preserve the
+expected QA text, route choices, and source scores. Timings include cache
+snapshots, verification suffixes, and both readouts. No graph replay is enabled
+in this measurement. Relative to the original eager adaptive schedule,
+deferring SEARCH saves a further 6.00\%, 25.49\%, and 8.76\% summed CUDA
+stage time. Both source-component and host-clustered 95\% bootstrap intervals
+exclude zero for these incremental CUDA savings. Overall response-time
+savings for Qwen3 remain uncertain, and Gemma's overall CUDA-saving host
+interval crosses zero. Four host clusters limit hardware uncertainty
+estimates. Loading, energy, provisioned GPU-hours, and
+continuous-batch throughput are not measured.
+
+The strongest fixed control is reported among joint, textual, planned, and
+matched fusion answers; it is never an online oracle. No prospective label
+enters fitting, threshold choice, or policy selection. The 48 independently
+reserved questions comprise 16 native figure/table papers, 16 native prose
+papers, and 16 unused human-TRAIN chart images. Exclusions cover prior actual
+retrieved pages and textual sources, rather than only target document IDs.
+However, retrieval overlap connects the 32 native questions into one source
+component, leaving 17 components including the charts. This small pilot does
+not establish population non-inferiority. Nor does Avg3 equality preserve
+every metric: Qwen3.5 has 17 strict successes versus matched fusion's 19,
+while completeness rises from 29 to 32; Gemma has 28 complete answers versus
+the joint draft's 29. Native inputs are retrieved from
+the target paper plus nine hashed distractor papers; textual retrieval is
+scoped to visually retrieved document IDs. Chart questions use one known
+original human-TRAIN chart. Thus these aligned inputs do not silently replace
+historical global textual retrieval. A strongest fixed actor can also be
+cheaper than the adaptive policy. The observed average-quality/cost tradeoff
+therefore supports further study, not a universal cross-model guarantee or a
+claim about the full benchmark.
+
+As a separate training-only ablation, localized error supervision is motivated
+by textual hallucination-detection work \citep{niu2024ragtruth}. We reuse 953
+uniquely located false-span annotations from the same FIT teacher feedback,
+with one additional context epoch and a matched detached-auxiliary control.
+No external hallucination corpus is used. A train-only error head supervises
+false-span endpoints and verified-factual candidate tokens; the deployed
+source query and readout recipe remain unchanged. This continuation fails a
+predeclared calibration-only promotion gate requiring all three existing
+metric counts to be preserved for every checkpoint and a strict-correctness
+gain somewhere. It is not promoted or tested on another fresh source
+reserve. Localized supervision alone therefore does not establish a better
+adaptive policy in this experiment.
+
+
+% SCOPE NATIVE FULL START
+\paragraph{Frozen full-suite transfer.}
+We name the verified shared rule SCOPE (Source-Conditioned Optional Planning
+and Exit) and freeze it before running the established full 2,271-question
+suite. Table~\ref{tab:scope-native-full} includes the previously omitted
+original DR-VT algorithm, restored with its SEARCH-based retrieval and
+missing-only solver. This is a separate native-HF BF16/SDPA experiment,
+not a silent replacement for the historical vLLM main-table scores.
+It retains the same source page bitmaps and pixel cap, while the direct
+text instruction and fusion source labels differ from the historical setup.
+SCOPE's QA weights are frozen base weights; its verifier is trained, so
+SCOPE is not a training-free prompting baseline. Global BM25 text is also
+a disclosed shift from the visually scoped pilot text. No full-suite
+outcome enters this controller's weights or threshold selection, but the
+established suite has been inspected in earlier research and is not an
+untouched test.
+
+\input{tables/scope_native_full}
+
+SCOPE improves strict correctness and Avg3 over matched fusion for both
+Qwen checkpoints, but does not uniformly preserve the strongest fixed
+system. Qwen3 factuality is 54.82 versus fusion's 56.89, and its completeness
+is 74.86 versus DR-VT's 76.13. For Qwen3.5, visual-only DR-V remains ahead of
+SCOPE on strict correctness and Avg3. Gemma's matched fusion remains ahead
+by 107 strict successes and 3.36 Avg3 points. In retrospective Gemma
+accounting, fusion is correct on 245 questions where all J/T/R proposals
+are wrong; 104 cases contain an actually observed correct proposal that
+SCOPE fails to select. These diagnostic sets explain distinct coverage and
+selection gaps and are not online oracle features or training examples.
+
+A fixed 100-question paired timing panel per checkpoint (20 per dataset)
+measures all attempted source-verification and snapshot work with two warmed
+resident replicas. Summed CUDA-stage time savings over always-planned
+joint-draft refinement are 17.93\%, 18.43\%, 15.40\%, respectively; both
+source-component and host-clustered intervals exclude zero for these CUDA
+comparisons. This reference is not the visual-only DR-V pipeline. Qwen3's
+response-time interval versus that reference crosses zero. GPU-stage savings
+over matched fusion1000 are 44.70\%, 54.67\%, 83.57\%, but Gemma's quality deficit
+precludes calling this a quality-preserving win. These are warm paired-panel
+measurements, not full-suite latency, energy, or serving-throughput results.
+The following separately frozen strong-option extension studies this gap.
+% SCOPE NATIVE FULL END
+
+\input{sections/compiled_policy}

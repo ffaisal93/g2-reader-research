@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "questions": 5,
+  "methods": [
+    "visual_rag",
+    "text_rag",
+    "visdom",
+    "dr_v",
+    "dr_vt"
+  ],
+  "job": "6062084",
+  "unix": 1796261891.0640962
+}

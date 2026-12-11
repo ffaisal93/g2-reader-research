@@ -1,0 +1,10 @@
+{
+  "created_unix": 1793495623.712685,
+  "hypothesis": "Previous page probes imitated LOCATE outputs polluted by parser fallback. Train against actual training-document membership instead.",
+  "features": "Existing readonly last-query visual attention and retrieval-local rank/score/document-equality numeric features. No target document ID, source group ID, gold answer or family label is an input.",
+  "label_only": "A page is positive iff its retrieved source matches the QA training source. Actual source IDs are used only to construct training/CAL labels; never by prediction.",
+  "algorithm": "Same grid and FIT target-paper GroupKFold selection for both backbones. Predict per-page relevance, pool within actually retrieved source groups, select top group. CAL sets an abstention threshold; uncertain cases must fall back.",
+  "no_new_language_model_call": true,
+  "confirmation_used": false,
+  "no_answer_quality_or_cost_claim": true
+}

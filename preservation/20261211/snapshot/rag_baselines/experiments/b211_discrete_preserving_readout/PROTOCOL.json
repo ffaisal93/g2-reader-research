@@ -1,0 +1,11 @@
+{
+  "created_unix": 1793489171.2398965,
+  "purpose": "After the cheap independent-grounding refinement, choose an existing answer with a public 2B instruction prior; no new prose, no online teacher.",
+  "comparison_prompt": "Unchanged B200 public-prior comparator; same current-draft preference and two-order average logit score.",
+  "threshold": 0.0,
+  "calibration_only": true,
+  "fresh_confirmation_required": true,
+  "reference_questions_never_model_inputs": true,
+  "final_pipeline": "(joint draft || selected-page GROUND) -> preserving SOLVE -> two parallel one-logit comparisons; skip comparisons when candidate strings identical.",
+  "caveat": "Isolated comparator timings are collection only; actual whole-pipeline cost must be measured before promotion."
+}

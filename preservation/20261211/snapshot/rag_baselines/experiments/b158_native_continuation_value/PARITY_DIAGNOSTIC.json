@@ -1,0 +1,20 @@
+{
+  "job": "5806755",
+  "time": 1793446733.2219448,
+  "cases": "First two metadata-hash-ordered native calibration questions, unchanged",
+  "variants": [
+    "Reader default",
+    "ValueReader default",
+    "Reader MIOPEN FAST",
+    "Reader deterministic algorithms"
+  ],
+  "tests": [
+    "visual warmup",
+    "identical repeat",
+    "visual then text warmup",
+    "explicit rope_deltas reset"
+  ],
+  "failing_collection_retained": true,
+  "confirmation_used": false,
+  "model_quality_claim": false
+}

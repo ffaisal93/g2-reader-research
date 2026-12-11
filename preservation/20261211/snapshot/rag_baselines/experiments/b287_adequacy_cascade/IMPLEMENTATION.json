@@ -1,0 +1,12 @@
+{
+  "unix": 1793520195.7343376,
+  "files": {
+    "systems/b287_adequacy_cascade/train.py": "3ffd93c762ae883c097eaea3a5e582ab68952b6e49f12ab7433b6a8c5624baba",
+    "systems/b287_adequacy_cascade/prepare.py": "d34bc5660ae849db1f78457f3e3c2a8588131fbade9b098af860ac06adbc8f68"
+  },
+  "model_weights_not_fit_yet": true,
+  "validation": "Metadata-only64 native FIT plus64 official human TRAIN charts, whole-evidence source purging from fitting.",
+  "note": "Fixed recipe precedes this representative TRAIN quality/source-support readout; not an unseen benchmark preregistration.",
+  "feature_amendment_before_new_label_readout": true,
+  "amendment_unix": 1793520267.4503539
+}

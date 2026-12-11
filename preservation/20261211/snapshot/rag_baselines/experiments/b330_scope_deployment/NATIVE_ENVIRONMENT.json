@@ -1,0 +1,8 @@
+{
+  "torch": "2.9.1+rocm6.4",
+  "transformers": "5.19.0",
+  "tokenizers": "0.23.3",
+  "peft": "0.20.0",
+  "flash-linear-attention": null,
+  "causal-conv1d": null
+}

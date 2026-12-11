@@ -1,0 +1,6 @@
+{
+  "decision": "Do not launch a general routing experiment from this probe generator.",
+  "reason": "Only11/128 eligible chart inputs; no source-label accuracy or downstream predictive utility established.",
+  "qa_gold_or_csv_used": false,
+  "gpu_jobs_launched": 0
+}

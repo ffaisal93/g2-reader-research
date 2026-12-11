@@ -1,0 +1,8 @@
+{
+  "new_reporting_code_only": "systems/b328_compiled_source_policy/report.py",
+  "sha256": "4c2de514886116e1a7b20a9080b24033f5928da0dc511e86f3e72a01dee948c1",
+  "no_actor_or_policy_changes": true,
+  "fresh_gate": "48 complete records per model, 144 prepared groups, all anonymous labels",
+  "full_benchmark_metrics_wait_for_fresh_gate": true,
+  "paired_intervals": "10000 question bootstrap draws, seed328; descriptive point estimates separately reported"
+}

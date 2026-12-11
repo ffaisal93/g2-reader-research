@@ -1,0 +1,12 @@
+{
+  "unix": 1793573740.4137049,
+  "before_real_data_generation": true,
+  "feature_recipe_unchanged": true,
+  "old_sha256": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+  "new_sha256": "a5872535477a07d3a6dc3544496743dfdbbfcd051500ec25a85eadf392709326",
+  "works_without_any_future_candidates": true,
+  "changing_unexecuted_answers_does_not_change_features": true,
+  "only_selected_source_embedding_accessed": true,
+  "total_features": 41,
+  "quality_claim": false
+}

@@ -1,0 +1,26 @@
+{
+  "hypothesis": "Stop a fixed-budget answer-first textual draft at its evidence heading; measure whether this retains the complete answer and saves actual GPU/latency cost.",
+  "fit_questions": 32,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "same_reserved_fit_questions_as_b160": true,
+  "modes": [
+    "original_evidence_first_512",
+    "answer_first_512",
+    "answer_first_stop_at_evidence_heading_cap512"
+  ],
+  "same_reader_replica_for_matched_modes": true,
+  "mode_order_rotated_by_question_hash": true,
+  "no_online_teacher": true,
+  "no_new_questions": true,
+  "confirmation_used": false,
+  "cache_not_used_for_current_timing": true,
+  "heading_check_overhead_charged": true,
+  "earlier_replay_identified_answer_differences": true,
+  "primary_grades_required_for_exact_changed_answers": true,
+  "success_demonstrated": false,
+  "timing_protocol_v2": "Every arm warmed on the same question, then measured in independently shuffled order; no cold-start or allocation-cost claim."
+}

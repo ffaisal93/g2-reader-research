@@ -1,0 +1,139 @@
+{
+  "family": "q3",
+  "questions": 200,
+  "source_groups": 200,
+  "accepted": 74,
+  "all_parity_pass": true,
+  "reference_first": 100,
+  "methods": {
+    "always_reference": {
+      "primary_percent": {
+        "correct": 19.5,
+        "factually_correct": 40.0,
+        "complete": 36.5
+      },
+      "primary_delta_pp": {
+        "correct": 0.0,
+        "factually_correct": 0.0,
+        "complete": 0.0
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          0.0,
+          0.0
+        ],
+        "factually_correct": [
+          0.0,
+          0.0
+        ],
+        "complete": [
+          0.0,
+          0.0
+        ]
+      },
+      "gains": [
+        0,
+        0,
+        0
+      ],
+      "harms": [
+        0,
+        0,
+        0
+      ],
+      "mean_gpu_seconds": 36.61857961425781,
+      "mean_response_seconds": 24.403770072995393,
+      "gpu_saving_percent": 0.0,
+      "gpu_saving_cluster95": [
+        0.0,
+        0.0
+      ],
+      "latency_saving_percent": 0.0,
+      "latency_saving_cluster95": [
+        0.0,
+        0.0
+      ]
+    },
+    "adaptive": {
+      "primary_percent": {
+        "correct": 19.5,
+        "factually_correct": 39.5,
+        "complete": 39.0
+      },
+      "primary_delta_pp": {
+        "correct": 0.0,
+        "factually_correct": -0.5,
+        "complete": 2.5
+      },
+      "primary_delta_cluster95_pp": {
+        "correct": [
+          -1.5,
+          1.5
+        ],
+        "factually_correct": [
+          -2.0124999999999957,
+          1.0
+        ],
+        "complete": [
+          0.5,
+          5.0
+        ]
+      },
+      "gains": [
+        1,
+        1,
+        5
+      ],
+      "harms": [
+        1,
+        2,
+        0
+      ],
+      "mean_gpu_seconds": 33.52765284275055,
+      "mean_response_seconds": 21.319406509218098,
+      "gpu_saving_percent": 8.44087019231019,
+      "gpu_saving_cluster95": [
+        6.772994411837262,
+        10.151201102382718
+      ],
+      "latency_saving_percent": 12.638881429186943,
+      "latency_saving_cluster95": [
+        10.229448502912925,
+        15.075960923714923
+      ]
+    }
+  },
+  "hardware_cluster_sensitivity": {
+    "hardware_hosts": 12,
+    "replicates": 4000,
+    "paired_saving_percent_cluster95": {
+      "always_reference": {
+        "gpu_seconds": [
+          0.0,
+          0.0
+        ],
+        "response_seconds": [
+          0.0,
+          0.0
+        ]
+      },
+      "adaptive": {
+        "gpu_seconds": [
+          6.9655449207220865,
+          9.78187724409922
+        ],
+        "response_seconds": [
+          10.525129271606755,
+          14.598318379285105
+        ]
+      }
+    }
+  },
+  "independent_point_quality_cost_criterion_pass": true,
+  "population_1pp_quality_nondegradation_ci_pass": false,
+  "blinded_confirmation_sensitivity_still_required": true,
+  "verified_cost_and_quality_success": false,
+  "final_policy_frozen_before_first_confirmation_answer": true,
+  "online_teacher": false,
+  "scope": "Native source-disjoint cost study, not original full VisDoM benchmark; active warmed generation cost, not billed allocation or throughput."
+}

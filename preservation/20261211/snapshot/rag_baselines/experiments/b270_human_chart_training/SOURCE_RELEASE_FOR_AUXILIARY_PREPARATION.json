@@ -1,0 +1,9 @@
+{
+  "exact_overlap_screen": 0,
+  "known_eval_images_screened": 9323,
+  "one_near_hash_match_visually_rejected_as_unrelated": true,
+  "all_source_images_from_official_human_train": true,
+  "no_model_training_started": true,
+  "known_region_auxiliary_training_only": true,
+  "no_claim_of_full_semantic_or_pretraining_separation": true
+}

@@ -1,0 +1,23 @@
+{
+  "source_text_changed": false,
+  "records_removed": 0,
+  "QA_outputs_before_fix": 0,
+  "checks": {
+    "fit": {
+      "records": 512,
+      "chunks": 5863,
+      "unchanged_generation_sha256": "91c39c2a665aa2e2e4b858a3b8449ae537bc726f925dde68d101ca044c61fd43"
+    },
+    "calibration": {
+      "records": 128,
+      "chunks": 1954,
+      "unchanged_generation_sha256": "ddf6a46ddb70ae4086070be5cd7b46e2c3c8d27059b4e1783c5224900ed0f2a3"
+    },
+    "confirmation": {
+      "records": 200,
+      "chunks": 3773,
+      "unchanged_generation_sha256": "ea9fa19c0de0be7a0b01035a5e0f3859c93a53832e9048348f2a673f179a07bb"
+    }
+  },
+  "regression_case": "Physical JSONL record iteration preserves U+0085/U+2028/U+2029 inside strings."
+}

@@ -1,0 +1,10 @@
+{
+  "audit": {
+    "cases": 64,
+    "candidates": 49,
+    "dual_verified": 15,
+    "rejected": 49
+  },
+  "teacher_not_independent_human": true,
+  "no_student_quality_or_cost_claim": true
+}

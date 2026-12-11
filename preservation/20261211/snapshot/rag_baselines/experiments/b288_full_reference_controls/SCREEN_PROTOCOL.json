@@ -1,0 +1,10 @@
+{
+  "unix": 1793520487.3671677,
+  "fixed_adequacy_heads_from": "b287",
+  "same_threshold_grid": true,
+  "quality_constraints": "Within each of two source domains, maintain each metric against max of fixed J/T/full reference aggregate counts.",
+  "purpose": "A successful one-call comparison alone does not establish preservation of full planning quality.",
+  "oracle": "Optional binary-program feasibility uses only internal validation labels to diagnose whether the T/full-reference copy portfolio can meet the target at all. Never an online signal.",
+  "selection_requires_actual_serving_and_unused_source_confirmation": true,
+  "code_sha256": "ed658c5c4dfc9835967d0930d7d3b046c55050e41f40e768ec4caa36c364bda6"
+}

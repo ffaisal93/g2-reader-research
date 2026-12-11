@@ -1,0 +1,13 @@
+{
+  "unix": 1793525530.4487019,
+  "cases": 64,
+  "all_existing_qa_caps_unchanged": true,
+  "program": "Selected static joint draft, compiled: no snapshot, critic, text trial or planning online. Not a new adaptive quality win over joint draft.",
+  "execution": "Same two-resident-replica warmed comparison and exact parity checks as Qwen3. Both sides use the B250 component graph replay.",
+  "scope": "Active CUDA-stage time and warm per-request wall time, not provisioned idle GPU cost or throughput. Static deployment could use one replica; this paired setup does not establish that throughput gain.",
+  "code_sha256": {
+    "systems/b293_late_source_comparison/serve.py": "4bcdc0cbff552d8d4d3a56f1d7321c8090f71cc12864b1e5bdc9bd240960d70e",
+    "systems/b249_component_graph_decode/graphs.py": "5203563b8c8c8dc97a860d4370a18a09d2dc0780dd9f684a86fc73ce01a54259",
+    "experiments/b293_late_source_comparison/frozen/q35.json": "6c8437533996e47438799ad63c4a5d80382ff0bdb25be2609bf24e805858f55d"
+  }
+}

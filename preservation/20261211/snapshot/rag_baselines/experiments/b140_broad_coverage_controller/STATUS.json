@@ -1,0 +1,12 @@
+{
+  "updated_unix": 1793412234.4651895,
+  "phase": "calibration_needs_more_development",
+  "generation": {
+    "q3": 484,
+    "q35": 484,
+    "gemma4_e4b": 484
+  },
+  "required_pairs": 1115,
+  "graded_pairs": 1115,
+  "reserved_test_outcomes_used": false
+}

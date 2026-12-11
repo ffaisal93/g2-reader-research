@@ -1,0 +1,22 @@
+{
+  "scope": "Ideas only; not implemented or selected using confirmation outcomes.",
+  "current_primary_test": "Paired teacher mistakes, retained only after unchanged final solver demonstrably repairs them.",
+  "only_if_current_test_insufficient": [
+    {
+      "option": "Pairwise supervision",
+      "reason": "Contrast a verified corrected draft with its replay-verified wrong counterpart under the identical question and evidence; avoid learning question or stylistic shortcuts.",
+      "requirement": "FIT-only, same source-group split and common algorithm across families; report additional training compute."
+    },
+    {
+      "option": "Solver-prefill shared computation",
+      "reason": "A decision head on existing final-solver prefill could skip decoding without a separate policy prefill.",
+      "requirement": "Must prove cache/output parity and charge the first token/head overhead; currently no implementation or measured result."
+    },
+    {
+      "option": "Native document training coverage",
+      "reason": "Prior snippet-style supervision may not transfer to full original PDFs.",
+      "requirement": "Use only audited non-overlapping training sources, never the reserved200 confirmation papers."
+    }
+  ],
+  "no_claim_of_success_or_novelty": true
+}

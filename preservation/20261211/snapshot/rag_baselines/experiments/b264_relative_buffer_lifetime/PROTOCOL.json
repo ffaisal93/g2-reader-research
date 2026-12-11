@@ -1,0 +1,6 @@
+{
+  "hypothesis": "A relative-position tensor allocated outside graph capture was not retained after capture. An intervening LLM could reuse that storage. Keep a persistent reference and test allocator poisoning.",
+  "controls": "Original classifier, initial graph parity, remove lifetime reference negative control with exact-address allocator reuse, retained reference positive control.",
+  "source_QA_not_used": true,
+  "main_LLM_execution_graphs_are_a_separate_implementation": true
+}

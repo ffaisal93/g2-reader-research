@@ -1,0 +1,45 @@
+{
+  "questions": 128,
+  "selection": 64,
+  "confirmation": "independent documents; never used to revise selected policy",
+  "source_documents": 128,
+  "cells": {
+    "slidevqa::single_hop": 16,
+    "slidevqa::bridge": 16,
+    "slidevqa::parallel": 16,
+    "slidevqa::compositional": 16,
+    "spiqa_table_binding::single_hop": 16,
+    "spiqa_table_binding::bridge": 16,
+    "spiqa_table_binding::parallel": 16,
+    "spiqa_table_binding::compositional": 16
+  },
+  "source": "balanced train1500; no evaluation outcomes used for panel selection",
+  "models": [
+    "q3",
+    "q35",
+    "gemma3_4b",
+    "gemma4_e4b",
+    "smolvlm2_22b"
+  ],
+  "arms": [
+    "preserve",
+    "evidence_first",
+    "conservative"
+  ],
+  "selection_metric": "mean(strict,factual,complete); retain preserve unless challenger gain passes paired document bootstrap lower95>0",
+  "retrieval": "pilot-local OCR corpus of all candidate pages, including distractors, BM25 SEARCH top5; not gold evidence; differs from full benchmark corpus",
+  "corpus_images": 533,
+  "corpus_chunks": 865,
+  "cached_ocr": 183,
+  "source_isolation_audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b90_balanced_taxonomy_qa/data/SOURCE_AUDIT.json",
+  "caps": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "visual_ground": 320,
+    "text_ground": 512,
+    "solver": 512
+  },
+  "confirmation_questions": 64,
+  "policy_design_provenance": "Candidate policies motivated by previous benchmark diagnostics; new per-model selection uses balanced training sources only. This does not erase prior benchmark-informed prompt design."
+}

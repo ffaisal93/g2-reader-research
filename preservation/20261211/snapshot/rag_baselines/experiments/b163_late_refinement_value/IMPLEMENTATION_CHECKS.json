@@ -1,0 +1,26 @@
+{
+  "q3": {
+    "questions": 88,
+    "checks": 75,
+    "feature_parity": true,
+    "action_parity": true,
+    "max_score_error": 1.1102230246251565e-16,
+    "actual_gpu_serving_not_measured": true
+  },
+  "q35": {
+    "questions": 115,
+    "checks": 115,
+    "feature_parity": true,
+    "action_parity": true,
+    "max_score_error": 1.1102230246251565e-16,
+    "actual_gpu_serving_not_measured": true
+  },
+  "gemma4_e4b": {
+    "questions": 121,
+    "checks": 91,
+    "feature_parity": true,
+    "action_parity": true,
+    "max_score_error": 5.551115123125783e-17,
+    "actual_gpu_serving_not_measured": true
+  }
+}

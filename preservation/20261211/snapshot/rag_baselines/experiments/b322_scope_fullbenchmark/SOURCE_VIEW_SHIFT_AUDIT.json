@@ -1,0 +1,77 @@
+{
+  "unix": 1793546508.5118828,
+  "benchmark": {
+    "spiqa": {
+      "n": 586,
+      "matched_chunks_histogram": {
+        "5": 316,
+        "4": 110,
+        "1": 21,
+        "2": 50,
+        "3": 81,
+        "0": 8
+      },
+      "fraction_questions_with_zero_matching_text_documents": 0.013651877133105802
+    },
+    "paper_tab": {
+      "n": 377,
+      "matched_chunks_histogram": {
+        "5": 151,
+        "2": 30,
+        "1": 32,
+        "0": 20,
+        "3": 59,
+        "4": 85
+      },
+      "fraction_questions_with_zero_matching_text_documents": 0.05305039787798409
+    },
+    "slidevqa": {
+      "n": 551,
+      "matched_chunks_histogram": {
+        "2": 117,
+        "1": 225,
+        "0": 106,
+        "5": 8,
+        "3": 64,
+        "4": 31
+      },
+      "fraction_questions_with_zero_matching_text_documents": 0.19237749546279492
+    },
+    "feta_tab": {
+      "n": 350,
+      "matched_chunks_histogram": {
+        "5": 90,
+        "1": 50,
+        "3": 69,
+        "2": 55,
+        "4": 54,
+        "0": 32
+      },
+      "fraction_questions_with_zero_matching_text_documents": 0.09142857142857143
+    },
+    "scigraphqa": {
+      "n": 407,
+      "matched_chunks_histogram": {
+        "0": 57,
+        "5": 165,
+        "4": 51,
+        "2": 42,
+        "3": 46,
+        "1": 46
+      },
+      "fraction_questions_with_zero_matching_text_documents": 0.14004914004914004
+    }
+  },
+  "original_FIT": {
+    "n": 231,
+    "matched_chunks_histogram": {
+      "5": 167,
+      "1": 64
+    }
+  },
+  "input_only": true,
+  "no_benchmark_answers_or_grades_read": true,
+  "no_change_to_retrieval_or_frozen_policy": true,
+  "not_a_text_relevance_or_sufficiency_label": true,
+  "interpretation": "Document-ID alignment describes input distribution, not whether text is useful. Non-overlapping text is not automatically rejected."
+}

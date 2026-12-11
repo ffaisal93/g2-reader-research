@@ -1,0 +1,19 @@
+{
+  "families": {
+    "q3": {
+      "rows": 26,
+      "any_repair": 9,
+      "any_harm": 1,
+      "corruption_still_fully_correct": 12
+    },
+    "q35": {
+      "rows": 14,
+      "any_repair": 3,
+      "any_harm": 1,
+      "corruption_still_fully_correct": 6
+    }
+  },
+  "no_eval_records": true,
+  "route_outcomes_measured_not_assumed": true,
+  "synthetic_draft_interventions_not_new_human_questions": true
+}

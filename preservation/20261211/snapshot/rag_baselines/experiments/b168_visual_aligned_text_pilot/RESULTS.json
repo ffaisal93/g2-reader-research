@@ -1,0 +1,275 @@
+{
+  "models": {
+    "q3": {
+      "n": 32,
+      "arms": {
+        "global_boundary": {
+          "strict": 18.75,
+          "factual": 18.75,
+          "complete": 37.5,
+          "average": 25.0,
+          "gpu_seconds": 3.330385827064514,
+          "response_seconds": 3.3393910425074864,
+          "nonempty": 23
+        },
+        "aligned_boundary": {
+          "strict": 31.25,
+          "factual": 37.5,
+          "complete": 46.875,
+          "average": 38.541666666666664,
+          "gpu_seconds": 3.9500559902191164,
+          "response_seconds": 3.9590797306009335,
+          "nonempty": 26
+        },
+        "global_direct": {
+          "strict": 18.75,
+          "factual": 21.875,
+          "complete": 50.0,
+          "average": 30.208333333333332,
+          "gpu_seconds": 4.255128041267395,
+          "response_seconds": 4.26376470066316,
+          "nonempty": 32
+        },
+        "aligned_direct": {
+          "strict": 25.0,
+          "factual": 31.25,
+          "complete": 65.625,
+          "average": 40.625,
+          "gpu_seconds": 5.312163624763489,
+          "response_seconds": 5.320646811291226,
+          "nonempty": 32
+        }
+      },
+      "alignment_comparisons": {
+        "boundary": {
+          "delta_counts": [
+            4,
+            6,
+            3
+          ],
+          "delta_pp": [
+            12.5,
+            18.75,
+            9.375
+          ],
+          "gains": [
+            5,
+            6,
+            5
+          ],
+          "harms": [
+            1,
+            0,
+            2
+          ],
+          "all_three_point_metrics_nondecreasing": true
+        },
+        "direct": {
+          "delta_counts": [
+            2,
+            3,
+            5
+          ],
+          "delta_pp": [
+            6.25,
+            9.375,
+            15.625
+          ],
+          "gains": [
+            4,
+            6,
+            6
+          ],
+          "harms": [
+            2,
+            3,
+            1
+          ],
+          "all_three_point_metrics_nondecreasing": true
+        }
+      }
+    },
+    "q35": {
+      "n": 32,
+      "arms": {
+        "global_boundary": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 65.625,
+          "average": 45.833333333333336,
+          "gpu_seconds": 4.903900518417358,
+          "response_seconds": 4.912948222772684,
+          "nonempty": 32
+        },
+        "aligned_boundary": {
+          "strict": 28.125,
+          "factual": 43.75,
+          "complete": 62.5,
+          "average": 44.791666666666664,
+          "gpu_seconds": 4.274593727111816,
+          "response_seconds": 4.2836048480530735,
+          "nonempty": 32
+        },
+        "global_direct": {
+          "strict": 28.125,
+          "factual": 37.5,
+          "complete": 46.875,
+          "average": 37.5,
+          "gpu_seconds": 5.997642400741578,
+          "response_seconds": 6.006296625957475,
+          "nonempty": 32
+        },
+        "aligned_direct": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 59.375,
+          "average": 45.833333333333336,
+          "gpu_seconds": 5.429652194023132,
+          "response_seconds": 5.438292198712588,
+          "nonempty": 32
+        }
+      },
+      "alignment_comparisons": {
+        "boundary": {
+          "delta_counts": [
+            -1,
+            1,
+            -1
+          ],
+          "delta_pp": [
+            -3.125,
+            3.125,
+            -3.125
+          ],
+          "gains": [
+            2,
+            3,
+            1
+          ],
+          "harms": [
+            3,
+            2,
+            2
+          ],
+          "all_three_point_metrics_nondecreasing": false
+        },
+        "direct": {
+          "delta_counts": [
+            1,
+            3,
+            4
+          ],
+          "delta_pp": [
+            3.125,
+            9.375,
+            12.5
+          ],
+          "gains": [
+            1,
+            3,
+            5
+          ],
+          "harms": [
+            0,
+            0,
+            1
+          ],
+          "all_three_point_metrics_nondecreasing": true
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "n": 32,
+      "arms": {
+        "global_boundary": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 43.75,
+          "average": 37.5,
+          "gpu_seconds": 6.339273624420166,
+          "response_seconds": 6.348322985853883,
+          "nonempty": 32
+        },
+        "aligned_boundary": {
+          "strict": 25.0,
+          "factual": 40.625,
+          "complete": 46.875,
+          "average": 37.5,
+          "gpu_seconds": 5.319781883239746,
+          "response_seconds": 5.328983563442307,
+          "nonempty": 32
+        },
+        "global_direct": {
+          "strict": 31.25,
+          "factual": 62.5,
+          "complete": 34.375,
+          "average": 42.708333333333336,
+          "gpu_seconds": 5.854117948532105,
+          "response_seconds": 5.862803952892136,
+          "nonempty": 32
+        },
+        "aligned_direct": {
+          "strict": 28.125,
+          "factual": 56.25,
+          "complete": 40.625,
+          "average": 41.666666666666664,
+          "gpu_seconds": 4.481016700744629,
+          "response_seconds": 4.489699837489752,
+          "nonempty": 32
+        }
+      },
+      "alignment_comparisons": {
+        "boundary": {
+          "delta_counts": [
+            -1,
+            0,
+            1
+          ],
+          "delta_pp": [
+            -3.125,
+            0.0,
+            3.125
+          ],
+          "gains": [
+            1,
+            3,
+            3
+          ],
+          "harms": [
+            2,
+            3,
+            2
+          ],
+          "all_three_point_metrics_nondecreasing": false
+        },
+        "direct": {
+          "delta_counts": [
+            -1,
+            -2,
+            2
+          ],
+          "delta_pp": [
+            -3.125,
+            -6.25,
+            6.25
+          ],
+          "gains": [
+            1,
+            3,
+            2
+          ],
+          "harms": [
+            2,
+            5,
+            0
+          ],
+          "all_three_point_metrics_nondecreasing": false
+        }
+      }
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "success_demonstrated": false,
+  "scope": "Source-alignment crossed with reader format on the pre-existing fixed FIT panel. Stage costs exclude common retrieval/ingestion; no pipeline or classifier success claimed."
+}

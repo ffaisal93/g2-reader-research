@@ -1,0 +1,105 @@
+{
+  "jobs": {
+    "development_index": "5806535",
+    "confirmation_index": "5806536",
+    "fit_retrieve": "5806538",
+    "calibration_retrieve": "5806539",
+    "confirmation_retrieve": "5806541",
+    "prefix": "5806631",
+    "teacher_prefetch": "5806638",
+    "text_prefix": "5806648",
+    "base_probe": "5806679",
+    "teacher": "5806723",
+    "shared_encoder_candidate": "5806729",
+    "train_q3": "5806730",
+    "train_q35": "5806731",
+    "train_gemma4_e4b": "5806732"
+  },
+  "completed": [
+    "development_index",
+    "calibration_retrieve",
+    "confirmation_index",
+    "confirmation_retrieve",
+    "fit_retrieve",
+    "prefix",
+    "text_prefix",
+    "teacher_prefetch",
+    "base_probe",
+    "teacher",
+    "train_gemma4_e4b",
+    "train_q35",
+    "shared_encoder_candidate",
+    "train_q3"
+  ],
+  "phase": "development_candidate_comparison_pending_fresh_test_untouched",
+  "retired_prefix_attempts": [
+    {
+      "job": "5806540",
+      "reason": "Unicode JSONL separator reader bug;0QA outputs",
+      "time": 1793436892.9859376
+    },
+    {
+      "job": "5806553",
+      "reason": "All640 Q3 and Q35 plus436 Gemma drafts preserved. Replace only pending20min requests with12min missing-family continuations.",
+      "time": 1793439748.6529126,
+      "cancelled_pending": [
+        "5806553_12",
+        "5806553_13",
+        "5806553_14"
+      ]
+    }
+  ],
+  "retired_text_prefix_attempts": [
+    {
+      "job": "5806596",
+      "reason": "Before start: divide into4 shorter15minute source-only collection jobs",
+      "time": 1793438006.6910577
+    }
+  ],
+  "retired_teacher_prefetch_attempts": [
+    {
+      "job": "5806619",
+      "time": 1793440238.2610528,
+      "reason": "Before any teacher labels: use each reader root actual retrieved source context; reader outputs unchanged",
+      "pending_cancelled": [
+        "5806619_0",
+        "5806619_1",
+        "5806619_2",
+        "5806619_3"
+      ]
+    }
+  ],
+  "resumed_attempts": [
+    {
+      "phase": "text_prefix",
+      "job": "5806605",
+      "states": [
+        "COMPLETED",
+        "COMPLETED",
+        "TIMEOUT",
+        "TIMEOUT"
+      ],
+      "time": 1793440970.7057467,
+      "reason": "Resume only missing outputs or committed optimizer steps; no added epoch or replacement question"
+    }
+  ],
+  "prefetch_folded_into_full_labels": true,
+  "source_annotation_repair": {
+    "version": "source_line_spans_v2",
+    "shards": 2,
+    "primary_bank_sha256": "f0f3a138a6713427f3ee1dc258c20b75af47981e58f7ce14cc5b05fdc4830965"
+  },
+  "retired_supervision_attempts": [
+    {
+      "time": 1793444378.55338,
+      "jobs": {
+        "teacher": "5806684",
+        "shared_encoder_candidate": "5806709",
+        "train_q3": "5806710",
+        "train_q35": "5806711",
+        "train_gemma4_e4b": "5806712"
+      },
+      "reason": "Citation namespace/quote-format rejection produced zero RETURN labels; no training updates occurred. Preserve primary grades and redo only primary-positive source checks with code-extracted spans and excerpt-only verification."
+    }
+  ]
+}

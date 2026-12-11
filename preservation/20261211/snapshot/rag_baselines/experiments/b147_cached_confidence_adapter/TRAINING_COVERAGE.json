@@ -1,0 +1,47 @@
+{
+  "q3": {
+    "counts": {
+      "direct": 130,
+      "text": 135,
+      "reference_prefix": 119
+    },
+    "labels": {
+      "direct_positive": 53,
+      "direct_negative": 77,
+      "text_negative": 103,
+      "text_positive": 32,
+      "reference_prefix_positive": 54,
+      "reference_prefix_negative": 65
+    }
+  },
+  "q35": {
+    "counts": {
+      "direct": 130,
+      "text": 135,
+      "reference_prefix": 119
+    },
+    "labels": {
+      "direct_negative": 63,
+      "text_negative": 113,
+      "text_positive": 22,
+      "reference_prefix_positive": 49,
+      "reference_prefix_negative": 70,
+      "direct_positive": 67
+    }
+  },
+  "gemma4_e4b": {
+    "counts": {
+      "direct": 130,
+      "text": 135,
+      "reference_prefix": 119
+    },
+    "labels": {
+      "direct_negative": 86,
+      "direct_positive": 44,
+      "text_negative": 99,
+      "text_positive": 36,
+      "reference_prefix_positive": 52,
+      "reference_prefix_negative": 67
+    }
+  }
+}

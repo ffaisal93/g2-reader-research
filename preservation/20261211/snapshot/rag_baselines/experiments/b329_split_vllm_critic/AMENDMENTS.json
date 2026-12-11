@@ -1,0 +1,32 @@
+{
+  "before_split_output_count": 0,
+  "previous_fingerprints": {
+    "unix": 1793629757.2092068,
+    "sha256": {
+      "systems/b329_split_vllm_critic/run.py": "fdc84bae48f941e0c8b407f8805f7a1f4bb666c1301859b8786538d71c104bf0",
+      "systems/b329_split_vllm_critic/report.py": "078fa37486a6128b8cc7048f2c340668641cdb15586253bf15ff4629f06f511e",
+      "systems/b329_split_vllm_critic/grade.py": "82b0e09a3949bc611a9819290e63aef2e03d17e6f9d275b08cfaa293bc8c308d",
+      "systems/b329_split_vllm_critic/workflow.py": "41935e80a76444a5f155f6a7473893981acb146298b3466a79f0edc942ffb47d",
+      "experiments/b329_split_vllm_critic/frontier/pilot.sbatch": "69a78f6c2baf9339b1330b977bcc955fb5eec91b43f75ee8779e0b3f7575950a",
+      "experiments/b329_split_vllm_critic/frontier/grade.sbatch": "a3e595f3b5e90381434d4e9126a1bbedf5ba91751b8a7f3b6ecf2d81098972bb",
+      "experiments/b329_split_vllm_critic/frontier/technical.sbatch": "e7e372c7f8f5fac6961610ac8ec8217c927321b909e82a9cabe177cb73484b69",
+      "experiments/b329_split_vllm_critic/frontier/pilot_worker.sh": "cecbf2fd480153b98b1e2bfe71fa0abbc34441eed539be09b97f2aa57cb2f0e4",
+      "experiments/b329_split_vllm_critic/frontier/worker.sh": "e8d0add4ca7e2b9b012f543af5dc17306130710082ab2a348abcd85e8da74732"
+    }
+  },
+  "updated_fingerprints": {
+    "unix": 1793629821.643257,
+    "sha256": {
+      "systems/b329_split_vllm_critic/run.py": "b30ea25643774477bc7f03bc62432f75c6b08de3ceedec24b37b8739a37c9f38",
+      "systems/b329_split_vllm_critic/report.py": "078fa37486a6128b8cc7048f2c340668641cdb15586253bf15ff4629f06f511e",
+      "systems/b329_split_vllm_critic/grade.py": "82b0e09a3949bc611a9819290e63aef2e03d17e6f9d275b08cfaa293bc8c308d",
+      "systems/b329_split_vllm_critic/workflow.py": "41935e80a76444a5f155f6a7473893981acb146298b3466a79f0edc942ffb47d",
+      "experiments/b329_split_vllm_critic/frontier/pilot.sbatch": "69a78f6c2baf9339b1330b977bcc955fb5eec91b43f75ee8779e0b3f7575950a",
+      "experiments/b329_split_vllm_critic/frontier/grade.sbatch": "a3e595f3b5e90381434d4e9126a1bbedf5ba91751b8a7f3b6ecf2d81098972bb",
+      "experiments/b329_split_vllm_critic/frontier/technical.sbatch": "e7e372c7f8f5fac6961610ac8ec8217c927321b909e82a9cabe177cb73484b69",
+      "experiments/b329_split_vllm_critic/frontier/pilot_worker.sh": "cecbf2fd480153b98b1e2bfe71fa0abbc34441eed539be09b97f2aa57cb2f0e4",
+      "experiments/b329_split_vllm_critic/frontier/worker.sh": "e8d0add4ca7e2b9b012f543af5dc17306130710082ab2a348abcd85e8da74732"
+    }
+  },
+  "reason": "Before first split result, isolate warmup vs measurement KV prefixes via request cache_salt; add automatic offline quality audit, without changing frozen QA/critic/policy/prompt semantics. Native-first backend timing remains a disclosed smoke-test limitation."
+}

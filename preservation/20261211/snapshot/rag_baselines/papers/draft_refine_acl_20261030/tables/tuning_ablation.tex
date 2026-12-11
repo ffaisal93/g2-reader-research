@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\toprule
+Configuration & Qwen3-VL-2B & Qwen3.5-2B\\
+\midrule
+\multicolumn{3}{l}{\textit{A. Matched historical direct visual answering}}\\
+Base model & 47.69 & 51.18\\
+Fine-tuned model & 52.94 & 55.98\\
+\midrule
+\multicolumn{3}{l}{\textit{B. Historical visual Draft-Refine}}\\
+Base draft / base stages & 55.51 & 61.41\\
+Tuned draft / base stages & 54.84 & 60.19\\
+Base draft / trained stages & 51.90 & 53.53\\
+Tuned draft / trained stages & 52.08 & 55.79\\
+\midrule
+\multicolumn{3}{l}{\textit{C. Current procedures, for context}}\\
+Joint RAG & 50.68 & 57.07\\
+DR-VT & 57.24 & 61.05\\
+\bottomrule
+\end{tabular}
+\caption{Avg3 on all 2,271 questions. Compare base and tuned models within panel A and pipeline configurations within panel B. Panel B fixes visual evidence, preserving editing instructions and a 192-token final-answer cap, without text retrieval. Panel C uses the current BGE setup and different prompts and output budgets; its differences from panels A/B cannot be attributed solely to training. Matched fine-tuned joint RAG and DR-VT runs are not available.}
+\label{tab:tuning-ablation}
+\end{table}

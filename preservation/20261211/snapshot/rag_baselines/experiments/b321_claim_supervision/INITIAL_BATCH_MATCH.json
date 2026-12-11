@@ -1,0 +1,14 @@
+{
+  "q3": {
+    "ranks": 8,
+    "identical_initial_global_and_claim_losses": true
+  },
+  "q35": {
+    "ranks": 8,
+    "identical_initial_global_and_claim_losses": true
+  },
+  "gemma4_e4b": {
+    "ranks": 8,
+    "identical_initial_global_and_claim_losses": true
+  }
+}

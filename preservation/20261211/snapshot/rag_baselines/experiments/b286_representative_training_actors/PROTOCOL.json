@@ -1,0 +1,20 @@
+{
+  "questions": 640,
+  "native_fit": 512,
+  "human_chart_train": 128,
+  "no_failure_conditioning": true,
+  "no_calibration_or_eval_records": true,
+  "actors": {
+    "text": "BASE question plus actual scoped passages, no images",
+    "joint": "VISUAL_PRIORITY same question/passages plus actual pages"
+  },
+  "caps": 512,
+  "thinking": false,
+  "text_features": "Unchanged Reader same-pass final norm prompt/last/mean and uncertainty; no extra critique query.",
+  "joint_qwen_native_exact_existing_cache": true,
+  "labels": "Unchanged offline primary rubric; known limitations remain. No teacher online.",
+  "purpose": "Representative actual actor outcomes and absolute cheap-answer adequacy, before another controller. Prior hard64 is not a deployment prior.",
+  "internal_cv_caution": "Native FIT evidence-connected component contains487/512 questions. Target-paper GroupCV would still share some retrieved distractors and must not be called full evidence-source-disjoint. Final future confirmation must use an independent source pool.",
+  "not_a_serving_or_quality_win": true,
+  "source_audit": "Every text candidate receives a support outcome. Only candidates passing unchanged primary all3 incur exact source-span selection and excerpt-only verification. Support checker sees actual text, no trusted reference or images. Imperfect teacher, not human gold."
+}

@@ -1,0 +1,12 @@
+{
+  "full_quality_models": 3,
+  "questions_per_model": 2271,
+  "source_held_actual_groups": 144,
+  "target_cost_actual_groups": 60,
+  "independent_Gemma_cost_groups": 80,
+  "all_exact_execution_checks_passed": true,
+  "historical_vllm_files_unchanged": true,
+  "portable_zip_valid": true,
+  "no_job_failures": true,
+  "all_GPU_jobs_released": true
+}

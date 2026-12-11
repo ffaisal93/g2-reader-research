@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    "5809416",
+    "5809579",
+    "5809586",
+    "5809593",
+    "5809630",
+    "5809631",
+    "5809632",
+    "5809648",
+    "5809650",
+    "5809651",
+    "5809662"
+  ],
+  "family": "q35",
+  "shards": 64,
+  "all_8_smoke_parity_checks_passed": true,
+  "policy_frozen_before_prior_confirmation_first_unblind": true,
+  "submitted_unix": 1793484612.689132,
+  "additional_family": "q3",
+  "added_q3_reason": "Measure the stronger always-refine control for Qwen3 too; do not assume legacy fusion is its best full-cost control."
+}

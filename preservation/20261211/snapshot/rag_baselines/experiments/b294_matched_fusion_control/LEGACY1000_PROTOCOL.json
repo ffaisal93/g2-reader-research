@@ -1,0 +1,25 @@
+{
+  "n": 128,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "purpose": "Do not mistake beating the fixed planning reference for beating the strongest fusion control.",
+  "no_weight_updates": true,
+  "internal_training_validation_only": true,
+  "not_fresh": true,
+  "visual_inputs": "Same actual top-five native pages or one known ChartQA image; same source bitmap and pixel cap as J/R.",
+  "text_inputs": "Same scoped policy_chunks as J/T; aligned-input VisDoM-style control. Historical global-BM25 fusion is not silently aliased to this control.",
+  "instruction": "Existing GENERIC_QA_PROMPT and released reader/fusion templates, no dataset-specific instruction.",
+  "caps": {
+    "visual": 512,
+    "text": 512,
+    "fusion": 1000
+  },
+  "fusion_cap": "Existing native VisDoM profile cap1000 retained as the stronger control; planning reference final cap remains512. Report this difference.",
+  "thinking": false,
+  "raw_sections_retained": true,
+  "parser": "Existing tolerant explicit headings; never substitute unfinished analysis for a missing final answer.",
+  "serving": "Collection only, not parallel latency or conditional cost evidence."
+}

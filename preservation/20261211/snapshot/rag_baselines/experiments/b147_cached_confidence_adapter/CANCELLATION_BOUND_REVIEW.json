@@ -1,0 +1,17 @@
+{
+  "q3": {
+    "intrinsically_perfect_oracle_solver_only_bound_percent": 7.319662586027255,
+    "intrinsically_perfect_oracle_optimistic_nonprefix_bound_percent": 19.308227365491405,
+    "important": "Solver-only bound cannot screen out a gate if cancellation can save already-running nonprefix work. Actual matched timing remains mandatory."
+  },
+  "q35": {
+    "intrinsically_perfect_oracle_solver_only_bound_percent": 3.598122996706075,
+    "intrinsically_perfect_oracle_optimistic_nonprefix_bound_percent": 26.604858075463145,
+    "important": "Solver-only bound cannot screen out a gate if cancellation can save already-running nonprefix work. Actual matched timing remains mandatory."
+  },
+  "gemma4_e4b": {
+    "intrinsically_perfect_oracle_solver_only_bound_percent": 8.90665651327167,
+    "intrinsically_perfect_oracle_optimistic_nonprefix_bound_percent": 18.65487871562277,
+    "important": "Solver-only bound cannot screen out a gate if cancellation can save already-running nonprefix work. Actual matched timing remains mandatory."
+  }
+}

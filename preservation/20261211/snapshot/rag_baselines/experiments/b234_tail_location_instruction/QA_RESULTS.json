@@ -1,0 +1,87 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "focused": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "parser": {
+          "correct": 34.375,
+          "factually_correct": 43.75,
+          "complete": 62.5
+        },
+        "ids": {
+          "correct": 34.375,
+          "factually_correct": 46.875,
+          "complete": 59.375
+        },
+        "tail": {
+          "correct": 37.5,
+          "factually_correct": 50.0,
+          "complete": 62.5
+        }
+      },
+      "delta_vs_ids_counts": [
+        1,
+        1,
+        1
+      ],
+      "delta_vs_parser_counts": [
+        1,
+        2,
+        0
+      ],
+      "mean_location_tokens": 8.5
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "focused": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        },
+        "parser": {
+          "correct": 40.625,
+          "factually_correct": 53.125,
+          "complete": 65.625
+        },
+        "ids": {
+          "correct": 37.5,
+          "factually_correct": 53.125,
+          "complete": 65.625
+        },
+        "tail": {
+          "correct": 40.625,
+          "factually_correct": 53.125,
+          "complete": 65.625
+        }
+      },
+      "delta_vs_ids_counts": [
+        1,
+        0,
+        0
+      ],
+      "delta_vs_parser_counts": [
+        0,
+        0,
+        0
+      ],
+      "mean_location_tokens": 13.8125
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "actual_cost_not_measured": true
+}

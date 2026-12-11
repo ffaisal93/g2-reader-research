@@ -1,0 +1,9 @@
+{
+  "created_unix": 1793493661.6772697,
+  "change": "Train one shared-backbone LoRA solver to KEEP by pointer or generate a supported correction, without a future completed refinement or separate selector.",
+  "training": "Same512 FIT questions and actual expert grounding profiles. One epoch, rank16, learning-rate5e-5, all112 Q3 attention or114 Q35 attention/DeltaNet projections, vision frozen. Equal decision/generation loss weights fixed, not tuned.",
+  "calibration": "Compare public prompt control and trained editor. Collect forced EDIT branch and first-token B-minus-A score, then calibrate a KEEP/EDIT threshold on CAL outcomes. Production can KEEP after one token or continue generating the EDIT branch in the same cache.",
+  "confirmation_used": false,
+  "online_teacher": false,
+  "all_model_paths_on_scratch": true
+}

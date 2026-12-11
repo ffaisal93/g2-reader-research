@@ -1,0 +1,40 @@
+{
+  "unix": 1793579572.780388,
+  "policies": {
+    "q3": {
+      "policy_sha256": "0ec5e9c700a495b17dd96887a4d81bb5394df89dd5a65aaf53359e00358b821e",
+      "source_config_sha256": "fd949df1fd04d55aa33e44c2fd1ea779b863a7a65a612b93cb5b0b01fa033666",
+      "promoted_new_branch": false
+    },
+    "q35": {
+      "policy_sha256": "097114c60a354bc9ac8b71b5b80900a28472f19bf7f3c4998347ae3e8fc804ad",
+      "source_config_sha256": "e44f6626bf35303413edc55a5a2ab72c0ec011ddbea0d0a012466422066a0f8d",
+      "promoted_new_branch": true
+    },
+    "gemma4_e4b": {
+      "policy_sha256": "9368ad3a5a71a28c3574a0973cb7fa01b6c898a5c9e22e92e6dbc3bfdec5d60e",
+      "source_config_sha256": "9bc733bb072b623a3839731fe89822031e45a52b1c96eace56ab5921e5a60976",
+      "promoted_new_branch": true
+    }
+  },
+  "learner_protocol_sha256": "db61ffc28a4393f79d3a9c3308f1c2faa9522e6064cbb33bfa578ba57749cd3c",
+  "learner_results_sha256": "8519dd7da1fbe0a3e2bf5c3096e79a54e5aa347862893fdbbc7ead80c5de4705",
+  "code_sha256": {
+    "systems/b328_compiled_source_policy/serve.py": "e6763515289be5b6ab4bab8a3ea8a528d799bffe7b4bcef3a156e27caf4737c1",
+    "systems/b328_compiled_source_policy/policy.py": "b3bb9c13594a39b9970ff93d7872a8ce6c2135c9fbefcecb7314e07fd0b01241",
+    "systems/b328_compiled_source_policy/probe.py": "df6e07f9453dea18b40f9ad43e54de5c72b7c5bd1ae6be0c1fcdba0323194d95",
+    "experiments/b328_compiled_source_policy/frontier/probe.sbatch": "9cd525f3b2c526b3d4ba67a56dce01b277d6ff3ca0a9620cf5f3d85f87bec7c4",
+    "experiments/b328_compiled_source_policy/frontier/probe_worker.sh": "53c499cf947fe7770b6bf3e10cebb93f03979af7c298bd9f406321ba65ec0263"
+  },
+  "selection": "One FIT-group-CV policy learner and CAL promotion rule for every checkpoint; no new eligible branch retains the existing SCOPE route.",
+  "two_of_three_new_CAL_promotions": true,
+  "not_all_three_new_CAL_floors_passed": true,
+  "compilation": "Evaluate predicates as soon as their declared inputs exist; execute SCOPE only if required for a predicate, for KEEP, or for the explicit empty-fallback guard.",
+  "output_policy_unchanged_by_compilation": true,
+  "no_online_27B_or_extra_generated_router_call": true,
+  "technical_parity": "Compare eager and compiled actual execution on fixed FIT cases before confirmation.",
+  "confirmation": "Reserve unused source papers/images by fixed hash after this freeze; no outcome-driven replacement or tuning.",
+  "timing": "Same-host counterbalanced actual warm execution; charge all verification, cache copies and attempted fallback calls. Compare fixed fusion and strongest static controls. CUDA intervals are not energy or provisioned GPU-hours.",
+  "benchmark_note": "Historical full suite has already been inspected. Any later full-suite report is frozen transfer evaluation, not an untouched development test.",
+  "no_verified_cross_model_success": true
+}

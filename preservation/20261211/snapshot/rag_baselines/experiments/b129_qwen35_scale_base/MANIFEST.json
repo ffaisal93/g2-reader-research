@@ -1,0 +1,61 @@
+{
+  "questions": 2271,
+  "models": {
+    "q35_4b": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-4B",
+    "q35_9b": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-9B"
+  },
+  "arms": {
+    "base": "Base direct",
+    "visdom": "VisDoM \u2014 base reader",
+    "b108": "B108",
+    "b116_visual": "B116 visual-only",
+    "b116_text": "B116 + text",
+    "b116_aware": "B116 + draft-aware text"
+  },
+  "all_roles": "corresponding untrained base model; freshly generated model-specific drafts, SEARCH, LOCATE and evidence notes",
+  "reference_used_by_generation": false,
+  "thinking": false,
+  "pixels": 1003520,
+  "visual_pages": 5,
+  "text_chunks": 5,
+  "budgets": {
+    "direct": 256,
+    "search": 160,
+    "locate": 192,
+    "visual_ground": 320,
+    "text_ground": 512,
+    "solver": 512,
+    "visdom_readers": 512,
+    "visdom_fusion": 1000
+  },
+  "retrieval": "same frozen visual top-five pages as 2B comparisons; VisDoM original-question BM25 top-five reused; B108/B116 BM25 top-five freshly retrieved with each model own SEARCH",
+  "prompts": {
+    "search": "<SEARCH> Rewrite the original question as a precise request for the evidence that must be found. Preserve every entity, scope, condition, comparison, and requested part. Do not answer the question.",
+    "locate": "<LOCATE> Identify the relevant supplied image IDs and the specific table, figure, panel, or text region. Return only visible source locations; do not answer the question.",
+    "ask": "<ASK> Decompose the original question into the minimum atomic reading questions required to collect all supporting facts. Do not include answers.",
+    "ground": "<GROUND> Inspect the supplied document evidence and transcribe only the visible facts needed to answer the question. Preserve exact entity, row, column, panel, date, unit, condition, and comparison bindings. For a derived question, provide source facts without calculating the final answer. Return exactly two lines: evidence: [facts] and reference: [specific visible locator].",
+    "solve": "<SOLVE> Answer the original question using only the supplied verified evidence notes. Perform required comparison, counting, arithmetic, or reasoning. Answer every requested part once and end with `final_answer: [answer]`.",
+    "direct": "Answer the question using only the supplied document-page images. Select the relevant page or pages, ignore distractors, and perform any required comparison, counting, arithmetic, or multi-step reasoning. Answer every requested part once. Return only the concise final answer.",
+    "text": "You are a textual evidence grounder. Inspect only the supplied retrieved chunks and extract the exact facts needed by the evidence request. Preserve names, values, dates, units, conditions, and comparison bindings. Do not produce a final answer and do not perform the terminal calculation. Return exactly two lines:\nevidence: [supported facts, or `not found`]\nreference: [rank, document identifier, and chunk identifier for each supporting fact]",
+    "draft_text": "You are a textual evidence grounder supplying missing information to a visual answer.\nYou receive the original question, a direct visual answer draft, and retrieved document chunks.\nIdentify only explicitly requested answer items that the draft leaves unanswered. Extract\nsource facts for those missing items only, preserving the same entity, field, year, condition,\nunit, and comparison bindings. An already answered item is not missing merely because text\ngives a different value, interpretation, more detail, or additional background. Do not correct,\nreplace, reinterpret, or repeat existing draft answers. Do not answer a different question.\nDo not invent omissions or infer unsupported source facts. If the question requests an\nexplanation and the draft omits it, relevant explanatory source facts may supplement it.\nIf every requested item is already answered, or chunks do not support a missing requested\nitem, return evidence: no additional requested information and reference: none.\nOtherwise return concise evidence for the missing requested items only. Do not produce a\ncomplete replacement answer, long reasoning, or the final calculation. Return exactly:\nevidence: <supported missing facts, or no additional requested information>\nreference: <supporting document and chunk identifiers, or none>",
+    "b108_solve": "You are the final adjudicator for document question answering.\nThe visual route is the primary evidence source. When visual and textual evidence conflict, trust precise visual evidence, especially table cells, chart values, labels, row/column bindings, layout, and spatial relations. Textual evidence is supplementary: use it only when it agrees with visual evidence, supplies a prose fact absent from the visual note, or the visual route clearly declines. Completely ignore text marked `not found`, text lacking the requested facts, and unsupported textual interpretations of charts or tables. The direct draft is untrusted. Answer every requested item, preserve answer cardinality, and perform required arithmetic, counting, comparison, or synthesis. Return exactly one line beginning with `final_answer:` and no other text.",
+    "b116_solve": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, and a grounded evidence note.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+    "supplement_solve": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, a grounded visual evidence note, and optional supplementary textual evidence.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nSupplementary textual evidence has one restricted role: fill an explicitly\nrequested answer item left unanswered by both the draft and the visual evidence. It must\nexplicitly support the same entity, field, and condition. Never use text to replace, remove,\nor reinterpret an item already answered by the visual draft or visual evidence. Greater\ntextual detail does not by itself mean a requested item is missing. Text cannot trigger a\ncorrection to an existing visual answer. Ignore irrelevant text and not-found statements.\nDo not add unsolicited background or explanations from text. If no requested item is missing,\nmake no textual additions and follow the original visual-only editing rules.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+    "visdom_answer_instruction": "Answer the question accurately and completely using the provided evidence. Be concise and directly provide every requested item."
+  },
+  "prompt_sha256": {
+    "search": "80875d1b33d64f184444beb70b65b64c583d7e06463300374f631357e378cffe",
+    "locate": "e0dc4802ef32285efaf3738d460f9c285fd4515a51b8af1d27c94fb011f665c3",
+    "ask": "485a7ec950a1b68f8f4e618b709b83c195defc7421d77e9bcfaab74a1f5c14a3",
+    "ground": "94da14a3a6d39331197d90486cba393b22da03432a21f5b2f3098a0551a9050b",
+    "solve": "2d53d2e6cbdc32bc71bf76d00ba54132a6c82ac5b6d93234d693fd6c52a00c6c",
+    "direct": "7e060211ee39a687816890a59aabb7b4013f4d05f04f86edaeea3c2c30dd174d",
+    "text": "6e62514bdb3f82374866f01ede56ee555f1fd3b98c765ae31cb630c0de66066f",
+    "draft_text": "d5e4a2d347ee47ffaa51b809541b042e24af25e9b7502c3ada2442e5c64f2a86",
+    "b108_solve": "6a114aed4df1ece4f15c8fe143450ffeb387ca097808926aa82f82151ae92a03",
+    "b116_solve": "9506df61d0037cc9eea9914d8ab6bfb80447d9b2c2380ac50768188e4a18291c",
+    "supplement_solve": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda",
+    "visdom_answer_instruction": "2722dd1b5f53843b670b23695e4cdf876ebf8417006d9ab4521c51d9d532c9dd"
+  },
+  "score_validation": "Empty candidates are deterministic failures; original raw judgments remain unchanged. Shared load() applies the guard before summary metrics."
+}

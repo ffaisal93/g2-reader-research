@@ -1,0 +1,146 @@
+{
+  "diagnostic_only": true,
+  "frozen_policy_changed": false,
+  "fresh_test_used": false,
+  "hypothesis": "Missing textual support is not evidence that a visually read answer is incorrect. Compare zero observed primary-quality errors with mandatory textual source support using the same existing scores.",
+  "models": {
+    "q3": {
+      "base": {
+        "roots": {
+          "text": {
+            "source_supported": 0,
+            "quality_only": 0
+          },
+          "visual": {
+            "source_supported": 0,
+            "quality_only": 0
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 0,
+          "quality_only": 0
+        }
+      },
+      "trained": {
+        "roots": {
+          "text": {
+            "source_supported": 1,
+            "quality_only": 1
+          },
+          "visual": {
+            "source_supported": 4,
+            "quality_only": 5
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 4,
+          "quality_only": 5
+        }
+      },
+      "encoder": {
+        "roots": {
+          "text": {
+            "source_supported": 0,
+            "quality_only": 0
+          },
+          "visual": {
+            "source_supported": 0,
+            "quality_only": 0
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 0,
+          "quality_only": 0
+        }
+      }
+    },
+    "q35": {
+      "base": {
+        "roots": {
+          "direct": {
+            "source_supported": 1,
+            "quality_only": 1
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 1,
+          "quality_only": 1
+        }
+      },
+      "trained": {
+        "roots": {
+          "direct": {
+            "source_supported": 0,
+            "quality_only": 0
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 0,
+          "quality_only": 0
+        }
+      },
+      "encoder": {
+        "roots": {
+          "direct": {
+            "source_supported": 0,
+            "quality_only": 0
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 0,
+          "quality_only": 0
+        }
+      }
+    },
+    "gemma4_e4b": {
+      "base": {
+        "roots": {
+          "text": {
+            "source_supported": 0,
+            "quality_only": 0
+          },
+          "visual": {
+            "source_supported": 1,
+            "quality_only": 1
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 1,
+          "quality_only": 1
+        }
+      },
+      "trained": {
+        "roots": {
+          "text": {
+            "source_supported": 1,
+            "quality_only": 1
+          },
+          "visual": {
+            "source_supported": 2,
+            "quality_only": 2
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 2,
+          "quality_only": 2
+        }
+      },
+      "encoder": {
+        "roots": {
+          "text": {
+            "source_supported": 0,
+            "quality_only": 0
+          },
+          "visual": {
+            "source_supported": 1,
+            "quality_only": 1
+          }
+        },
+        "unique_question_exits": {
+          "source_supported": 1,
+          "quality_only": 1
+        }
+      }
+    }
+  }
+}

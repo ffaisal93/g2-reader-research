@@ -1,0 +1,17 @@
+{
+  "time": 1793437364.9964116,
+  "motivation": "On fusion graphs the visual reader can finish last, so a fixed visual gate still acts late. Check each existing answer-producing root when it completes; skip remaining work only for a source-supported answer. Otherwise retain the unchanged full solver.",
+  "new_answer_generative_stages_added_at_deployment": 0,
+  "max_classification_forwards": {
+    "fusion": 2,
+    "direct_planning": 1
+  },
+  "new_training_questions_added": 0,
+  "additional_training_candidates": "Existing reference text-reader answers from the same512FIT and128calibration questions for fusion profiles; same pooled data for every policy family.",
+  "calibration_QA_outputs_at_amendment": 0,
+  "new_test_QA_outputs_at_amendment": 0,
+  "teacher_labels_at_amendment": 0,
+  "visual_prefix_collection_preserved": true,
+  "decision_thresholds": "Same zero observed unsafe KEEP rule, calibrated independently for each existing answer-producing root. Disabled roots incur no classifier call.",
+  "not_a_demonstrated_fix_yet": true
+}

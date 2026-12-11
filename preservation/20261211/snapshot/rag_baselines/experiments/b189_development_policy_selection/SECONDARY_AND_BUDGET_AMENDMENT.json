@@ -1,0 +1,10 @@
+{
+  "registered_unix": 1793475788.6524723,
+  "secondary_code_sha256": "4f3ee743af0199c35689996e996b3a221f042837acb3de52030e04acb511786c",
+  "primary_minimum_cost_choice_unchanged": true,
+  "secondary_quality_first_frontier_is_explicitly_additional": true,
+  "rule_fixed_before_confirmation_quality_inspection": true,
+  "reason": "Keep both a fastest quality-preserving option and a higher-quality option with a fixed minimum5% saving; report both rather than selecting one after test outcomes.",
+  "budget_correction": "Q3 inherited fusion1000 replaced by512 in B190 matched rerun; all128 CAL fusion outputs already <=512; head and threshold unchanged.",
+  "no_confirmation_quality_results_inspected": true
+}

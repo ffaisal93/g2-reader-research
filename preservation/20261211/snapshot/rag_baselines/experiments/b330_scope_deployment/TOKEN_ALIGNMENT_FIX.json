@@ -1,0 +1,15 @@
+{
+  "cause": "Gemma template system content-parts branch appends one space; vLLM normalizes system string to list. Native HF renders string branch without that space.",
+  "observed_token_id": 236743,
+  "token": "SentencePiece whitespace",
+  "duplicate_bos_hypothesis_rejected": true,
+  "template_source": "/lustre/orion/lrn088/scratch/faisalf/models/google-gemma-4-E4B-it/chat_template.jinja",
+  "change": "Remove only the added system-list trailing space in a separate serving template; original model files unchanged.",
+  "validation": "Requires exact actual generation prompt IDs on all20 role/question fixtures.",
+  "verified_actual_engine_requests": {
+    "job": "5833270",
+    "accepted": true,
+    "role_question_cases": 20,
+    "generation_engine_ids_used": true
+  }
+}

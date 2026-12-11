@@ -1,0 +1,110 @@
+{
+  "objective": "Finish all five updated C&R and six-route adaptive runs through judging/audit; retain original Adaptive if candidate does worse.",
+  "controller": {
+    "pid": 2304243,
+    "host": "login10",
+    "unix": 1796434099.9231248
+  },
+  "new_checker_models": [
+    "gemma4_e4b",
+    "q35_4b",
+    "q3vl_32b"
+  ],
+  "reused_checker_models": [
+    "q3",
+    "q35"
+  ],
+  "actions": [
+    "keep",
+    "visual_draft",
+    "textual_draft",
+    "fusion",
+    "dr_v",
+    "dr_vt"
+  ],
+  "current_q3_q35_policy_fits": "Both no eligible CAL tree: candidate is constant keep updated C&R, legacy remains unpromoted comparator.",
+  "stages": "12 source-teacher shards complete; 3 train jobs running; q3/q35 real GPU smoke passed and full collection launching.",
+  "module": "systems.b349_updated_refine_suite.workflow",
+  "report": "systems.b349_updated_refine_suite.report",
+  "watch_session": 63021,
+  "cpu_tests_passed": 7,
+  "gpu_tests": "technical/{model}.json checks actual source scores and41 features against stored FIT data before full launch.",
+  "global_cap": "25 GPU jobs including pending and completing, plus25 separate CPU jobs; shared experiments/FRONTIER_SUBMISSION.lock.",
+  "preserve_other_work": "Other user jobs consensus-role-projection-* were present; never cancel unrelated jobs.",
+  "no_paper_changes": true,
+  "source_and_policy_fitting_only_public_fit234_cal134": true,
+  "complete_benchmark_rows_per_model": 2271,
+  "next": "Monitor train/feature/postfit/smoke/full/timing/grade; fix actual errors without editing live shell scripts in place. All phase modules now implemented and gated.",
+  "unix": 1796424851.437648,
+  "blocker": "32B train6084347_24 GPU OOM update18; checkpoint16 retained. Pending retry6084429_24 held during fix, now released.",
+  "memory_fix": "activation_offload.py: pinned-CPU saved-activation hooks retaining parameters on GPU; train.py applies only32B. Mandatory GPU logit+gradient parity on safe FIT context and previously failing batch test before continuation; files training/q3vl_32b/MEMORY_PARITY_rank.json.",
+  "unit_tests_passed": 9,
+  "updated_unix": 1796434498.5810575,
+  "small_model_generation_complete": [
+    "q3",
+    "q35",
+    "q35_4b",
+    "gemma4_e4b"
+  ],
+  "small_model_question_count": 2271,
+  "training_memory_resolution": "Complete: four-GPU native replicas, final eight data-parallel copies across four nodes, global batch8, 116 steps/four epochs. Frozen-generator control passed. No activation offload or truncation used.",
+  "early_grading_wave2": {
+    "job": "6084790",
+    "unix": 1796428222.500191,
+    "purpose": "Two early half-question grading shards; final eight shards and final audit remain required."
+  },
+  "final_comparison": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b349_updated_refine_suite/COMPARISON.md",
+  "final_csv": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b349_updated_refine_suite/COMPARISON.csv",
+  "next_work": "Wait for regular grading6085409_208..215 and shared post pool6085414_903. Post pool has8 timing nodes with identical16worker timing assignment and2 local-judge nodes; existing normal timing200 is also valid and shared question locks prevent duplication. All2271 QA outputs/model complete. Need64 timing outputs/model,8grade COMPLETE markers, full final audit/report and no leftover experiment jobs. Preserve legacyGemma Adaptive64.63 because updatedC is59.40.",
+  "source_training_32b": {
+    "epochs": 4,
+    "steps": 116,
+    "contexts": 229,
+    "base_root_byte_exact_after_training": true,
+    "source_teacher_not_online": true
+  },
+  "small_model_structural_audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b349_updated_refine_suite/STRUCTURAL_AUDIT_SMALL_MODELS.json",
+  "resource_limits": "At most25 GPU nodes including pending/completing multi-node jobs; CPU job cap25 separately.",
+  "node_pool": {
+    "job": "6085180",
+    "cancelled_pending": [
+      "6084956_175",
+      "6084956_174",
+      "6084956_173",
+      "6084956_172",
+      "6084956_171",
+      "6084956_170",
+      "6084956_169",
+      "6084956_168",
+      "6084956_167",
+      "6084956_166"
+    ],
+    "nodes": 10,
+    "workers_per_node": 2,
+    "global_batching_unchanged": true,
+    "old_extended_job": "6084961_176",
+    "status": "running_10_node_pool_with_cooperative_question_claims",
+    "unix": 1796432288.0482829,
+    "completed_32b_answers_before_replacing_one_node_job": 36,
+    "updated_unix": 1796432324.929941,
+    "started_confirmed_unix": 1796432476.9197881,
+    "cross_node_locks_verified": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b349_updated_refine_suite/CROSS_NODE_LOCK_TEST.json"
+  },
+  "updated_note": "All25 GPU nodes active:10-node shared pool plus15 individual workers. Remaining-job priority now schedules matched64 timing before extra full shards when a slot frees. Cross-node question flock verified; warmed full workers claim supplemental unanswered questions. No algorithm/prompts/budget changes.",
+  "all_five_models_have_2271_primary_outputs": true,
+  "post_pool": {
+    "enabled": true,
+    "status": "submitted",
+    "job": "6085414",
+    "attempts": [
+      {
+        "job": "6085414",
+        "unix": 1796434421.5914106
+      }
+    ],
+    "nodes": 10,
+    "timing_nodes": 8,
+    "judge_nodes": 2,
+    "unix": 1796434421.5914128
+  }
+}

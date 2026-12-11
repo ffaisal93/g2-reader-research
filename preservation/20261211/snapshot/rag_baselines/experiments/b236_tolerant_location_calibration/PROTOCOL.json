@@ -1,0 +1,11 @@
+{
+  "created_unix": 1793495404.313272,
+  "change": "Expand parser-only image-ID normalization to CAL128, retaining identity LOCATE raw outputs and original GROUND/SOLVE prompts/caps. No extra SEARCH call.",
+  "pilot": "FIT32 parser-only gained one strict and one factual case on Q3; Q35 matched the identity-LOCATE control in all three metrics.",
+  "cases_each": 128,
+  "calibration_only": true,
+  "confirmation_used": false,
+  "online_teacher": false,
+  "ground_solve_regenerated_only_for_changed_image_sets": true,
+  "historical_results_unchanged": true
+}

@@ -1,0 +1,26 @@
+{
+  "hypothesis": "Actual image-reader decoder states and token uncertainty reveal when continuing visual/planning work will improve the draft.",
+  "why_distinct": "Earlier B159 full features were a separate textual source-entailment forward; B178 uses final-solver prefill. These are the real visual/direct generation states.",
+  "reader_unchanged": true,
+  "raw_prefix_parity_required_before_label_reuse": true,
+  "old_existing_exact_primary_and_full_counterfactual_labels": true,
+  "metadata": "Same eleven observable generation/retrieval fields as B159; no source IDs encoded, no gold document IDs.",
+  "uncertainty_features": 25,
+  "hidden": "last prompt, last decoder, mean decoder final-norm states captured in same pass",
+  "new_teacher_calls": 0,
+  "online_teacher": false,
+  "confirmation_used": false,
+  "success_demonstrated": false,
+  "collection": "512 FIT and128 calibration per backbone; atomic work stealing; up to18 one-node x8GPU jobs inside total20 user-job limit.",
+  "head_selection": "Existing regularized FIT-source-group CV learner grid; calibration thresholds only. No new independent-test questions accessed.",
+  "optional_critic_arm": "Before any state collection: one cached, image-aware post-draft policy query; store A/B score and final norm state. No image re-encoding. Compare through FIT CV against no-extra-forward raw decoder features.",
+  "feature_arms": [
+    "metadata",
+    "uncertainty",
+    "state",
+    "policy_uncertainty",
+    "policy_state",
+    "joint"
+  ],
+  "state_records_before_extension": 0
+}

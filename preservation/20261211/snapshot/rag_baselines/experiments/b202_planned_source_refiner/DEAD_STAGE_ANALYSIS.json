@@ -1,0 +1,36 @@
+{
+  "time_unix": 1793486321.9897547,
+  "finding": "In all_pages_ground, SEARCH has no downstream consumer after LOCATE is removed.",
+  "same_generation_inputs_without_search": true,
+  "no_new_question_or_source_inputs": true,
+  "role_dependencies": {
+    "legacy_refine": [
+      "joint_draft",
+      "SEARCH",
+      "LOCATE",
+      "GROUND_selected",
+      "SOLVE"
+    ],
+    "planned_source_editor": [
+      "joint_draft",
+      "SEARCH",
+      "source_editor"
+    ],
+    "planned_all_pages_ground": [
+      "joint_draft",
+      "SEARCH",
+      "GROUND_all5_with_search",
+      "SOLVE"
+    ],
+    "all_pages_ground": [
+      "joint_draft",
+      "GROUND_all5_original_question",
+      "SOLVE"
+    ]
+  },
+  "execution": "For all_pages_ground, run joint draft and GROUND in parallel, then unchanged preserving SOLVE.",
+  "inference_calls": 3,
+  "previous_conservative_four_call_accounting_charged_an_unused_search": true,
+  "quality_annotations_reusable_only_for_exact_question_and_answer": true,
+  "note": "Dead-stage elimination is a new structural hypothesis. Actual parallel end-to-end timing and output parity must be measured; no cost-quality win claimed yet."
+}

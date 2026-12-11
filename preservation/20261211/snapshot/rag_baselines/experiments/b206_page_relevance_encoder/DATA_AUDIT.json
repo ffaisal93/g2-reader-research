@@ -1,0 +1,40 @@
+{
+  "created_unix": 1793487060.114694,
+  "splits": {
+    "fit::q3": {
+      "questions": 512,
+      "page_class_counts": [
+        235,
+        2325
+      ]
+    },
+    "fit::q35": {
+      "questions": 512,
+      "page_class_counts": [
+        1560,
+        1000
+      ]
+    },
+    "fit_sha256": "e2bb13f50aafa22f4f2220f65a36255e4bbd1437a39ba07ab8f030fcf6c0ec07",
+    "calibration::q3": {
+      "questions": 128,
+      "page_class_counts": [
+        24,
+        616
+      ]
+    },
+    "calibration::q35": {
+      "questions": 128,
+      "page_class_counts": [
+        334,
+        306
+      ]
+    },
+    "calibration_sha256": "3dba105f6d7027cc7bdc1060733af2e1ad0546077a9c671e9fda9b4a89ca8422"
+  },
+  "teacher": "Frozen public reader SEARCH+LOCATE selected pages",
+  "gold_reference_loaded": false,
+  "confirmation_loaded": false,
+  "raw_document_identifiers_in_model_input": false,
+  "page_text_is_existing_offline_extraction": true
+}

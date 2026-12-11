@@ -1,0 +1,297 @@
+{
+  "families": {
+    "q3": {
+      "selected": {
+        "kind": "evidence",
+        "learner": "boost",
+        "alpha": null,
+        "mse": 0.17866192889080734,
+        "fit_policy": {
+          "threshold": 0.0246918213824332,
+          "sum_three": 838,
+          "refined_count": 222
+        }
+      },
+      "trials": [
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 1.0,
+          "mse": 0.19014727339672557,
+          "fit_policy": {
+            "threshold": 0.07091307101287414,
+            "sum_three": 808,
+            "refined_count": 121
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 10.0,
+          "mse": 0.18831035042974606,
+          "fit_policy": {
+            "threshold": 0.05415029574468137,
+            "sum_three": 809,
+            "refined_count": 144
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 100.0,
+          "mse": 0.18423247256676467,
+          "fit_policy": {
+            "threshold": 0.043918114713136176,
+            "sum_three": 811,
+            "refined_count": 164
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "boost",
+          "alpha": null,
+          "mse": 0.17941819184617286,
+          "fit_policy": {
+            "threshold": -0.04161469578163933,
+            "sum_three": 824,
+            "refined_count": 437
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 1.0,
+          "mse": 0.2226911192985368,
+          "fit_policy": {
+            "threshold": 0.058680149254335984,
+            "sum_three": 819,
+            "refined_count": 217
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 10.0,
+          "mse": 0.20686718663658957,
+          "fit_policy": {
+            "threshold": 0.04361182214810616,
+            "sum_three": 815,
+            "refined_count": 229
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 100.0,
+          "mse": 0.19143613038404494,
+          "fit_policy": {
+            "threshold": -0.037468046752269495,
+            "sum_three": 811,
+            "refined_count": 377
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "boost",
+          "alpha": null,
+          "mse": 0.17866192889080734,
+          "fit_policy": {
+            "threshold": 0.0246918213824332,
+            "sum_three": 838,
+            "refined_count": 222
+          }
+        }
+      ],
+      "selection": {
+        "threshold": 1e+30,
+        "sum_three": 77,
+        "refined_count": 0
+      },
+      "development_check": {
+        "check_cases": 64,
+        "check_refined_count": 0,
+        "check_percent": [
+          18.75,
+          26.5625,
+          42.1875
+        ],
+        "check_joint_percent": [
+          18.75,
+          26.5625,
+          42.1875
+        ],
+        "check_full_percent": [
+          12.5,
+          15.625,
+          39.0625
+        ],
+        "repairs_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "promising": false,
+        "calibration_percent": [
+          23.4375,
+          38.28125,
+          42.1875
+        ],
+        "mean_checker_gpu_seconds": 0.5240321958661078
+      }
+    },
+    "q35": {
+      "selected": {
+        "kind": "evidence",
+        "learner": "ridge",
+        "alpha": 100.0,
+        "mse": 0.13027227463062868,
+        "fit_policy": {
+          "threshold": -0.04264154698156484,
+          "sum_three": 872,
+          "refined_count": 400
+        }
+      },
+      "trials": [
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 1.0,
+          "mse": 0.1325872964453351,
+          "fit_policy": {
+            "threshold": -0.06917030820939513,
+            "sum_three": 863,
+            "refined_count": 445
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 10.0,
+          "mse": 0.1312176289822182,
+          "fit_policy": {
+            "threshold": -0.09464609424506425,
+            "sum_three": 865,
+            "refined_count": 474
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "ridge",
+          "alpha": 100.0,
+          "mse": 0.12738110482154255,
+          "fit_policy": {
+            "threshold": -0.03364420490113519,
+            "sum_three": 868,
+            "refined_count": 414
+          }
+        },
+        {
+          "kind": "cheap",
+          "learner": "boost",
+          "alpha": null,
+          "mse": 0.12485895615997089,
+          "fit_policy": {
+            "threshold": -0.05389219955913568,
+            "sum_three": 866,
+            "refined_count": 463
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 1.0,
+          "mse": 0.14897726007558335,
+          "fit_policy": {
+            "threshold": -0.1145693414996006,
+            "sum_three": 869,
+            "refined_count": 449
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 10.0,
+          "mse": 0.14116635658673352,
+          "fit_policy": {
+            "threshold": -0.13997450466568395,
+            "sum_three": 868,
+            "refined_count": 475
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "ridge",
+          "alpha": 100.0,
+          "mse": 0.13027227463062868,
+          "fit_policy": {
+            "threshold": -0.04264154698156484,
+            "sum_three": 872,
+            "refined_count": 400
+          }
+        },
+        {
+          "kind": "evidence",
+          "learner": "boost",
+          "alpha": null,
+          "mse": 0.12571394277875164,
+          "fit_policy": {
+            "threshold": -0.040011670135887405,
+            "sum_three": 870,
+            "refined_count": 462
+          }
+        }
+      ],
+      "selection": {
+        "threshold": 0.1343586306129257,
+        "sum_three": 87,
+        "refined_count": 5
+      },
+      "development_check": {
+        "check_cases": 64,
+        "check_refined_count": 6,
+        "check_percent": [
+          26.5625,
+          37.5,
+          40.625
+        ],
+        "check_joint_percent": [
+          26.5625,
+          37.5,
+          40.625
+        ],
+        "check_full_percent": [
+          25.0,
+          34.375,
+          43.75
+        ],
+        "repairs_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "harms_vs_joint": [
+          0,
+          0,
+          0
+        ],
+        "promising": false,
+        "calibration_percent": [
+          31.25,
+          44.53125,
+          44.53125
+        ],
+        "mean_checker_gpu_seconds": 0.5998825127482414
+      }
+    }
+  },
+  "common_method_promising": false,
+  "development_only": true,
+  "no_early_exit_claim": true,
+  "no_actual_serving_claim": true,
+  "all_refinement_cost_already_paid": true
+}

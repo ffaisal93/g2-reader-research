@@ -1,0 +1,35 @@
+{
+  "training": [
+    "5816201",
+    "5816329",
+    "5816395",
+    "5816435",
+    "5816478",
+    "5816534",
+    "5816653"
+  ],
+  "evaluation": [
+    "5816419",
+    "5816712",
+    "5816729"
+  ],
+  "summary": {
+    "q3": {
+      "trained": true,
+      "features": 432,
+      "expected": 432
+    },
+    "q35": {
+      "trained": true,
+      "features": 432,
+      "expected": 432
+    },
+    "gemma4_e4b": {
+      "trained": true,
+      "features": 432,
+      "expected": 432
+    }
+  },
+  "phase": "fixed_fit_and_feature_collection_complete",
+  "evaluation_node_shards_per_model": 4
+}

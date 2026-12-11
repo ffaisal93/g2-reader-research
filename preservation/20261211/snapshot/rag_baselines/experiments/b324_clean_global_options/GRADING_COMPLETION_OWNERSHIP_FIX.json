@@ -1,0 +1,7 @@
+{
+  "unix": 1793575043.8814173,
+  "old_sha256": "e9b9453fa8389cd067151b337b765749a97b405d107ee2badbab0f78baab19b2",
+  "new_sha256": "8046435edc1e00cde11e4a898ad6c7de63cd5ea4135705fbece0d00122b90be4",
+  "reason": "Completion polling must use the same configured two question-hash owners as actual grading, rather than a stale modulus16. Prevents premature worker exit and redundant launches.",
+  "prompts_rubric_candidates_and_labels_unchanged": true
+}

@@ -1,0 +1,263 @@
+{
+  "status": "PASS",
+  "suite": "complete1514",
+  "judge": "Qwen3.5-27B",
+  "systems": {
+    "Prompt-only B82 Qwen3": {
+      "questions": 1514,
+      "exact_match_count": 274,
+      "exact_match_rate": 0.1809775429326288,
+      "word_f1": 0.36976862152417256,
+      "strict_count": 628,
+      "strict_rate": 0.4147952443857332,
+      "factual_count": 758,
+      "factual_rate": 0.5006605019815059,
+      "complete_count": 933,
+      "complete_rate": 0.6162483487450462,
+      "by_dataset": {
+        "paper_tab": {
+          "questions": 377,
+          "exact_match_count": 36,
+          "exact_match_rate": 0.09549071618037135,
+          "word_f1": 0.29607351638231205,
+          "strict_count": 100,
+          "strict_rate": 0.26525198938992045,
+          "factual_count": 150,
+          "factual_rate": 0.3978779840848806,
+          "complete_count": 153,
+          "complete_rate": 0.40583554376657827
+        },
+        "slidevqa": {
+          "questions": 551,
+          "exact_match_count": 194,
+          "exact_match_rate": 0.35208711433756806,
+          "word_f1": 0.4566785443073408,
+          "strict_count": 285,
+          "strict_rate": 0.5172413793103449,
+          "factual_count": 309,
+          "factual_rate": 0.5607985480943739,
+          "complete_count": 397,
+          "complete_rate": 0.720508166969147
+        },
+        "spiqa": {
+          "questions": 586,
+          "exact_match_count": 44,
+          "exact_match_rate": 0.07508532423208192,
+          "word_f1": 0.33546092047460985,
+          "strict_count": 243,
+          "strict_rate": 0.41467576791808874,
+          "factual_count": 299,
+          "factual_rate": 0.5102389078498294,
+          "complete_count": 383,
+          "complete_rate": 0.6535836177474402
+        }
+      }
+    },
+    "Trained B82 Qwen3": {
+      "questions": 1514,
+      "exact_match_count": 281,
+      "exact_match_rate": 0.1856010568031704,
+      "word_f1": 0.40582426512468595,
+      "strict_count": 617,
+      "strict_rate": 0.40752972258916775,
+      "factual_count": 764,
+      "factual_rate": 0.5046235138705416,
+      "complete_count": 1011,
+      "complete_rate": 0.6677675033025099,
+      "by_dataset": {
+        "paper_tab": {
+          "questions": 377,
+          "exact_match_count": 21,
+          "exact_match_rate": 0.05570291777188329,
+          "word_f1": 0.31005069023937065,
+          "strict_count": 98,
+          "strict_rate": 0.259946949602122,
+          "factual_count": 157,
+          "factual_rate": 0.41644562334217505,
+          "complete_count": 186,
+          "complete_rate": 0.493368700265252
+        },
+        "slidevqa": {
+          "questions": 551,
+          "exact_match_count": 208,
+          "exact_match_rate": 0.37749546279491836,
+          "word_f1": 0.46544164101031815,
+          "strict_count": 270,
+          "strict_rate": 0.4900181488203267,
+          "factual_count": 310,
+          "factual_rate": 0.5626134301270418,
+          "complete_count": 411,
+          "complete_rate": 0.7459165154264973
+        },
+        "spiqa": {
+          "questions": 586,
+          "exact_match_count": 52,
+          "exact_match_rate": 0.08873720136518772,
+          "word_f1": 0.41138307676083097,
+          "strict_count": 249,
+          "strict_rate": 0.4249146757679181,
+          "factual_count": 297,
+          "factual_rate": 0.5068259385665529,
+          "complete_count": 414,
+          "complete_rate": 0.7064846416382252
+        }
+      }
+    },
+    "Prompt-only B82 Qwen3.5": {
+      "questions": 1514,
+      "exact_match_count": 321,
+      "exact_match_rate": 0.2120211360634082,
+      "word_f1": 0.3620243420206665,
+      "strict_count": 635,
+      "strict_rate": 0.4194187582562748,
+      "factual_count": 813,
+      "factual_rate": 0.5369881109643329,
+      "complete_count": 776,
+      "complete_rate": 0.512549537648613,
+      "by_dataset": {
+        "paper_tab": {
+          "questions": 377,
+          "exact_match_count": 43,
+          "exact_match_rate": 0.11405835543766578,
+          "word_f1": 0.31880037133548617,
+          "strict_count": 95,
+          "strict_rate": 0.2519893899204244,
+          "factual_count": 152,
+          "factual_rate": 0.40318302387267907,
+          "complete_count": 134,
+          "complete_rate": 0.35543766578249336
+        },
+        "slidevqa": {
+          "questions": 551,
+          "exact_match_count": 221,
+          "exact_match_rate": 0.4010889292196007,
+          "word_f1": 0.496129245298032,
+          "strict_count": 312,
+          "strict_rate": 0.5662431941923775,
+          "factual_count": 344,
+          "factual_rate": 0.6243194192377496,
+          "complete_count": 364,
+          "complete_rate": 0.6606170598911071
+        },
+        "spiqa": {
+          "questions": 586,
+          "exact_match_count": 57,
+          "exact_match_rate": 0.09726962457337884,
+          "word_f1": 0.2637370301477732,
+          "strict_count": 228,
+          "strict_rate": 0.3890784982935154,
+          "factual_count": 317,
+          "factual_rate": 0.5409556313993175,
+          "complete_count": 278,
+          "complete_rate": 0.47440273037542663
+        }
+      }
+    },
+    "Trained B82 Qwen3.5": {
+      "questions": 1514,
+      "exact_match_count": 322,
+      "exact_match_rate": 0.21268163804491413,
+      "word_f1": 0.44430252685610316,
+      "strict_count": 766,
+      "strict_rate": 0.5059445178335535,
+      "factual_count": 891,
+      "factual_rate": 0.5885072655217966,
+      "complete_count": 1096,
+      "complete_rate": 0.7239101717305152,
+      "by_dataset": {
+        "paper_tab": {
+          "questions": 377,
+          "exact_match_count": 31,
+          "exact_match_rate": 0.08222811671087533,
+          "word_f1": 0.37726465353254457,
+          "strict_count": 133,
+          "strict_rate": 0.35278514588859416,
+          "factual_count": 195,
+          "factual_rate": 0.5172413793103449,
+          "complete_count": 205,
+          "complete_rate": 0.5437665782493368
+        },
+        "slidevqa": {
+          "questions": 551,
+          "exact_match_count": 230,
+          "exact_match_rate": 0.41742286751361163,
+          "word_f1": 0.527982523842592,
+          "strict_count": 322,
+          "strict_rate": 0.5843920145190563,
+          "factual_count": 359,
+          "factual_rate": 0.6515426497277677,
+          "complete_count": 428,
+          "complete_rate": 0.7767695099818511
+        },
+        "spiqa": {
+          "questions": 586,
+          "exact_match_count": 61,
+          "exact_match_rate": 0.10409556313993173,
+          "word_f1": 0.4087489430735541,
+          "strict_count": 311,
+          "strict_rate": 0.5307167235494881,
+          "factual_count": 337,
+          "factual_rate": 0.5750853242320819,
+          "complete_count": 463,
+          "complete_rate": 0.7901023890784983
+        }
+      }
+    }
+  },
+  "paired": {
+    "Qwen3 prompt minus trained": {
+      "strict": {
+        "prompt_only_gains": 195,
+        "prompt_only_losses": 184,
+        "net": 11,
+        "difference_points": 0.726552179656539,
+        "mcnemar_exact_two_sided_p": 0.6075443237712003
+      },
+      "factual": {
+        "prompt_only_gains": 220,
+        "prompt_only_losses": 226,
+        "net": -6,
+        "difference_points": -0.3963011889035667,
+        "mcnemar_exact_two_sided_p": 0.8128779267457623
+      },
+      "complete": {
+        "prompt_only_gains": 180,
+        "prompt_only_losses": 258,
+        "net": -78,
+        "difference_points": -5.1519154557463676,
+        "mcnemar_exact_two_sided_p": 0.00022595523348420006
+      }
+    },
+    "Qwen3.5 prompt minus trained": {
+      "strict": {
+        "prompt_only_gains": 141,
+        "prompt_only_losses": 272,
+        "net": -131,
+        "difference_points": -8.652575957727873,
+        "mcnemar_exact_two_sided_p": 1.1159301826443593e-10
+      },
+      "factual": {
+        "prompt_only_gains": 178,
+        "prompt_only_losses": 256,
+        "net": -78,
+        "difference_points": -5.1519154557463676,
+        "mcnemar_exact_two_sided_p": 0.00021121778245718797
+      },
+      "complete": {
+        "prompt_only_gains": 85,
+        "prompt_only_losses": 405,
+        "net": -320,
+        "difference_points": -21.136063408190225,
+        "mcnemar_exact_two_sided_p": 5.639514129975807e-51
+      }
+    }
+  },
+  "integrity": {
+    "systems": 4,
+    "predictions_each": 1514,
+    "judgments_each": 1514,
+    "missing_ids": 0,
+    "extra_ids": 0
+  },
+  "home_storage_used": false
+}

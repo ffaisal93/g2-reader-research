@@ -1,0 +1,22 @@
+{
+  "phase": "FIT8 engineering and numeric-binding preflight, no QA performance claim",
+  "model": "lytang/MiniCheck-DeBERTa-v3-Large",
+  "frozen": true,
+  "fit_only": true,
+  "no_future_answers_or_grades_in_features": true,
+  "source": "https://huggingface.co/lytang/MiniCheck-DeBERTa-v3-Large",
+  "paper": "https://aclanthology.org/2024.emnlp-main.499/",
+  "hypothesis": "Pretrained sentence-grounding supervision may improve a small continuation-value head more efficiently than learning evidence verification from512 route labels.",
+  "feature_inputs": [
+    "actual current draft",
+    "same actual retrieved text"
+  ],
+  "unmeasured_limits": [
+    "unsupported does not mean false",
+    "support does not establish completeness",
+    "OCR/table bindings can be wrong",
+    "cross-domain training exposure is not audited"
+  ],
+  "full_generation_oracle_not_used": true,
+  "implementation_sha256": "ad1427610bb57502e7707f54ab3a5fb507d909da372924b8354d4b80126869ce"
+}

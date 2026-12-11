@@ -1,0 +1,101 @@
+{
+  "unix": 1793524245.2677383,
+  "mock_control_flow_not_gpu_parity_or_timing": true,
+  "cases": [
+    {
+      "name": "joint_exit",
+      "passed": true,
+      "route": 0,
+      "actual_model_stages": [
+        "joint",
+        "critic_0",
+        "search"
+      ],
+      "critic_proposals": [
+        "J"
+      ],
+      "charged_gpu_seconds": 2.1
+    },
+    {
+      "name": "text_exit",
+      "passed": true,
+      "route": 1,
+      "actual_model_stages": [
+        "critic_0",
+        "joint",
+        "text",
+        "search",
+        "critic_1"
+      ],
+      "critic_proposals": [
+        "J",
+        "T"
+      ],
+      "charged_gpu_seconds": 3.2
+    },
+    {
+      "name": "actual_refined_wins",
+      "passed": true,
+      "route": 2,
+      "actual_model_stages": [
+        "critic_0",
+        "ground",
+        "joint",
+        "solve",
+        "critic_2",
+        "text",
+        "locate",
+        "search",
+        "critic_1"
+      ],
+      "critic_proposals": [
+        "J",
+        "T",
+        "R"
+      ],
+      "charged_gpu_seconds": 6.3
+    },
+    {
+      "name": "retain_joint_after_refinement",
+      "passed": true,
+      "route": 0,
+      "actual_model_stages": [
+        "critic_0",
+        "ground",
+        "joint",
+        "solve",
+        "critic_2",
+        "text",
+        "locate",
+        "search",
+        "critic_1"
+      ],
+      "critic_proposals": [
+        "J",
+        "T",
+        "R"
+      ],
+      "charged_gpu_seconds": 6.3
+    },
+    {
+      "name": "duplicate_refined_is_not_new_query",
+      "passed": true,
+      "route": 0,
+      "actual_model_stages": [
+        "critic_0",
+        "ground",
+        "joint",
+        "solve",
+        "text",
+        "locate",
+        "search",
+        "critic_1"
+      ],
+      "critic_proposals": [
+        "J",
+        "T"
+      ],
+      "charged_gpu_seconds": 6.2
+    }
+  ]
+}

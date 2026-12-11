@@ -1,0 +1,15 @@
+{
+  "unix": 1793537552.3493369,
+  "cohort": "All48 prospective B318 members, all three checkpoints.",
+  "change": "Fixed dependency optimization only; frozen learned source-verification policy is unchanged. Candidate QA text and route/source-score parity required on every request.",
+  "modes": [
+    "fully_parallel_always_planning",
+    "original_eager_adaptive",
+    "lazy_SEARCH_same_adaptive"
+  ],
+  "counterbalanced_six_orders": true,
+  "no_new_labels_fitting_or_threshold_selection": true,
+  "not_an_independent_new_quality_evaluation": true,
+  "scope": "Same source-supplied protocol as B318. Source17-components and four-host uncertainty disclosed. All attempted normal-service work charged.",
+  "policy_implemented_before_B318_quality_results": true
+}

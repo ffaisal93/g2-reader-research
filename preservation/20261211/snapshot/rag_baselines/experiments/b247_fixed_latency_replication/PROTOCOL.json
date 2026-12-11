@@ -1,0 +1,17 @@
+{
+  "created_unix": 1793499856.62023,
+  "family": "q35",
+  "fixed_cases": 128,
+  "strata": {
+    "prose": 64,
+    "figure_or_table": 64
+  },
+  "initial32_excluded": true,
+  "original_results_not_pooled": true,
+  "model_and_policy_unchanged": true,
+  "policy_sha256": "334233ffc7302b2a1f12633ce6554879a08e8352fc5c0acefe3384c6f6e4c8c8",
+  "rationale": "Initial32 mean latency improved8.06% but both clustered intervals crossed zero. One fixed independent balanced timing replication, selected without quality labels, to resolve uncertainty. No further sample-size extension after this replication.",
+  "quality_of_secondary_still_sealed": true,
+  "acceptance": "At least5% mean active-generation GPU and response savings, both source/host bootstrap lower bounds>0, all answer and score reproduction checks.",
+  "one_replication_only": true
+}

@@ -1,0 +1,63 @@
+{
+  "examples": [
+    {
+      "family": "q35",
+      "id": "ne2_b7ae7676997f2c25fc6d274d",
+      "question": "How do they select answer candidates for their QA task?",
+      "reference": "AMS method.",
+      "arms": {
+        "joint_neutral": {
+          "answer": "Based on the provided document evidence, the answer is as follows:\n\nThe answer candidates are selected by:\n1.  **Selecting distractors sharing the same other unmasked concept** (either concept 1 or concept 2) and the same relation with the correct answer.\n2.  **Searching** in ConceptNet for these pairs.\n3.  **Reserving four distractors** and **one correct answer** for each question.\n4.  **Randomly selecting four distractors** from the pool if there are more than four available.\n\nThis process is detailed in **Section 3.3 Pre-training BERT CS** (image_1) and **Section 2.3 Distant Supervision** (image_5), where the authors describe using the AMS method to automatically construct a multi-choice QA dataset by masking entities/concepts and selecting entities/concepts from knowledge graphs as distractor choices.",
+          "primary": {
+            "correct": false,
+            "factually_correct": true,
+            "complete": false,
+            "rationale": "Candidate lists steps but fails to explicitly name AMS method as answer."
+          }
+        },
+        "text_neutral": {
+          "answer": "Answer: They select answer candidates by constructing a multi-choice QA dataset using the AMS method, which involves: (1) using ConceptNet to generate triples (concept 1, relation, concept 2); (2) aligning these triples with English Wikipedia sentences to form questions where one concept is masked; (3) selecting distractors from ConceptNet that share the same other unmasked concept and the same relation as the correct answer; and (4) generating four distractors and one correct answer for each question. This process creates 16,324,846 multi-choice QA samples (DAMS).",
+          "primary": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate correctly identifies AMS method and details the selection process."
+          }
+        }
+      },
+      "manual_observation": "The negative joint rationale says AMS is not named, but its last sentence explicitly names AMS. This is a demonstrable rationale error; not proof every other assertion is correct.",
+      "labels_changed": false
+    },
+    {
+      "family": "gemma4_e4b",
+      "id": "ne2_81b1b75d54d4d30b6c3e48f8",
+      "question": "How much dramatically results drop for models on generated adversarial examples?",
+      "reference": "BERT on Quora drops from 94.6% to 24.1%",
+      "arms": {
+        "joint_neutral": {
+          "answer": "The performance of target models has a dramatic drop on the modified examples, which reveals a robustness issue. For example, the overall accuracy of BERT on QQP drops from 94.3% to 24.1%.",
+          "primary": {
+            "correct": false,
+            "factually_correct": false,
+            "complete": true,
+            "rationale": "Candidate cites QQP dataset, but reference specifies Quora dataset."
+          }
+        },
+        "text_neutral": {
+          "answer": "Experiments show that the performance of the target models has a dramatic drop on the modified examples, which reveals a robustness issue. For instance, the overall accuracy of BERT on QQP drops from 94.3% to 24.1%.",
+          "primary": {
+            "correct": true,
+            "factually_correct": true,
+            "complete": true,
+            "rationale": "Candidate matches reference with minor dataset name variation."
+          }
+        }
+      },
+      "manual_observation": "Both candidates assert the same QQP numbers (94.3 to24.1). The grader rejects one for QQP versus Quora and accepts the other as a minor dataset name variation. The reference has94.6; actual numerical correctness needs separate source checking.",
+      "labels_changed": false
+    }
+  ],
+  "not_an_estimate_of_total_judge_error": true,
+  "main_metrics_unchanged": true,
+  "do_not_count_all_reported_text_repairs_as_manually_verified": true
+}

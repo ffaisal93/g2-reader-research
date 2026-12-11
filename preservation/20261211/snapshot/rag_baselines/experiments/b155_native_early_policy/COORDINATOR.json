@@ -1,0 +1,13 @@
+{
+  "jobs": {
+    "development_index": "5806507",
+    "confirmation_index": "5806521",
+    "fit_retrieve": "5806522",
+    "calibration_retrieve": "5806523"
+  },
+  "completed": [
+    "development_index",
+    "calibration_retrieve"
+  ],
+  "phase": "calibration_retrieve"
+}

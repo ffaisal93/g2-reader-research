@@ -1,0 +1,683 @@
+{
+  "families": {
+    "q3": {
+      "n": 4,
+      "exact_answers": 4,
+      "same_outer_action": 4,
+      "same_refinement": 4,
+      "mean_wall_seconds": {
+        "native_compiled": 16.52983844424307,
+        "native_fusion": 27.85773125050764,
+        "split_compiled": 8.183841028003371,
+        "split_fusion": 14.957286193501204
+      },
+      "quality_preserved_by_answer_identity_only": true,
+      "independent_quality_audit_required": false,
+      "split_repeatability_checks": {
+        "feta_tab_13737": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_14594": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_1531": {
+          "fusion_warm_answer_parity": true,
+          "compiled_warm_answer_parity": true
+        },
+        "feta_tab_18703": {
+          "fusion_warm_answer_parity": true,
+          "compiled_warm_answer_parity": true
+        }
+      },
+      "native_critic_work": {
+        "source_prefill_mean_wall_seconds": 1.5810459854837973,
+        "critic_forward_mean_summed_wall_seconds": 0.30551585121429525,
+        "source_prefill_overlaps_generator": true,
+        "not_additive_to_end_to_end_wall": true
+      },
+      "mean_generated_role_tokens": {
+        "native_compiled": 496.75,
+        "native_fusion": 1054.25,
+        "split_compiled": 381.75,
+        "split_fusion": 1062.75
+      },
+      "latency_change_not_a_same_token_kernel_speedup": true,
+      "constant_input_role_prompt_lengths": [
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4919,
+          "split": 4919,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 10021,
+          "split": 10021,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 5062,
+          "split": 5062,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5287,
+          "split": 5287,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4291,
+          "split": 4291,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9393,
+          "split": 9393,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4433,
+          "split": 4433,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5274,
+          "split": 5274,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4209,
+          "split": 4209,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9311,
+          "split": 9311,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4351,
+          "split": 4351,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5280,
+          "split": 5280,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4140,
+          "split": 4140,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9242,
+          "split": 9242,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4283,
+          "split": 4283,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5293,
+          "split": 5293,
+          "delta": 0
+        }
+      ]
+    },
+    "q35": {
+      "n": 4,
+      "exact_answers": 2,
+      "same_outer_action": 4,
+      "same_refinement": 4,
+      "mean_wall_seconds": {
+        "native_compiled": 13.776759269239847,
+        "native_fusion": 47.77296847375692,
+        "split_compiled": 10.760998495999957,
+        "split_fusion": 35.95768690350815
+      },
+      "quality_preserved_by_answer_identity_only": false,
+      "independent_quality_audit_required": true,
+      "split_repeatability_checks": {
+        "feta_tab_13737": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_14594": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_1531": {
+          "fusion_warm_answer_parity": true,
+          "compiled_warm_answer_parity": true
+        },
+        "feta_tab_18703": {
+          "fusion_warm_answer_parity": true,
+          "compiled_warm_answer_parity": true
+        }
+      },
+      "native_critic_work": {
+        "source_prefill_mean_wall_seconds": 1.8142055464850273,
+        "critic_forward_mean_summed_wall_seconds": 0.2622481489670463,
+        "source_prefill_overlaps_generator": true,
+        "not_additive_to_end_to_end_wall": true
+      },
+      "mean_generated_role_tokens": {
+        "native_compiled": 353.25,
+        "native_fusion": 1565.5,
+        "split_compiled": 346.25,
+        "split_fusion": 1326.5
+      },
+      "latency_change_not_a_same_token_kernel_speedup": true,
+      "constant_input_role_prompt_lengths": [
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4989,
+          "split": 4989,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 10091,
+          "split": 10091,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 5135,
+          "split": 5135,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5298,
+          "split": 5298,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4340,
+          "split": 4340,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9442,
+          "split": 9442,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4486,
+          "split": 4486,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5285,
+          "split": 5285,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4270,
+          "split": 4270,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9372,
+          "split": 9372,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4416,
+          "split": 4416,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5291,
+          "split": 5291,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4140,
+          "split": 4140,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 9242,
+          "split": 9242,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4286,
+          "split": 4286,
+          "delta": 0
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 5303,
+          "split": 5303,
+          "delta": 0
+        }
+      ]
+    },
+    "gemma4_e4b": {
+      "n": 4,
+      "exact_answers": 2,
+      "same_outer_action": 4,
+      "same_refinement": 4,
+      "mean_wall_seconds": {
+        "native_compiled": 47.80210827421979,
+        "native_fusion": 63.09188255350455,
+        "split_compiled": 32.787781999009894,
+        "split_fusion": 42.93186519679148
+      },
+      "quality_preserved_by_answer_identity_only": false,
+      "independent_quality_audit_required": true,
+      "split_repeatability_checks": {
+        "feta_tab_13737": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_14594": {
+          "compiled_warm_answer_parity": true,
+          "fusion_warm_answer_parity": true
+        },
+        "feta_tab_1531": {
+          "fusion_warm_answer_parity": true,
+          "compiled_warm_answer_parity": true
+        },
+        "feta_tab_18703": {
+          "fusion_warm_answer_parity": false,
+          "compiled_warm_answer_parity": true
+        }
+      },
+      "native_critic_work": {
+        "source_prefill_mean_wall_seconds": 1.744919524033321,
+        "critic_forward_mean_summed_wall_seconds": 0.24185404973104596,
+        "source_prefill_overlaps_generator": true,
+        "not_additive_to_end_to_end_wall": true
+      },
+      "mean_generated_role_tokens": {
+        "native_compiled": 875.0,
+        "native_fusion": 1165.0,
+        "split_compiled": 1052.5,
+        "split_fusion": 1470.75
+      },
+      "latency_change_not_a_same_token_kernel_speedup": true,
+      "constant_input_role_prompt_lengths": [
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 5136,
+          "split": 5137,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 6529,
+          "split": 6530,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "fusion_text",
+          "native": 5280,
+          "split": 5281,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "compiled",
+          "stage": "fusion_visual",
+          "native": 1581,
+          "split": 1582,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 5280,
+          "split": 5281,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_13737",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 1581,
+          "split": 1582,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4333,
+          "split": 4334,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 5726,
+          "split": 5727,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4477,
+          "split": 4478,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_14594",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 1568,
+          "split": 1569,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4300,
+          "split": 4301,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 5693,
+          "split": 5694,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "fusion_text",
+          "native": 4444,
+          "split": 4445,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "compiled",
+          "stage": "fusion_visual",
+          "native": 1573,
+          "split": 1574,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4444,
+          "split": 4445,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_1531",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 1573,
+          "split": 1574,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "text",
+          "native": 4101,
+          "split": 4102,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "compiled",
+          "stage": "joint",
+          "native": 5494,
+          "split": 5495,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_text",
+          "native": 4245,
+          "split": 4246,
+          "delta": 1
+        },
+        {
+          "id": "feta_tab_18703",
+          "mode": "fusion",
+          "stage": "fusion_visual",
+          "native": 1586,
+          "split": 1587,
+          "delta": 1
+        }
+      ]
+    }
+  },
+  "quality": {
+    "q3": {
+      "native_compiled": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 100.0,
+        "avg3": 83.33333333333333
+      },
+      "native_fusion": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 75.0,
+        "avg3": 75.0
+      },
+      "split_compiled": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 100.0,
+        "avg3": 83.33333333333333
+      },
+      "split_fusion": {
+        "correct": 50.0,
+        "factually_correct": 50.0,
+        "complete": 100.0,
+        "avg3": 66.66666666666667
+      }
+    },
+    "q35": {
+      "native_compiled": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 100.0,
+        "avg3": 83.33333333333333
+      },
+      "native_fusion": {
+        "correct": 50.0,
+        "factually_correct": 50.0,
+        "complete": 50.0,
+        "avg3": 50.0
+      },
+      "split_compiled": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 100.0,
+        "avg3": 83.33333333333333
+      },
+      "split_fusion": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 100.0,
+        "avg3": 83.33333333333333
+      }
+    },
+    "gemma4_e4b": {
+      "native_compiled": {
+        "correct": 50.0,
+        "factually_correct": 50.0,
+        "complete": 75.0,
+        "avg3": 58.333333333333336
+      },
+      "native_fusion": {
+        "correct": 50.0,
+        "factually_correct": 50.0,
+        "complete": 75.0,
+        "avg3": 58.333333333333336
+      },
+      "split_compiled": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 75.0,
+        "avg3": 75.0
+      },
+      "split_fusion": {
+        "correct": 75.0,
+        "factually_correct": 75.0,
+        "complete": 75.0,
+        "avg3": 75.0
+      }
+    }
+  },
+  "changed_answers": [
+    {
+      "id": "feta_tab_13737",
+      "family": "q35",
+      "native": "The song \"Best Thing I Never Had\" was released in Australia, New Zealand, Europe, and the UK on September 2, 2011.",
+      "split": "The song \"Best Thing I Never Had\" was released in Australia, New Zealand, Europe, and the United Kingdom on September 2, 2011."
+    },
+    {
+      "id": "feta_tab_18703",
+      "family": "q35",
+      "native": "Based on the provided documents, here is the answer:\n\nDavid Oyelowo starred in **Five Days** in **2007** and in **The Passion** in **2008**. In *The Passion*, he played the role of **Joseph of Arimathea**.",
+      "split": "David Oyelowo starred in the film *Five Days* in **2007** and in the film *The Passion* in **2008**. In *The Passion*, he played the role of **Joseph of Arimathea**."
+    },
+    {
+      "id": "feta_tab_13737",
+      "family": "gemma4_e4b",
+      "native": "The song was charting in the United States on September 2, 2011.",
+      "split": "Australia, New Zealand, Europe, and the UK (for the Digital EP release)."
+    },
+    {
+      "id": "feta_tab_1531",
+      "family": "gemma4_e4b",
+      "native": "Aaron Taylor-Johnson appeared in Talk to Me next following Feather Boy.",
+      "split": "The Illusionist"
+    }
+  ],
+  "repeatability_quality": [
+    {
+      "candidate": "split_warm::gemma4_e4b::fusion::feta_tab_18703",
+      "warm": {
+        "correct": true,
+        "factually_correct": true,
+        "complete": true
+      },
+      "measured": {
+        "correct": true,
+        "factually_correct": true,
+        "complete": true
+      }
+    }
+  ],
+  "no_quality_retention_claim_without_grading": true
+}

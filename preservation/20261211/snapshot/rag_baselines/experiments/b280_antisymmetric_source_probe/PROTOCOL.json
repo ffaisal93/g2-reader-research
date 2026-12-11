@@ -1,0 +1,16 @@
+{
+  "families": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "data": "ExactB279 source-connected fit/check partition,31 native fit+26 human chart pairs;32 native development checks. Both actual candidates observed.",
+  "why": "Measured pair-order bias and weak pointwise judgments suggest probing source-conditioned candidate representations before the biased vocabulary readout. Different from earlierB273 forecasting an unseen correction.",
+  "features": "Middle,three-quarter,final last-query representations in both candidate orders; concatenate forward-minus-reverse vectors. Native-only actor-prior feature; auxiliary candidates carry no actor prior.",
+  "training": "Frozen base. Three-head ridge on actual strict/factual/complete differences; alpha selected only by5-fold source-connected TRAIN CV. Threshold0 on mean predicted difference. No new teacher or answer generation.",
+  "attribution": "Inspired by Opening LLM Judges: Recovering Preference Signals Beyond the Final Verdict (arXiv:2609.32407). Generic judge probing is not our invention, and this task-specific result is unverified.",
+  "no_eval_records_for_fit": true,
+  "no_check_hyperparameter_tuning": true,
+  "no_quality_or_cost_success_claim": true,
+  "fold_sha256": "b7cac1843cc4775bd6cc8a332cc81d624901785c8d9339c33fe56a82264dd55a"
+}

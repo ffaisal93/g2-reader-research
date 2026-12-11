@@ -1,0 +1,20 @@
+{
+  "ready": {
+    "q3": {
+      "fit": 235,
+      "validation": 128
+    },
+    "q35": {
+      "fit": 235,
+      "validation": 128
+    },
+    "gemma4_e4b": {
+      "fit": 235,
+      "validation": 128
+    }
+  },
+  "expected_fit": 235,
+  "expected_validation": 128,
+  "no_refs_or_quality_targets_in_feature_inputs": true,
+  "no_qa_or_weight_updates": true
+}

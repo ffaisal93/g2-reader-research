@@ -1,0 +1,32 @@
+{
+  "created_unix": 1793499511.7726114,
+  "families": {
+    "q3": {
+      "best": {
+        "threshold": -1.3125,
+        "edits": 22,
+        "counts": [
+          31,
+          49,
+          55
+        ],
+        "percent": {
+          "correct": 24.21875,
+          "factually_correct": 38.28125,
+          "complete": 42.96875
+        }
+      },
+      "thresholds_tested": 11
+    },
+    "q35": {
+      "best": null,
+      "thresholds_tested": 10
+    }
+  },
+  "calibration_only": true,
+  "no_new_gpu_generations": true,
+  "no_fresh_answers_or_grades_loaded": true,
+  "hypothesis": "The trained solver may learn when source evidence permits a correction while its generation loses completeness. Cross its first-token decision with the stronger public model correction, recomputing the public prefill for an EDIT so adapter-conditioned KV states are never reused with public weights.",
+  "actual_runtime_and_cost_not_measured": true,
+  "predeclared_secondary_B244_unchanged": true
+}

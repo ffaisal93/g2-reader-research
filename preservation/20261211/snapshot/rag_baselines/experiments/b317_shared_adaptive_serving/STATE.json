@@ -1,0 +1,19 @@
+{
+  "phase": "development_actual_serving_complete",
+  "smoke_jobs": [
+    "5816943",
+    "5816972"
+  ],
+  "full_jobs": [
+    "5817048"
+  ],
+  "expanded_limit": 20,
+  "smoke_recovery": {
+    "old_job": "5816943",
+    "cause": "NumPy scalar bool in audit JSON. Read-only execution completed first comparison but record serialization failed. Fixed audit scalar conversion; no policy/weight/prompt change. Remaining old workers cancelled to avoid repeating error.",
+    "unix": 1793535732.3537037
+  },
+  "all_24_smoke_comparisons_passed": true,
+  "unix": 1793536461.1794338,
+  "fresh_confirmation_pending": true
+}

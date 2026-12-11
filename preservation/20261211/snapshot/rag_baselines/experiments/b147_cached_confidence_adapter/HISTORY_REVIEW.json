@@ -1,0 +1,38 @@
+{
+  "source_diagnosis": "analysis/b108_b116_bridge/DIAGNOSIS.md",
+  "lessons": [
+    {
+      "finding": "The bridge is a third generation, not a guaranteed union of correct final answers.",
+      "implication": "Compare actual complete pipelines and audit changed final answers."
+    },
+    {
+      "finding": "Text can refer to another entity, answer category, table column, or condition.",
+      "implication": "Do not treat lexical overlap or text presence as a correctness certificate."
+    },
+    {
+      "finding": "Preservation can also protect an incorrect draft explanation.",
+      "implication": "A universal preserve-first rule is not assumed for Gemma; retain strong fusion control."
+    },
+    {
+      "finding": "Token-capped structured readers can have no final answer.",
+      "implication": "Empty candidate cannot early-exit; verify parser and charge wasted generation."
+    },
+    {
+      "finding": "Small strict-score differences can be judge inconsistency.",
+      "implication": "Primary all-three-metric scoring plus blinded paired sensitivity and source audit; never silently replace scores."
+    },
+    {
+      "finding": "Candidate selectors require both completed paths.",
+      "implication": "Inference-cost work needs a continuation decision before the expensive work completes."
+    },
+    {
+      "finding": "Question taxonomy cannot certify a particular generated answer.",
+      "implication": "Current gates condition on the actual answer and supplied evidence, trained only from fit examples."
+    },
+    {
+      "finding": "An intrinsically imperfect candidate can tie the full pipeline.",
+      "implication": "B149 tests continuation value separately, without calling imperfect candidates correct or relaxing final quality criteria."
+    }
+  ],
+  "fresh_200_confirmation_untouched": true
+}

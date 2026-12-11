@@ -1,0 +1,9 @@
+{
+  "unix": 1793571461.0582848,
+  "reason": "Allocation-end submissions can inherit the Slurm explicit export specification even after removing the variable from subprocess env. Technical scope now derives solely from registered smoke array IDs, never inherited DRVT_SMOKE.",
+  "previous_worker_sha256": "a9b42c5ccb730503a42d988e1b5767c0d519468cc3ef1374e5f2ac4d1ba2c6fd",
+  "new_worker_sha256": "1c76701f83fef721d1e3e7d7276e5c29ef6bc1a97c045162c16f0ebe6a1e0f26",
+  "completed_noop_jobs_resumable": true,
+  "existing_outputs_unchanged": true,
+  "generation_prompts_caps_unchanged": true
+}

@@ -1,0 +1,8 @@
+build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+__pycache__/

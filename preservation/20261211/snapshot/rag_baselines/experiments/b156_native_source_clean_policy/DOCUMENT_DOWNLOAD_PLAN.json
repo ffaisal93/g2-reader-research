@@ -1,0 +1,4766 @@
+{
+  "documents": [
+    {
+      "document_id": "1811.08086",
+      "split": "fit",
+      "versions": [
+        "1811.08086v1"
+      ],
+      "pdf_identifier": "1811.08086v1"
+    },
+    {
+      "document_id": "2006.03509",
+      "split": "fit",
+      "versions": [
+        "2006.03509v2"
+      ],
+      "pdf_identifier": "2006.03509v2"
+    },
+    {
+      "document_id": "2207.12800",
+      "split": "fit",
+      "versions": [
+        "2207.12800v2"
+      ],
+      "pdf_identifier": "2207.12800v2"
+    },
+    {
+      "document_id": "1910.11012",
+      "split": "fit",
+      "versions": [
+        "1910.11012v2"
+      ],
+      "pdf_identifier": "1910.11012v2"
+    },
+    {
+      "document_id": "2107.09937",
+      "split": "fit",
+      "versions": [
+        "2107.09937v1"
+      ],
+      "pdf_identifier": "2107.09937v1"
+    },
+    {
+      "document_id": "2009.07810",
+      "split": "fit",
+      "versions": [
+        "2009.07810v2"
+      ],
+      "pdf_identifier": "2009.07810v2"
+    },
+    {
+      "document_id": "2301.08562",
+      "split": "fit",
+      "versions": [
+        "2301.08562v1"
+      ],
+      "pdf_identifier": "2301.08562v1"
+    },
+    {
+      "document_id": "1906.07343",
+      "split": "fit",
+      "versions": [
+        "1906.07343v2"
+      ],
+      "pdf_identifier": "1906.07343v2"
+    },
+    {
+      "document_id": "1909.11763",
+      "split": "fit",
+      "versions": [
+        "1909.11763v7"
+      ],
+      "pdf_identifier": "1909.11763v7"
+    },
+    {
+      "document_id": "2011.02698",
+      "split": "fit",
+      "versions": [
+        "2011.02698v1"
+      ],
+      "pdf_identifier": "2011.02698v1"
+    },
+    {
+      "document_id": "1909.04101",
+      "split": "fit",
+      "versions": [
+        "1909.04101v3"
+      ],
+      "pdf_identifier": "1909.04101v3"
+    },
+    {
+      "document_id": "2206.09591",
+      "split": "fit",
+      "versions": [
+        "2206.09591v1"
+      ],
+      "pdf_identifier": "2206.09591v1"
+    },
+    {
+      "document_id": "2001.07093",
+      "split": "fit",
+      "versions": [
+        "2001.07093v4"
+      ],
+      "pdf_identifier": "2001.07093v4"
+    },
+    {
+      "document_id": "2304.10263",
+      "split": "fit",
+      "versions": [
+        "2304.10263v1"
+      ],
+      "pdf_identifier": "2304.10263v1"
+    },
+    {
+      "document_id": "2111.08550",
+      "split": "fit",
+      "versions": [
+        "2111.08550v3"
+      ],
+      "pdf_identifier": "2111.08550v3"
+    },
+    {
+      "document_id": "1905.12950",
+      "split": "fit",
+      "versions": [
+        "1905.12950v2"
+      ],
+      "pdf_identifier": "1905.12950v2"
+    },
+    {
+      "document_id": "2010.04380",
+      "split": "fit",
+      "versions": [
+        "2010.04380v1"
+      ],
+      "pdf_identifier": "2010.04380v1"
+    },
+    {
+      "document_id": "1912.12215",
+      "split": "fit",
+      "versions": [
+        "1912.12215v3"
+      ],
+      "pdf_identifier": "1912.12215v3"
+    },
+    {
+      "document_id": "2206.05825",
+      "split": "fit",
+      "versions": [
+        "2206.05825v4"
+      ],
+      "pdf_identifier": "2206.05825v4"
+    },
+    {
+      "document_id": "1904.09646",
+      "split": "fit",
+      "versions": [
+        "1904.09646v2"
+      ],
+      "pdf_identifier": "1904.09646v2"
+    },
+    {
+      "document_id": "2110.14805",
+      "split": "fit",
+      "versions": [
+        "2110.14805v1"
+      ],
+      "pdf_identifier": "2110.14805v1"
+    },
+    {
+      "document_id": "2003.04583",
+      "split": "fit",
+      "versions": [
+        "2003.04583v2"
+      ],
+      "pdf_identifier": "2003.04583v2"
+    },
+    {
+      "document_id": "1712.01969",
+      "split": "fit",
+      "versions": [
+        "1712.01969v2"
+      ],
+      "pdf_identifier": "1712.01969v2"
+    },
+    {
+      "document_id": "2012.03662",
+      "split": "fit",
+      "versions": [
+        "2012.03662v3"
+      ],
+      "pdf_identifier": "2012.03662v3"
+    },
+    {
+      "document_id": "2204.00926",
+      "split": "fit",
+      "versions": [
+        "2204.00926v1"
+      ],
+      "pdf_identifier": "2204.00926v1"
+    },
+    {
+      "document_id": "1903.02020",
+      "split": "fit",
+      "versions": [
+        "1903.02020v2"
+      ],
+      "pdf_identifier": "1903.02020v2"
+    },
+    {
+      "document_id": "2202.02912",
+      "split": "fit",
+      "versions": [
+        "2202.02912v1"
+      ],
+      "pdf_identifier": "2202.02912v1"
+    },
+    {
+      "document_id": "2210.10570",
+      "split": "fit",
+      "versions": [
+        "2210.10570v4"
+      ],
+      "pdf_identifier": "2210.10570v4"
+    },
+    {
+      "document_id": "2010.08618",
+      "split": "fit",
+      "versions": [
+        "2010.08618v1"
+      ],
+      "pdf_identifier": "2010.08618v1"
+    },
+    {
+      "document_id": "2303.07747",
+      "split": "fit",
+      "versions": [
+        "2303.07747v1"
+      ],
+      "pdf_identifier": "2303.07747v1"
+    },
+    {
+      "document_id": "2303.01091",
+      "split": "fit",
+      "versions": [
+        "2303.01091v1"
+      ],
+      "pdf_identifier": "2303.01091v1"
+    },
+    {
+      "document_id": "2107.01412",
+      "split": "fit",
+      "versions": [
+        "2107.01412v2"
+      ],
+      "pdf_identifier": "2107.01412v2"
+    },
+    {
+      "document_id": "2306.10028",
+      "split": "fit",
+      "versions": [
+        "2306.10028v1"
+      ],
+      "pdf_identifier": "2306.10028v1"
+    },
+    {
+      "document_id": "1911.04697",
+      "split": "fit",
+      "versions": [
+        "1911.04697v1"
+      ],
+      "pdf_identifier": "1911.04697v1"
+    },
+    {
+      "document_id": "2011.07805",
+      "split": "fit",
+      "versions": [
+        "2011.07805v1"
+      ],
+      "pdf_identifier": "2011.07805v1"
+    },
+    {
+      "document_id": "2110.14513",
+      "split": "fit",
+      "versions": [
+        "2110.14513v2"
+      ],
+      "pdf_identifier": "2110.14513v2"
+    },
+    {
+      "document_id": "2212.01581",
+      "split": "fit",
+      "versions": [
+        "2212.01581v1"
+      ],
+      "pdf_identifier": "2212.01581v1"
+    },
+    {
+      "document_id": "2303.03630",
+      "split": "fit",
+      "versions": [
+        "2303.03630v2"
+      ],
+      "pdf_identifier": "2303.03630v2"
+    },
+    {
+      "document_id": "2301.12402",
+      "split": "fit",
+      "versions": [
+        "2301.12402v1"
+      ],
+      "pdf_identifier": "2301.12402v1"
+    },
+    {
+      "document_id": "1906.07902",
+      "split": "fit",
+      "versions": [
+        "1906.07902v3"
+      ],
+      "pdf_identifier": "1906.07902v3"
+    },
+    {
+      "document_id": "1904.07172",
+      "split": "fit",
+      "versions": [
+        "1904.07172v3"
+      ],
+      "pdf_identifier": "1904.07172v3"
+    },
+    {
+      "document_id": "1901.08557",
+      "split": "fit",
+      "versions": [
+        "1901.08557v2"
+      ],
+      "pdf_identifier": "1901.08557v2"
+    },
+    {
+      "document_id": "1710.02254",
+      "split": "fit",
+      "versions": [
+        "1710.02254v2"
+      ],
+      "pdf_identifier": "1710.02254v2"
+    },
+    {
+      "document_id": "2303.10897",
+      "split": "fit",
+      "versions": [
+        "2303.10897v1"
+      ],
+      "pdf_identifier": "2303.10897v1"
+    },
+    {
+      "document_id": "1908.09884",
+      "split": "fit",
+      "versions": [
+        "1908.09884v1"
+      ],
+      "pdf_identifier": "1908.09884v1"
+    },
+    {
+      "document_id": "2211.06993",
+      "split": "fit",
+      "versions": [
+        "2211.06993v3"
+      ],
+      "pdf_identifier": "2211.06993v3"
+    },
+    {
+      "document_id": "2106.02713",
+      "split": "fit",
+      "versions": [
+        "2106.02713v5"
+      ],
+      "pdf_identifier": "2106.02713v5"
+    },
+    {
+      "document_id": "2010.11895",
+      "split": "fit",
+      "versions": [
+        "2010.11895v1"
+      ],
+      "pdf_identifier": "2010.11895v1"
+    },
+    {
+      "document_id": "2003.09790",
+      "split": "fit",
+      "versions": [
+        "2003.09790v1"
+      ],
+      "pdf_identifier": "2003.09790v1"
+    },
+    {
+      "document_id": "1812.05634",
+      "split": "fit",
+      "versions": [
+        "1812.05634v2"
+      ],
+      "pdf_identifier": "1812.05634v2"
+    },
+    {
+      "document_id": "2102.00940",
+      "split": "fit",
+      "versions": [
+        "2102.00940v2"
+      ],
+      "pdf_identifier": "2102.00940v2"
+    },
+    {
+      "document_id": "2302.10441",
+      "split": "fit",
+      "versions": [
+        "2302.10441v1"
+      ],
+      "pdf_identifier": "2302.10441v1"
+    },
+    {
+      "document_id": "2109.07103",
+      "split": "fit",
+      "versions": [
+        "2109.07103v2"
+      ],
+      "pdf_identifier": "2109.07103v2"
+    },
+    {
+      "document_id": "2004.05830",
+      "split": "fit",
+      "versions": [
+        "2004.05830v1"
+      ],
+      "pdf_identifier": "2004.05830v1"
+    },
+    {
+      "document_id": "1805.08297",
+      "split": "fit",
+      "versions": [
+        "1805.08297v1"
+      ],
+      "pdf_identifier": "1805.08297v1"
+    },
+    {
+      "document_id": "2112.10977",
+      "split": "fit",
+      "versions": [
+        "2112.10977v1"
+      ],
+      "pdf_identifier": "2112.10977v1"
+    },
+    {
+      "document_id": "2103.09009",
+      "split": "fit",
+      "versions": [
+        "2103.09009v2"
+      ],
+      "pdf_identifier": "2103.09009v2"
+    },
+    {
+      "document_id": "1905.13633",
+      "split": "fit",
+      "versions": [
+        "1905.13633v1"
+      ],
+      "pdf_identifier": "1905.13633v1"
+    },
+    {
+      "document_id": "2012.08080",
+      "split": "fit",
+      "versions": [
+        "2012.08080v1"
+      ],
+      "pdf_identifier": "2012.08080v1"
+    },
+    {
+      "document_id": "2110.12459",
+      "split": "fit",
+      "versions": [
+        "2110.12459v2"
+      ],
+      "pdf_identifier": "2110.12459v2"
+    },
+    {
+      "document_id": "2106.11823",
+      "split": "fit",
+      "versions": [
+        "2106.11823v1"
+      ],
+      "pdf_identifier": "2106.11823v1"
+    },
+    {
+      "document_id": "1802.00927",
+      "split": "fit",
+      "versions": [
+        "1802.00927v1"
+      ],
+      "pdf_identifier": "1802.00927v1"
+    },
+    {
+      "document_id": "2110.15267",
+      "split": "fit",
+      "versions": [
+        "2110.15267v1"
+      ],
+      "pdf_identifier": "2110.15267v1"
+    },
+    {
+      "document_id": "2002.08202",
+      "split": "fit",
+      "versions": [
+        "2002.08202v1"
+      ],
+      "pdf_identifier": "2002.08202v1"
+    },
+    {
+      "document_id": "2002.04193",
+      "split": "fit",
+      "versions": [
+        "2002.04193v5"
+      ],
+      "pdf_identifier": "2002.04193v5"
+    },
+    {
+      "document_id": "2109.07193",
+      "split": "fit",
+      "versions": [
+        "2109.07193v3"
+      ],
+      "pdf_identifier": "2109.07193v3"
+    },
+    {
+      "document_id": "2201.03808",
+      "split": "fit",
+      "versions": [
+        "2201.03808v1"
+      ],
+      "pdf_identifier": "2201.03808v1"
+    },
+    {
+      "document_id": "1905.09418",
+      "split": "fit",
+      "versions": [
+        "1905.09418v2"
+      ],
+      "pdf_identifier": "1905.09418v2"
+    },
+    {
+      "document_id": "2304.04952",
+      "split": "fit",
+      "versions": [
+        "2304.04952v1"
+      ],
+      "pdf_identifier": "2304.04952v1"
+    },
+    {
+      "document_id": "1906.01681",
+      "split": "fit",
+      "versions": [
+        "1906.01681v1"
+      ],
+      "pdf_identifier": "1906.01681v1"
+    },
+    {
+      "document_id": "2104.12259",
+      "split": "fit",
+      "versions": [
+        "2104.12259v1"
+      ],
+      "pdf_identifier": "2104.12259v1"
+    },
+    {
+      "document_id": "1906.02164",
+      "split": "fit",
+      "versions": [
+        "1906.02164v2"
+      ],
+      "pdf_identifier": "1906.02164v2"
+    },
+    {
+      "document_id": "2205.11027",
+      "split": "fit",
+      "versions": [
+        "2205.11027v3"
+      ],
+      "pdf_identifier": "2205.11027v3"
+    },
+    {
+      "document_id": "2306.17844",
+      "split": "fit",
+      "versions": [
+        "2306.17844v2"
+      ],
+      "pdf_identifier": "2306.17844v2"
+    },
+    {
+      "document_id": "1810.05995",
+      "split": "fit",
+      "versions": [
+        "1810.05995v1"
+      ],
+      "pdf_identifier": "1810.05995v1"
+    },
+    {
+      "document_id": "2106.05656",
+      "split": "fit",
+      "versions": [
+        "2106.05656v2"
+      ],
+      "pdf_identifier": "2106.05656v2"
+    },
+    {
+      "document_id": "2007.12324",
+      "split": "fit",
+      "versions": [
+        "2007.12324v1"
+      ],
+      "pdf_identifier": "2007.12324v1"
+    },
+    {
+      "document_id": "1908.06926",
+      "split": "fit",
+      "versions": [
+        "1908.06926v1"
+      ],
+      "pdf_identifier": "1908.06926v1"
+    },
+    {
+      "document_id": "2003.00482",
+      "split": "fit",
+      "versions": [
+        "2003.00482v1"
+      ],
+      "pdf_identifier": "2003.00482v1"
+    },
+    {
+      "document_id": "2110.09150",
+      "split": "fit",
+      "versions": [
+        "2110.09150v2"
+      ],
+      "pdf_identifier": "2110.09150v2"
+    },
+    {
+      "document_id": "2209.00647",
+      "split": "fit",
+      "versions": [
+        "2209.00647v1"
+      ],
+      "pdf_identifier": "2209.00647v1"
+    },
+    {
+      "document_id": "2112.10082",
+      "split": "fit",
+      "versions": [
+        "2112.10082v2"
+      ],
+      "pdf_identifier": "2112.10082v2"
+    },
+    {
+      "document_id": "2105.08822",
+      "split": "fit",
+      "versions": [
+        "2105.08822v2"
+      ],
+      "pdf_identifier": "2105.08822v2"
+    },
+    {
+      "document_id": "2306.01794",
+      "split": "fit",
+      "versions": [
+        "2306.01794v1"
+      ],
+      "pdf_identifier": "2306.01794v1"
+    },
+    {
+      "document_id": "1906.01659",
+      "split": "fit",
+      "versions": [
+        "1906.01659v2"
+      ],
+      "pdf_identifier": "1906.01659v2"
+    },
+    {
+      "document_id": "2204.06522",
+      "split": "fit",
+      "versions": [
+        "2204.06522v2"
+      ],
+      "pdf_identifier": "2204.06522v2"
+    },
+    {
+      "document_id": "1911.10484",
+      "split": "fit",
+      "versions": [
+        "1911.10484v2"
+      ],
+      "pdf_identifier": "1911.10484v2"
+    },
+    {
+      "document_id": "2305.00462",
+      "split": "fit",
+      "versions": [
+        "2305.00462v1"
+      ],
+      "pdf_identifier": "2305.00462v1"
+    },
+    {
+      "document_id": "1806.06575",
+      "split": "fit",
+      "versions": [
+        "1806.06575v3"
+      ],
+      "pdf_identifier": "1806.06575v3"
+    },
+    {
+      "document_id": "2303.10904",
+      "split": "fit",
+      "versions": [
+        "2303.10904v2"
+      ],
+      "pdf_identifier": "2303.10904v2"
+    },
+    {
+      "document_id": "1905.11397",
+      "split": "fit",
+      "versions": [
+        "1905.11397v2"
+      ],
+      "pdf_identifier": "1905.11397v2"
+    },
+    {
+      "document_id": "2010.03763",
+      "split": "fit",
+      "versions": [
+        "2010.03763v2"
+      ],
+      "pdf_identifier": "2010.03763v2"
+    },
+    {
+      "document_id": "2212.02475",
+      "split": "fit",
+      "versions": [
+        "2212.02475v1"
+      ],
+      "pdf_identifier": "2212.02475v1"
+    },
+    {
+      "document_id": "2004.04037",
+      "split": "fit",
+      "versions": [
+        "2004.04037v2"
+      ],
+      "pdf_identifier": "2004.04037v2"
+    },
+    {
+      "document_id": "2110.15796",
+      "split": "fit",
+      "versions": [
+        "2110.15796v1"
+      ],
+      "pdf_identifier": "2110.15796v1"
+    },
+    {
+      "document_id": "2005.10701",
+      "split": "fit",
+      "versions": [
+        "2005.10701v2"
+      ],
+      "pdf_identifier": "2005.10701v2"
+    },
+    {
+      "document_id": "2003.01908",
+      "split": "fit",
+      "versions": [
+        "2003.01908v2"
+      ],
+      "pdf_identifier": "2003.01908v2"
+    },
+    {
+      "document_id": "2007.00201",
+      "split": "fit",
+      "versions": [
+        "2007.00201v1"
+      ],
+      "pdf_identifier": "2007.00201v1"
+    },
+    {
+      "document_id": "2302.11087",
+      "split": "fit",
+      "versions": [
+        "2302.11087v1"
+      ],
+      "pdf_identifier": "2302.11087v1"
+    },
+    {
+      "document_id": "2305.19589",
+      "split": "fit",
+      "versions": [
+        "2305.19589v1"
+      ],
+      "pdf_identifier": "2305.19589v1"
+    },
+    {
+      "document_id": "1903.02351",
+      "split": "fit",
+      "versions": [
+        "1903.02351v1"
+      ],
+      "pdf_identifier": "1903.02351v1"
+    },
+    {
+      "document_id": "1909.03375",
+      "split": "fit",
+      "versions": [
+        "1909.03375v2"
+      ],
+      "pdf_identifier": "1909.03375v2"
+    },
+    {
+      "document_id": "2101.06061",
+      "split": "fit",
+      "versions": [
+        "2101.06061v1"
+      ],
+      "pdf_identifier": "2101.06061v1"
+    },
+    {
+      "document_id": "2304.10101",
+      "split": "fit",
+      "versions": [
+        "2304.10101v1"
+      ],
+      "pdf_identifier": "2304.10101v1"
+    },
+    {
+      "document_id": "1907.06679",
+      "split": "fit",
+      "versions": [
+        "1907.06679v2"
+      ],
+      "pdf_identifier": "1907.06679v2"
+    },
+    {
+      "document_id": "2311.14310",
+      "split": "fit",
+      "versions": [
+        "2311.14310v1"
+      ],
+      "pdf_identifier": "2311.14310v1"
+    },
+    {
+      "document_id": "2311.11911",
+      "split": "fit",
+      "versions": [
+        "2311.11911v1"
+      ],
+      "pdf_identifier": "2311.11911v1"
+    },
+    {
+      "document_id": "2305.18200",
+      "split": "fit",
+      "versions": [
+        "2305.18200v1"
+      ],
+      "pdf_identifier": "2305.18200v1"
+    },
+    {
+      "document_id": "2212.01378",
+      "split": "fit",
+      "versions": [
+        "2212.01378v2"
+      ],
+      "pdf_identifier": "2212.01378v2"
+    },
+    {
+      "document_id": "2012.05644",
+      "split": "fit",
+      "versions": [
+        "2012.05644v2"
+      ],
+      "pdf_identifier": "2012.05644v2"
+    },
+    {
+      "document_id": "1904.01587",
+      "split": "fit",
+      "versions": [
+        "1904.01587v1"
+      ],
+      "pdf_identifier": "1904.01587v1"
+    },
+    {
+      "document_id": "1812.11703",
+      "split": "fit",
+      "versions": [
+        "1812.11703v1"
+      ],
+      "pdf_identifier": "1812.11703v1"
+    },
+    {
+      "document_id": "2004.09411",
+      "split": "fit",
+      "versions": [
+        "2004.09411v1"
+      ],
+      "pdf_identifier": "2004.09411v1"
+    },
+    {
+      "document_id": "2101.02381",
+      "split": "fit",
+      "versions": [
+        "2101.02381v1"
+      ],
+      "pdf_identifier": "2101.02381v1"
+    },
+    {
+      "document_id": "2303.06254",
+      "split": "fit",
+      "versions": [
+        "2303.06254v1"
+      ],
+      "pdf_identifier": "2303.06254v1"
+    },
+    {
+      "document_id": "2012.03753",
+      "split": "fit",
+      "versions": [
+        "2012.03753v2"
+      ],
+      "pdf_identifier": "2012.03753v2"
+    },
+    {
+      "document_id": "1904.10620",
+      "split": "fit",
+      "versions": [
+        "1904.10620v1"
+      ],
+      "pdf_identifier": "1904.10620v1"
+    },
+    {
+      "document_id": "2005.06128",
+      "split": "fit",
+      "versions": [
+        "2005.06128v1"
+      ],
+      "pdf_identifier": "2005.06128v1"
+    },
+    {
+      "document_id": "2106.06937",
+      "split": "fit",
+      "versions": [
+        "2106.06937v1"
+      ],
+      "pdf_identifier": "2106.06937v1"
+    },
+    {
+      "document_id": "1906.01199",
+      "split": "fit",
+      "versions": [
+        "1906.01199v1"
+      ],
+      "pdf_identifier": "1906.01199v1"
+    },
+    {
+      "document_id": "2003.05080",
+      "split": "fit",
+      "versions": [
+        "2003.05080v1"
+      ],
+      "pdf_identifier": "2003.05080v1"
+    },
+    {
+      "document_id": "1904.02210",
+      "split": "fit",
+      "versions": [
+        "1904.02210v1"
+      ],
+      "pdf_identifier": "1904.02210v1"
+    },
+    {
+      "document_id": "2203.00638",
+      "split": "fit",
+      "versions": [
+        "2203.00638v1"
+      ],
+      "pdf_identifier": "2203.00638v1"
+    },
+    {
+      "document_id": "2004.14928",
+      "split": "fit",
+      "versions": [
+        "2004.14928v3"
+      ],
+      "pdf_identifier": "2004.14928v3"
+    },
+    {
+      "document_id": "1810.02274",
+      "split": "fit",
+      "versions": [
+        "1810.02274v5"
+      ],
+      "pdf_identifier": "1810.02274v5"
+    },
+    {
+      "document_id": "1904.03208",
+      "split": "fit",
+      "versions": [
+        "1904.03208v3"
+      ],
+      "pdf_identifier": "1904.03208v3"
+    },
+    {
+      "document_id": "2306.10347",
+      "split": "fit",
+      "versions": [
+        "2306.10347v2"
+      ],
+      "pdf_identifier": "2306.10347v2"
+    },
+    {
+      "document_id": "1812.11631",
+      "split": "fit",
+      "versions": [
+        "1812.11631v3"
+      ],
+      "pdf_identifier": "1812.11631v3"
+    },
+    {
+      "document_id": "1904.06827",
+      "split": "fit",
+      "versions": [
+        "1904.06827v1"
+      ],
+      "pdf_identifier": "1904.06827v1"
+    },
+    {
+      "document_id": "1602.07618",
+      "split": "fit",
+      "versions": [
+        "1602.07618"
+      ],
+      "pdf_identifier": "1602.07618"
+    },
+    {
+      "document_id": "1806.05504",
+      "split": "fit",
+      "versions": [
+        "1806.05504"
+      ],
+      "pdf_identifier": "1806.05504"
+    },
+    {
+      "document_id": "2001.05865",
+      "split": "fit",
+      "versions": [
+        "2001.05865"
+      ],
+      "pdf_identifier": "2001.05865"
+    },
+    {
+      "document_id": "1907.12108",
+      "split": "fit",
+      "versions": [
+        "1907.12108"
+      ],
+      "pdf_identifier": "1907.12108"
+    },
+    {
+      "document_id": "1907.10738",
+      "split": "fit",
+      "versions": [
+        "1907.10738"
+      ],
+      "pdf_identifier": "1907.10738"
+    },
+    {
+      "document_id": "1807.00868",
+      "split": "fit",
+      "versions": [
+        "1807.00868"
+      ],
+      "pdf_identifier": "1807.00868"
+    },
+    {
+      "document_id": "1908.08717",
+      "split": "fit",
+      "versions": [
+        "1908.08717"
+      ],
+      "pdf_identifier": "1908.08717"
+    },
+    {
+      "document_id": "1806.01733",
+      "split": "fit",
+      "versions": [
+        "1806.01733"
+      ],
+      "pdf_identifier": "1806.01733"
+    },
+    {
+      "document_id": "1707.06806",
+      "split": "fit",
+      "versions": [
+        "1707.06806"
+      ],
+      "pdf_identifier": "1707.06806"
+    },
+    {
+      "document_id": "1809.08731",
+      "split": "fit",
+      "versions": [
+        "1809.08731"
+      ],
+      "pdf_identifier": "1809.08731"
+    },
+    {
+      "document_id": "2001.05672",
+      "split": "fit",
+      "versions": [
+        "2001.05672"
+      ],
+      "pdf_identifier": "2001.05672"
+    },
+    {
+      "document_id": "1909.05478",
+      "split": "fit",
+      "versions": [
+        "1909.05478"
+      ],
+      "pdf_identifier": "1909.05478"
+    },
+    {
+      "document_id": "1904.12087",
+      "split": "fit",
+      "versions": [
+        "1904.12087"
+      ],
+      "pdf_identifier": "1904.12087"
+    },
+    {
+      "document_id": "1909.03582",
+      "split": "fit",
+      "versions": [
+        "1909.03582"
+      ],
+      "pdf_identifier": "1909.03582"
+    },
+    {
+      "document_id": "2001.02943",
+      "split": "fit",
+      "versions": [
+        "2001.02943"
+      ],
+      "pdf_identifier": "2001.02943"
+    },
+    {
+      "document_id": "1902.09243",
+      "split": "fit",
+      "versions": [
+        "1902.09243"
+      ],
+      "pdf_identifier": "1902.09243"
+    },
+    {
+      "document_id": "2003.09971",
+      "split": "fit",
+      "versions": [
+        "2003.09971"
+      ],
+      "pdf_identifier": "2003.09971"
+    },
+    {
+      "document_id": "1912.01046",
+      "split": "fit",
+      "versions": [
+        "1912.01046"
+      ],
+      "pdf_identifier": "1912.01046"
+    },
+    {
+      "document_id": "1811.11365",
+      "split": "fit",
+      "versions": [
+        "1811.11365"
+      ],
+      "pdf_identifier": "1811.11365"
+    },
+    {
+      "document_id": "2001.03131",
+      "split": "fit",
+      "versions": [
+        "2001.03131"
+      ],
+      "pdf_identifier": "2001.03131"
+    },
+    {
+      "document_id": "1909.10012",
+      "split": "fit",
+      "versions": [
+        "1909.10012"
+      ],
+      "pdf_identifier": "1909.10012"
+    },
+    {
+      "document_id": "1809.07629",
+      "split": "fit",
+      "versions": [
+        "1809.07629"
+      ],
+      "pdf_identifier": "1809.07629"
+    },
+    {
+      "document_id": "1811.05711",
+      "split": "fit",
+      "versions": [
+        "1811.05711"
+      ],
+      "pdf_identifier": "1811.05711"
+    },
+    {
+      "document_id": "1708.00111",
+      "split": "fit",
+      "versions": [
+        "1708.00111"
+      ],
+      "pdf_identifier": "1708.00111"
+    },
+    {
+      "document_id": "1803.03664",
+      "split": "fit",
+      "versions": [
+        "1803.03664"
+      ],
+      "pdf_identifier": "1803.03664"
+    },
+    {
+      "document_id": "1706.09147",
+      "split": "fit",
+      "versions": [
+        "1706.09147"
+      ],
+      "pdf_identifier": "1706.09147"
+    },
+    {
+      "document_id": "2003.08808",
+      "split": "fit",
+      "versions": [
+        "2003.08808"
+      ],
+      "pdf_identifier": "2003.08808"
+    },
+    {
+      "document_id": "1911.03343",
+      "split": "fit",
+      "versions": [
+        "1911.03343"
+      ],
+      "pdf_identifier": "1911.03343"
+    },
+    {
+      "document_id": "1909.01362",
+      "split": "fit",
+      "versions": [
+        "1909.01362"
+      ],
+      "pdf_identifier": "1909.01362"
+    },
+    {
+      "document_id": "1904.01548",
+      "split": "fit",
+      "versions": [
+        "1904.01548"
+      ],
+      "pdf_identifier": "1904.01548"
+    },
+    {
+      "document_id": "1711.06351",
+      "split": "fit",
+      "versions": [
+        "1711.06351"
+      ],
+      "pdf_identifier": "1711.06351"
+    },
+    {
+      "document_id": "1706.01875",
+      "split": "fit",
+      "versions": [
+        "1706.01875"
+      ],
+      "pdf_identifier": "1706.01875"
+    },
+    {
+      "document_id": "1911.03154",
+      "split": "fit",
+      "versions": [
+        "1911.03154"
+      ],
+      "pdf_identifier": "1911.03154"
+    },
+    {
+      "document_id": "1909.08970",
+      "split": "fit",
+      "versions": [
+        "1909.08970"
+      ],
+      "pdf_identifier": "1909.08970"
+    },
+    {
+      "document_id": "2004.03762",
+      "split": "fit",
+      "versions": [
+        "2004.03762"
+      ],
+      "pdf_identifier": "2004.03762"
+    },
+    {
+      "document_id": "1911.08915",
+      "split": "fit",
+      "versions": [
+        "1911.08915"
+      ],
+      "pdf_identifier": "1911.08915"
+    },
+    {
+      "document_id": "1810.04635",
+      "split": "fit",
+      "versions": [
+        "1810.04635"
+      ],
+      "pdf_identifier": "1810.04635"
+    },
+    {
+      "document_id": "1907.02636",
+      "split": "fit",
+      "versions": [
+        "1907.02636"
+      ],
+      "pdf_identifier": "1907.02636"
+    },
+    {
+      "document_id": "1909.03464",
+      "split": "fit",
+      "versions": [
+        "1909.03464"
+      ],
+      "pdf_identifier": "1909.03464"
+    },
+    {
+      "document_id": "1603.09631",
+      "split": "fit",
+      "versions": [
+        "1603.09631"
+      ],
+      "pdf_identifier": "1603.09631"
+    },
+    {
+      "document_id": "1910.14443",
+      "split": "fit",
+      "versions": [
+        "1910.14443"
+      ],
+      "pdf_identifier": "1910.14443"
+    },
+    {
+      "document_id": "2001.03632",
+      "split": "fit",
+      "versions": [
+        "2001.03632"
+      ],
+      "pdf_identifier": "2001.03632"
+    },
+    {
+      "document_id": "1907.01413",
+      "split": "fit",
+      "versions": [
+        "1907.01413"
+      ],
+      "pdf_identifier": "1907.01413"
+    },
+    {
+      "document_id": "1805.10824",
+      "split": "fit",
+      "versions": [
+        "1805.10824"
+      ],
+      "pdf_identifier": "1805.10824"
+    },
+    {
+      "document_id": "1910.03634",
+      "split": "fit",
+      "versions": [
+        "1910.03634"
+      ],
+      "pdf_identifier": "1910.03634"
+    },
+    {
+      "document_id": "1708.06185",
+      "split": "fit",
+      "versions": [
+        "1708.06185"
+      ],
+      "pdf_identifier": "1708.06185"
+    },
+    {
+      "document_id": "1708.01464",
+      "split": "fit",
+      "versions": [
+        "1708.01464"
+      ],
+      "pdf_identifier": "1708.01464"
+    },
+    {
+      "document_id": "1911.06171",
+      "split": "fit",
+      "versions": [
+        "1911.06171"
+      ],
+      "pdf_identifier": "1911.06171"
+    },
+    {
+      "document_id": "1908.04531",
+      "split": "fit",
+      "versions": [
+        "1908.04531"
+      ],
+      "pdf_identifier": "1908.04531"
+    },
+    {
+      "document_id": "1807.09000",
+      "split": "fit",
+      "versions": [
+        "1807.09000"
+      ],
+      "pdf_identifier": "1807.09000"
+    },
+    {
+      "document_id": "1901.02222",
+      "split": "fit",
+      "versions": [
+        "1901.02222"
+      ],
+      "pdf_identifier": "1901.02222"
+    },
+    {
+      "document_id": "1608.01884",
+      "split": "fit",
+      "versions": [
+        "1608.01884"
+      ],
+      "pdf_identifier": "1608.01884"
+    },
+    {
+      "document_id": "1911.13087",
+      "split": "fit",
+      "versions": [
+        "1911.13087"
+      ],
+      "pdf_identifier": "1911.13087"
+    },
+    {
+      "document_id": "2004.02192",
+      "split": "fit",
+      "versions": [
+        "2004.02192"
+      ],
+      "pdf_identifier": "2004.02192"
+    },
+    {
+      "document_id": "2003.00576",
+      "split": "fit",
+      "versions": [
+        "2003.00576"
+      ],
+      "pdf_identifier": "2003.00576"
+    },
+    {
+      "document_id": "1810.08732",
+      "split": "fit",
+      "versions": [
+        "1810.08732"
+      ],
+      "pdf_identifier": "1810.08732"
+    },
+    {
+      "document_id": "1909.07863",
+      "split": "fit",
+      "versions": [
+        "1909.07863"
+      ],
+      "pdf_identifier": "1909.07863"
+    },
+    {
+      "document_id": "1811.02076",
+      "split": "fit",
+      "versions": [
+        "1811.02076"
+      ],
+      "pdf_identifier": "1811.02076"
+    },
+    {
+      "document_id": "1909.09067",
+      "split": "fit",
+      "versions": [
+        "1909.09067"
+      ],
+      "pdf_identifier": "1909.09067"
+    },
+    {
+      "document_id": "1611.01400",
+      "split": "fit",
+      "versions": [
+        "1611.01400"
+      ],
+      "pdf_identifier": "1611.01400"
+    },
+    {
+      "document_id": "1808.03815",
+      "split": "fit",
+      "versions": [
+        "1808.03815"
+      ],
+      "pdf_identifier": "1808.03815"
+    },
+    {
+      "document_id": "1709.02271",
+      "split": "fit",
+      "versions": [
+        "1709.02271"
+      ],
+      "pdf_identifier": "1709.02271"
+    },
+    {
+      "document_id": "1911.03514",
+      "split": "fit",
+      "versions": [
+        "1911.03514"
+      ],
+      "pdf_identifier": "1911.03514"
+    },
+    {
+      "document_id": "1912.04961",
+      "split": "fit",
+      "versions": [
+        "1912.04961"
+      ],
+      "pdf_identifier": "1912.04961"
+    },
+    {
+      "document_id": "1711.10124",
+      "split": "fit",
+      "versions": [
+        "1711.10124"
+      ],
+      "pdf_identifier": "1711.10124"
+    },
+    {
+      "document_id": "2003.08132",
+      "split": "fit",
+      "versions": [
+        "2003.08132"
+      ],
+      "pdf_identifier": "2003.08132"
+    },
+    {
+      "document_id": "1909.02560",
+      "split": "fit",
+      "versions": [
+        "1909.02560"
+      ],
+      "pdf_identifier": "1909.02560"
+    },
+    {
+      "document_id": "1911.03058",
+      "split": "fit",
+      "versions": [
+        "1911.03058"
+      ],
+      "pdf_identifier": "1911.03058"
+    },
+    {
+      "document_id": "1807.08666",
+      "split": "fit",
+      "versions": [
+        "1807.08666"
+      ],
+      "pdf_identifier": "1807.08666"
+    },
+    {
+      "document_id": "1908.11279",
+      "split": "fit",
+      "versions": [
+        "1908.11279"
+      ],
+      "pdf_identifier": "1908.11279"
+    },
+    {
+      "document_id": "1708.06022",
+      "split": "fit",
+      "versions": [
+        "1708.06022"
+      ],
+      "pdf_identifier": "1708.06022"
+    },
+    {
+      "document_id": "1808.02022",
+      "split": "fit",
+      "versions": [
+        "1808.02022"
+      ],
+      "pdf_identifier": "1808.02022"
+    },
+    {
+      "document_id": "1811.05085",
+      "split": "fit",
+      "versions": [
+        "1811.05085"
+      ],
+      "pdf_identifier": "1811.05085"
+    },
+    {
+      "document_id": "1805.11189",
+      "split": "fit",
+      "versions": [
+        "1805.11189"
+      ],
+      "pdf_identifier": "1805.11189"
+    },
+    {
+      "document_id": "1907.11499",
+      "split": "fit",
+      "versions": [
+        "1907.11499"
+      ],
+      "pdf_identifier": "1907.11499"
+    },
+    {
+      "document_id": "1811.11136",
+      "split": "fit",
+      "versions": [
+        "1811.11136"
+      ],
+      "pdf_identifier": "1811.11136"
+    },
+    {
+      "document_id": "1908.06725",
+      "split": "fit",
+      "versions": [
+        "1908.06725"
+      ],
+      "pdf_identifier": "1908.06725"
+    },
+    {
+      "document_id": "1905.10044",
+      "split": "fit",
+      "versions": [
+        "1905.10044"
+      ],
+      "pdf_identifier": "1905.10044"
+    },
+    {
+      "document_id": "1912.10167",
+      "split": "fit",
+      "versions": [
+        "1912.10167"
+      ],
+      "pdf_identifier": "1912.10167"
+    },
+    {
+      "document_id": "1908.06941",
+      "split": "fit",
+      "versions": [
+        "1908.06941"
+      ],
+      "pdf_identifier": "1908.06941"
+    },
+    {
+      "document_id": "1910.02334",
+      "split": "fit",
+      "versions": [
+        "1910.02334"
+      ],
+      "pdf_identifier": "1910.02334"
+    },
+    {
+      "document_id": "1912.02481",
+      "split": "fit",
+      "versions": [
+        "1912.02481"
+      ],
+      "pdf_identifier": "1912.02481"
+    },
+    {
+      "document_id": "1908.01294",
+      "split": "fit",
+      "versions": [
+        "1908.01294"
+      ],
+      "pdf_identifier": "1908.01294"
+    },
+    {
+      "document_id": "2004.04435",
+      "split": "fit",
+      "versions": [
+        "2004.04435"
+      ],
+      "pdf_identifier": "2004.04435"
+    },
+    {
+      "document_id": "1906.08382",
+      "split": "fit",
+      "versions": [
+        "1906.08382"
+      ],
+      "pdf_identifier": "1906.08382"
+    },
+    {
+      "document_id": "1908.10322",
+      "split": "fit",
+      "versions": [
+        "1908.10322"
+      ],
+      "pdf_identifier": "1908.10322"
+    },
+    {
+      "document_id": "1908.07218",
+      "split": "fit",
+      "versions": [
+        "1908.07218"
+      ],
+      "pdf_identifier": "1908.07218"
+    },
+    {
+      "document_id": "2001.05284",
+      "split": "fit",
+      "versions": [
+        "2001.05284"
+      ],
+      "pdf_identifier": "2001.05284"
+    },
+    {
+      "document_id": "1807.03367",
+      "split": "fit",
+      "versions": [
+        "1807.03367"
+      ],
+      "pdf_identifier": "1807.03367"
+    },
+    {
+      "document_id": "1806.04535",
+      "split": "fit",
+      "versions": [
+        "1806.04535"
+      ],
+      "pdf_identifier": "1806.04535"
+    },
+    {
+      "document_id": "1803.03786",
+      "split": "fit",
+      "versions": [
+        "1803.03786"
+      ],
+      "pdf_identifier": "1803.03786"
+    },
+    {
+      "document_id": "1907.05403",
+      "split": "fit",
+      "versions": [
+        "1907.05403"
+      ],
+      "pdf_identifier": "1907.05403"
+    },
+    {
+      "document_id": "1911.03842",
+      "split": "fit",
+      "versions": [
+        "1911.03842"
+      ],
+      "pdf_identifier": "1911.03842"
+    },
+    {
+      "document_id": "1912.03804",
+      "split": "fit",
+      "versions": [
+        "1912.03804"
+      ],
+      "pdf_identifier": "1912.03804"
+    },
+    {
+      "document_id": "1810.11118",
+      "split": "fit",
+      "versions": [
+        "1810.11118"
+      ],
+      "pdf_identifier": "1810.11118"
+    },
+    {
+      "document_id": "1807.08447",
+      "split": "fit",
+      "versions": [
+        "1807.08447"
+      ],
+      "pdf_identifier": "1807.08447"
+    },
+    {
+      "document_id": "1903.07398",
+      "split": "fit",
+      "versions": [
+        "1903.07398"
+      ],
+      "pdf_identifier": "1903.07398"
+    },
+    {
+      "document_id": "1705.05437",
+      "split": "fit",
+      "versions": [
+        "1705.05437"
+      ],
+      "pdf_identifier": "1705.05437"
+    },
+    {
+      "document_id": "1808.03738",
+      "split": "fit",
+      "versions": [
+        "1808.03738"
+      ],
+      "pdf_identifier": "1808.03738"
+    },
+    {
+      "document_id": "1809.04267",
+      "split": "fit",
+      "versions": [
+        "1809.04267"
+      ],
+      "pdf_identifier": "1809.04267"
+    },
+    {
+      "document_id": "1701.03051",
+      "split": "fit",
+      "versions": [
+        "1701.03051"
+      ],
+      "pdf_identifier": "1701.03051"
+    },
+    {
+      "document_id": "1710.09753",
+      "split": "fit",
+      "versions": [
+        "1710.09753"
+      ],
+      "pdf_identifier": "1710.09753"
+    },
+    {
+      "document_id": "1909.02764",
+      "split": "fit",
+      "versions": [
+        "1909.02764"
+      ],
+      "pdf_identifier": "1909.02764"
+    },
+    {
+      "document_id": "1909.09524",
+      "split": "fit",
+      "versions": [
+        "1909.09524"
+      ],
+      "pdf_identifier": "1909.09524"
+    },
+    {
+      "document_id": "1911.06747",
+      "split": "fit",
+      "versions": [
+        "1911.06747"
+      ],
+      "pdf_identifier": "1911.06747"
+    },
+    {
+      "document_id": "1607.05408",
+      "split": "fit",
+      "versions": [
+        "1607.05408"
+      ],
+      "pdf_identifier": "1607.05408"
+    },
+    {
+      "document_id": "1910.12574",
+      "split": "fit",
+      "versions": [
+        "1910.12574"
+      ],
+      "pdf_identifier": "1910.12574"
+    },
+    {
+      "document_id": "1710.11154",
+      "split": "fit",
+      "versions": [
+        "1710.11154"
+      ],
+      "pdf_identifier": "1710.11154"
+    },
+    {
+      "document_id": "1909.12231",
+      "split": "fit",
+      "versions": [
+        "1909.12231"
+      ],
+      "pdf_identifier": "1909.12231"
+    },
+    {
+      "document_id": "1709.05036",
+      "split": "fit",
+      "versions": [
+        "1709.05036"
+      ],
+      "pdf_identifier": "1709.05036"
+    },
+    {
+      "document_id": "1901.10133",
+      "split": "fit",
+      "versions": [
+        "1901.10133"
+      ],
+      "pdf_identifier": "1901.10133"
+    },
+    {
+      "document_id": "1801.07887",
+      "split": "fit",
+      "versions": [
+        "1801.07887"
+      ],
+      "pdf_identifier": "1801.07887"
+    },
+    {
+      "document_id": "1610.09225",
+      "split": "fit",
+      "versions": [
+        "1610.09225"
+      ],
+      "pdf_identifier": "1610.09225"
+    },
+    {
+      "document_id": "1807.08204",
+      "split": "fit",
+      "versions": [
+        "1807.08204"
+      ],
+      "pdf_identifier": "1807.08204"
+    },
+    {
+      "document_id": "1911.06964",
+      "split": "fit",
+      "versions": [
+        "1911.06964"
+      ],
+      "pdf_identifier": "1911.06964"
+    },
+    {
+      "document_id": "1811.00266",
+      "split": "fit",
+      "versions": [
+        "1811.00266"
+      ],
+      "pdf_identifier": "1811.00266"
+    },
+    {
+      "document_id": "1811.09786",
+      "split": "fit",
+      "versions": [
+        "1811.09786"
+      ],
+      "pdf_identifier": "1811.09786"
+    },
+    {
+      "document_id": "1912.06262",
+      "split": "fit",
+      "versions": [
+        "1912.06262"
+      ],
+      "pdf_identifier": "1912.06262"
+    },
+    {
+      "document_id": "1811.00942",
+      "split": "fit",
+      "versions": [
+        "1811.00942"
+      ],
+      "pdf_identifier": "1811.00942"
+    },
+    {
+      "document_id": "1906.06849",
+      "split": "fit",
+      "versions": [
+        "1906.06849"
+      ],
+      "pdf_identifier": "1906.06849"
+    },
+    {
+      "document_id": "1909.13717",
+      "split": "fit",
+      "versions": [
+        "1909.13717"
+      ],
+      "pdf_identifier": "1909.13717"
+    },
+    {
+      "document_id": "1806.03191",
+      "split": "fit",
+      "versions": [
+        "1806.03191"
+      ],
+      "pdf_identifier": "1806.03191"
+    },
+    {
+      "document_id": "1909.09491",
+      "split": "fit",
+      "versions": [
+        "1909.09491"
+      ],
+      "pdf_identifier": "1909.09491"
+    },
+    {
+      "document_id": "1709.10445",
+      "split": "fit",
+      "versions": [
+        "1709.10445"
+      ],
+      "pdf_identifier": "1709.10445"
+    },
+    {
+      "document_id": "1910.04601",
+      "split": "fit",
+      "versions": [
+        "1910.04601"
+      ],
+      "pdf_identifier": "1910.04601"
+    },
+    {
+      "document_id": "1909.13668",
+      "split": "fit",
+      "versions": [
+        "1909.13668"
+      ],
+      "pdf_identifier": "1909.13668"
+    },
+    {
+      "document_id": "1811.01399",
+      "split": "fit",
+      "versions": [
+        "1811.01399"
+      ],
+      "pdf_identifier": "1811.01399"
+    },
+    {
+      "document_id": "1910.11471",
+      "split": "fit",
+      "versions": [
+        "1910.11471"
+      ],
+      "pdf_identifier": "1910.11471"
+    },
+    {
+      "document_id": "1810.04428",
+      "split": "fit",
+      "versions": [
+        "1810.04428"
+      ],
+      "pdf_identifier": "1810.04428"
+    },
+    {
+      "document_id": "2001.07786",
+      "split": "fit",
+      "versions": [
+        "2001.07786"
+      ],
+      "pdf_identifier": "2001.07786"
+    },
+    {
+      "document_id": "1811.01786",
+      "split": "fit",
+      "versions": [
+        "1811.01786"
+      ],
+      "pdf_identifier": "1811.01786"
+    },
+    {
+      "document_id": "1911.03705",
+      "split": "fit",
+      "versions": [
+        "1911.03705"
+      ],
+      "pdf_identifier": "1911.03705"
+    },
+    {
+      "document_id": "1608.01084",
+      "split": "fit",
+      "versions": [
+        "1608.01084"
+      ],
+      "pdf_identifier": "1608.01084"
+    },
+    {
+      "document_id": "1708.08615",
+      "split": "fit",
+      "versions": [
+        "1708.08615"
+      ],
+      "pdf_identifier": "1708.08615"
+    },
+    {
+      "document_id": "1912.03627",
+      "split": "fit",
+      "versions": [
+        "1912.03627"
+      ],
+      "pdf_identifier": "1912.03627"
+    },
+    {
+      "document_id": "1703.04001",
+      "split": "fit",
+      "versions": [
+        "1703.04001"
+      ],
+      "pdf_identifier": "1703.04001"
+    },
+    {
+      "document_id": "1611.03599",
+      "split": "fit",
+      "versions": [
+        "1611.03599"
+      ],
+      "pdf_identifier": "1611.03599"
+    },
+    {
+      "document_id": "2003.10816",
+      "split": "fit",
+      "versions": [
+        "2003.10816"
+      ],
+      "pdf_identifier": "2003.10816"
+    },
+    {
+      "document_id": "1911.02855",
+      "split": "fit",
+      "versions": [
+        "1911.02855"
+      ],
+      "pdf_identifier": "1911.02855"
+    },
+    {
+      "document_id": "1909.11189",
+      "split": "fit",
+      "versions": [
+        "1909.11189"
+      ],
+      "pdf_identifier": "1909.11189"
+    },
+    {
+      "document_id": "1904.04358",
+      "split": "fit",
+      "versions": [
+        "1904.04358"
+      ],
+      "pdf_identifier": "1904.04358"
+    },
+    {
+      "document_id": "1909.09268",
+      "split": "fit",
+      "versions": [
+        "1909.09268"
+      ],
+      "pdf_identifier": "1909.09268"
+    },
+    {
+      "document_id": "1806.05513",
+      "split": "fit",
+      "versions": [
+        "1806.05513"
+      ],
+      "pdf_identifier": "1806.05513"
+    },
+    {
+      "document_id": "1901.00570",
+      "split": "fit",
+      "versions": [
+        "1901.00570"
+      ],
+      "pdf_identifier": "1901.00570"
+    },
+    {
+      "document_id": "1904.05862",
+      "split": "fit",
+      "versions": [
+        "1904.05862"
+      ],
+      "pdf_identifier": "1904.05862"
+    },
+    {
+      "document_id": "1911.05343",
+      "split": "fit",
+      "versions": [
+        "1911.05343"
+      ],
+      "pdf_identifier": "1911.05343"
+    },
+    {
+      "document_id": "1610.08815",
+      "split": "fit",
+      "versions": [
+        "1610.08815"
+      ],
+      "pdf_identifier": "1610.08815"
+    },
+    {
+      "document_id": "2001.11381",
+      "split": "fit",
+      "versions": [
+        "2001.11381"
+      ],
+      "pdf_identifier": "2001.11381"
+    },
+    {
+      "document_id": "2003.06279",
+      "split": "fit",
+      "versions": [
+        "2003.06279"
+      ],
+      "pdf_identifier": "2003.06279"
+    },
+    {
+      "document_id": "1710.03348",
+      "split": "fit",
+      "versions": [
+        "1710.03348"
+      ],
+      "pdf_identifier": "1710.03348"
+    },
+    {
+      "document_id": "1709.08299",
+      "split": "fit",
+      "versions": [
+        "1709.08299"
+      ],
+      "pdf_identifier": "1709.08299"
+    },
+    {
+      "document_id": "1906.07662",
+      "split": "fit",
+      "versions": [
+        "1906.07662"
+      ],
+      "pdf_identifier": "1906.07662"
+    },
+    {
+      "document_id": "2002.10832",
+      "split": "fit",
+      "versions": [
+        "2002.10832"
+      ],
+      "pdf_identifier": "2002.10832"
+    },
+    {
+      "document_id": "1708.02267",
+      "split": "fit",
+      "versions": [
+        "1708.02267"
+      ],
+      "pdf_identifier": "1708.02267"
+    },
+    {
+      "document_id": "1908.02322",
+      "split": "fit",
+      "versions": [
+        "1908.02322"
+      ],
+      "pdf_identifier": "1908.02322"
+    },
+    {
+      "document_id": "1909.05890",
+      "split": "fit",
+      "versions": [
+        "1909.05890"
+      ],
+      "pdf_identifier": "1909.05890"
+    },
+    {
+      "document_id": "1807.09671",
+      "split": "fit",
+      "versions": [
+        "1807.09671"
+      ],
+      "pdf_identifier": "1807.09671"
+    },
+    {
+      "document_id": "1901.01911",
+      "split": "fit",
+      "versions": [
+        "1901.01911"
+      ],
+      "pdf_identifier": "1901.01911"
+    },
+    {
+      "document_id": "1910.10324",
+      "split": "fit",
+      "versions": [
+        "1910.10324"
+      ],
+      "pdf_identifier": "1910.10324"
+    },
+    {
+      "document_id": "1312.6114",
+      "split": "calibration",
+      "versions": [
+        "1312.6114"
+      ],
+      "pdf_identifier": "1312.6114"
+    },
+    {
+      "document_id": "1710.10609",
+      "split": "calibration",
+      "versions": [
+        "1710.10609"
+      ],
+      "pdf_identifier": "1710.10609"
+    },
+    {
+      "document_id": "1505.07293",
+      "split": "calibration",
+      "versions": [
+        "1505.07293"
+      ],
+      "pdf_identifier": "1505.07293"
+    },
+    {
+      "document_id": "1708.07747",
+      "split": "calibration",
+      "versions": [
+        "1708.07747"
+      ],
+      "pdf_identifier": "1708.07747"
+    },
+    {
+      "document_id": "1704.04451",
+      "split": "calibration",
+      "versions": [
+        "1704.04451"
+      ],
+      "pdf_identifier": "1704.04451"
+    },
+    {
+      "document_id": "1912.10162",
+      "split": "calibration",
+      "versions": [
+        "1912.10162"
+      ],
+      "pdf_identifier": "1912.10162"
+    },
+    {
+      "document_id": "1609.08144",
+      "split": "calibration",
+      "versions": [
+        "1609.08144"
+      ],
+      "pdf_identifier": "1609.08144"
+    },
+    {
+      "document_id": "2004.02334",
+      "split": "calibration",
+      "versions": [
+        "2004.02334"
+      ],
+      "pdf_identifier": "2004.02334"
+    },
+    {
+      "document_id": "1910.14589",
+      "split": "calibration",
+      "versions": [
+        "1910.14589"
+      ],
+      "pdf_identifier": "1910.14589"
+    },
+    {
+      "document_id": "1909.09070",
+      "split": "calibration",
+      "versions": [
+        "1909.09070"
+      ],
+      "pdf_identifier": "1909.09070"
+    },
+    {
+      "document_id": "2103.12204",
+      "split": "calibration",
+      "versions": [
+        "2103.12204"
+      ],
+      "pdf_identifier": "2103.12204"
+    },
+    {
+      "document_id": "1809.03680",
+      "split": "calibration",
+      "versions": [
+        "1809.03680"
+      ],
+      "pdf_identifier": "1809.03680"
+    },
+    {
+      "document_id": "1805.04579",
+      "split": "calibration",
+      "versions": [
+        "1805.04579"
+      ],
+      "pdf_identifier": "1805.04579"
+    },
+    {
+      "document_id": "2105.05233",
+      "split": "calibration",
+      "versions": [
+        "2105.05233"
+      ],
+      "pdf_identifier": "2105.05233"
+    },
+    {
+      "document_id": "2110.05379",
+      "split": "calibration",
+      "versions": [
+        "2110.05379"
+      ],
+      "pdf_identifier": "2110.05379"
+    },
+    {
+      "document_id": "1707.06519",
+      "split": "calibration",
+      "versions": [
+        "1707.06519"
+      ],
+      "pdf_identifier": "1707.06519"
+    },
+    {
+      "document_id": "1908.10461",
+      "split": "calibration",
+      "versions": [
+        "1908.10461"
+      ],
+      "pdf_identifier": "1908.10461"
+    },
+    {
+      "document_id": "2201.06009",
+      "split": "calibration",
+      "versions": [
+        "2201.06009"
+      ],
+      "pdf_identifier": "2201.06009"
+    },
+    {
+      "document_id": "1901.09381",
+      "split": "calibration",
+      "versions": [
+        "1901.09381"
+      ],
+      "pdf_identifier": "1901.09381"
+    },
+    {
+      "document_id": "1901.01590",
+      "split": "calibration",
+      "versions": [
+        "1901.01590"
+      ],
+      "pdf_identifier": "1901.01590"
+    },
+    {
+      "document_id": "1806.03369",
+      "split": "calibration",
+      "versions": [
+        "1806.03369"
+      ],
+      "pdf_identifier": "1806.03369"
+    },
+    {
+      "document_id": "1902.10246",
+      "split": "calibration",
+      "versions": [
+        "1902.10246"
+      ],
+      "pdf_identifier": "1902.10246"
+    },
+    {
+      "document_id": "1809.08899",
+      "split": "calibration",
+      "versions": [
+        "1809.08899"
+      ],
+      "pdf_identifier": "1809.08899"
+    },
+    {
+      "document_id": "2002.12699",
+      "split": "calibration",
+      "versions": [
+        "2002.12699"
+      ],
+      "pdf_identifier": "2002.12699"
+    },
+    {
+      "document_id": "1503.04069",
+      "split": "calibration",
+      "versions": [
+        "1503.04069"
+      ],
+      "pdf_identifier": "1503.04069"
+    },
+    {
+      "document_id": "1612.08242",
+      "split": "calibration",
+      "versions": [
+        "1612.08242"
+      ],
+      "pdf_identifier": "1612.08242"
+    },
+    {
+      "document_id": "1805.07513",
+      "split": "calibration",
+      "versions": [
+        "1805.07513"
+      ],
+      "pdf_identifier": "1805.07513"
+    },
+    {
+      "document_id": "1805.06648",
+      "split": "calibration",
+      "versions": [
+        "1805.06648"
+      ],
+      "pdf_identifier": "1805.06648"
+    },
+    {
+      "document_id": "1802.09233",
+      "split": "calibration",
+      "versions": [
+        "1802.09233"
+      ],
+      "pdf_identifier": "1802.09233"
+    },
+    {
+      "document_id": "1603.00957",
+      "split": "calibration",
+      "versions": [
+        "1603.00957"
+      ],
+      "pdf_identifier": "1603.00957"
+    },
+    {
+      "document_id": "1703.10152",
+      "split": "calibration",
+      "versions": [
+        "1703.10152"
+      ],
+      "pdf_identifier": "1703.10152"
+    },
+    {
+      "document_id": "1905.01347",
+      "split": "calibration",
+      "versions": [
+        "1905.01347"
+      ],
+      "pdf_identifier": "1905.01347"
+    },
+    {
+      "document_id": "1911.01770",
+      "split": "calibration",
+      "versions": [
+        "1911.01770"
+      ],
+      "pdf_identifier": "1911.01770"
+    },
+    {
+      "document_id": "1806.09103",
+      "split": "calibration",
+      "versions": [
+        "1806.09103"
+      ],
+      "pdf_identifier": "1806.09103"
+    },
+    {
+      "document_id": "1911.12848",
+      "split": "calibration",
+      "versions": [
+        "1911.12848"
+      ],
+      "pdf_identifier": "1911.12848"
+    },
+    {
+      "document_id": "1908.02284",
+      "split": "calibration",
+      "versions": [
+        "1908.02284"
+      ],
+      "pdf_identifier": "1908.02284"
+    },
+    {
+      "document_id": "2003.03131",
+      "split": "calibration",
+      "versions": [
+        "2003.03131"
+      ],
+      "pdf_identifier": "2003.03131"
+    },
+    {
+      "document_id": "1808.07231",
+      "split": "calibration",
+      "versions": [
+        "1808.07231"
+      ],
+      "pdf_identifier": "1808.07231"
+    },
+    {
+      "document_id": "1506.03340",
+      "split": "calibration",
+      "versions": [
+        "1506.03340"
+      ],
+      "pdf_identifier": "1506.03340"
+    },
+    {
+      "document_id": "1802.02614",
+      "split": "calibration",
+      "versions": [
+        "1802.02614"
+      ],
+      "pdf_identifier": "1802.02614"
+    },
+    {
+      "document_id": "1708.05482",
+      "split": "calibration",
+      "versions": [
+        "1708.05482"
+      ],
+      "pdf_identifier": "1708.05482"
+    },
+    {
+      "document_id": "1710.07394",
+      "split": "calibration",
+      "versions": [
+        "1710.07394"
+      ],
+      "pdf_identifier": "1710.07394"
+    },
+    {
+      "document_id": "1911.00133",
+      "split": "calibration",
+      "versions": [
+        "1911.00133"
+      ],
+      "pdf_identifier": "1911.00133"
+    },
+    {
+      "document_id": "1703.07476",
+      "split": "calibration",
+      "versions": [
+        "1703.07476"
+      ],
+      "pdf_identifier": "1703.07476"
+    },
+    {
+      "document_id": "1611.04887",
+      "split": "calibration",
+      "versions": [
+        "1611.04887"
+      ],
+      "pdf_identifier": "1611.04887"
+    },
+    {
+      "document_id": "2002.07306",
+      "split": "calibration",
+      "versions": [
+        "2002.07306"
+      ],
+      "pdf_identifier": "2002.07306"
+    },
+    {
+      "document_id": "1911.11744",
+      "split": "calibration",
+      "versions": [
+        "1911.11744"
+      ],
+      "pdf_identifier": "1911.11744"
+    },
+    {
+      "document_id": "1705.01306",
+      "split": "calibration",
+      "versions": [
+        "1705.01306"
+      ],
+      "pdf_identifier": "1705.01306"
+    },
+    {
+      "document_id": "1908.11664",
+      "split": "calibration",
+      "versions": [
+        "1908.11664"
+      ],
+      "pdf_identifier": "1908.11664"
+    },
+    {
+      "document_id": "1703.10090",
+      "split": "calibration",
+      "versions": [
+        "1703.10090"
+      ],
+      "pdf_identifier": "1703.10090"
+    },
+    {
+      "document_id": "1908.06893",
+      "split": "calibration",
+      "versions": [
+        "1908.06893"
+      ],
+      "pdf_identifier": "1908.06893"
+    },
+    {
+      "document_id": "1608.02195",
+      "split": "calibration",
+      "versions": [
+        "1608.02195"
+      ],
+      "pdf_identifier": "1608.02195"
+    },
+    {
+      "document_id": "1710.06536",
+      "split": "calibration",
+      "versions": [
+        "1710.06536"
+      ],
+      "pdf_identifier": "1710.06536"
+    },
+    {
+      "document_id": "1909.02855",
+      "split": "calibration",
+      "versions": [
+        "1909.02855"
+      ],
+      "pdf_identifier": "1909.02855"
+    },
+    {
+      "document_id": "2004.03329",
+      "split": "calibration",
+      "versions": [
+        "2004.03329"
+      ],
+      "pdf_identifier": "2004.03329"
+    },
+    {
+      "document_id": "1811.01299",
+      "split": "calibration",
+      "versions": [
+        "1811.01299"
+      ],
+      "pdf_identifier": "1811.01299"
+    },
+    {
+      "document_id": "1909.06434",
+      "split": "calibration",
+      "versions": [
+        "1909.06434"
+      ],
+      "pdf_identifier": "1909.06434"
+    },
+    {
+      "document_id": "1606.02892",
+      "split": "calibration",
+      "versions": [
+        "1606.02892"
+      ],
+      "pdf_identifier": "1606.02892"
+    },
+    {
+      "document_id": "1703.04009",
+      "split": "calibration",
+      "versions": [
+        "1703.04009"
+      ],
+      "pdf_identifier": "1703.04009"
+    },
+    {
+      "document_id": "1709.05563",
+      "split": "calibration",
+      "versions": [
+        "1709.05563"
+      ],
+      "pdf_identifier": "1709.05563"
+    },
+    {
+      "document_id": "1909.08357",
+      "split": "calibration",
+      "versions": [
+        "1909.08357"
+      ],
+      "pdf_identifier": "1909.08357"
+    },
+    {
+      "document_id": "1604.00727",
+      "split": "calibration",
+      "versions": [
+        "1604.00727"
+      ],
+      "pdf_identifier": "1604.00727"
+    },
+    {
+      "document_id": "2003.04032",
+      "split": "calibration",
+      "versions": [
+        "2003.04032"
+      ],
+      "pdf_identifier": "2003.04032"
+    },
+    {
+      "document_id": "1601.02403",
+      "split": "calibration",
+      "versions": [
+        "1601.02403"
+      ],
+      "pdf_identifier": "1601.02403"
+    },
+    {
+      "document_id": "1803.08614",
+      "split": "calibration",
+      "versions": [
+        "1803.08614"
+      ],
+      "pdf_identifier": "1803.08614"
+    },
+    {
+      "document_id": "1804.02233",
+      "split": "calibration",
+      "versions": [
+        "1804.02233"
+      ],
+      "pdf_identifier": "1804.02233"
+    },
+    {
+      "document_id": "1906.01512",
+      "split": "calibration",
+      "versions": [
+        "1906.01512"
+      ],
+      "pdf_identifier": "1906.01512"
+    },
+    {
+      "document_id": "1902.06734",
+      "split": "calibration",
+      "versions": [
+        "1902.06734"
+      ],
+      "pdf_identifier": "1902.06734"
+    },
+    {
+      "document_id": "1909.07158",
+      "split": "calibration",
+      "versions": [
+        "1909.07158"
+      ],
+      "pdf_identifier": "1909.07158"
+    },
+    {
+      "document_id": "1803.02155",
+      "split": "calibration",
+      "versions": [
+        "1803.02155"
+      ],
+      "pdf_identifier": "1803.02155"
+    },
+    {
+      "document_id": "1909.00786",
+      "split": "calibration",
+      "versions": [
+        "1909.00786"
+      ],
+      "pdf_identifier": "1909.00786"
+    },
+    {
+      "document_id": "2003.12660",
+      "split": "calibration",
+      "versions": [
+        "2003.12660"
+      ],
+      "pdf_identifier": "2003.12660"
+    },
+    {
+      "document_id": "1809.04686",
+      "split": "calibration",
+      "versions": [
+        "1809.04686"
+      ],
+      "pdf_identifier": "1809.04686"
+    },
+    {
+      "document_id": "1901.02780",
+      "split": "calibration",
+      "versions": [
+        "1901.02780"
+      ],
+      "pdf_identifier": "1901.02780"
+    },
+    {
+      "document_id": "1905.13497",
+      "split": "calibration",
+      "versions": [
+        "1905.13497"
+      ],
+      "pdf_identifier": "1905.13497"
+    },
+    {
+      "document_id": "1902.09087",
+      "split": "calibration",
+      "versions": [
+        "1902.09087"
+      ],
+      "pdf_identifier": "1902.09087"
+    },
+    {
+      "document_id": "1806.11322",
+      "split": "calibration",
+      "versions": [
+        "1806.11322"
+      ],
+      "pdf_identifier": "1806.11322"
+    },
+    {
+      "document_id": "1907.08501",
+      "split": "calibration",
+      "versions": [
+        "1907.08501"
+      ],
+      "pdf_identifier": "1907.08501"
+    },
+    {
+      "document_id": "2004.01970",
+      "split": "calibration",
+      "versions": [
+        "2004.01970"
+      ],
+      "pdf_identifier": "2004.01970"
+    },
+    {
+      "document_id": "1711.06288",
+      "split": "calibration",
+      "versions": [
+        "1711.06288"
+      ],
+      "pdf_identifier": "1711.06288"
+    },
+    {
+      "document_id": "1909.03553",
+      "split": "calibration",
+      "versions": [
+        "1909.03553"
+      ],
+      "pdf_identifier": "1909.03553"
+    },
+    {
+      "document_id": "1910.14599",
+      "split": "calibration",
+      "versions": [
+        "1910.14599"
+      ],
+      "pdf_identifier": "1910.14599"
+    },
+    {
+      "document_id": "1911.01248",
+      "split": "calibration",
+      "versions": [
+        "1911.01248"
+      ],
+      "pdf_identifier": "1911.01248"
+    },
+    {
+      "document_id": "1905.10238",
+      "split": "calibration",
+      "versions": [
+        "1905.10238"
+      ],
+      "pdf_identifier": "1905.10238"
+    },
+    {
+      "document_id": "1810.10797",
+      "split": "calibration",
+      "versions": [
+        "1810.10797"
+      ],
+      "pdf_identifier": "1810.10797"
+    },
+    {
+      "document_id": "1905.00472",
+      "split": "calibration",
+      "versions": [
+        "1905.00472"
+      ],
+      "pdf_identifier": "1905.00472"
+    },
+    {
+      "document_id": "1706.07206",
+      "split": "calibration",
+      "versions": [
+        "1706.07206"
+      ],
+      "pdf_identifier": "1706.07206"
+    },
+    {
+      "document_id": "1811.00854",
+      "split": "calibration",
+      "versions": [
+        "1811.00854"
+      ],
+      "pdf_identifier": "1811.00854"
+    },
+    {
+      "document_id": "1503.00841",
+      "split": "calibration",
+      "versions": [
+        "1503.00841"
+      ],
+      "pdf_identifier": "1503.00841"
+    },
+    {
+      "document_id": "1909.12016",
+      "split": "calibration",
+      "versions": [
+        "1909.12016"
+      ],
+      "pdf_identifier": "1909.12016"
+    },
+    {
+      "document_id": "1910.09916",
+      "split": "calibration",
+      "versions": [
+        "1910.09916"
+      ],
+      "pdf_identifier": "1910.09916"
+    },
+    {
+      "document_id": "1908.10090",
+      "split": "calibration",
+      "versions": [
+        "1908.10090"
+      ],
+      "pdf_identifier": "1908.10090"
+    },
+    {
+      "document_id": "1702.03856",
+      "split": "calibration",
+      "versions": [
+        "1702.03856"
+      ],
+      "pdf_identifier": "1702.03856"
+    },
+    {
+      "document_id": "1806.07042",
+      "split": "calibration",
+      "versions": [
+        "1806.07042"
+      ],
+      "pdf_identifier": "1806.07042"
+    },
+    {
+      "document_id": "1911.10401",
+      "split": "calibration",
+      "versions": [
+        "1911.10401"
+      ],
+      "pdf_identifier": "1911.10401"
+    },
+    {
+      "document_id": "1711.11017",
+      "split": "calibration",
+      "versions": [
+        "1711.11017"
+      ],
+      "pdf_identifier": "1711.11017"
+    },
+    {
+      "document_id": "1604.02038",
+      "split": "calibration",
+      "versions": [
+        "1604.02038"
+      ],
+      "pdf_identifier": "1604.02038"
+    },
+    {
+      "document_id": "1908.05441",
+      "split": "calibration",
+      "versions": [
+        "1908.05441"
+      ],
+      "pdf_identifier": "1908.05441"
+    },
+    {
+      "document_id": "1907.02030",
+      "split": "calibration",
+      "versions": [
+        "1907.02030"
+      ],
+      "pdf_identifier": "1907.02030"
+    },
+    {
+      "document_id": "1905.00840",
+      "split": "calibration",
+      "versions": [
+        "1905.00840"
+      ],
+      "pdf_identifier": "1905.00840"
+    },
+    {
+      "document_id": "1912.00903",
+      "split": "calibration",
+      "versions": [
+        "1912.00903"
+      ],
+      "pdf_identifier": "1912.00903"
+    },
+    {
+      "document_id": "1810.04528",
+      "split": "calibration",
+      "versions": [
+        "1810.04528"
+      ],
+      "pdf_identifier": "1810.04528"
+    },
+    {
+      "document_id": "2002.04095",
+      "split": "calibration",
+      "versions": [
+        "2002.04095"
+      ],
+      "pdf_identifier": "2002.04095"
+    },
+    {
+      "document_id": "1811.01734",
+      "split": "calibration",
+      "versions": [
+        "1811.01734"
+      ],
+      "pdf_identifier": "1811.01734"
+    },
+    {
+      "document_id": "1610.03955",
+      "split": "calibration",
+      "versions": [
+        "1610.03955"
+      ],
+      "pdf_identifier": "1610.03955"
+    },
+    {
+      "document_id": "1607.03895",
+      "split": "calibration",
+      "versions": [
+        "1607.03895"
+      ],
+      "pdf_identifier": "1607.03895"
+    },
+    {
+      "document_id": "1808.10006",
+      "split": "calibration",
+      "versions": [
+        "1808.10006"
+      ],
+      "pdf_identifier": "1808.10006"
+    },
+    {
+      "document_id": "1912.00871",
+      "split": "confirmation",
+      "versions": [
+        "1912.00871"
+      ],
+      "pdf_identifier": "1912.00871"
+    },
+    {
+      "document_id": "1910.09295",
+      "split": "confirmation",
+      "versions": [
+        "1910.09295"
+      ],
+      "pdf_identifier": "1910.09295"
+    },
+    {
+      "document_id": "1911.11025",
+      "split": "confirmation",
+      "versions": [
+        "1911.11025"
+      ],
+      "pdf_identifier": "1911.11025"
+    },
+    {
+      "document_id": "1909.05372",
+      "split": "confirmation",
+      "versions": [
+        "1909.05372"
+      ],
+      "pdf_identifier": "1909.05372"
+    },
+    {
+      "document_id": "1905.13413",
+      "split": "confirmation",
+      "versions": [
+        "1905.13413"
+      ],
+      "pdf_identifier": "1905.13413"
+    },
+    {
+      "document_id": "1906.05685",
+      "split": "confirmation",
+      "versions": [
+        "1906.05685"
+      ],
+      "pdf_identifier": "1906.05685"
+    },
+    {
+      "document_id": "1612.00866",
+      "split": "confirmation",
+      "versions": [
+        "1612.00866"
+      ],
+      "pdf_identifier": "1612.00866"
+    },
+    {
+      "document_id": "1909.13184",
+      "split": "confirmation",
+      "versions": [
+        "1909.13184"
+      ],
+      "pdf_identifier": "1909.13184"
+    },
+    {
+      "document_id": "1902.11049",
+      "split": "confirmation",
+      "versions": [
+        "1902.11049"
+      ],
+      "pdf_identifier": "1902.11049"
+    },
+    {
+      "document_id": "1611.01576",
+      "split": "confirmation",
+      "versions": [
+        "1611.01576"
+      ],
+      "pdf_identifier": "1611.01576"
+    },
+    {
+      "document_id": "2003.13032",
+      "split": "confirmation",
+      "versions": [
+        "2003.13032"
+      ],
+      "pdf_identifier": "2003.13032"
+    },
+    {
+      "document_id": "1610.09722",
+      "split": "confirmation",
+      "versions": [
+        "1610.09722"
+      ],
+      "pdf_identifier": "1610.09722"
+    },
+    {
+      "document_id": "2003.11562",
+      "split": "confirmation",
+      "versions": [
+        "2003.11562"
+      ],
+      "pdf_identifier": "2003.11562"
+    },
+    {
+      "document_id": "2003.08769",
+      "split": "confirmation",
+      "versions": [
+        "2003.08769"
+      ],
+      "pdf_identifier": "2003.08769"
+    },
+    {
+      "document_id": "1812.10860",
+      "split": "confirmation",
+      "versions": [
+        "1812.10860"
+      ],
+      "pdf_identifier": "1812.10860"
+    },
+    {
+      "document_id": "1911.03324",
+      "split": "confirmation",
+      "versions": [
+        "1911.03324"
+      ],
+      "pdf_identifier": "1911.03324"
+    },
+    {
+      "document_id": "1906.07701",
+      "split": "confirmation",
+      "versions": [
+        "1906.07701"
+      ],
+      "pdf_identifier": "1906.07701"
+    },
+    {
+      "document_id": "1708.07252",
+      "split": "confirmation",
+      "versions": [
+        "1708.07252"
+      ],
+      "pdf_identifier": "1708.07252"
+    },
+    {
+      "document_id": "1910.00194",
+      "split": "confirmation",
+      "versions": [
+        "1910.00194"
+      ],
+      "pdf_identifier": "1910.00194"
+    },
+    {
+      "document_id": "1911.08370",
+      "split": "confirmation",
+      "versions": [
+        "1911.08370"
+      ],
+      "pdf_identifier": "1911.08370"
+    },
+    {
+      "document_id": "2003.12450",
+      "split": "confirmation",
+      "versions": [
+        "2003.12450"
+      ],
+      "pdf_identifier": "2003.12450"
+    },
+    {
+      "document_id": "1611.02988",
+      "split": "confirmation",
+      "versions": [
+        "1611.02988"
+      ],
+      "pdf_identifier": "1611.02988"
+    },
+    {
+      "document_id": "1703.03097",
+      "split": "confirmation",
+      "versions": [
+        "1703.03097"
+      ],
+      "pdf_identifier": "1703.03097"
+    },
+    {
+      "document_id": "1604.02201",
+      "split": "confirmation",
+      "versions": [
+        "1604.02201"
+      ],
+      "pdf_identifier": "1604.02201"
+    },
+    {
+      "document_id": "1909.04251",
+      "split": "confirmation",
+      "versions": [
+        "1909.04251"
+      ],
+      "pdf_identifier": "1909.04251"
+    },
+    {
+      "document_id": "2001.08845",
+      "split": "confirmation",
+      "versions": [
+        "2001.08845"
+      ],
+      "pdf_identifier": "2001.08845"
+    },
+    {
+      "document_id": "1909.08103",
+      "split": "confirmation",
+      "versions": [
+        "1909.08103"
+      ],
+      "pdf_identifier": "1909.08103"
+    },
+    {
+      "document_id": "1908.09355",
+      "split": "confirmation",
+      "versions": [
+        "1908.09355"
+      ],
+      "pdf_identifier": "1908.09355"
+    },
+    {
+      "document_id": "1805.07133",
+      "split": "confirmation",
+      "versions": [
+        "1805.07133"
+      ],
+      "pdf_identifier": "1805.07133"
+    },
+    {
+      "document_id": "1911.00202",
+      "split": "confirmation",
+      "versions": [
+        "1911.00202"
+      ],
+      "pdf_identifier": "1911.00202"
+    },
+    {
+      "document_id": "1709.00387",
+      "split": "confirmation",
+      "versions": [
+        "1709.00387"
+      ],
+      "pdf_identifier": "1709.00387"
+    },
+    {
+      "document_id": "2004.01853",
+      "split": "confirmation",
+      "versions": [
+        "2004.01853"
+      ],
+      "pdf_identifier": "2004.01853"
+    },
+    {
+      "document_id": "1909.08167",
+      "split": "confirmation",
+      "versions": [
+        "1909.08167"
+      ],
+      "pdf_identifier": "1909.08167"
+    },
+    {
+      "document_id": "1803.02839",
+      "split": "confirmation",
+      "versions": [
+        "1803.02839"
+      ],
+      "pdf_identifier": "1803.02839"
+    },
+    {
+      "document_id": "1901.03859",
+      "split": "confirmation",
+      "versions": [
+        "1901.03859"
+      ],
+      "pdf_identifier": "1901.03859"
+    },
+    {
+      "document_id": "1910.02001",
+      "split": "confirmation",
+      "versions": [
+        "1910.02001"
+      ],
+      "pdf_identifier": "1910.02001"
+    },
+    {
+      "document_id": "1904.04055",
+      "split": "confirmation",
+      "versions": [
+        "1904.04055"
+      ],
+      "pdf_identifier": "1904.04055"
+    },
+    {
+      "document_id": "2001.02214",
+      "split": "confirmation",
+      "versions": [
+        "2001.02214"
+      ],
+      "pdf_identifier": "2001.02214"
+    },
+    {
+      "document_id": "1909.10481",
+      "split": "confirmation",
+      "versions": [
+        "1909.10481"
+      ],
+      "pdf_identifier": "1909.10481"
+    },
+    {
+      "document_id": "1712.05608",
+      "split": "confirmation",
+      "versions": [
+        "1712.05608"
+      ],
+      "pdf_identifier": "1712.05608"
+    },
+    {
+      "document_id": "1909.00154",
+      "split": "confirmation",
+      "versions": [
+        "1909.00154"
+      ],
+      "pdf_identifier": "1909.00154"
+    },
+    {
+      "document_id": "1909.03023",
+      "split": "confirmation",
+      "versions": [
+        "1909.03023"
+      ],
+      "pdf_identifier": "1909.03023"
+    },
+    {
+      "document_id": "1603.03876",
+      "split": "confirmation",
+      "versions": [
+        "1603.03876"
+      ],
+      "pdf_identifier": "1603.03876"
+    },
+    {
+      "document_id": "1711.04457",
+      "split": "confirmation",
+      "versions": [
+        "1711.04457"
+      ],
+      "pdf_identifier": "1711.04457"
+    },
+    {
+      "document_id": "1803.09123",
+      "split": "confirmation",
+      "versions": [
+        "1803.09123"
+      ],
+      "pdf_identifier": "1803.09123"
+    },
+    {
+      "document_id": "1908.11425",
+      "split": "confirmation",
+      "versions": [
+        "1908.11425"
+      ],
+      "pdf_identifier": "1908.11425"
+    },
+    {
+      "document_id": "1602.00812",
+      "split": "confirmation",
+      "versions": [
+        "1602.00812"
+      ],
+      "pdf_identifier": "1602.00812"
+    },
+    {
+      "document_id": "1810.12091",
+      "split": "confirmation",
+      "versions": [
+        "1810.12091"
+      ],
+      "pdf_identifier": "1810.12091"
+    },
+    {
+      "document_id": "2004.04498",
+      "split": "confirmation",
+      "versions": [
+        "2004.04498"
+      ],
+      "pdf_identifier": "2004.04498"
+    },
+    {
+      "document_id": "1605.04278",
+      "split": "confirmation",
+      "versions": [
+        "1605.04278"
+      ],
+      "pdf_identifier": "1605.04278"
+    },
+    {
+      "document_id": "1710.01789",
+      "split": "confirmation",
+      "versions": [
+        "1710.01789"
+      ],
+      "pdf_identifier": "1710.01789"
+    },
+    {
+      "document_id": "2002.06053",
+      "split": "confirmation",
+      "versions": [
+        "2002.06053"
+      ],
+      "pdf_identifier": "2002.06053"
+    },
+    {
+      "document_id": "1711.05345",
+      "split": "confirmation",
+      "versions": [
+        "1711.05345"
+      ],
+      "pdf_identifier": "1711.05345"
+    },
+    {
+      "document_id": "1909.08250",
+      "split": "confirmation",
+      "versions": [
+        "1909.08250"
+      ],
+      "pdf_identifier": "1909.08250"
+    },
+    {
+      "document_id": "1709.08858",
+      "split": "confirmation",
+      "versions": [
+        "1709.08858"
+      ],
+      "pdf_identifier": "1709.08858"
+    },
+    {
+      "document_id": "1806.00738",
+      "split": "confirmation",
+      "versions": [
+        "1806.00738"
+      ],
+      "pdf_identifier": "1806.00738"
+    },
+    {
+      "document_id": "1911.03681",
+      "split": "confirmation",
+      "versions": [
+        "1911.03681"
+      ],
+      "pdf_identifier": "1911.03681"
+    },
+    {
+      "document_id": "1804.00982",
+      "split": "confirmation",
+      "versions": [
+        "1804.00982"
+      ],
+      "pdf_identifier": "1804.00982"
+    },
+    {
+      "document_id": "1907.01339",
+      "split": "confirmation",
+      "versions": [
+        "1907.01339"
+      ],
+      "pdf_identifier": "1907.01339"
+    },
+    {
+      "document_id": "1910.03943",
+      "split": "confirmation",
+      "versions": [
+        "1910.03943"
+      ],
+      "pdf_identifier": "1910.03943"
+    },
+    {
+      "document_id": "1706.02427",
+      "split": "confirmation",
+      "versions": [
+        "1706.02427"
+      ],
+      "pdf_identifier": "1706.02427"
+    },
+    {
+      "document_id": "1604.03114",
+      "split": "confirmation",
+      "versions": [
+        "1604.03114"
+      ],
+      "pdf_identifier": "1604.03114"
+    },
+    {
+      "document_id": "1907.00168",
+      "split": "confirmation",
+      "versions": [
+        "1907.00168"
+      ],
+      "pdf_identifier": "1907.00168"
+    },
+    {
+      "document_id": "1911.00473",
+      "split": "confirmation",
+      "versions": [
+        "1911.00473"
+      ],
+      "pdf_identifier": "1911.00473"
+    },
+    {
+      "document_id": "1708.00481",
+      "split": "confirmation",
+      "versions": [
+        "1708.00481"
+      ],
+      "pdf_identifier": "1708.00481"
+    },
+    {
+      "document_id": "1909.01720",
+      "split": "confirmation",
+      "versions": [
+        "1909.01720"
+      ],
+      "pdf_identifier": "1909.01720"
+    },
+    {
+      "document_id": "1909.01515",
+      "split": "confirmation",
+      "versions": [
+        "1909.01515"
+      ],
+      "pdf_identifier": "1909.01515"
+    },
+    {
+      "document_id": "2002.02427",
+      "split": "confirmation",
+      "versions": [
+        "2002.02427"
+      ],
+      "pdf_identifier": "2002.02427"
+    },
+    {
+      "document_id": "1610.07149",
+      "split": "confirmation",
+      "versions": [
+        "1610.07149"
+      ],
+      "pdf_identifier": "1610.07149"
+    },
+    {
+      "document_id": "2001.09899",
+      "split": "confirmation",
+      "versions": [
+        "2001.09899"
+      ],
+      "pdf_identifier": "2001.09899"
+    },
+    {
+      "document_id": "1606.03676",
+      "split": "confirmation",
+      "versions": [
+        "1606.03676"
+      ],
+      "pdf_identifier": "1606.03676"
+    },
+    {
+      "document_id": "1911.09483",
+      "split": "confirmation",
+      "versions": [
+        "1911.09483"
+      ],
+      "pdf_identifier": "1911.09483"
+    },
+    {
+      "document_id": "1710.11027",
+      "split": "confirmation",
+      "versions": [
+        "1710.11027"
+      ],
+      "pdf_identifier": "1710.11027"
+    },
+    {
+      "document_id": "2003.13028",
+      "split": "confirmation",
+      "versions": [
+        "2003.13028"
+      ],
+      "pdf_identifier": "2003.13028"
+    },
+    {
+      "document_id": "1906.06448",
+      "split": "confirmation",
+      "versions": [
+        "1906.06448"
+      ],
+      "pdf_identifier": "1906.06448"
+    },
+    {
+      "document_id": "2004.04228",
+      "split": "confirmation",
+      "versions": [
+        "2004.04228"
+      ],
+      "pdf_identifier": "2004.04228"
+    },
+    {
+      "document_id": "1911.01371",
+      "split": "confirmation",
+      "versions": [
+        "1911.01371"
+      ],
+      "pdf_identifier": "1911.01371"
+    },
+    {
+      "document_id": "1808.10267",
+      "split": "confirmation",
+      "versions": [
+        "1808.10267"
+      ],
+      "pdf_identifier": "1808.10267"
+    },
+    {
+      "document_id": "1709.01256",
+      "split": "confirmation",
+      "versions": [
+        "1709.01256"
+      ],
+      "pdf_identifier": "1709.01256"
+    },
+    {
+      "document_id": "1912.05238",
+      "split": "confirmation",
+      "versions": [
+        "1912.05238"
+      ],
+      "pdf_identifier": "1912.05238"
+    },
+    {
+      "document_id": "1912.08904",
+      "split": "confirmation",
+      "versions": [
+        "1912.08904"
+      ],
+      "pdf_identifier": "1912.08904"
+    },
+    {
+      "document_id": "1710.08396",
+      "split": "confirmation",
+      "versions": [
+        "1710.08396"
+      ],
+      "pdf_identifier": "1710.08396"
+    },
+    {
+      "document_id": "1811.00147",
+      "split": "confirmation",
+      "versions": [
+        "1811.00147"
+      ],
+      "pdf_identifier": "1811.00147"
+    },
+    {
+      "document_id": "1712.00733",
+      "split": "confirmation",
+      "versions": [
+        "1712.00733"
+      ],
+      "pdf_identifier": "1712.00733"
+    },
+    {
+      "document_id": "1901.05415",
+      "split": "confirmation",
+      "versions": [
+        "1901.05415"
+      ],
+      "pdf_identifier": "1901.05415"
+    },
+    {
+      "document_id": "1907.06292",
+      "split": "confirmation",
+      "versions": [
+        "1907.06292"
+      ],
+      "pdf_identifier": "1907.06292"
+    },
+    {
+      "document_id": "1706.02216",
+      "split": "confirmation",
+      "versions": [
+        "1706.02216"
+      ],
+      "pdf_identifier": "1706.02216"
+    },
+    {
+      "document_id": "1707.01083",
+      "split": "confirmation",
+      "versions": [
+        "1707.01083"
+      ],
+      "pdf_identifier": "1707.01083"
+    },
+    {
+      "document_id": "1901.04085",
+      "split": "confirmation",
+      "versions": [
+        "1901.04085"
+      ],
+      "pdf_identifier": "1901.04085"
+    },
+    {
+      "document_id": "1612.05202",
+      "split": "confirmation",
+      "versions": [
+        "1612.05202"
+      ],
+      "pdf_identifier": "1612.05202"
+    },
+    {
+      "document_id": "1809.01341",
+      "split": "confirmation",
+      "versions": [
+        "1809.01341"
+      ],
+      "pdf_identifier": "1809.01341"
+    },
+    {
+      "document_id": "1801.04433",
+      "split": "confirmation",
+      "versions": [
+        "1801.04433"
+      ],
+      "pdf_identifier": "1801.04433"
+    },
+    {
+      "document_id": "1909.11706",
+      "split": "confirmation",
+      "versions": [
+        "1909.11706"
+      ],
+      "pdf_identifier": "1909.11706"
+    },
+    {
+      "document_id": "1709.09749",
+      "split": "confirmation",
+      "versions": [
+        "1709.09749"
+      ],
+      "pdf_identifier": "1709.09749"
+    },
+    {
+      "document_id": "1808.04314",
+      "split": "confirmation",
+      "versions": [
+        "1808.04314"
+      ],
+      "pdf_identifier": "1808.04314"
+    },
+    {
+      "document_id": "1603.09405",
+      "split": "confirmation",
+      "versions": [
+        "1603.09405"
+      ],
+      "pdf_identifier": "1603.09405"
+    },
+    {
+      "document_id": "1805.00460",
+      "split": "confirmation",
+      "versions": [
+        "1805.00460"
+      ],
+      "pdf_identifier": "1805.00460"
+    },
+    {
+      "document_id": "1711.03759",
+      "split": "confirmation",
+      "versions": [
+        "1711.03759"
+      ],
+      "pdf_identifier": "1711.03759"
+    },
+    {
+      "document_id": "1901.10746",
+      "split": "confirmation",
+      "versions": [
+        "1901.10746"
+      ],
+      "pdf_identifier": "1901.10746"
+    },
+    {
+      "document_id": "1906.02715",
+      "split": "confirmation",
+      "versions": [
+        "1906.02715"
+      ],
+      "pdf_identifier": "1906.02715"
+    },
+    {
+      "document_id": "1508.04025",
+      "split": "confirmation",
+      "versions": [
+        "1508.04025"
+      ],
+      "pdf_identifier": "1508.04025"
+    },
+    {
+      "document_id": "1903.11283",
+      "split": "confirmation",
+      "versions": [
+        "1903.11283"
+      ],
+      "pdf_identifier": "1903.11283"
+    },
+    {
+      "document_id": "1907.04380",
+      "split": "confirmation",
+      "versions": [
+        "1907.04380"
+      ],
+      "pdf_identifier": "1907.04380"
+    },
+    {
+      "document_id": "1708.07241",
+      "split": "confirmation",
+      "versions": [
+        "1708.07241"
+      ],
+      "pdf_identifier": "1708.07241"
+    },
+    {
+      "document_id": "2301.00122",
+      "split": "confirmation",
+      "versions": [
+        "2301.00122"
+      ],
+      "pdf_identifier": "2301.00122"
+    },
+    {
+      "document_id": "1912.02761",
+      "split": "confirmation",
+      "versions": [
+        "1912.02761"
+      ],
+      "pdf_identifier": "1912.02761"
+    },
+    {
+      "document_id": "1710.06923",
+      "split": "confirmation",
+      "versions": [
+        "1710.06923"
+      ],
+      "pdf_identifier": "1710.06923"
+    },
+    {
+      "document_id": "2003.08553",
+      "split": "confirmation",
+      "versions": [
+        "2003.08553"
+      ],
+      "pdf_identifier": "2003.08553"
+    },
+    {
+      "document_id": "1809.11096",
+      "split": "confirmation",
+      "versions": [
+        "1809.11096"
+      ],
+      "pdf_identifier": "1809.11096"
+    },
+    {
+      "document_id": "1904.03670",
+      "split": "confirmation",
+      "versions": [
+        "1904.03670"
+      ],
+      "pdf_identifier": "1904.03670"
+    },
+    {
+      "document_id": "1907.00758",
+      "split": "confirmation",
+      "versions": [
+        "1907.00758"
+      ],
+      "pdf_identifier": "1907.00758"
+    },
+    {
+      "document_id": "1808.10290",
+      "split": "confirmation",
+      "versions": [
+        "1808.10290"
+      ],
+      "pdf_identifier": "1808.10290"
+    },
+    {
+      "document_id": "2003.08370",
+      "split": "confirmation",
+      "versions": [
+        "2003.08370"
+      ],
+      "pdf_identifier": "2003.08370"
+    },
+    {
+      "document_id": "1910.03177",
+      "split": "confirmation",
+      "versions": [
+        "1910.03177"
+      ],
+      "pdf_identifier": "1910.03177"
+    },
+    {
+      "document_id": "1911.06919",
+      "split": "confirmation",
+      "versions": [
+        "1911.06919"
+      ],
+      "pdf_identifier": "1911.06919"
+    },
+    {
+      "document_id": "1611.01116",
+      "split": "confirmation",
+      "versions": [
+        "1611.01116"
+      ],
+      "pdf_identifier": "1611.01116"
+    },
+    {
+      "document_id": "2102.01373",
+      "split": "confirmation",
+      "versions": [
+        "2102.01373"
+      ],
+      "pdf_identifier": "2102.01373"
+    },
+    {
+      "document_id": "1804.06655",
+      "split": "confirmation",
+      "versions": [
+        "1804.06655"
+      ],
+      "pdf_identifier": "1804.06655"
+    },
+    {
+      "document_id": "2002.10210",
+      "split": "confirmation",
+      "versions": [
+        "2002.10210"
+      ],
+      "pdf_identifier": "2002.10210"
+    },
+    {
+      "document_id": "1803.07828",
+      "split": "confirmation",
+      "versions": [
+        "1803.07828"
+      ],
+      "pdf_identifier": "1803.07828"
+    },
+    {
+      "document_id": "1803.05160",
+      "split": "confirmation",
+      "versions": [
+        "1803.05160"
+      ],
+      "pdf_identifier": "1803.05160"
+    },
+    {
+      "document_id": "1910.01160",
+      "split": "confirmation",
+      "versions": [
+        "1910.01160"
+      ],
+      "pdf_identifier": "1910.01160"
+    },
+    {
+      "document_id": "2004.02105",
+      "split": "confirmation",
+      "versions": [
+        "2004.02105"
+      ],
+      "pdf_identifier": "2004.02105"
+    },
+    {
+      "document_id": "1801.05617",
+      "split": "confirmation",
+      "versions": [
+        "1801.05617"
+      ],
+      "pdf_identifier": "1801.05617"
+    },
+    {
+      "document_id": "2003.07568",
+      "split": "confirmation",
+      "versions": [
+        "2003.07568"
+      ],
+      "pdf_identifier": "2003.07568"
+    },
+    {
+      "document_id": "2002.08902",
+      "split": "confirmation",
+      "versions": [
+        "2002.08902"
+      ],
+      "pdf_identifier": "2002.08902"
+    },
+    {
+      "document_id": "1908.09590",
+      "split": "confirmation",
+      "versions": [
+        "1908.09590"
+      ],
+      "pdf_identifier": "1908.09590"
+    },
+    {
+      "document_id": "2004.00809",
+      "split": "confirmation",
+      "versions": [
+        "2004.00809"
+      ],
+      "pdf_identifier": "2004.00809"
+    },
+    {
+      "document_id": "1611.04234",
+      "split": "confirmation",
+      "versions": [
+        "1611.04234"
+      ],
+      "pdf_identifier": "1611.04234"
+    },
+    {
+      "document_id": "1704.06904",
+      "split": "confirmation",
+      "versions": [
+        "1704.06904"
+      ],
+      "pdf_identifier": "1704.06904"
+    },
+    {
+      "document_id": "1701.03578",
+      "split": "confirmation",
+      "versions": [
+        "1701.03578"
+      ],
+      "pdf_identifier": "1701.03578"
+    },
+    {
+      "document_id": "1912.07076",
+      "split": "confirmation",
+      "versions": [
+        "1912.07076"
+      ],
+      "pdf_identifier": "1912.07076"
+    },
+    {
+      "document_id": "1708.03699",
+      "split": "confirmation",
+      "versions": [
+        "1708.03699"
+      ],
+      "pdf_identifier": "1708.03699"
+    },
+    {
+      "document_id": "1910.12203",
+      "split": "confirmation",
+      "versions": [
+        "1910.12203"
+      ],
+      "pdf_identifier": "1910.12203"
+    },
+    {
+      "document_id": "2002.09616",
+      "split": "confirmation",
+      "versions": [
+        "2002.09616"
+      ],
+      "pdf_identifier": "2002.09616"
+    },
+    {
+      "document_id": "1911.10742",
+      "split": "confirmation",
+      "versions": [
+        "1911.10742"
+      ],
+      "pdf_identifier": "1911.10742"
+    },
+    {
+      "document_id": "1703.05175",
+      "split": "confirmation",
+      "versions": [
+        "1703.05175"
+      ],
+      "pdf_identifier": "1703.05175"
+    },
+    {
+      "document_id": "1910.05603",
+      "split": "confirmation",
+      "versions": [
+        "1910.05603"
+      ],
+      "pdf_identifier": "1910.05603"
+    },
+    {
+      "document_id": "1910.09942",
+      "split": "confirmation",
+      "versions": [
+        "1910.09942"
+      ],
+      "pdf_identifier": "1910.09942"
+    },
+    {
+      "document_id": "1911.03090",
+      "split": "confirmation",
+      "versions": [
+        "1911.03090"
+      ],
+      "pdf_identifier": "1911.03090"
+    },
+    {
+      "document_id": "1911.11899",
+      "split": "confirmation",
+      "versions": [
+        "1911.11899"
+      ],
+      "pdf_identifier": "1911.11899"
+    },
+    {
+      "document_id": "2003.07459",
+      "split": "confirmation",
+      "versions": [
+        "2003.07459"
+      ],
+      "pdf_identifier": "2003.07459"
+    },
+    {
+      "document_id": "1906.04236",
+      "split": "confirmation",
+      "versions": [
+        "1906.04236"
+      ],
+      "pdf_identifier": "1906.04236"
+    },
+    {
+      "document_id": "1910.03355",
+      "split": "confirmation",
+      "versions": [
+        "1910.03355"
+      ],
+      "pdf_identifier": "1910.03355"
+    },
+    {
+      "document_id": "1612.02482",
+      "split": "confirmation",
+      "versions": [
+        "1612.02482"
+      ],
+      "pdf_identifier": "1612.02482"
+    },
+    {
+      "document_id": "1909.00124",
+      "split": "confirmation",
+      "versions": [
+        "1909.00124"
+      ],
+      "pdf_identifier": "1909.00124"
+    },
+    {
+      "document_id": "1805.12070",
+      "split": "confirmation",
+      "versions": [
+        "1805.12070"
+      ],
+      "pdf_identifier": "1805.12070"
+    },
+    {
+      "document_id": "2112.05364",
+      "split": "confirmation",
+      "versions": [
+        "2112.05364"
+      ],
+      "pdf_identifier": "2112.05364"
+    },
+    {
+      "document_id": "1805.11850",
+      "split": "confirmation",
+      "versions": [
+        "1805.11850"
+      ],
+      "pdf_identifier": "1805.11850"
+    },
+    {
+      "document_id": "1709.05295",
+      "split": "confirmation",
+      "versions": [
+        "1709.05295"
+      ],
+      "pdf_identifier": "1709.05295"
+    },
+    {
+      "document_id": "1704.04452",
+      "split": "confirmation",
+      "versions": [
+        "1704.04452"
+      ],
+      "pdf_identifier": "1704.04452"
+    },
+    {
+      "document_id": "1803.06745",
+      "split": "confirmation",
+      "versions": [
+        "1803.06745"
+      ],
+      "pdf_identifier": "1803.06745"
+    },
+    {
+      "document_id": "1809.08652",
+      "split": "confirmation",
+      "versions": [
+        "1809.08652"
+      ],
+      "pdf_identifier": "1809.08652"
+    },
+    {
+      "document_id": "1607.07514",
+      "split": "confirmation",
+      "versions": [
+        "1607.07514"
+      ],
+      "pdf_identifier": "1607.07514"
+    },
+    {
+      "document_id": "1703.03400",
+      "split": "confirmation",
+      "versions": [
+        "1703.03400"
+      ],
+      "pdf_identifier": "1703.03400"
+    },
+    {
+      "document_id": "2001.02284",
+      "split": "confirmation",
+      "versions": [
+        "2001.02284"
+      ],
+      "pdf_identifier": "2001.02284"
+    },
+    {
+      "document_id": "1907.05338",
+      "split": "confirmation",
+      "versions": [
+        "1907.05338"
+      ],
+      "pdf_identifier": "1907.05338"
+    },
+    {
+      "document_id": "2002.08307",
+      "split": "confirmation",
+      "versions": [
+        "2002.08307"
+      ],
+      "pdf_identifier": "2002.08307"
+    },
+    {
+      "document_id": "1909.01638",
+      "split": "confirmation",
+      "versions": [
+        "1909.01638"
+      ],
+      "pdf_identifier": "1909.01638"
+    },
+    {
+      "document_id": "1908.09892",
+      "split": "confirmation",
+      "versions": [
+        "1908.09892"
+      ],
+      "pdf_identifier": "1908.09892"
+    },
+    {
+      "document_id": "2004.01694",
+      "split": "confirmation",
+      "versions": [
+        "2004.01694"
+      ],
+      "pdf_identifier": "2004.01694"
+    },
+    {
+      "document_id": "1612.07486",
+      "split": "confirmation",
+      "versions": [
+        "1612.07486"
+      ],
+      "pdf_identifier": "1612.07486"
+    },
+    {
+      "document_id": "1605.05195",
+      "split": "confirmation",
+      "versions": [
+        "1605.05195"
+      ],
+      "pdf_identifier": "1605.05195"
+    },
+    {
+      "document_id": "1602.03409",
+      "split": "confirmation",
+      "versions": [
+        "1602.03409"
+      ],
+      "pdf_identifier": "1602.03409"
+    },
+    {
+      "document_id": "1909.12079",
+      "split": "confirmation",
+      "versions": [
+        "1909.12079"
+      ],
+      "pdf_identifier": "1909.12079"
+    },
+    {
+      "document_id": "1708.02002",
+      "split": "confirmation",
+      "versions": [
+        "1708.02002"
+      ],
+      "pdf_identifier": "1708.02002"
+    },
+    {
+      "document_id": "1708.00549",
+      "split": "confirmation",
+      "versions": [
+        "1708.00549"
+      ],
+      "pdf_identifier": "1708.00549"
+    },
+    {
+      "document_id": "1601.03313",
+      "split": "confirmation",
+      "versions": [
+        "1601.03313"
+      ],
+      "pdf_identifier": "1601.03313"
+    },
+    {
+      "document_id": "1906.01749",
+      "split": "confirmation",
+      "versions": [
+        "1906.01749"
+      ],
+      "pdf_identifier": "1906.01749"
+    },
+    {
+      "document_id": "2003.10564",
+      "split": "confirmation",
+      "versions": [
+        "2003.10564"
+      ],
+      "pdf_identifier": "2003.10564"
+    },
+    {
+      "document_id": "1909.04387",
+      "split": "confirmation",
+      "versions": [
+        "1909.04387"
+      ],
+      "pdf_identifier": "1909.04387"
+    },
+    {
+      "document_id": "1909.00091",
+      "split": "confirmation",
+      "versions": [
+        "1909.00091"
+      ],
+      "pdf_identifier": "1909.00091"
+    },
+    {
+      "document_id": "1908.05925",
+      "split": "confirmation",
+      "versions": [
+        "1908.05925"
+      ],
+      "pdf_identifier": "1908.05925"
+    },
+    {
+      "document_id": "1709.05404",
+      "split": "confirmation",
+      "versions": [
+        "1709.05404"
+      ],
+      "pdf_identifier": "1709.05404"
+    },
+    {
+      "document_id": "1610.03807",
+      "split": "confirmation",
+      "versions": [
+        "1610.03807"
+      ],
+      "pdf_identifier": "1610.03807"
+    },
+    {
+      "document_id": "1612.09535",
+      "split": "confirmation",
+      "versions": [
+        "1612.09535"
+      ],
+      "pdf_identifier": "1612.09535"
+    },
+    {
+      "document_id": "1709.04005",
+      "split": "confirmation",
+      "versions": [
+        "1709.04005"
+      ],
+      "pdf_identifier": "1709.04005"
+    },
+    {
+      "document_id": "1804.08000",
+      "split": "confirmation",
+      "versions": [
+        "1804.08000"
+      ],
+      "pdf_identifier": "1804.08000"
+    },
+    {
+      "document_id": "1706.04206",
+      "split": "confirmation",
+      "versions": [
+        "1706.04206"
+      ],
+      "pdf_identifier": "1706.04206"
+    },
+    {
+      "document_id": "1912.07025",
+      "split": "confirmation",
+      "versions": [
+        "1912.07025"
+      ],
+      "pdf_identifier": "1912.07025"
+    },
+    {
+      "document_id": "1909.00170",
+      "split": "confirmation",
+      "versions": [
+        "1909.00170"
+      ],
+      "pdf_identifier": "1909.00170"
+    },
+    {
+      "document_id": "1809.06083",
+      "split": "confirmation",
+      "versions": [
+        "1809.06083"
+      ],
+      "pdf_identifier": "1809.06083"
+    },
+    {
+      "document_id": "1706.04115",
+      "split": "confirmation",
+      "versions": [
+        "1706.04115"
+      ],
+      "pdf_identifier": "1706.04115"
+    },
+    {
+      "document_id": "1708.07690",
+      "split": "confirmation",
+      "versions": [
+        "1708.07690"
+      ],
+      "pdf_identifier": "1708.07690"
+    },
+    {
+      "document_id": "2002.04815",
+      "split": "confirmation",
+      "versions": [
+        "2002.04815"
+      ],
+      "pdf_identifier": "2002.04815"
+    },
+    {
+      "document_id": "2003.11687",
+      "split": "confirmation",
+      "versions": [
+        "2003.11687"
+      ],
+      "pdf_identifier": "2003.11687"
+    },
+    {
+      "document_id": "1802.00273",
+      "split": "confirmation",
+      "versions": [
+        "1802.00273"
+      ],
+      "pdf_identifier": "1802.00273"
+    },
+    {
+      "document_id": "1610.00479",
+      "split": "confirmation",
+      "versions": [
+        "1610.00479"
+      ],
+      "pdf_identifier": "1610.00479"
+    },
+    {
+      "document_id": "1908.10001",
+      "split": "confirmation",
+      "versions": [
+        "1908.10001"
+      ],
+      "pdf_identifier": "1908.10001"
+    },
+    {
+      "document_id": "2007.08294",
+      "split": "confirmation",
+      "versions": [
+        "2007.08294"
+      ],
+      "pdf_identifier": "2007.08294"
+    },
+    {
+      "document_id": "1809.00129",
+      "split": "confirmation",
+      "versions": [
+        "1809.00129"
+      ],
+      "pdf_identifier": "1809.00129"
+    },
+    {
+      "document_id": "1810.02100",
+      "split": "confirmation",
+      "versions": [
+        "1810.02100"
+      ],
+      "pdf_identifier": "1810.02100"
+    },
+    {
+      "document_id": "1905.07894",
+      "split": "confirmation",
+      "versions": [
+        "1905.07894"
+      ],
+      "pdf_identifier": "1905.07894"
+    },
+    {
+      "document_id": "1611.02378",
+      "split": "confirmation",
+      "versions": [
+        "1611.02378"
+      ],
+      "pdf_identifier": "1611.02378"
+    },
+    {
+      "document_id": "1911.03814",
+      "split": "confirmation",
+      "versions": [
+        "1911.03814"
+      ],
+      "pdf_identifier": "1911.03814"
+    },
+    {
+      "document_id": "2202.03036",
+      "split": "confirmation",
+      "versions": [
+        "2202.03036"
+      ],
+      "pdf_identifier": "2202.03036"
+    },
+    {
+      "document_id": "1912.06905",
+      "split": "confirmation",
+      "versions": [
+        "1912.06905"
+      ],
+      "pdf_identifier": "1912.06905"
+    },
+    {
+      "document_id": "1810.12897",
+      "split": "confirmation",
+      "versions": [
+        "1810.12897"
+      ],
+      "pdf_identifier": "1810.12897"
+    },
+    {
+      "document_id": "1803.09745",
+      "split": "confirmation",
+      "versions": [
+        "1803.09745"
+      ],
+      "pdf_identifier": "1803.09745"
+    },
+    {
+      "document_id": "1704.08390",
+      "split": "confirmation",
+      "versions": [
+        "1704.08390"
+      ],
+      "pdf_identifier": "1704.08390"
+    }
+  ],
+  "source_only": true,
+  "qa_or_model_outcomes_used_for_order": false
+}

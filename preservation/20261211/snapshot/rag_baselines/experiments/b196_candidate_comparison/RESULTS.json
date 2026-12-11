@@ -1,0 +1,138 @@
+{
+  "q3": {
+    "selected": {
+      "kind": "text_support",
+      "alpha": 100.0,
+      "mse": 0.22430722680502946
+    },
+    "trials": [
+      {
+        "kind": "support",
+        "alpha": 1.0,
+        "mse": 0.2673500279536923
+      },
+      {
+        "kind": "support",
+        "alpha": 10.0,
+        "mse": 0.2441831200798609
+      },
+      {
+        "kind": "support",
+        "alpha": 100.0,
+        "mse": 0.22507842067863235
+      },
+      {
+        "kind": "text_support",
+        "alpha": 1.0,
+        "mse": 0.26297332943100127
+      },
+      {
+        "kind": "text_support",
+        "alpha": 10.0,
+        "mse": 0.23950947294207903
+      },
+      {
+        "kind": "text_support",
+        "alpha": 100.0,
+        "mse": 0.22430722680502946
+      }
+    ],
+    "joint_quality_percent": [
+      23.4375,
+      38.28125,
+      42.1875
+    ],
+    "full_quality_percent": [
+      18.75,
+      32.03125,
+      35.15625
+    ],
+    "comparison_quality_percent": [
+      21.09375,
+      37.5,
+      40.625
+    ],
+    "switches_to_full": 44,
+    "delta_vs_joint_counts": [
+      -3,
+      -1,
+      -2
+    ],
+    "delta_vs_full_counts": [
+      3,
+      7,
+      7
+    ],
+    "batch_prediction_ms_per_question": 0.008998296834761277,
+    "calibration_only": true,
+    "verified_cost_quality_win": false
+  },
+  "q35": {
+    "selected": {
+      "kind": "text_support",
+      "alpha": 100.0,
+      "mse": 0.2734410806280047
+    },
+    "trials": [
+      {
+        "kind": "support",
+        "alpha": 1.0,
+        "mse": 0.2991011188142983
+      },
+      {
+        "kind": "support",
+        "alpha": 10.0,
+        "mse": 0.2882075230319489
+      },
+      {
+        "kind": "support",
+        "alpha": 100.0,
+        "mse": 0.2736624148833085
+      },
+      {
+        "kind": "text_support",
+        "alpha": 1.0,
+        "mse": 0.31209815834137977
+      },
+      {
+        "kind": "text_support",
+        "alpha": 10.0,
+        "mse": 0.28787588425409877
+      },
+      {
+        "kind": "text_support",
+        "alpha": 100.0,
+        "mse": 0.2734410806280047
+      }
+    ],
+    "joint_quality_percent": [
+      29.6875,
+      42.96875,
+      42.96875
+    ],
+    "full_quality_percent": [
+      21.09375,
+      34.375,
+      39.0625
+    ],
+    "comparison_quality_percent": [
+      29.6875,
+      46.09375,
+      42.96875
+    ],
+    "switches_to_full": 32,
+    "delta_vs_joint_counts": [
+      0,
+      4,
+      0
+    ],
+    "delta_vs_full_counts": [
+      11,
+      15,
+      5
+    ],
+    "batch_prediction_ms_per_question": 0.011658677976811305,
+    "calibration_only": true,
+    "verified_cost_quality_win": false
+  }
+}

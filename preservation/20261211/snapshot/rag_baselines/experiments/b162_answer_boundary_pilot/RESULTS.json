@@ -1,0 +1,194 @@
+{
+  "models": {
+    "q3": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 3.125,
+          "factual": 3.125,
+          "complete": 6.25,
+          "average": 4.166666666666667,
+          "nonempty_answers": 4,
+          "hit_token_cap": 28,
+          "mean_output_tokens": 504.21875
+        },
+        "answer_first": {
+          "strict": 18.75,
+          "factual": 18.75,
+          "complete": 37.5,
+          "average": 25.0,
+          "nonempty_answers": 24,
+          "hit_token_cap": 23,
+          "mean_output_tokens": 473.09375
+        },
+        "answer_boundary": {
+          "strict": 18.75,
+          "factual": 18.75,
+          "complete": 37.5,
+          "average": 25.0,
+          "nonempty_answers": 23,
+          "hit_token_cap": 1,
+          "mean_output_tokens": 102.25
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 15.344941131591796,
+          "response_seconds": 15.354076163555874
+        },
+        "answer_first": {
+          "gpu_seconds": 14.456003997802735,
+          "response_seconds": 14.465082010246988
+        },
+        "answer_boundary": {
+          "gpu_seconds": 3.279708631515503,
+          "response_seconds": 3.2887390174073516
+        }
+      },
+      "boundary_answer_identity": 27,
+      "quality_delta_pp": [
+        15.625,
+        15.625,
+        31.25
+      ],
+      "gains": [
+        5,
+        5,
+        10
+      ],
+      "harms": [
+        0,
+        0,
+        0
+      ]
+    },
+    "q35": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 3.125,
+          "factual": 3.125,
+          "complete": 3.125,
+          "average": 3.125,
+          "nonempty_answers": 3,
+          "hit_token_cap": 31,
+          "mean_output_tokens": 511.21875
+        },
+        "answer_first": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 65.625,
+          "average": 45.833333333333336,
+          "nonempty_answers": 32,
+          "hit_token_cap": 27,
+          "mean_output_tokens": 506.71875
+        },
+        "answer_boundary": {
+          "strict": 31.25,
+          "factual": 40.625,
+          "complete": 65.625,
+          "average": 45.833333333333336,
+          "nonempty_answers": 32,
+          "hit_token_cap": 1,
+          "mean_output_tokens": 130.15625
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 18.47987866210938,
+          "response_seconds": 18.48926521294925
+        },
+        "answer_first": {
+          "gpu_seconds": 18.394490875244138,
+          "response_seconds": 18.403987037891056
+        },
+        "answer_boundary": {
+          "gpu_seconds": 4.922036130905151,
+          "response_seconds": 4.931607536476804
+        }
+      },
+      "boundary_answer_identity": 29,
+      "quality_delta_pp": [
+        28.125,
+        37.5,
+        62.5
+      ],
+      "gains": [
+        9,
+        12,
+        20
+      ],
+      "harms": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gemma4_e4b": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 9.375,
+          "factual": 9.375,
+          "complete": 12.5,
+          "average": 10.416666666666666,
+          "nonempty_answers": 13,
+          "hit_token_cap": 22,
+          "mean_output_tokens": 483.96875
+        },
+        "answer_first": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 43.75,
+          "average": 37.5,
+          "nonempty_answers": 32,
+          "hit_token_cap": 18,
+          "mean_output_tokens": 440.40625
+        },
+        "answer_boundary": {
+          "strict": 28.125,
+          "factual": 40.625,
+          "complete": 43.75,
+          "average": 37.5,
+          "nonempty_answers": 32,
+          "hit_token_cap": 1,
+          "mean_output_tokens": 87.53125
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 33.350013732910156,
+          "response_seconds": 33.35964336206234
+        },
+        "answer_first": {
+          "gpu_seconds": 30.477231658935544,
+          "response_seconds": 30.486846665311532
+        },
+        "answer_boundary": {
+          "gpu_seconds": 6.516336612701416,
+          "response_seconds": 6.525824438527707
+        }
+      },
+      "boundary_answer_identity": 32,
+      "quality_delta_pp": [
+        18.75,
+        31.25,
+        31.25
+      ],
+      "gains": [
+        6,
+        10,
+        10
+      ],
+      "harms": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "efficiency_success_demonstrated": false,
+  "limitation": "Small training-only pilot with matched actual GPU intervals. Boundary answers need not equal completed answers; primary grades evaluate each exact answer. This does not establish quality/cost success on the full system or untouched questions."
+}

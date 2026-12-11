@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "primary_condition": "span",
+  "control_condition": "matched_control",
+  "training_questions_and_source_flags_unchanged": true,
+  "additional_context_epochs": 1,
+  "parent_context_epochs": 4,
+  "rank": 8,
+  "alpha": 16,
+  "lora_lr": 5e-05,
+  "head_lr": 0.001,
+  "seed": 292,
+  "all_language_linear_targets_inherited": true,
+  "prefix_and_all_QA_weights_frozen": true,
+  "global_loss": "Existing mean BCE for three source-quality flags.",
+  "auxiliary_loss": "Mean factual-error BCE at ends of unique teacher-annotated false spans. Verified-factual candidates provide zero-error targets at all candidate-content tokens, preventing punctuation-only label shortcuts. Ambiguous spans and unknown annotations are withheld, never labeled false.",
+  "causal_endpoint_reason": "A causal hidden state must see the complete annotated false claim; its earlier tokens can precede the actual error.",
+  "matched_control": "Same initialized checkpoint, one epoch, context/candidate order, head initialization and global-loss scaling. Where auxiliary labels exist, optimize (global+aux)/2 for span, (global+stop_gradient(aux))/2 for control. Availability masks are unchanged from the retained control, so its gradients are identical despite its different detached auxiliary target positions. Head computation is not claimed exactly equal. Claim head never used online.",
+  "inference": "Unchanged final hidden-state source readouts and existing policy. No auxiliary head, extra query, teacher or generated rationale online.",
+  "no_new_questions_or_teacher_annotations": true,
+  "no_CHECK_or_B318_in_weight_fit": true,
+  "condition_not_selected_using_test": true,
+  "annotation_files_sha256": "7dc5b53293d4764d308c572b3c91c6dc25db662625acaf95e128e5e9203807a1",
+  "summary": {
+    "q3": {
+      "contexts": 231,
+      "global_proposals": 823,
+      "factual_proposals_with_zero_error_targets": 416,
+      "false_proposals_with_unique_witness": 396,
+      "unique_error_witnesses": 396,
+      "ambiguous_or_invalid_witnesses_withheld": 8
+    },
+    "q35": {
+      "contexts": 233,
+      "global_proposals": 824,
+      "factual_proposals_with_zero_error_targets": 441,
+      "false_proposals_with_unique_witness": 326,
+      "unique_error_witnesses": 326,
+      "ambiguous_or_invalid_witnesses_withheld": 11
+    },
+    "gemma4_e4b": {
+      "contexts": 234,
+      "global_proposals": 755,
+      "factual_proposals_with_zero_error_targets": 454,
+      "false_proposals_with_unique_witness": 231,
+      "unique_error_witnesses": 231,
+      "ambiguous_or_invalid_witnesses_withheld": 0
+    }
+  },
+  "inspiration": "https://aclanthology.org/2024.acl-long.585/",
+  "not_a_claim_of_success": true
+}

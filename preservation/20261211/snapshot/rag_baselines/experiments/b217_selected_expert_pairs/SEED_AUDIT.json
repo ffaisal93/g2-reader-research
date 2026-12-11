@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "fit::q3": 449,
+    "fit::q35": 512,
+    "calibration::q3": 128,
+    "calibration::q35": 128
+  },
+  "confirmation_used": false,
+  "cache_reuse_requires_identical_ground_and_solver_inputs": true
+}

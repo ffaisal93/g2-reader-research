@@ -1,0 +1,14 @@
+{
+  "relevant_image_hash_overlap": {
+    "fit vs calibration": 0,
+    "fit vs confirmation": 0,
+    "calibration vs confirmation": 0
+  },
+  "source_question_counts": {
+    "calibration": 64,
+    "fit": 160,
+    "confirmation": 96
+  },
+  "original_fit_calibration_shared_hashes": 3,
+  "method": "Group by document ID OR shared relevant-page image; StratifiedGroupKFold7, folds0/1 calibration, random_state138; never outcome selected"
+}

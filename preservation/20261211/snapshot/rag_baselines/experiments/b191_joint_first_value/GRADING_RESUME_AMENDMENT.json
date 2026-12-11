@@ -1,0 +1,19 @@
+{
+  "timestamp": 1793480626.4816606,
+  "change": "Release stale work leases only when all grading jobs are inactive. Preserve annotations, prompts, candidate orders, reference answers and report calculations.",
+  "assessment_sha256": "83db8e260307b617c2131dc7aef7735dba6fbe255cbab677e62574feb57ba750",
+  "quality_outcomes_inspected": false,
+  "warm_server_resume": {
+    "timestamp": 1793481093.3334787,
+    "allocation": "5809042",
+    "method": "CPU-only overlapping job step sends the timed-out shard1 paired requests to the existing TP8 offline judge;48 clients, identical prompts and annotation schema.",
+    "no_additional_model_or_gpu_allocation": true,
+    "no_reader_policy_or_generation_changes": true
+  },
+  "unfinished_shards_only": {
+    "timestamp": 1793481231.9504616,
+    "change": "Once primary grading is complete, submit only paired shards that still have missing annotation files. The empty pending shard5809090_0 was canceled; real shard1 remains running.",
+    "assessment_sha256": "9cc89f0ab062111b0ecaf98fc813b4b53901bfbe289f83a55ab7f1fa776eb980",
+    "no_quality_decisions_changed": true
+  }
+}

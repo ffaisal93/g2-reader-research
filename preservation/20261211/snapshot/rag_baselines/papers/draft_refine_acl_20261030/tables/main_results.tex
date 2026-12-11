@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Visual & Text & Fusion & DR-V & DR-VT \\
+\midrule
+Qwen3.5-0.8B & 40.33 & 29.97 & 43.65 & \textbf{48.07} & 46.46 \\
+Qwen3-VL-2B & 47.69 & 44.12 & 54.95 & 56.03 & \textbf{57.76} \\
+Qwen3.5-2B & 51.18 & 39.66 & 54.63 & \textbf{61.73} & 60.37 \\
+Qwen2.5-VL-3B & 54.90 & 44.83 & 51.92 & \textbf{55.42} & 55.06 \\
+Qwen3-VL-4B & 62.89 & 53.82 & 66.05 & 64.60 & \textbf{67.22} \\
+Qwen3.5-4B & 61.93 & 49.54 & 69.16 & 67.46 & \textbf{70.54} \\
+Qwen3.5-9B & 64.29 & 55.03 & 71.32 & 72.61 & \textbf{74.14} \\
+\midrule
+Ministral-3-3B & 61.76 & 50.11 & 62.54 & 63.57 & \textbf{64.17} \\
+SmolVLM2-2.2B & \textbf{41.22} & 10.26 & 18.88 & 40.51 & 37.71 \\
+Gemma-3-4B & 33.47 & \textbf{39.44} & 36.39 & 34.40 & 34.40 \\
+Gemma-4-E4B & 42.71 & 47.23 & \textbf{60.14} & 44.33 & 52.25 \\
+\midrule
+InternVL3.5-4B$^{\dagger}$ & 7.40 & 5.59 & 2.00 & \textbf{9.14} & 8.87 \\
+\bottomrule
+\end{tabular}
+\caption{Full VisDoMBench results: mean of judged strict correctness, factuality, and completeness (\%). Each row uses one base checkpoint throughout. Visual/Text are single-call RAG; Fusion is our shared-instruction VisDoM adaptation; DR-V and DR-VT are visual-only and visual--text Draft-Refine. Bold marks the highest composite score, not significance. $^{\dagger}$InternVL outputs show repetitive-generation problems; this row is diagnostic, not evidence of broad model-family superiority.}
+\label{tab:main}
+\end{table*}

@@ -1,0 +1,192 @@
+{
+  "time_unix": 1793486196.4811559,
+  "results": {
+    "b191_joint_first_value::q3": {
+      "joint": {
+        "delta_pp": [
+          0.78125,
+          0.78125,
+          0.0
+        ],
+        "source_cluster95_pp": [
+          [
+            -1.5873015873015872,
+            3.6778424056189567
+          ],
+          [
+            -1.5873015873015872,
+            3.6778424056189567
+          ],
+          [
+            -3.0534351145038165,
+            3.1752380952380914
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": false
+      },
+      "full": {
+        "delta_pp": [
+          5.46875,
+          7.03125,
+          7.03125
+        ],
+        "source_cluster95_pp": [
+          [
+            -0.8482142857142849,
+            12.700952380952366
+          ],
+          [
+            -0.7936507936507936,
+            15.267175572519085
+          ],
+          [
+            -0.8403361344537815,
+            14.87647265693687
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": true
+      }
+    },
+    "b191_joint_first_value::q35": {
+      "joint": {
+        "delta_pp": [
+          0.78125,
+          0.78125,
+          0.78125
+        ],
+        "source_cluster95_pp": [
+          [
+            0.0,
+            2.4390243902439024
+          ],
+          [
+            0.0,
+            2.4390243902439024
+          ],
+          [
+            0.0,
+            2.4390243902439024
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": true
+      },
+      "full": {
+        "delta_pp": [
+          9.375,
+          9.375,
+          4.6875
+        ],
+        "source_cluster95_pp": [
+          [
+            3.007518796992481,
+            16.101694915254235
+          ],
+          [
+            0.0,
+            18.852459016393443
+          ],
+          [
+            -3.3057851239669422,
+            12.5
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": false
+      }
+    },
+    "b194_joint_reuse_value::q3": {
+      "joint": {
+        "delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "source_cluster95_pp": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": true
+      },
+      "full": {
+        "delta_pp": [
+          6.25,
+          10.15625,
+          3.90625
+        ],
+        "source_cluster95_pp": [
+          [
+            0.7516012252854358,
+            12.4031007751938
+          ],
+          [
+            3.278688524590164,
+            17.558320610687016
+          ],
+          [
+            -1.6396829697872917,
+            9.836376055638349
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": false
+      }
+    },
+    "b194_joint_reuse_value::q35": {
+      "joint": {
+        "delta_pp": [
+          1.5625,
+          0.78125,
+          1.5625
+        ],
+        "source_cluster95_pp": [
+          [
+            0.0,
+            4.0650406504065035
+          ],
+          [
+            0.0,
+            2.4390243902439024
+          ],
+          [
+            0.0,
+            4.0650406504065035
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": true
+      },
+      "full": {
+        "delta_pp": [
+          1.5625,
+          0.78125,
+          -0.78125
+        ],
+        "source_cluster95_pp": [
+          [
+            -2.564102564102564,
+            5.7561388905404565
+          ],
+          [
+            -4.801951219512195,
+            6.1550387596899165
+          ],
+          [
+            -5.511811023622047,
+            3.6771514161220007
+          ]
+        ],
+        "all_three_ci_lower_above_minus1": false
+      }
+    }
+  },
+  "development_only": true,
+  "not_valid_postselection_noninferiority_test": true,
+  "reason": "Quantify instability of point-selected CAL gains; no test outcomes in computation."
+}

@@ -1,0 +1,9 @@
+{
+  "training_seeds": 64,
+  "teacher_valid": 64,
+  "accepted_pairs": 40,
+  "source_questions": 23,
+  "teacher_cross_check_is_not_independent_human_validation": true,
+  "no_student_quality_claim": true,
+  "no_evaluation_rows_used": true
+}

@@ -1,0 +1,109 @@
+{
+  "primary_label_audit_array": "5805044",
+  "submitted_unix": 1793415700.48226,
+  "user_jobs_before": 2,
+  "confirmation_arrays": [
+    {
+      "job": "5805089",
+      "kind": "generation",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "submitted_unix": 1793416250.0856378
+    },
+    {
+      "job": "5805131",
+      "kind": "static",
+      "tasks": [
+        0
+      ],
+      "submitted_unix": 1793416372.6843176
+    },
+    {
+      "job": "5805132",
+      "kind": "static",
+      "tasks": [
+        1
+      ],
+      "submitted_unix": 1793416402.8651223
+    },
+    {
+      "job": "5805221",
+      "kind": "static",
+      "tasks": [
+        2,
+        3
+      ],
+      "submitted_unix": 1793416703.2294474
+    },
+    {
+      "job": "5805223",
+      "kind": "static",
+      "tasks": [
+        4
+      ],
+      "submitted_unix": 1793416733.2993188
+    },
+    {
+      "job": "5805225",
+      "kind": "static",
+      "tasks": [
+        5
+      ],
+      "submitted_unix": 1793416763.4032552
+    }
+  ],
+  "confirmation_attempts": {
+    "generation0": 1,
+    "generation1": 1,
+    "generation2": 1,
+    "generation3": 1,
+    "generation4": 1,
+    "generation5": 1,
+    "generation6": 1,
+    "generation7": 1,
+    "generation8": 1,
+    "generation9": 1,
+    "generation10": 1,
+    "generation11": 1,
+    "generation12": 1,
+    "generation13": 1,
+    "generation14": 1,
+    "generation15": 1,
+    "generation16": 1,
+    "generation17": 1,
+    "static0": 1,
+    "static1": 1,
+    "static2": 1,
+    "static3": 1,
+    "static4": 1,
+    "static5": 1
+  },
+  "test_judge_jobs": [
+    "5805307",
+    "5805310"
+  ],
+  "sharded_scoring": {
+    "job": "5805310",
+    "shards": 4,
+    "replaced_pending_job": "5805307",
+    "unix": 1793417759.9096878
+  }
+}

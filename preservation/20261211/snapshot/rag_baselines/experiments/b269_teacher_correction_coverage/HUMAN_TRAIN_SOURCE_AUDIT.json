@@ -1,0 +1,282 @@
+{
+  "metadata_only": true,
+  "no_training_changed": true,
+  "candidates": 27,
+  "local_pdf_count": 27,
+  "known_eval_source_collisions": 24,
+  "scientific_eval_paths_without_arxiv_id": {},
+  "unresolved_examples": {},
+  "records": [
+    {
+      "family_id": "qasper::5f7850254b723adf891930c6faced1058b99bd57",
+      "document_id": "1606.05320",
+      "question_id": "5f7850254b723adf891930c6faced1058b99bd57",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1606.05320.pdf"
+    },
+    {
+      "family_id": "qasper::9ebb2adf92a0f8db99efddcade02a20a219ca7d9",
+      "document_id": "2001.08051",
+      "question_id": "9ebb2adf92a0f8db99efddcade02a20a219ca7d9",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2001.08051.pdf"
+    },
+    {
+      "family_id": "qasper::a4e66e842be1438e5cd8d7cb2a2c589f494aee27",
+      "document_id": "1910.11769",
+      "question_id": "a4e66e842be1438e5cd8d7cb2a2c589f494aee27",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1910.11769.pdf"
+    },
+    {
+      "family_id": "qasper::efe49829725cfe54de01405c76149a4fe4d18747",
+      "document_id": "1901.03866",
+      "question_id": "efe49829725cfe54de01405c76149a4fe4d18747",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1901.03866.pdf"
+    },
+    {
+      "family_id": "qasper::98eb245c727c0bd050d7686d133fa7cd9d25a0fb",
+      "document_id": "1910.13215",
+      "question_id": "98eb245c727c0bd050d7686d133fa7cd9d25a0fb",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1910.13215.pdf"
+    },
+    {
+      "family_id": "qasper::c1c611409b5659a1fd4a870b6cc41f042e2e9889",
+      "document_id": "1711.11221",
+      "question_id": "c1c611409b5659a1fd4a870b6cc41f042e2e9889",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1711.11221.pdf"
+    },
+    {
+      "family_id": "qasper::3b745f086fb5849e7ce7ce2c02ccbde7cfdedda5",
+      "document_id": "2001.00137",
+      "question_id": "3b745f086fb5849e7ce7ce2c02ccbde7cfdedda5",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2001.00137.pdf"
+    },
+    {
+      "family_id": "qasper::cc9f0ac8ead575a9b485a51ddc06b9ecb2e2a44d",
+      "document_id": "2002.00652",
+      "question_id": "cc9f0ac8ead575a9b485a51ddc06b9ecb2e2a44d",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2002.00652.pdf"
+    },
+    {
+      "family_id": "qasper::39a450ac15688199575798e72a2cc016ef4316b5",
+      "document_id": "1712.03556",
+      "question_id": "39a450ac15688199575798e72a2cc016ef4316b5",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1712.03556.pdf"
+    },
+    {
+      "family_id": "qasper::c13fe4064df0cfebd0538f29cb13e917fc5c3be0",
+      "document_id": "1612.09113",
+      "question_id": "c13fe4064df0cfebd0538f29cb13e917fc5c3be0",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": false,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1612.09113.pdf"
+    },
+    {
+      "family_id": "qasper::7c794fa0b2818d354ca666969107818a2ffdda0c",
+      "document_id": "1910.00912",
+      "question_id": "7c794fa0b2818d354ca666969107818a2ffdda0c",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1910.00912.pdf"
+    },
+    {
+      "family_id": "qasper::18fbf9c08075e3b696237d22473c463237d153f5",
+      "document_id": "1703.05260",
+      "question_id": "18fbf9c08075e3b696237d22473c463237d153f5",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": false,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1703.05260.pdf"
+    },
+    {
+      "family_id": "qasper::34dd0ee1374a3afd16cf8b0c803f4ef4c6fec8ac",
+      "document_id": "1603.00968",
+      "question_id": "34dd0ee1374a3afd16cf8b0c803f4ef4c6fec8ac",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1603.00968.pdf"
+    },
+    {
+      "family_id": "qasper::a6665074b067abb2676d5464f36b2cb07f6919d3",
+      "document_id": "1908.06379",
+      "question_id": "a6665074b067abb2676d5464f36b2cb07f6919d3",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1908.06379.pdf"
+    },
+    {
+      "family_id": "qasper::097ab15f58cb1fce5b5ffb5082b8d7bbee720659",
+      "document_id": "1902.10525",
+      "question_id": "097ab15f58cb1fce5b5ffb5082b8d7bbee720659",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1902.10525.pdf"
+    },
+    {
+      "family_id": "qasper::3070d6d6a52aa070f0c0a7b4de8abddd3da4f056",
+      "document_id": "1711.02013",
+      "question_id": "3070d6d6a52aa070f0c0a7b4de8abddd3da4f056",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1711.02013.pdf"
+    },
+    {
+      "family_id": "qasper::323e100a6c92d3fe503f7a93b96d821408f92109",
+      "document_id": "1904.05584",
+      "question_id": "323e100a6c92d3fe503f7a93b96d821408f92109",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1904.05584.pdf"
+    },
+    {
+      "family_id": "qasper::6e962f1f23061f738f651177346b38fd440ff480",
+      "document_id": "2001.06286",
+      "question_id": "6e962f1f23061f738f651177346b38fd440ff480",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2001.06286.pdf"
+    },
+    {
+      "family_id": "qasper::b9c0049a7a5639c33efdb6178c2594b8efdefabb",
+      "document_id": "1911.03597",
+      "question_id": "b9c0049a7a5639c33efdb6178c2594b8efdefabb",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1911.03597.pdf"
+    },
+    {
+      "family_id": "qasper::85d1831c28d3c19c84472589a252e28e9884500f",
+      "document_id": "1908.06606",
+      "question_id": "85d1831c28d3c19c84472589a252e28e9884500f",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": false,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1908.06606.pdf"
+    },
+    {
+      "family_id": "qasper::79ed71a3505cf6f5e8bf121fd7ec1518cab55cae",
+      "document_id": "2002.08899",
+      "question_id": "79ed71a3505cf6f5e8bf121fd7ec1518cab55cae",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2002.08899.pdf"
+    },
+    {
+      "family_id": "qasper::46570c8faaeefecc8232cfc2faab0005faaba35f",
+      "document_id": "1809.09795",
+      "question_id": "46570c8faaeefecc8232cfc2faab0005faaba35f",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1809.09795.pdf"
+    },
+    {
+      "family_id": "qasper::4b8a0e99bf3f2f6c80c57c0e474c47a5ee842b2c",
+      "document_id": "2001.05467",
+      "question_id": "4b8a0e99bf3f2f6c80c57c0e474c47a5ee842b2c",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__2001.05467.pdf"
+    },
+    {
+      "family_id": "qasper::3288a50701a80303fd71c8c5ede81cbee14fa2c7",
+      "document_id": "1908.11365",
+      "question_id": "3288a50701a80303fd71c8c5ede81cbee14fa2c7",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1908.11365.pdf"
+    },
+    {
+      "family_id": "qasper::4a4616e1a9807f32cca9b92ab05e65b05c2a1bf5",
+      "document_id": "1905.07464",
+      "question_id": "4a4616e1a9807f32cca9b92ab05e65b05c2a1bf5",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1905.07464.pdf"
+    },
+    {
+      "family_id": "qasper::c1f4d632da78714308dc502fe4e7b16ea6f76f81",
+      "document_id": "1910.07481",
+      "question_id": "c1f4d632da78714308dc502fe4e7b16ea6f76f81",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1910.07481.pdf"
+    },
+    {
+      "family_id": "qasper::dac2591f19f5bbac3d4a7fa038ff7aa09f6f0d96",
+      "document_id": "1911.08976",
+      "question_id": "dac2591f19f5bbac3d4a7fa038ff7aa09f6f0d96",
+      "main_eval_question_overlap": false,
+      "known_main_eval_page_source_overlap": true,
+      "native_cal_or_consumed_confirmation_source_overlap": false,
+      "local_original_pdf_exists": true,
+      "local_pdf": "b78_text_grounding_sources_500/pdfs/qasper__1911.08976.pdf"
+    }
+  ],
+  "not_final_leakage_clearance": true
+}

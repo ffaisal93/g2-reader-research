@@ -1,0 +1,65 @@
+{
+  "families": {
+    "q3": {
+      "kind": "Cosine nearest-context outcomes; at most one neighbor per TRAIN target paper.",
+      "selected": {
+        "neighbors": 64,
+        "target_paper_group_oof_mse": 0.17206891377766928
+      },
+      "cv": [
+        {
+          "neighbors": 8,
+          "target_paper_group_oof_mse": 0.1871337890625
+        },
+        {
+          "neighbors": 16,
+          "target_paper_group_oof_mse": 0.1767857869466146
+        },
+        {
+          "neighbors": 32,
+          "target_paper_group_oof_mse": 0.17294438680013022
+        },
+        {
+          "neighbors": 64,
+          "target_paper_group_oof_mse": 0.17206891377766928
+        }
+      ],
+      "memory_bytes": 8422110,
+      "fit": 512,
+      "student_weight_updates": 0,
+      "calibration_not_used_for_k_or_memory_fit": true,
+      "group_cv_does_not_claim_all_distractor_documents_are_separated": true
+    },
+    "q35": {
+      "kind": "Cosine nearest-context outcomes; at most one neighbor per TRAIN target paper.",
+      "selected": {
+        "neighbors": 64,
+        "target_paper_group_oof_mse": 0.12295389175415039
+      },
+      "cv": [
+        {
+          "neighbors": 8,
+          "target_paper_group_oof_mse": 0.134796142578125
+        },
+        {
+          "neighbors": 16,
+          "target_paper_group_oof_mse": 0.1288782755533854
+        },
+        {
+          "neighbors": 32,
+          "target_paper_group_oof_mse": 0.12603251139322916
+        },
+        {
+          "neighbors": 64,
+          "target_paper_group_oof_mse": 0.12295389175415039
+        }
+      ],
+      "memory_bytes": 8422110,
+      "fit": 512,
+      "student_weight_updates": 0,
+      "calibration_not_used_for_k_or_memory_fit": true,
+      "group_cv_does_not_claim_all_distractor_documents_are_separated": true
+    }
+  },
+  "no_routing_quality_or_serving_success_claim": true
+}

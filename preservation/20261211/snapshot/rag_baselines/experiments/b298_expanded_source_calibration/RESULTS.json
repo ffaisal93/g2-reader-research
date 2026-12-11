@@ -1,0 +1,1005 @@
+{
+  "models": {
+    "q3": {
+      "chosen": "frozen_source/mean",
+      "profiles": {
+        "affine_source/minimum": {
+          "calibration_counts": [
+            53,
+            70,
+            90
+          ],
+          "old_selection_counts": [
+            29,
+            38,
+            46
+          ],
+          "extra_calibration_counts": [
+            24,
+            32,
+            44
+          ]
+        },
+        "affine_source/mean": {
+          "calibration_counts": [
+            53,
+            69,
+            90
+          ],
+          "old_selection_counts": [
+            30,
+            38,
+            47
+          ],
+          "extra_calibration_counts": [
+            23,
+            31,
+            43
+          ]
+        },
+        "adapted_source/minimum": {
+          "calibration_counts": [
+            51,
+            63,
+            86
+          ],
+          "old_selection_counts": [
+            29,
+            36,
+            44
+          ],
+          "extra_calibration_counts": [
+            22,
+            27,
+            42
+          ]
+        },
+        "adapted_source/mean": {
+          "calibration_counts": [
+            52,
+            65,
+            87
+          ],
+          "old_selection_counts": [
+            28,
+            35,
+            45
+          ],
+          "extra_calibration_counts": [
+            24,
+            30,
+            42
+          ]
+        },
+        "frozen_source/minimum": {
+          "calibration_counts": [
+            57,
+            68,
+            88
+          ],
+          "old_selection_counts": [
+            30,
+            35,
+            46
+          ],
+          "extra_calibration_counts": [
+            27,
+            33,
+            42
+          ]
+        },
+        "frozen_source/mean": {
+          "calibration_counts": [
+            57,
+            70,
+            87
+          ],
+          "old_selection_counts": [
+            30,
+            36,
+            46
+          ],
+          "extra_calibration_counts": [
+            27,
+            34,
+            41
+          ]
+        }
+      },
+      "subsets": {
+        "calibration": {
+          "n": 134,
+          "selected": [
+            57,
+            70,
+            87
+          ],
+          "controls": {
+            "joint": [
+              45,
+              62,
+              82
+            ],
+            "text": [
+              32,
+              43,
+              82
+            ],
+            "refined": [
+              47,
+              60,
+              80
+            ],
+            "fusion": [
+              50,
+              63,
+              76
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            35,
+            47,
+            25,
+            27
+          ]
+        },
+        "calibration_native": {
+          "n": 102,
+          "selected": [
+            37,
+            48,
+            59
+          ],
+          "controls": {
+            "joint": [
+              26,
+              39,
+              54
+            ],
+            "text": [
+              30,
+              39,
+              59
+            ],
+            "refined": [
+              26,
+              37,
+              52
+            ],
+            "fusion": [
+              30,
+              41,
+              48
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            21,
+            43,
+            16,
+            22
+          ]
+        },
+        "calibration_chart": {
+          "n": 32,
+          "selected": [
+            20,
+            22,
+            28
+          ],
+          "controls": {
+            "joint": [
+              19,
+              23,
+              28
+            ],
+            "text": [
+              2,
+              4,
+              23
+            ],
+            "refined": [
+              21,
+              23,
+              28
+            ],
+            "fusion": [
+              20,
+              22,
+              28
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            14,
+            4,
+            9,
+            5
+          ]
+        },
+        "old_check": {
+          "n": 64,
+          "selected": [
+            31,
+            37,
+            49
+          ],
+          "controls": {
+            "joint": [
+              30,
+              34,
+              48
+            ],
+            "text": [
+              16,
+              20,
+              41
+            ],
+            "refined": [
+              32,
+              37,
+              51
+            ],
+            "fusion": [
+              31,
+              38,
+              45
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            20,
+            15,
+            10,
+            19
+          ]
+        },
+        "old_check_native": {
+          "n": 32,
+          "selected": [
+            11,
+            17,
+            20
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              19
+            ],
+            "text": [
+              11,
+              14,
+              21
+            ],
+            "refined": [
+              13,
+              18,
+              22
+            ],
+            "fusion": [
+              9,
+              16,
+              15
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            9,
+            12,
+            4,
+            7
+          ]
+        },
+        "old_check_chart": {
+          "n": 32,
+          "selected": [
+            20,
+            20,
+            29
+          ],
+          "controls": {
+            "joint": [
+              21,
+              21,
+              29
+            ],
+            "text": [
+              5,
+              6,
+              20
+            ],
+            "refined": [
+              19,
+              19,
+              29
+            ],
+            "fusion": [
+              22,
+              22,
+              30
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            11,
+            3,
+            6,
+            12
+          ]
+        }
+      },
+      "not_independent_confirmation": true
+    },
+    "q35": {
+      "chosen": "frozen_source/mean",
+      "profiles": {
+        "affine_source/minimum": {
+          "calibration_counts": [
+            54,
+            67,
+            82
+          ],
+          "old_selection_counts": [
+            31,
+            37,
+            47
+          ],
+          "extra_calibration_counts": [
+            23,
+            30,
+            35
+          ]
+        },
+        "affine_source/mean": {
+          "calibration_counts": [
+            54,
+            66,
+            83
+          ],
+          "old_selection_counts": [
+            31,
+            37,
+            47
+          ],
+          "extra_calibration_counts": [
+            23,
+            29,
+            36
+          ]
+        },
+        "adapted_source/minimum": {
+          "calibration_counts": [
+            57,
+            66,
+            86
+          ],
+          "old_selection_counts": [
+            33,
+            36,
+            48
+          ],
+          "extra_calibration_counts": [
+            24,
+            30,
+            38
+          ]
+        },
+        "adapted_source/mean": {
+          "calibration_counts": [
+            55,
+            63,
+            86
+          ],
+          "old_selection_counts": [
+            31,
+            35,
+            47
+          ],
+          "extra_calibration_counts": [
+            24,
+            28,
+            39
+          ]
+        },
+        "frozen_source/minimum": {
+          "calibration_counts": [
+            53,
+            66,
+            88
+          ],
+          "old_selection_counts": [
+            30,
+            35,
+            49
+          ],
+          "extra_calibration_counts": [
+            23,
+            31,
+            39
+          ]
+        },
+        "frozen_source/mean": {
+          "calibration_counts": [
+            53,
+            68,
+            89
+          ],
+          "old_selection_counts": [
+            29,
+            36,
+            48
+          ],
+          "extra_calibration_counts": [
+            24,
+            32,
+            41
+          ]
+        }
+      },
+      "subsets": {
+        "calibration": {
+          "n": 134,
+          "selected": [
+            53,
+            68,
+            89
+          ],
+          "controls": {
+            "joint": [
+              57,
+              64,
+              88
+            ],
+            "text": [
+              33,
+              44,
+              71
+            ],
+            "refined": [
+              54,
+              63,
+              90
+            ],
+            "fusion": [
+              36,
+              51,
+              51
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            51,
+            32,
+            29,
+            22
+          ]
+        },
+        "calibration_native": {
+          "n": 102,
+          "selected": [
+            31,
+            43,
+            61
+          ],
+          "controls": {
+            "joint": [
+              35,
+              40,
+              59
+            ],
+            "text": [
+              27,
+              37,
+              50
+            ],
+            "refined": [
+              33,
+              41,
+              62
+            ],
+            "fusion": [
+              21,
+              34,
+              34
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            35,
+            26,
+            23,
+            18
+          ]
+        },
+        "calibration_chart": {
+          "n": 32,
+          "selected": [
+            22,
+            25,
+            28
+          ],
+          "controls": {
+            "joint": [
+              22,
+              24,
+              29
+            ],
+            "text": [
+              6,
+              7,
+              21
+            ],
+            "refined": [
+              21,
+              22,
+              28
+            ],
+            "fusion": [
+              15,
+              17,
+              17
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            16,
+            6,
+            6,
+            4
+          ]
+        },
+        "old_check": {
+          "n": 64,
+          "selected": [
+            34,
+            38,
+            49
+          ],
+          "controls": {
+            "joint": [
+              31,
+              35,
+              49
+            ],
+            "text": [
+              17,
+              22,
+              41
+            ],
+            "refined": [
+              31,
+              35,
+              48
+            ],
+            "fusion": [
+              20,
+              24,
+              34
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            34,
+            9,
+            12,
+            9
+          ]
+        },
+        "old_check_native": {
+          "n": 32,
+          "selected": [
+            12,
+            16,
+            20
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              20
+            ],
+            "text": [
+              11,
+              15,
+              19
+            ],
+            "refined": [
+              10,
+              14,
+              20
+            ],
+            "fusion": [
+              7,
+              11,
+              16
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            13,
+            7,
+            7,
+            5
+          ]
+        },
+        "old_check_chart": {
+          "n": 32,
+          "selected": [
+            22,
+            22,
+            29
+          ],
+          "controls": {
+            "joint": [
+              22,
+              22,
+              29
+            ],
+            "text": [
+              6,
+              7,
+              22
+            ],
+            "refined": [
+              21,
+              21,
+              28
+            ],
+            "fusion": [
+              13,
+              13,
+              18
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            21,
+            2,
+            5,
+            4
+          ]
+        }
+      },
+      "not_independent_confirmation": true
+    },
+    "gemma4_e4b": {
+      "chosen": "affine_source/mean",
+      "profiles": {
+        "affine_source/minimum": {
+          "calibration_counts": [
+            51,
+            78,
+            75
+          ],
+          "old_selection_counts": [
+            26,
+            34,
+            39
+          ],
+          "extra_calibration_counts": [
+            25,
+            44,
+            36
+          ]
+        },
+        "affine_source/mean": {
+          "calibration_counts": [
+            51,
+            78,
+            76
+          ],
+          "old_selection_counts": [
+            26,
+            33,
+            39
+          ],
+          "extra_calibration_counts": [
+            25,
+            45,
+            37
+          ]
+        },
+        "adapted_source/minimum": {
+          "calibration_counts": [
+            51,
+            75,
+            73
+          ],
+          "old_selection_counts": [
+            27,
+            32,
+            41
+          ],
+          "extra_calibration_counts": [
+            24,
+            43,
+            32
+          ]
+        },
+        "adapted_source/mean": {
+          "calibration_counts": [
+            52,
+            78,
+            74
+          ],
+          "old_selection_counts": [
+            28,
+            35,
+            42
+          ],
+          "extra_calibration_counts": [
+            24,
+            43,
+            32
+          ]
+        },
+        "frozen_source/minimum": {
+          "calibration_counts": [
+            50,
+            77,
+            69
+          ],
+          "old_selection_counts": [
+            28,
+            36,
+            41
+          ],
+          "extra_calibration_counts": [
+            22,
+            41,
+            28
+          ]
+        },
+        "frozen_source/mean": {
+          "calibration_counts": [
+            51,
+            78,
+            71
+          ],
+          "old_selection_counts": [
+            29,
+            37,
+            42
+          ],
+          "extra_calibration_counts": [
+            22,
+            41,
+            29
+          ]
+        }
+      },
+      "subsets": {
+        "calibration": {
+          "n": 134,
+          "selected": [
+            51,
+            78,
+            76
+          ],
+          "controls": {
+            "joint": [
+              41,
+              74,
+              66
+            ],
+            "text": [
+              32,
+              65,
+              54
+            ],
+            "refined": [
+              45,
+              73,
+              65
+            ],
+            "fusion": [
+              41,
+              53,
+              53
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            60,
+            43,
+            10,
+            21
+          ]
+        },
+        "calibration_native": {
+          "n": 102,
+          "selected": [
+            34,
+            60,
+            50
+          ],
+          "controls": {
+            "joint": [
+              26,
+              58,
+              40
+            ],
+            "text": [
+              30,
+              57,
+              45
+            ],
+            "refined": [
+              28,
+              55,
+              37
+            ],
+            "fusion": [
+              22,
+              34,
+              28
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            40,
+            41,
+            10,
+            11
+          ]
+        },
+        "calibration_chart": {
+          "n": 32,
+          "selected": [
+            17,
+            18,
+            26
+          ],
+          "controls": {
+            "joint": [
+              15,
+              16,
+              26
+            ],
+            "text": [
+              2,
+              8,
+              9
+            ],
+            "refined": [
+              17,
+              18,
+              28
+            ],
+            "fusion": [
+              19,
+              19,
+              25
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            20,
+            2,
+            0,
+            10
+          ]
+        },
+        "old_check": {
+          "n": 64,
+          "selected": [
+            34,
+            40,
+            49
+          ],
+          "controls": {
+            "joint": [
+              27,
+              32,
+              46
+            ],
+            "text": [
+              18,
+              29,
+              25
+            ],
+            "refined": [
+              23,
+              30,
+              45
+            ],
+            "fusion": [
+              29,
+              33,
+              38
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            29,
+            16,
+            5,
+            14
+          ]
+        },
+        "old_check_native": {
+          "n": 32,
+          "selected": [
+            14,
+            20,
+            19
+          ],
+          "controls": {
+            "joint": [
+              11,
+              16,
+              18
+            ],
+            "text": [
+              11,
+              18,
+              16
+            ],
+            "refined": [
+              7,
+              13,
+              18
+            ],
+            "fusion": [
+              9,
+              12,
+              13
+            ]
+          },
+          "meets_every_fixed_metric": true,
+          "routes": [
+            8,
+            14,
+            4,
+            6
+          ]
+        },
+        "old_check_chart": {
+          "n": 32,
+          "selected": [
+            20,
+            20,
+            30
+          ],
+          "controls": {
+            "joint": [
+              16,
+              16,
+              28
+            ],
+            "text": [
+              7,
+              11,
+              9
+            ],
+            "refined": [
+              16,
+              17,
+              27
+            ],
+            "fusion": [
+              20,
+              21,
+              25
+            ]
+          },
+          "meets_every_fixed_metric": false,
+          "routes": [
+            21,
+            2,
+            1,
+            8
+          ]
+        }
+      },
+      "not_independent_confirmation": true
+    }
+  },
+  "public_train_dev_only_selection": true,
+  "all_four_actors_observed_before_choice": true,
+  "no_cost_savings_claim": true,
+  "old_check_is_previously_inspected_development": true,
+  "no_main_table_change": true
+}

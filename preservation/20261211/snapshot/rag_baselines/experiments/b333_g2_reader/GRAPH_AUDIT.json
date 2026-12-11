@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "models": {
+    "q3": {
+      "documents": 1277,
+      "nodes": 43325,
+      "evolution_iterations": 3,
+      "embedding_dimensions": 768,
+      "all_embeddings_finite": true,
+      "all_links_local_and_valid": true,
+      "source_only": true,
+      "recorded_model_format_failures": 7203
+    },
+    "q35": {
+      "documents": 1277,
+      "nodes": 43325,
+      "evolution_iterations": 3,
+      "embedding_dimensions": 768,
+      "all_embeddings_finite": true,
+      "all_links_local_and_valid": true,
+      "source_only": true,
+      "recorded_model_format_failures": 1
+    },
+    "gemma4_e4b": {
+      "documents": 1277,
+      "nodes": 43325,
+      "evolution_iterations": 3,
+      "embedding_dimensions": 768,
+      "all_embeddings_finite": true,
+      "all_links_local_and_valid": true,
+      "source_only": true,
+      "recorded_model_format_failures": 16
+    }
+  },
+  "unix": 1793791903.3976972
+}

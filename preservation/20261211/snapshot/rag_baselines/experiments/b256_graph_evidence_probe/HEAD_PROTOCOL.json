@@ -1,0 +1,27 @@
+{
+  "created_before_risk_head_training": true,
+  "inputs": "Actual draft and source text; same-pass native uncertainty/retrieval features; no gold/future answer in inputs.",
+  "training": "512 FIT questions per model. Predict whether actual continuation improves any of strict/factual/complete. This is not generic correctness classification.",
+  "candidates": {
+    "features": [
+      "native",
+      "native plus pretrained three-way entailment features"
+    ],
+    "C": [
+      0.01,
+      0.1,
+      1.0
+    ]
+  },
+  "selection": "Fivefold paper-grouped OOF maximum zero-harm cheap-exit coverage; tie proper logloss then smaller C.",
+  "threshold": "First source-group-disjoint half of existing128CAL: largest low-risk prefix with no case where keeping draft is worse in any metric than continuation. Repairs cannot compensate harms.",
+  "development_check": "Freeze threshold, check remaining CAL half: zero observed harm vs continuation and all metrics within1pp of stronger fixed joint/refinement. No threshold adjustment after this check.",
+  "formal_guarantees": false,
+  "independent_new_confirmation_required": true,
+  "online_large_model": false,
+  "cost_claim_requires_actual_paired_serving": true,
+  "code_hashes": {
+    "systems/b256_graph_evidence_probe/train.py": "d981b5a5f64d51fe17cfb085737132e6967afc80c8ef19d89e5ba8cc01a6b4f1",
+    "systems/b256_graph_evidence_probe/run.py": "d44e682f897bfbf66478fe722653be6d9b5270b7ce5e57ce3119fbac85778064"
+  }
+}

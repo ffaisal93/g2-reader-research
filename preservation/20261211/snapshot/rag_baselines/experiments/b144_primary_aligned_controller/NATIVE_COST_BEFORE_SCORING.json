@@ -1,0 +1,29 @@
+{
+  "quality_results_not_yet_available": true,
+  "models": {
+    "q3": {
+      "n": 81,
+      "gpu_service_saving_percent": 22.323428890245477,
+      "returned_latency_saving_percent": 33.209207861529634,
+      "early": 55,
+      "join": 0,
+      "full": 26
+    },
+    "q35": {
+      "n": 81,
+      "gpu_service_saving_percent": 12.062867744818394,
+      "returned_latency_saving_percent": 14.80675436785569,
+      "early": 18,
+      "join": 3,
+      "full": 60
+    },
+    "gemma4_e4b": {
+      "n": 81,
+      "gpu_service_saving_percent": 23.387351932461385,
+      "returned_latency_saving_percent": 33.853955416555706,
+      "early": 50,
+      "join": 1,
+      "full": 30
+    }
+  }
+}

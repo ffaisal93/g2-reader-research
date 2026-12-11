@@ -1,0 +1,38 @@
+{
+  "models": {
+    "q3": {
+      "replayed": 89,
+      "verified_recoverable_B": 50,
+      "synthetic_corrected_A": 64,
+      "all_fit_B": 109,
+      "all_fit_A": 369,
+      "eligible_fit_keep_A": 369,
+      "eligible_fit_continue_B": 74,
+      "empty_drafts_excluded_from_training": 55
+    },
+    "q35": {
+      "replayed": 117,
+      "verified_recoverable_B": 30,
+      "synthetic_corrected_A": 64,
+      "all_fit_B": 91,
+      "all_fit_A": 387,
+      "eligible_fit_keep_A": 387,
+      "eligible_fit_continue_B": 91,
+      "empty_drafts_excluded_from_training": 0
+    },
+    "gemma4_e4b": {
+      "replayed": 116,
+      "verified_recoverable_B": 76,
+      "synthetic_corrected_A": 64,
+      "all_fit_B": 188,
+      "all_fit_A": 312,
+      "eligible_fit_keep_A": 312,
+      "eligible_fit_continue_B": 113,
+      "empty_drafts_excluded_from_training": 99
+    }
+  },
+  "calibration_unchanged": true,
+  "new_evaluation_used": false,
+  "teacher_outputs_are_not_labels_until_replayed_and_graded": true,
+  "synthetic_positive_origin": "Verified full solver answer used as corrected draft; not an independent direct-reader prediction."
+}

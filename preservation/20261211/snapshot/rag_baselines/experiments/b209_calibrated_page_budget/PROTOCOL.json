@@ -1,0 +1,20 @@
+{
+  "frozen_unix": 1793488512.451684,
+  "fit_only_profile": true,
+  "calibration128_next": true,
+  "reference": "Five-call joint-draft reuse reference; also compare one-call joint.",
+  "same_prompts_caps": true,
+  "new_online_calls": 3,
+  "concurrent_first_round": [
+    "joint_draft",
+    "focused_ground"
+  ],
+  "second_round": "preserving_solve",
+  "confirmation_used": false,
+  "quality_floor": "All three calibration metrics within 1 percentage point of reference; measured GPU and response savings >=5%; reject joint-dominated policies.",
+  "files": {
+    "systems/b209_calibrated_page_budget/run.py": "f2560b9f3c3a3f41661fae9eb9a57ea995aae6a16e9f7a9bd75501dd795ed220",
+    "systems/b209_calibrated_page_budget/serve.py": "1885385d99241065db2124e8cff85ad6d272b39409b11ccda2c8bb7d6a42286b",
+    "experiments/b209_calibrated_page_budget/FIT_SELECTED_PROFILE.json": "1efeba97cae4baa8a2da88086000ee6fcea6674536fde9ef791934cc5363d4b8"
+  }
+}

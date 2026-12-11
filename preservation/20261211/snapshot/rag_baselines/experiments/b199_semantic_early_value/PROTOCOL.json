@@ -1,0 +1,14 @@
+{
+  "created_unix": 1793484691.9305897,
+  "fit_per_family": 512,
+  "epoch": 1,
+  "model": "answerdotai/ModernBERT-base",
+  "shared_both_families": true,
+  "input": "Public reader family, question, current joint draft, scoped/global retrieved text",
+  "future_candidate_in_forward": false,
+  "gold_reference_in_forward": false,
+  "target": "actual future full quality minus joint quality,3 signed metrics",
+  "confirmation_loaded": false,
+  "code_sha256": "85496eb8f85503463cde346cf66d68151305a448bdcc43ced6a40d467619716d",
+  "calibration_only": true
+}

@@ -1,0 +1,17 @@
+{
+  "questions_per_family": 2271,
+  "families": {
+    "q3": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3-VL-2B-Instruct",
+    "q35": "/lustre/orion/lrn088/scratch/faisalf/models/Qwen-Qwen3.5-2B"
+  },
+  "text_tokens": 512,
+  "solver_tokens": 512,
+  "changed_component": "text GROUND prompt and inclusion of the cached direct draft in its user input",
+  "fixed_components": "same cached direct draft, visual note, SEARCH, top-five BM25 chunks and exact B126 solver",
+  "text_role": "supply only explicitly requested information absent from the direct visual draft",
+  "no_new_roles": true,
+  "thinking": false,
+  "reference_used_by_generation": false,
+  "text_prompt_sha256": "d5e4a2d347ee47ffaa51b809541b042e24af25e9b7502c3ada2442e5c64f2a86",
+  "solver_prompt_sha256": "49e0b75040211e732791b9e0f0c20c00c69a97b32038ed63541fac4dd05b6dda"
+}

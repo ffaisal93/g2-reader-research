@@ -1,0 +1,6 @@
+{
+  "decision": "Reject saturation-stop optimization from CPU opportunity audit.",
+  "reason": "No CAL LOCATE response contains all five explicitly recognized closed identifiers; no action-saturation early stopping opportunity. All-five behavior largely comes from parser fallback. No GPU jobs launched.",
+  "created_unix": 1793494592.1026623,
+  "confirmation_used": false
+}

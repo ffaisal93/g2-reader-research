@@ -1,0 +1,22 @@
+{
+  "q3": {
+    "public": {
+      "standalone_B": 128,
+      "B_followed_by_word_char": 0
+    },
+    "adapter": {
+      "standalone_B": 128,
+      "B_followed_by_word_char": 0
+    }
+  },
+  "q35": {
+    "public": {
+      "standalone_B": 128,
+      "B_followed_by_word_char": 0
+    },
+    "adapter": {
+      "standalone_B": 128,
+      "B_followed_by_word_char": 0
+    }
+  }
+}

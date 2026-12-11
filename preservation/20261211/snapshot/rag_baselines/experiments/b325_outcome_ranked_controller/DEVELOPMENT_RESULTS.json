@@ -1,0 +1,1015 @@
+{
+  "models": {
+    "q3": {
+      "n_fit": 234,
+      "n_cal": 134,
+      "alpha": 10.0,
+      "projection_dimension": 16,
+      "incumbent_cal_counts": [
+        44,
+        56,
+        81
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          43,
+          58,
+          73
+        ],
+        "text": [
+          27,
+          33,
+          57
+        ],
+        "refined": [
+          47,
+          60,
+          78
+        ],
+        "fusion": [
+          50,
+          64,
+          77
+        ],
+        "visual": [
+          38,
+          59,
+          67
+        ],
+        "dr_visual": [
+          44,
+          58,
+          78
+        ],
+        "dr_visual_text": [
+          39,
+          50,
+          77
+        ],
+        "visual_expert": [
+          43,
+          56,
+          66
+        ]
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            48,
+            58,
+            79
+          ],
+          "actions": [
+            45,
+            18,
+            11,
+            24,
+            36
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4536.455514213562,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 72.49850850983913,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.01,
+          "counts": [
+            45,
+            56,
+            79
+          ],
+          "actions": [
+            50,
+            18,
+            6,
+            24,
+            36
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4343.831090574151,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 62.6504480537871,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.025,
+          "counts": [
+            47,
+            58,
+            81
+          ],
+          "actions": [
+            54,
+            17,
+            6,
+            23,
+            34
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4278.1133624683935,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 59.290582533143606,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.05,
+          "counts": [
+            47,
+            58,
+            81
+          ],
+          "actions": [
+            59,
+            19,
+            1,
+            24,
+            31
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4075.976321401188,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 48.95618275545097,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.1,
+          "counts": [
+            46,
+            56,
+            80
+          ],
+          "actions": [
+            68,
+            14,
+            0,
+            27,
+            25
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3884.6097796377194,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 39.172432403625635,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.2,
+          "counts": [
+            45,
+            56,
+            81
+          ],
+          "actions": [
+            88,
+            5,
+            0,
+            28,
+            13
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3537.133572669167,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 21.40746455265472,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.4,
+          "counts": [
+            44,
+            56,
+            81
+          ],
+          "actions": [
+            110,
+            2,
+            0,
+            16,
+            6
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3302.9570807341215,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 9.435025095654032,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.8,
+          "counts": [
+            43,
+            56,
+            81
+          ],
+          "actions": [
+            126,
+            0,
+            0,
+            8,
+            0
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3160.284409805623,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 2.140783471546743,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 1.6,
+          "counts": [
+            44,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3118.41147612658,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 10.0,
+          "counts": [
+            44,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3118.41147612658,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": null,
+          "counts": [
+            44,
+            56,
+            81
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3118.41147612658,
+          "fixed_fusion_generation_seconds": 4855.176543004223,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion_keep_frozen_reference",
+      "original_scope_cal_counts": [
+        47,
+        58,
+        83
+      ]
+    },
+    "q35": {
+      "n_fit": 234,
+      "n_cal": 134,
+      "alpha": 10.0,
+      "projection_dimension": 16,
+      "incumbent_cal_counts": [
+        46,
+        55,
+        83
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          42,
+          53,
+          75
+        ],
+        "text": [
+          20,
+          25,
+          63
+        ],
+        "refined": [
+          45,
+          59,
+          81
+        ],
+        "fusion": [
+          51,
+          60,
+          71
+        ],
+        "visual": [
+          47,
+          68,
+          80
+        ],
+        "dr_visual": [
+          49,
+          65,
+          79
+        ],
+        "dr_visual_text": [
+          45,
+          60,
+          77
+        ],
+        "visual_expert": [
+          49,
+          61,
+          65
+        ]
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            49,
+            57,
+            81
+          ],
+          "actions": [
+            25,
+            27,
+            23,
+            32,
+            27
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": false,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 6627.393889934377,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 101.75334632123665,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.01,
+          "counts": [
+            50,
+            56,
+            83
+          ],
+          "actions": [
+            28,
+            29,
+            20,
+            30,
+            27
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 6464.931578940302,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 95.19917456194497,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.025,
+          "counts": [
+            52,
+            60,
+            85
+          ],
+          "actions": [
+            30,
+            33,
+            12,
+            31,
+            28
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": true,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 6149.098892974005,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 82.45762448577361,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.05,
+          "counts": [
+            50,
+            59,
+            85
+          ],
+          "actions": [
+            34,
+            35,
+            6,
+            35,
+            24
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 5839.083418060758,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 69.95075653475757,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.1,
+          "counts": [
+            52,
+            61,
+            87
+          ],
+          "actions": [
+            42,
+            34,
+            2,
+            39,
+            17
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": true,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 5489.302937608767,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 55.839660041654476,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.2,
+          "counts": [
+            55,
+            64,
+            89
+          ],
+          "actions": [
+            57,
+            31,
+            1,
+            39,
+            6
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": true,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 5110.5060128428795,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 40.55796121799523,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.4,
+          "counts": [
+            52,
+            61,
+            85
+          ],
+          "actions": [
+            85,
+            14,
+            0,
+            34,
+            1
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": true,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4541.953463628197,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 17.62100409276972,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.8,
+          "counts": [
+            51,
+            61,
+            85
+          ],
+          "actions": [
+            106,
+            1,
+            0,
+            27,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": true,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4297.907029058277,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 7.7755067609464925,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 1.6,
+          "counts": [
+            50,
+            59,
+            87
+          ],
+          "actions": [
+            126,
+            0,
+            0,
+            8,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": true,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4158.001496303981,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 2.1313368230936605,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 10.0,
+          "counts": [
+            46,
+            55,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4105.170731639372,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": null,
+          "counts": [
+            46,
+            55,
+            83
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 4105.170731639372,
+          "fixed_fusion_generation_seconds": 6538.594436498398,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        }
+      ],
+      "selected": {
+        "penalty": 0.2,
+        "counts": [
+          55,
+          64,
+          89
+        ],
+        "actions": [
+          57,
+          31,
+          1,
+          39,
+          6
+        ],
+        "preserve_scope_every_metric": true,
+        "reaches_best_fixed_strict_and_avg": true,
+        "strict_avg_gain_over_best_fixed": true,
+        "generation_only_budget_screen": true,
+        "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+        "predicted_total_generation_seconds": 5110.5060128428795,
+        "fixed_fusion_generation_seconds": 6538.594436498398,
+        "predicted_extra_cost_proxy": 40.55796121799523,
+        "preserve_original_scope_every_metric": true
+      },
+      "status": "promising_requires_fresh_confirmation_and_actual_cost",
+      "original_scope_cal_counts": [
+        47,
+        56,
+        81
+      ]
+    },
+    "gemma4_e4b": {
+      "n_fit": 234,
+      "n_cal": 134,
+      "alpha": 10.0,
+      "projection_dimension": 16,
+      "incumbent_cal_counts": [
+        39,
+        65,
+        70
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          37,
+          65,
+          72
+        ],
+        "text": [
+          23,
+          60,
+          39
+        ],
+        "refined": [
+          40,
+          68,
+          68
+        ],
+        "fusion": [
+          50,
+          71,
+          77
+        ],
+        "visual": [
+          29,
+          52,
+          55
+        ],
+        "dr_visual": [
+          27,
+          54,
+          53
+        ],
+        "dr_visual_text": [
+          32,
+          52,
+          60
+        ],
+        "visual_expert": [
+          30,
+          47,
+          40
+        ]
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            45,
+            71,
+            73
+          ],
+          "actions": [
+            27,
+            33,
+            60,
+            5,
+            9
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 8668.279194832565,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 177.87671565422562,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.01,
+          "counts": [
+            44,
+            69,
+            73
+          ],
+          "actions": [
+            33,
+            32,
+            52,
+            5,
+            12
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 7915.492627790663,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 158.74967224531122,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.025,
+          "counts": [
+            46,
+            73,
+            75
+          ],
+          "actions": [
+            42,
+            36,
+            39,
+            5,
+            12
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 6774.487814393395,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 129.75865466992045,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.05,
+          "counts": [
+            44,
+            69,
+            71
+          ],
+          "actions": [
+            51,
+            35,
+            24,
+            8,
+            16
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 5400.076165786091,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 94.83716109448282,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.1,
+          "counts": [
+            44,
+            70,
+            72
+          ],
+          "actions": [
+            69,
+            31,
+            6,
+            11,
+            17
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 3581.3271089071945,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 48.6257996224755,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.2,
+          "counts": [
+            43,
+            69,
+            74
+          ],
+          "actions": [
+            85,
+            21,
+            1,
+            13,
+            14
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 2764.162152221028,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 27.863009366801368,
+          "preserve_original_scope_every_metric": true
+        },
+        {
+          "penalty": 0.4,
+          "counts": [
+            38,
+            63,
+            71
+          ],
+          "actions": [
+            108,
+            6,
+            0,
+            10,
+            10
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 2106.077295769064,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 11.142177503969677,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 0.8,
+          "counts": [
+            39,
+            61,
+            73
+          ],
+          "actions": [
+            125,
+            0,
+            0,
+            6,
+            3
+          ],
+          "preserve_scope_every_metric": false,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 1750.6298637404482,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 2.110854736463311,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 1.6,
+          "counts": [
+            39,
+            65,
+            70
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 1667.552565455771,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": 10.0,
+          "counts": [
+            39,
+            65,
+            70
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 1667.552565455771,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        },
+        {
+          "penalty": null,
+          "counts": [
+            39,
+            65,
+            70
+          ],
+          "actions": [
+            134,
+            0,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_every_metric": true,
+          "reaches_best_fixed_strict_and_avg": false,
+          "strict_avg_gain_over_best_fixed": false,
+          "generation_only_budget_screen": true,
+          "budget_screen_excludes_verifier_and_is_not_actual_serving_cost": true,
+          "predicted_total_generation_seconds": 1667.552565455771,
+          "fixed_fusion_generation_seconds": 13013.504014631744,
+          "predicted_extra_cost_proxy": 0.0,
+          "preserve_original_scope_every_metric": false
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion_keep_frozen_reference",
+      "original_scope_cal_counts": [
+        38,
+        66,
+        69
+      ]
+    }
+  },
+  "benchmark_records_never_loaded": true,
+  "no_future_candidate_inputs": true,
+  "offline_teacher_only": true,
+  "signed_realized_metric_gain_not_oracle": true,
+  "calibration_is_development_not_fresh_test": true,
+  "no_verified_cost_or_quality_win": true,
+  "all_three_promising": false,
+  "source_ranking_calibrated_to_primary_outcomes": true,
+  "FIT_rankings_are_target_source_group_crossfitted": true,
+  "original_scope_retention_floor_never_relaxed": true
+}

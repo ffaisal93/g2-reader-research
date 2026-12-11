@@ -1,0 +1,917 @@
+{
+  "models": {
+    "q3": {
+      "fit_questions": 234,
+      "usable_nonempty_fit": 196,
+      "calibration_questions": 134,
+      "root_cal_counts": [
+        43,
+        56,
+        66
+      ],
+      "scope_cal_counts": [
+        47,
+        58,
+        83
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          43,
+          58,
+          73
+        ],
+        "text": [
+          27,
+          33,
+          57
+        ],
+        "refined": [
+          47,
+          60,
+          78
+        ],
+        "fusion": [
+          50,
+          64,
+          77
+        ],
+        "visual": [
+          38,
+          59,
+          67
+        ],
+        "dr_visual": [
+          44,
+          58,
+          78
+        ],
+        "dr_visual_text": [
+          39,
+          50,
+          77
+        ],
+        "visual_expert": [
+          43,
+          56,
+          66
+        ]
+      },
+      "cost_estimates": {
+        "root_source_replay_and_query": 8.404668227993714,
+        "scope_source_replay_and_three_queries": 2.0256214188795822,
+        "optional_routes": [
+          24.348282606336806,
+          26.878911909967407,
+          16.695236505850765,
+          24.2996166167626
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "counts": [
+            45,
+            57,
+            77
+          ],
+          "actions": [
+            14,
+            36,
+            47,
+            21,
+            16
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": false,
+          "eligible": false,
+          "predicted_total_gpu_work": 5429.879717834035,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.01,
+          "counts": [
+            45,
+            57,
+            77
+          ],
+          "actions": [
+            18,
+            33,
+            46,
+            21,
+            16
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": false,
+          "eligible": false,
+          "predicted_total_gpu_work": 5329.955958105056,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.025,
+          "counts": [
+            45,
+            57,
+            77
+          ],
+          "actions": [
+            21,
+            31,
+            45,
+            22,
+            15
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": false,
+          "eligible": false,
+          "predicted_total_gpu_work": 5246.776100871504,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.05,
+          "counts": [
+            46,
+            57,
+            77
+          ],
+          "actions": [
+            37,
+            25,
+            35,
+            26,
+            11
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 4801.479765690162,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.1,
+          "counts": [
+            45,
+            57,
+            78
+          ],
+          "actions": [
+            72,
+            22,
+            20,
+            17,
+            3
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3980.597177734883,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.2,
+          "counts": [
+            47,
+            61,
+            74
+          ],
+          "actions": [
+            105,
+            21,
+            1,
+            7,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3205.69835393037,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.4,
+          "counts": [
+            47,
+            62,
+            74
+          ],
+          "actions": [
+            111,
+            20,
+            0,
+            3,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3087.690213390663,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 0.8,
+          "counts": [
+            46,
+            61,
+            73
+          ],
+          "actions": [
+            114,
+            20,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3037.604503873111,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 1.6,
+          "counts": [
+            46,
+            61,
+            73
+          ],
+          "actions": [
+            114,
+            20,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3037.604503873111,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": 10.0,
+          "counts": [
+            46,
+            61,
+            73
+          ],
+          "actions": [
+            114,
+            20,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3037.604503873111,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        },
+        {
+          "price": null,
+          "counts": [
+            46,
+            61,
+            73
+          ],
+          "actions": [
+            114,
+            20,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3037.604503873111,
+          "fixed_fusion_gpu_work": 4855.176543004223
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion"
+    },
+    "q35": {
+      "fit_questions": 234,
+      "usable_nonempty_fit": 194,
+      "calibration_questions": 134,
+      "root_cal_counts": [
+        49,
+        61,
+        65
+      ],
+      "scope_cal_counts": [
+        47,
+        56,
+        81
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          42,
+          53,
+          75
+        ],
+        "text": [
+          20,
+          25,
+          63
+        ],
+        "refined": [
+          45,
+          59,
+          81
+        ],
+        "fusion": [
+          51,
+          60,
+          71
+        ],
+        "visual": [
+          47,
+          68,
+          80
+        ],
+        "dr_visual": [
+          49,
+          65,
+          79
+        ],
+        "dr_visual_text": [
+          45,
+          60,
+          77
+        ],
+        "visual_expert": [
+          49,
+          61,
+          65
+        ]
+      },
+      "cost_estimates": {
+        "root_source_replay_and_query": 8.908962648608021,
+        "scope_source_replay_and_three_queries": 2.6444206591223036,
+        "optional_routes": [
+          34.363014193543,
+          32.54442998902411,
+          22.47040086879893,
+          26.064003988086668
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "counts": [
+            47,
+            55,
+            74
+          ],
+          "actions": [
+            41,
+            34,
+            17,
+            23,
+            19
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 5674.296402006235,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.01,
+          "counts": [
+            47,
+            55,
+            74
+          ],
+          "actions": [
+            46,
+            32,
+            16,
+            21,
+            19
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 5528.085141892528,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.025,
+          "counts": [
+            46,
+            54,
+            73
+          ],
+          "actions": [
+            52,
+            29,
+            15,
+            20,
+            18
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 5343.917264465988,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.05,
+          "counts": [
+            46,
+            54,
+            73
+          ],
+          "actions": [
+            58,
+            27,
+            14,
+            21,
+            14
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 5160.861191006331,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.1,
+          "counts": [
+            48,
+            57,
+            74
+          ],
+          "actions": [
+            67,
+            26,
+            13,
+            16,
+            12
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 4929.473734503596,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.2,
+          "counts": [
+            53,
+            63,
+            78
+          ],
+          "actions": [
+            87,
+            23,
+            5,
+            10,
+            9
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 4353.014834833721,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.4,
+          "counts": [
+            53,
+            65,
+            75
+          ],
+          "actions": [
+            102,
+            21,
+            0,
+            7,
+            4
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3923.835433954684,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 0.8,
+          "counts": [
+            53,
+            65,
+            73
+          ],
+          "actions": [
+            113,
+            21,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3662.2866119207442,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 1.6,
+          "counts": [
+            53,
+            65,
+            73
+          ],
+          "actions": [
+            113,
+            21,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3662.2866119207442,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": 10.0,
+          "counts": [
+            53,
+            65,
+            73
+          ],
+          "actions": [
+            113,
+            21,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3662.2866119207442,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        },
+        {
+          "price": null,
+          "counts": [
+            53,
+            65,
+            73
+          ],
+          "actions": [
+            113,
+            21,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": false,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 3662.2866119207442,
+          "fixed_fusion_gpu_work": 6538.594436498398
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion"
+    },
+    "gemma4_e4b": {
+      "fit_questions": 234,
+      "usable_nonempty_fit": 124,
+      "calibration_questions": 134,
+      "root_cal_counts": [
+        30,
+        47,
+        40
+      ],
+      "scope_cal_counts": [
+        38,
+        66,
+        69
+      ],
+      "fixed_cal_counts": {
+        "joint": [
+          37,
+          65,
+          72
+        ],
+        "text": [
+          23,
+          60,
+          39
+        ],
+        "refined": [
+          40,
+          68,
+          68
+        ],
+        "fusion": [
+          50,
+          71,
+          77
+        ],
+        "visual": [
+          29,
+          52,
+          55
+        ],
+        "dr_visual": [
+          27,
+          54,
+          53
+        ],
+        "dr_visual_text": [
+          32,
+          52,
+          60
+        ],
+        "visual_expert": [
+          30,
+          47,
+          40
+        ]
+      },
+      "cost_estimates": {
+        "root_source_replay_and_query": 0.8572404969738375,
+        "scope_source_replay_and_three_queries": 1.397916885343372,
+        "optional_routes": [
+          66.74087474542603,
+          13.432578519478822,
+          13.337846256875583,
+          18.17129087607881
+        ]
+      },
+      "profiles": [
+        {
+          "price": 0.0,
+          "counts": [
+            47,
+            69,
+            76
+          ],
+          "actions": [
+            26,
+            83,
+            17,
+            8,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 10008.211804277227,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.01,
+          "counts": [
+            47,
+            69,
+            76
+          ],
+          "actions": [
+            29,
+            81,
+            17,
+            7,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 9861.392208529502,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.025,
+          "counts": [
+            46,
+            69,
+            76
+          ],
+          "actions": [
+            33,
+            77,
+            18,
+            6,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 9594.523441810401,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.05,
+          "counts": [
+            46,
+            72,
+            75
+          ],
+          "actions": [
+            39,
+            68,
+            20,
+            5,
+            2
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 9043.725461635804,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.1,
+          "counts": [
+            46,
+            72,
+            75
+          ],
+          "actions": [
+            45,
+            64,
+            19,
+            4,
+            2
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8749.991537877748,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.2,
+          "counts": [
+            47,
+            73,
+            76
+          ],
+          "actions": [
+            51,
+            61,
+            19,
+            1,
+            2
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8509.755374870841,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.4,
+          "counts": [
+            47,
+            73,
+            74
+          ],
+          "actions": [
+            63,
+            60,
+            10,
+            0,
+            1
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8290.612156317151,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 0.8,
+          "counts": [
+            47,
+            74,
+            72
+          ],
+          "actions": [
+            70,
+            60,
+            4,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8191.8453943242,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 1.6,
+          "counts": [
+            46,
+            73,
+            71
+          ],
+          "actions": [
+            73,
+            60,
+            1,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8151.547658765764,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": 10.0,
+          "counts": [
+            45,
+            72,
+            70
+          ],
+          "actions": [
+            74,
+            60,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8138.115080246285,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        },
+        {
+          "price": null,
+          "counts": [
+            45,
+            72,
+            70
+          ],
+          "actions": [
+            74,
+            60,
+            0,
+            0,
+            0
+          ],
+          "preserve_scope_and_root_every_metric": true,
+          "reaches_best_fixed_strict_and_exceeds_best_fixed_avg": false,
+          "conservative_GPU_work_proxy_below_fusion": true,
+          "eligible": false,
+          "predicted_total_gpu_work": 8138.115080246285,
+          "fixed_fusion_gpu_work": 13013.504014631744
+        }
+      ],
+      "selected": null,
+      "status": "no_promotion"
+    }
+  },
+  "all_three_promising": false,
+  "benchmark_records_never_loaded": true,
+  "QA_answers_and_labels_unchanged": true,
+  "no_future_candidate_gate_inputs": true,
+  "source_prefill_replay_conservatively_charged": true,
+  "not_an_actual_serving_cost_measurement": true,
+  "no_verified_cross_model_success": true
+}

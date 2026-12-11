@@ -1,0 +1,11 @@
+{
+  "unix": 1793520195.7329092,
+  "source_checks_added_before_new_teacher_jobs_generated_labels": true,
+  "judge_job": "5814870",
+  "method": "Unchanged source-span selector and excerpt-only checker, only for primary-all3 text answers.",
+  "no_primary_score_edits": true,
+  "qa_references_withheld_from_source_checker": true,
+  "streaming_ownership": "SHA256(question_id) modulo4, stable while reader arms arrive.",
+  "concurrent_job_count_at_submission": 16,
+  "limit": 20
+}

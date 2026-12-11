@@ -1,0 +1,23 @@
+{
+  "families": {
+    "q3": {
+      "cases": 64,
+      "ground_only": 4,
+      "ground_plus_text": 22,
+      "newly_supported": 19,
+      "lost_support": 1,
+      "invalid": 0
+    },
+    "q35": {
+      "cases": 64,
+      "ground_only": 5,
+      "ground_plus_text": 15,
+      "newly_supported": 11,
+      "lost_support": 1,
+      "invalid": 0
+    }
+  },
+  "training_only": true,
+  "student_quality_not_tested": true,
+  "confirmation_used": false
+}

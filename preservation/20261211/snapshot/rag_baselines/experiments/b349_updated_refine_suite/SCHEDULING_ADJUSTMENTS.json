@@ -1,0 +1,18 @@
+{
+  "unix": 1796432627.9503016,
+  "gpu_node_cap": 25,
+  "cpu_job_cap": 25,
+  "extended_partition_limit": "one job per user; node count may exceed one",
+  "shared_node_pool": {
+    "job": "6085180_902",
+    "nodes": 10,
+    "independent_pairs_per_node": 2
+  },
+  "normal_jobs": "up to15 further one-node jobs",
+  "full_worker_claims": "nonblocking distributed flock, verified on two allocated nodes",
+  "preserves_completed_answer_records": true,
+  "per_question_models_prompts_caps_and_policies_unchanged": true,
+  "batch_minimum_minutes": 30,
+  "before_new_question_completion_buffer_seconds": 240,
+  "matched64_timing_protocol_unchanged": true
+}

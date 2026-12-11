@@ -1,0 +1,63 @@
+{
+  "unix": 1793632596.3442018,
+  "completed_paired_model_questions": 12,
+  "source_cache_gate_questions": 12,
+  "source_cache_candidate_checks": 24,
+  "all_30_unique_judgments_valid": true,
+  "model_specific_results": {
+    "q3": {
+      "no_metric_regression": true,
+      "latency_reduction_percent": 50.49049598634402,
+      "native_avg3": 83.33333333333333,
+      "split_avg3": 83.33333333333333
+    },
+    "q35": {
+      "no_metric_regression": true,
+      "latency_reduction_percent": 21.89020446901,
+      "native_avg3": 83.33333333333333,
+      "split_avg3": 83.33333333333333
+    },
+    "gemma4_e4b": {
+      "no_metric_regression": true,
+      "latency_reduction_percent": 31.409339079940313,
+      "native_avg3": 58.333333333333336,
+      "split_avg3": 75.0
+    }
+  },
+  "no_training_or_policy_changes": true,
+  "original_artifact_checks": {
+    "experiments/b328_compiled_source_policy/FROZEN.json": {
+      "sha256": "aab4ec8e8d512a8b34998276c5f23190fa9a00d357ad7f812f7ed582ce8f0e56",
+      "unchanged": true
+    },
+    "papers/draft_refine_acl_20261030/data/results.csv": {
+      "sha256": "e80cdc2aef0b3e7f053cb49957ea741eb05df8b9db63d6dee8a47a99feea0bb6",
+      "unchanged": true
+    },
+    "papers/draft_refine_acl_20261030/tables/main_results.tex": {
+      "sha256": "ec59ed907e629148d68068febbcc61bc6f176e1b7cb7463fd99914c7dabe55c7",
+      "unchanged": true
+    }
+  },
+  "all_successful_final_jobs_completed": true,
+  "no_gpu_allocations_remaining_for_this_work": true,
+  "limitations": [
+    "Four questions per model, all FeTaQA.",
+    "Native-first backend ordering, not counterbalanced.",
+    "Qwen3.5 early visual-only branch not covered.",
+    "Gemma initial-role rendered token count differs by+1.",
+    "Intermediate decode lengths can differ; not a pure same-token kernel-speed comparison.",
+    "No throughput, energy or full-benchmark backend-retention claim."
+  ],
+  "current_port_code_sha256": {
+    "systems/b329_split_vllm_critic/run.py": "3e871880817d2f6eb7016df62551aece3efe1855a3e0562978d991bee5874af4",
+    "systems/b329_split_vllm_critic/report.py": "f8bb68924b513326369ba1137a9e06ee7afa3b13cbcde8b18e9dc806167a8d1a",
+    "systems/b329_split_vllm_critic/grade.py": "9dd615abc743e9a39dce44aa41c9edb356ee3aaffe280c6aa0a57bdc288b27f7",
+    "systems/b329_split_vllm_critic/workflow.py": "3af0ad98bf9bb1ce08a7de4a5f853ab21d5ed64ec747fb3aa0f4626bb61e2a4f",
+    "experiments/b329_split_vllm_critic/frontier/pilot.sbatch": "7601a450d14064be67524ef2a43b0a8d988462bdddbc5585dfff8fa4e3e2d1de",
+    "experiments/b329_split_vllm_critic/frontier/grade.sbatch": "a3e595f3b5e90381434d4e9126a1bbedf5ba91751b8a7f3b6ecf2d81098972bb",
+    "experiments/b329_split_vllm_critic/frontier/technical.sbatch": "e7e372c7f8f5fac6961610ac8ec8217c927321b909e82a9cabe177cb73484b69",
+    "experiments/b329_split_vllm_critic/frontier/pilot_worker.sh": "5204cfaf85f953e5768fa46fed3ff79bec8b8052c8776166b24b37d859bfdc12",
+    "experiments/b329_split_vllm_critic/frontier/worker.sh": "e8d0add4ca7e2b9b012f543af5dc17306130710082ab2a348abcd85e8da74732"
+  }
+}

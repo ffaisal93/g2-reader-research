@@ -1,0 +1,9 @@
+{
+  "training_only": true,
+  "manually_inspected_source_image": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b156_native_source_clean_policy/assets/all/2101.02381/page_0006.png",
+  "table": "Table3: proposed63.4, baseline58.9;60.9 belongs toBAGEM w/oGCO,61.8 toBoundaryAugmented.",
+  "wrong_row_edits_reference_only_grader_accepted_as_factual": 2,
+  "all_teacher_pair_disagreements": 18,
+  "all_18_not_manually_validated": true,
+  "implication": "Two inspected swaps demonstrate a reference-only factuality blind spot; the18 disagreements are not all verified judge errors. Source-aware labels are a TRAIN-only separate experiment; main evaluation unchanged."
+}

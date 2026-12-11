@@ -1,0 +1,20 @@
+{
+  "q3": {
+    "cases": 89,
+    "all_frozen_decisions_reproduced": true,
+    "max_float64_difference": 2.220446049250313e-15,
+    "head_sha256": "cb7436dea472e1ea47f4e228a80833f61c6e9a1269dd67bc90e223b93d7edbbc"
+  },
+  "q35": {
+    "cases": 89,
+    "all_frozen_decisions_reproduced": true,
+    "max_float64_difference": 3.552713678800501e-15,
+    "head_sha256": "4216f06616139498801d6a3bcf8f3f201dc423716e948eb828225a1264ef25ed"
+  },
+  "gemma4_e4b": {
+    "cases": 89,
+    "all_frozen_decisions_reproduced": true,
+    "max_float64_difference": 5.10702591327572e-15,
+    "head_sha256": "1735dafe3fe81a8076dd90d4c260e76961ef7aa97f08fc32c849578c4524fc2a"
+  }
+}

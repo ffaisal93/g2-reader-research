@@ -1,0 +1,12 @@
+{
+  "allowed_task_ids": [
+    "5823261_1",
+    "5823381_0"
+  ],
+  "reason": "Time limit during cleanup after teacher step termination. Atomic completed judgments retained; only absent judgments resume. Other failures remain blocking.",
+  "teacher_step_terminated_at": "2026-11-01T17:46:09 America/New_York",
+  "batch_time_limit_at": "2026-11-01T17:47:40 America/New_York",
+  "unused_queued_job_cancellations": {
+    "5823381_0": "All of its remaining2 judgments completed with the exact same teacher/prompt on already-running allocation5823345. Queued held copy is unnecessary."
+  }
+}

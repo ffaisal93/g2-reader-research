@@ -1,0 +1,98 @@
+{
+  "models": {
+    "q3": {
+      "train": 238,
+      "validation": 128,
+      "supported_training_positives": 40,
+      "supported_validation_positives": 10,
+      "adequacy_validation_auc": 0.7864406779661017,
+      "adequacy_training_auc": 0.9713383838383839,
+      "chosen": null,
+      "feasible_profiles": 0,
+      "forecast_joint_gpu_seconds": 1033.184622367859,
+      "forecast_text_gpu_seconds": 413.90697434937954,
+      "nontrivial_forecast_promising": false,
+      "full_planning_baseline_not_yet_checked": true,
+      "head_bytes": 52652
+    },
+    "q35": {
+      "train": 238,
+      "validation": 128,
+      "supported_training_positives": 43,
+      "supported_validation_positives": 16,
+      "adequacy_validation_auc": 0.7873883928571429,
+      "adequacy_training_auc": 0.9989266547406082,
+      "chosen": {
+        "pre_threshold": 0.5,
+        "answer_threshold": 0.25,
+        "feasible": true,
+        "forecast_gpu_seconds": 1008.389032588482,
+        "attempted_text": 9,
+        "text_exits": 6,
+        "domains": {
+          "native_fit": {
+            "n": 64,
+            "policy_counts": [
+              21,
+              27,
+              41
+            ],
+            "joint_counts": [
+              21,
+              27,
+              41
+            ],
+            "text_counts": [
+              19,
+              26,
+              34
+            ]
+          },
+          "human_chart_train": {
+            "n": 64,
+            "policy_counts": [
+              44,
+              46,
+              58
+            ],
+            "joint_counts": [
+              44,
+              46,
+              58
+            ],
+            "text_counts": [
+              12,
+              14,
+              43
+            ]
+          }
+        }
+      },
+      "feasible_profiles": 26,
+      "forecast_joint_gpu_seconds": 1032.4938273620605,
+      "forecast_text_gpu_seconds": 585.2424152961373,
+      "nontrivial_forecast_promising": true,
+      "full_planning_baseline_not_yet_checked": true,
+      "head_bytes": 52652
+    },
+    "gemma4_e4b": {
+      "train": 238,
+      "validation": 128,
+      "supported_training_positives": 62,
+      "supported_validation_positives": 20,
+      "adequacy_validation_auc": 0.7976851851851852,
+      "adequacy_training_auc": 1.0,
+      "chosen": null,
+      "feasible_profiles": 0,
+      "forecast_joint_gpu_seconds": 623.0482971343995,
+      "forecast_text_gpu_seconds": 569.7131735011935,
+      "nontrivial_forecast_promising": false,
+      "full_planning_baseline_not_yet_checked": true,
+      "head_bytes": 64940
+    }
+  },
+  "all_models_forecast_promising": false,
+  "actual_warm_cost_not_measured": true,
+  "not_a_full_benchmark_or_prospective_success": true,
+  "no_eval_records_fit_or_calibrate": true
+}

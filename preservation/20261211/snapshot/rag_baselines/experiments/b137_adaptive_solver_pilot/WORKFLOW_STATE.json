@@ -1,0 +1,146 @@
+{
+  "status": "inference_and_labels_complete",
+  "job_limit": 20,
+  "generation": [
+    {
+      "id": "5802173",
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "judge": [
+    {
+      "id": "5802248",
+      "tasks": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "5802264",
+      "tasks": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "embed": [
+    {
+      "id": "5802265",
+      "tasks": [
+        0
+      ]
+    }
+  ],
+  "attempts": {
+    "generation": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "judge": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "embed": {
+      "0": 1
+    }
+  },
+  "counts": {
+    "q3": {
+      "direct": {
+        "records": 224,
+        "judgments": 224
+      },
+      "preserve": {
+        "records": 224,
+        "judgments": 224
+      },
+      "evidence_first": {
+        "records": 224,
+        "judgments": 224
+      },
+      "conservative": {
+        "records": 224,
+        "judgments": 224
+      },
+      "unanchored": {
+        "records": 224,
+        "judgments": 224
+      },
+      "adaptive": {
+        "records": 224,
+        "judgments": 224
+      }
+    },
+    "q35": {
+      "direct": {
+        "records": 224,
+        "judgments": 224
+      },
+      "preserve": {
+        "records": 224,
+        "judgments": 224
+      },
+      "evidence_first": {
+        "records": 224,
+        "judgments": 224
+      },
+      "conservative": {
+        "records": 224,
+        "judgments": 224
+      },
+      "unanchored": {
+        "records": 224,
+        "judgments": 224
+      },
+      "adaptive": {
+        "records": 224,
+        "judgments": 224
+      }
+    },
+    "gemma4_e4b": {
+      "direct": {
+        "records": 224,
+        "judgments": 224
+      },
+      "preserve": {
+        "records": 224,
+        "judgments": 224
+      },
+      "evidence_first": {
+        "records": 224,
+        "judgments": 224
+      },
+      "conservative": {
+        "records": 224,
+        "judgments": 224
+      },
+      "unanchored": {
+        "records": 224,
+        "judgments": 224
+      },
+      "adaptive": {
+        "records": 224,
+        "judgments": 224
+      }
+    }
+  },
+  "active_total_user_jobs": 4,
+  "updated_unix": 1793394386.3449574
+}

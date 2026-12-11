@@ -1,0 +1,12 @@
+{
+  "audit": {
+    "cases": 64,
+    "candidates": 49,
+    "dual_verified": 26,
+    "rejected": 38
+  },
+  "independent_candidate_schema_validation": true,
+  "target_reference_and_own_source_requirements_unchanged": true,
+  "teacher_not_independent_human": true,
+  "no_student_quality_or_cost_claim": true
+}

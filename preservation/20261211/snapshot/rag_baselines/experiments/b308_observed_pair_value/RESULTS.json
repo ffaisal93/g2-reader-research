@@ -1,0 +1,5202 @@
+{
+  "models": {
+    "q3": {
+      "chosen": {
+        "penalty": 0.0002348764544532462,
+        "counts": [
+          51,
+          67,
+          95
+        ],
+        "avg3_floor": true,
+        "token_budget": true,
+        "qualifies": true,
+        "generated_tokens": 46499,
+        "actions": [
+          121,
+          13,
+          0
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "controls": {
+            "joint": [
+              45,
+              62,
+              82
+            ],
+            "text": [
+              32,
+              43,
+              82
+            ],
+            "refined": [
+              47,
+              60,
+              80
+            ],
+            "fusion": [
+              50,
+              63,
+              76
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            121,
+            13,
+            0
+          ],
+          "routes": [
+            68,
+            61,
+            5,
+            0
+          ],
+          "generated_tokens": 46499,
+          "reference_generated_tokens": 64595,
+          "generation_calls": 441
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            28,
+            34,
+            51
+          ],
+          "controls": {
+            "joint": [
+              30,
+              34,
+              48
+            ],
+            "text": [
+              16,
+              20,
+              41
+            ],
+            "refined": [
+              32,
+              37,
+              51
+            ],
+            "fusion": [
+              31,
+              38,
+              45
+            ]
+          },
+          "avg3_floor": false,
+          "every_metric_floor": false,
+          "actions": [
+            46,
+            18,
+            0
+          ],
+          "routes": [
+            38,
+            17,
+            9,
+            0
+          ],
+          "generated_tokens": 20409,
+          "reference_generated_tokens": 28304,
+          "generation_calls": 246
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            9,
+            15,
+            21
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              19
+            ],
+            "text": [
+              11,
+              14,
+              21
+            ],
+            "refined": [
+              13,
+              18,
+              22
+            ],
+            "fusion": [
+              9,
+              16,
+              15
+            ]
+          },
+          "avg3_floor": false,
+          "every_metric_floor": false,
+          "actions": [
+            32,
+            0,
+            0
+          ],
+          "routes": [
+            19,
+            13,
+            0,
+            0
+          ],
+          "generated_tokens": 11559,
+          "reference_generated_tokens": 17415,
+          "generation_calls": 96
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            19,
+            19,
+            30
+          ],
+          "controls": {
+            "joint": [
+              21,
+              21,
+              29
+            ],
+            "text": [
+              5,
+              6,
+              20
+            ],
+            "refined": [
+              19,
+              19,
+              29
+            ],
+            "fusion": [
+              22,
+              22,
+              30
+            ]
+          },
+          "avg3_floor": false,
+          "every_metric_floor": false,
+          "actions": [
+            14,
+            18,
+            0
+          ],
+          "routes": [
+            19,
+            4,
+            9,
+            0
+          ],
+          "generated_tokens": 8850,
+          "reference_generated_tokens": 10889,
+          "generation_calls": 150
+        }
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 80660,
+          "actions": [
+            85,
+            15,
+            34
+          ]
+        },
+        {
+          "penalty": 1.43295953848871e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 80660,
+          "actions": [
+            85,
+            15,
+            34
+          ]
+        },
+        {
+          "penalty": 3.097601602707881e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 80660,
+          "actions": [
+            85,
+            15,
+            34
+          ]
+        },
+        {
+          "penalty": 3.521442171076397e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 80080,
+          "actions": [
+            85,
+            16,
+            33
+          ]
+        },
+        {
+          "penalty": 4.4139915963159865e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78827,
+          "actions": [
+            86,
+            16,
+            32
+          ]
+        },
+        {
+          "penalty": 6.134587516683753e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78827,
+          "actions": [
+            86,
+            16,
+            32
+          ]
+        },
+        {
+          "penalty": 7.810353886287317e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78385,
+          "actions": [
+            87,
+            15,
+            32
+          ]
+        },
+        {
+          "penalty": 8.852560968535495e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78155,
+          "actions": [
+            88,
+            14,
+            32
+          ]
+        },
+        {
+          "penalty": 9.563533014643486e-06,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78155,
+          "actions": [
+            88,
+            14,
+            32
+          ]
+        },
+        {
+          "penalty": 1.0221142204779215e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78155,
+          "actions": [
+            88,
+            14,
+            32
+          ]
+        },
+        {
+          "penalty": 1.063989486096212e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 77235,
+          "actions": [
+            89,
+            14,
+            31
+          ]
+        },
+        {
+          "penalty": 1.1076112428820303e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 77235,
+          "actions": [
+            89,
+            14,
+            31
+          ]
+        },
+        {
+          "penalty": 1.4302507908107063e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 76370,
+          "actions": [
+            90,
+            14,
+            30
+          ]
+        },
+        {
+          "penalty": 1.7349579796889308e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 75503,
+          "actions": [
+            91,
+            14,
+            29
+          ]
+        },
+        {
+          "penalty": 1.7942082759325575e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 74651,
+          "actions": [
+            92,
+            14,
+            28
+          ]
+        },
+        {
+          "penalty": 1.8587394083491727e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 1.8817429940169688e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 1.9162963780222717e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 1.9744562659358097e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 2.031732540977692e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 2.1133449947599103e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 2.2773932381385017e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73444,
+          "actions": [
+            93,
+            14,
+            27
+          ]
+        },
+        {
+          "penalty": 2.5008781703054495e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 73093,
+          "actions": [
+            93,
+            15,
+            26
+          ]
+        },
+        {
+          "penalty": 2.701164899620889e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 72080,
+          "actions": [
+            93,
+            16,
+            25
+          ]
+        },
+        {
+          "penalty": 2.858570416849127e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 72080,
+          "actions": [
+            93,
+            16,
+            25
+          ]
+        },
+        {
+          "penalty": 2.9439031234968876e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 72080,
+          "actions": [
+            93,
+            16,
+            25
+          ]
+        },
+        {
+          "penalty": 3.086609911866907e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 71091,
+          "actions": [
+            93,
+            17,
+            24
+          ]
+        },
+        {
+          "penalty": 3.211155134855765e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 70193,
+          "actions": [
+            94,
+            17,
+            23
+          ]
+        },
+        {
+          "penalty": 3.2514123691458125e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 69731,
+          "actions": [
+            94,
+            18,
+            22
+          ]
+        },
+        {
+          "penalty": 3.330189192285397e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 68378,
+          "actions": [
+            95,
+            18,
+            21
+          ]
+        },
+        {
+          "penalty": 3.5022144676419314e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 68267,
+          "actions": [
+            96,
+            17,
+            21
+          ]
+        },
+        {
+          "penalty": 3.7274192489545356e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 67197,
+          "actions": [
+            97,
+            17,
+            20
+          ]
+        },
+        {
+          "penalty": 3.859820600084556e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 67197,
+          "actions": [
+            97,
+            17,
+            20
+          ]
+        },
+        {
+          "penalty": 3.924638146400574e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 67197,
+          "actions": [
+            97,
+            17,
+            20
+          ]
+        },
+        {
+          "penalty": 3.9693317698075313e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 65985,
+          "actions": [
+            98,
+            17,
+            19
+          ]
+        },
+        {
+          "penalty": 3.992792191211262e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 65985,
+          "actions": [
+            98,
+            17,
+            19
+          ]
+        },
+        {
+          "penalty": 4.232952978735207e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 65985,
+          "actions": [
+            98,
+            17,
+            19
+          ]
+        },
+        {
+          "penalty": 4.492928293340413e-05,
+          "counts": [
+            52,
+            67,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 65985,
+          "actions": [
+            98,
+            17,
+            19
+          ]
+        },
+        {
+          "penalty": 4.616750980205515e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 4.742834421659877e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 4.8782918689712894e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 5.029789316349471e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 5.074283054623446e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 5.241507354548603e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 64660,
+          "actions": [
+            99,
+            17,
+            18
+          ]
+        },
+        {
+          "penalty": 5.474538540372907e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63674,
+          "actions": [
+            100,
+            17,
+            17
+          ]
+        },
+        {
+          "penalty": 5.5446071864801705e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63674,
+          "actions": [
+            100,
+            17,
+            17
+          ]
+        },
+        {
+          "penalty": 5.586574289629618e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63674,
+          "actions": [
+            100,
+            17,
+            17
+          ]
+        },
+        {
+          "penalty": 5.6390153574187866e-05,
+          "counts": [
+            51,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 62433,
+          "actions": [
+            101,
+            17,
+            16
+          ]
+        },
+        {
+          "penalty": 5.7011714898137935e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 62063,
+          "actions": [
+            102,
+            16,
+            16
+          ]
+        },
+        {
+          "penalty": 5.806324875419978e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 61396,
+          "actions": [
+            102,
+            17,
+            15
+          ]
+        },
+        {
+          "penalty": 6.230119364025575e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 60199,
+          "actions": [
+            103,
+            17,
+            14
+          ]
+        },
+        {
+          "penalty": 6.68854214356723e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59397,
+          "actions": [
+            103,
+            18,
+            13
+          ]
+        },
+        {
+          "penalty": 6.891535368388634e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59397,
+          "actions": [
+            103,
+            18,
+            13
+          ]
+        },
+        {
+          "penalty": 7.057142075050334e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59397,
+          "actions": [
+            103,
+            18,
+            13
+          ]
+        },
+        {
+          "penalty": 7.116495233086363e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59397,
+          "actions": [
+            103,
+            18,
+            13
+          ]
+        },
+        {
+          "penalty": 7.190001944038698e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59397,
+          "actions": [
+            103,
+            18,
+            13
+          ]
+        },
+        {
+          "penalty": 7.450603793774234e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59201,
+          "actions": [
+            104,
+            17,
+            13
+          ]
+        },
+        {
+          "penalty": 7.675173669110442e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 59201,
+          "actions": [
+            104,
+            17,
+            13
+          ]
+        },
+        {
+          "penalty": 7.745669288767463e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 58077,
+          "actions": [
+            105,
+            17,
+            12
+          ]
+        },
+        {
+          "penalty": 7.819160309220679e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 7.94338596544057e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.033120333330617e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.229563794751045e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.426325037140157e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.46273276980282e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.558641935616179e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.64869954923276e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.712967514174806e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.802481278376582e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.898528512177283e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 8.996502987916846e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 57232,
+          "actions": [
+            105,
+            18,
+            11
+          ]
+        },
+        {
+          "penalty": 9.058241189915996e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56457,
+          "actions": [
+            106,
+            18,
+            10
+          ]
+        },
+        {
+          "penalty": 9.225069479429547e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56203,
+          "actions": [
+            107,
+            17,
+            10
+          ]
+        },
+        {
+          "penalty": 9.83787765276246e-05,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56203,
+          "actions": [
+            107,
+            17,
+            10
+          ]
+        },
+        {
+          "penalty": 0.00010322561678550577,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56077,
+          "actions": [
+            108,
+            16,
+            10
+          ]
+        },
+        {
+          "penalty": 0.00010471719912070528,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56077,
+          "actions": [
+            108,
+            16,
+            10
+          ]
+        },
+        {
+          "penalty": 0.00010620686605589328,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 56077,
+          "actions": [
+            108,
+            16,
+            10
+          ]
+        },
+        {
+          "penalty": 0.00011000525517790527,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 55461,
+          "actions": [
+            109,
+            16,
+            9
+          ]
+        },
+        {
+          "penalty": 0.00011468112194247673,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54832,
+          "actions": [
+            109,
+            17,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00011596753810171199,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54832,
+          "actions": [
+            109,
+            17,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00011629435792629485,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.0001186545037345664,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00012197603779795664,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.0001235632878268894,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00012451513277002393,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.0001253831816531121,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00012683915204581876,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00012910469117326421,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.0001302752095229207,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 54514,
+          "actions": [
+            110,
+            16,
+            8
+          ]
+        },
+        {
+          "penalty": 0.00013078511152135548,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 53457,
+          "actions": [
+            111,
+            16,
+            7
+          ]
+        },
+        {
+          "penalty": 0.00013179442184356048,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 53457,
+          "actions": [
+            111,
+            16,
+            7
+          ]
+        },
+        {
+          "penalty": 0.000132490426276338,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013270702722610004,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013310017564689268,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.0001341261981894754,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013487712213454124,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.0001360258605782453,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013830952664081113,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013958244571290082,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00013997764725064805,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52578,
+          "actions": [
+            111,
+            17,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00014074090529648574,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52203,
+          "actions": [
+            112,
+            16,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00014138426384029262,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 52203,
+          "actions": [
+            112,
+            16,
+            6
+          ]
+        },
+        {
+          "penalty": 0.00014161174722245384,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 51519,
+          "actions": [
+            113,
+            16,
+            5
+          ]
+        },
+        {
+          "penalty": 0.0001419915772060383,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 51519,
+          "actions": [
+            113,
+            16,
+            5
+          ]
+        },
+        {
+          "penalty": 0.00014238853403457065,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 51519,
+          "actions": [
+            113,
+            16,
+            5
+          ]
+        },
+        {
+          "penalty": 0.0001426636479421072,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50890,
+          "actions": [
+            113,
+            17,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00014378561900073902,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00014475927707735048,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.0001448765089375761,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00014525270215853505,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.0001469903652204124,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015071621307624646,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015441306628706622,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50636,
+          "actions": [
+            114,
+            16,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015589585172314757,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50444,
+          "actions": [
+            115,
+            15,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015664608914736107,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50444,
+          "actions": [
+            115,
+            15,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015811884476493336,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 50444,
+          "actions": [
+            115,
+            15,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00015934170203881436,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 49775,
+          "actions": [
+            115,
+            16,
+            3
+          ]
+        },
+        {
+          "penalty": 0.00016148434542477308,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48904,
+          "actions": [
+            116,
+            16,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00016353159146707916,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.0001646016552087486,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00016619101287263524,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00016804489739134722,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00017017187241249627,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00017304497051346977,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00017570974606298577,
+          "counts": [
+            50,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48806,
+          "actions": [
+            117,
+            15,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00017727961845490808,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 48671,
+          "actions": [
+            118,
+            14,
+            2
+          ]
+        },
+        {
+          "penalty": 0.00018099053421512668,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00018463281798857057,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.0001863828456990805,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00018829453280831443,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.0001929117970254723,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00019894236670122713,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47994,
+          "actions": [
+            118,
+            15,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00020307222032187625,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47700,
+          "actions": [
+            119,
+            14,
+            1
+          ]
+        },
+        {
+          "penalty": 0.0002073074155473962,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 47700,
+          "actions": [
+            119,
+            14,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00021139138729322758,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46939,
+          "actions": [
+            119,
+            15,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00022322483295341252,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46574,
+          "actions": [
+            120,
+            14,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002348764544532462,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46499,
+          "actions": [
+            121,
+            13,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002383880751702515,
+          "counts": [
+            51,
+            67,
+            95
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46499,
+          "actions": [
+            121,
+            13,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002451454963727564,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46376,
+          "actions": [
+            122,
+            12,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002542889755175376,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46376,
+          "actions": [
+            122,
+            12,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00025982635594081106,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 46290,
+          "actions": [
+            123,
+            11,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00026137484872907073,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45864,
+          "actions": [
+            124,
+            10,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00026751587986038525,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45864,
+          "actions": [
+            124,
+            10,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00027834710598863965,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45612,
+          "actions": [
+            125,
+            9,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002869824190465263,
+          "counts": [
+            50,
+            66,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45612,
+          "actions": [
+            125,
+            9,
+            0
+          ]
+        },
+        {
+          "penalty": 0.000294658859148807,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45469,
+          "actions": [
+            126,
+            8,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003279964079273269,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45411,
+          "actions": [
+            127,
+            7,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003863705772775221,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 45077,
+          "actions": [
+            128,
+            6,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0004440440603054346,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 44725,
+          "actions": [
+            129,
+            5,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0005125194028193486,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 44276,
+          "actions": [
+            130,
+            4,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00056512107642809,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 43935,
+          "actions": [
+            131,
+            3,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0005949137041262425,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 43840,
+          "actions": [
+            132,
+            2,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0006968891352053838,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 43767,
+          "actions": [
+            133,
+            1,
+            0
+          ]
+        },
+        {
+          "penalty": 1.003014997680771,
+          "counts": [
+            49,
+            65,
+            94
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 43659,
+          "actions": [
+            134,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "q35": {
+      "chosen": {
+        "penalty": 4.1005283221006426e-05,
+        "counts": [
+          55,
+          71,
+          85
+        ],
+        "avg3_floor": true,
+        "token_budget": true,
+        "qualifies": true,
+        "generated_tokens": 76684,
+        "actions": [
+          98,
+          31,
+          5
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "controls": {
+            "joint": [
+              57,
+              64,
+              88
+            ],
+            "text": [
+              33,
+              44,
+              71
+            ],
+            "refined": [
+              54,
+              63,
+              90
+            ],
+            "fusion": [
+              36,
+              51,
+              51
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "actions": [
+            98,
+            31,
+            5
+          ],
+          "routes": [
+            79,
+            47,
+            6,
+            2
+          ],
+          "generated_tokens": 76684,
+          "reference_generated_tokens": 77394,
+          "generation_calls": 510
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            33,
+            39,
+            49
+          ],
+          "controls": {
+            "joint": [
+              31,
+              35,
+              49
+            ],
+            "text": [
+              17,
+              22,
+              41
+            ],
+            "refined": [
+              31,
+              35,
+              48
+            ],
+            "fusion": [
+              20,
+              24,
+              34
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            31,
+            33,
+            0
+          ],
+          "routes": [
+            47,
+            13,
+            4,
+            0
+          ],
+          "generated_tokens": 29658,
+          "reference_generated_tokens": 30794,
+          "generation_calls": 291
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            11,
+            17,
+            20
+          ],
+          "controls": {
+            "joint": [
+              9,
+              13,
+              20
+            ],
+            "text": [
+              11,
+              15,
+              19
+            ],
+            "refined": [
+              10,
+              14,
+              20
+            ],
+            "fusion": [
+              7,
+              11,
+              16
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            24,
+            8,
+            0
+          ],
+          "routes": [
+            19,
+            12,
+            1,
+            0
+          ],
+          "generated_tokens": 18687,
+          "reference_generated_tokens": 19997,
+          "generation_calls": 120
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            22,
+            22,
+            29
+          ],
+          "controls": {
+            "joint": [
+              22,
+              22,
+              29
+            ],
+            "text": [
+              6,
+              7,
+              22
+            ],
+            "refined": [
+              21,
+              21,
+              28
+            ],
+            "fusion": [
+              13,
+              13,
+              18
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            7,
+            25,
+            0
+          ],
+          "routes": [
+            28,
+            1,
+            3,
+            0
+          ],
+          "generated_tokens": 10971,
+          "reference_generated_tokens": 10797,
+          "generation_calls": 171
+        }
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 83487,
+          "actions": [
+            89,
+            35,
+            10
+          ]
+        },
+        {
+          "penalty": 7.636955473129241e-07,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 83487,
+          "actions": [
+            89,
+            35,
+            10
+          ]
+        },
+        {
+          "penalty": 1.9258448231197136e-06,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 82028,
+          "actions": [
+            90,
+            35,
+            9
+          ]
+        },
+        {
+          "penalty": 2.4782748994794378e-06,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81685,
+          "actions": [
+            91,
+            34,
+            9
+          ]
+        },
+        {
+          "penalty": 2.9636704891808476e-06,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81685,
+          "actions": [
+            91,
+            34,
+            9
+          ]
+        },
+        {
+          "penalty": 7.989272465163813e-06,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81570,
+          "actions": [
+            92,
+            33,
+            9
+          ]
+        },
+        {
+          "penalty": 1.3506003233034492e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 1.4436009764542113e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 1.5250756645707144e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 1.616616434367278e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 1.784843549617023e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 1.964042942428697e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81530,
+          "actions": [
+            93,
+            32,
+            9
+          ]
+        },
+        {
+          "penalty": 2.0779467775815003e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81480,
+          "actions": [
+            94,
+            31,
+            9
+          ]
+        },
+        {
+          "penalty": 2.1995424621424334e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81480,
+          "actions": [
+            94,
+            31,
+            9
+          ]
+        },
+        {
+          "penalty": 2.2599009654482686e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 81399,
+          "actions": [
+            95,
+            30,
+            9
+          ]
+        },
+        {
+          "penalty": 2.5127898766245504e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 79929,
+          "actions": [
+            96,
+            30,
+            8
+          ]
+        },
+        {
+          "penalty": 2.845915977683174e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 79929,
+          "actions": [
+            96,
+            30,
+            8
+          ]
+        },
+        {
+          "penalty": 3.286721064089902e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78918,
+          "actions": [
+            96,
+            31,
+            7
+          ]
+        },
+        {
+          "penalty": 3.682112587846394e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 78918,
+          "actions": [
+            96,
+            31,
+            7
+          ]
+        },
+        {
+          "penalty": 3.897001127550292e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 77759,
+          "actions": [
+            97,
+            31,
+            6
+          ]
+        },
+        {
+          "penalty": 4.1005283221006426e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 76684,
+          "actions": [
+            98,
+            31,
+            5
+          ]
+        },
+        {
+          "penalty": 4.300321980554128e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 76684,
+          "actions": [
+            98,
+            31,
+            5
+          ]
+        },
+        {
+          "penalty": 4.698033259545331e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 76684,
+          "actions": [
+            98,
+            31,
+            5
+          ]
+        },
+        {
+          "penalty": 5.152668130613344e-05,
+          "counts": [
+            55,
+            71,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 76684,
+          "actions": [
+            98,
+            31,
+            5
+          ]
+        },
+        {
+          "penalty": 5.947763013592321e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 75696,
+          "actions": [
+            99,
+            31,
+            4
+          ]
+        },
+        {
+          "penalty": 6.535741845527453e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 75537,
+          "actions": [
+            100,
+            30,
+            4
+          ]
+        },
+        {
+          "penalty": 6.554640135128192e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 75349,
+          "actions": [
+            101,
+            29,
+            4
+          ]
+        },
+        {
+          "penalty": 6.665776702907415e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 73813,
+          "actions": [
+            102,
+            29,
+            3
+          ]
+        },
+        {
+          "penalty": 7.106872579893992e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 73541,
+          "actions": [
+            103,
+            28,
+            3
+          ]
+        },
+        {
+          "penalty": 7.521356569698445e-05,
+          "counts": [
+            55,
+            70,
+            85
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 73015,
+          "actions": [
+            104,
+            27,
+            3
+          ]
+        },
+        {
+          "penalty": 7.722934821918399e-05,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 71659,
+          "actions": [
+            105,
+            27,
+            2
+          ]
+        },
+        {
+          "penalty": 8.058612724841813e-05,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70541,
+          "actions": [
+            106,
+            27,
+            1
+          ]
+        },
+        {
+          "penalty": 8.40021912837375e-05,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70541,
+          "actions": [
+            106,
+            27,
+            1
+          ]
+        },
+        {
+          "penalty": 8.833582142897482e-05,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70448,
+          "actions": [
+            107,
+            26,
+            1
+          ]
+        },
+        {
+          "penalty": 9.907964848368261e-05,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70448,
+          "actions": [
+            107,
+            26,
+            1
+          ]
+        },
+        {
+          "penalty": 0.0001103503342727942,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70448,
+          "actions": [
+            107,
+            26,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00011472362379271986,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 70373,
+          "actions": [
+            108,
+            25,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00011569935038864426,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 69967,
+          "actions": [
+            109,
+            24,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00011628037777883718,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 69967,
+          "actions": [
+            109,
+            24,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00012077041923743388,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 69967,
+          "actions": [
+            109,
+            24,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00012621510046273996,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 69967,
+          "actions": [
+            109,
+            24,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00012769739640368025,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 69717,
+          "actions": [
+            110,
+            23,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00012859526012732562,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 68450,
+          "actions": [
+            111,
+            23,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00013445587422987926,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 68171,
+          "actions": [
+            112,
+            22,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00014267956985578365,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 68171,
+          "actions": [
+            112,
+            22,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00014782870589996497,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 67524,
+          "actions": [
+            113,
+            21,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00014998353918841567,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 67322,
+          "actions": [
+            114,
+            20,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00015962286181681122,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 67322,
+          "actions": [
+            114,
+            20,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0001728296320540534,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 67149,
+          "actions": [
+            115,
+            19,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00019766705154488645,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 66859,
+          "actions": [
+            116,
+            18,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00021988730141712392,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 66859,
+          "actions": [
+            116,
+            18,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00022315955721333614,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 66788,
+          "actions": [
+            117,
+            17,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00023118865199923505,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 66626,
+          "actions": [
+            118,
+            16,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002565500158559814,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 66150,
+          "actions": [
+            119,
+            15,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0002938165693475469,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65908,
+          "actions": [
+            120,
+            14,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00033067105077931206,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65655,
+          "actions": [
+            121,
+            13,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003550000766606927,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65515,
+          "actions": [
+            122,
+            12,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00037643572668290834,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65428,
+          "actions": [
+            123,
+            11,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003930933333956222,
+          "counts": [
+            55,
+            69,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65381,
+          "actions": [
+            124,
+            10,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003963026288182819,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65225,
+          "actions": [
+            125,
+            9,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00043006408542154735,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 65087,
+          "actions": [
+            126,
+            8,
+            0
+          ]
+        },
+        {
+          "penalty": 0.000473831867902583,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 64814,
+          "actions": [
+            127,
+            7,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0004993777344378778,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 64734,
+          "actions": [
+            128,
+            6,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0005970118230826726,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 64675,
+          "actions": [
+            129,
+            5,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0006825077997119176,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 64325,
+          "actions": [
+            130,
+            4,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0007190681891788039,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 64062,
+          "actions": [
+            131,
+            3,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0007619541360831208,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63925,
+          "actions": [
+            132,
+            2,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0008113132838703917,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63655,
+          "actions": [
+            133,
+            1,
+            0
+          ]
+        },
+        {
+          "penalty": 1.0040964952207556,
+          "counts": [
+            55,
+            68,
+            86
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 63587,
+          "actions": [
+            134,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "gemma4_e4b": {
+      "chosen": {
+        "penalty": 0.00011755457948260838,
+        "counts": [
+          46,
+          74,
+          71
+        ],
+        "avg3_floor": true,
+        "token_budget": true,
+        "qualifies": true,
+        "generated_tokens": 29613,
+        "actions": [
+          126,
+          5,
+          3
+        ]
+      },
+      "summary": {
+        "calibration": {
+          "n": 134,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "controls": {
+            "joint": [
+              41,
+              74,
+              66
+            ],
+            "text": [
+              32,
+              65,
+              54
+            ],
+            "refined": [
+              45,
+              73,
+              65
+            ],
+            "fusion": [
+              41,
+              53,
+              53
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            126,
+            5,
+            3
+          ],
+          "routes": [
+            88,
+            44,
+            0,
+            2
+          ],
+          "generated_tokens": 29613,
+          "reference_generated_tokens": 32563,
+          "generation_calls": 426
+        },
+        "development_check": {
+          "n": 64,
+          "counts": [
+            32,
+            38,
+            47
+          ],
+          "controls": {
+            "joint": [
+              27,
+              32,
+              46
+            ],
+            "text": [
+              18,
+              29,
+              25
+            ],
+            "refined": [
+              23,
+              30,
+              45
+            ],
+            "fusion": [
+              29,
+              33,
+              38
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": true,
+          "actions": [
+            57,
+            6,
+            1
+          ],
+          "routes": [
+            40,
+            22,
+            1,
+            1
+          ],
+          "generated_tokens": 10556,
+          "reference_generated_tokens": 12663,
+          "generation_calls": 213
+        },
+        "check_native": {
+          "n": 32,
+          "counts": [
+            13,
+            18,
+            17
+          ],
+          "controls": {
+            "joint": [
+              11,
+              16,
+              18
+            ],
+            "text": [
+              11,
+              18,
+              16
+            ],
+            "refined": [
+              7,
+              13,
+              18
+            ],
+            "fusion": [
+              9,
+              12,
+              13
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "actions": [
+            31,
+            1,
+            0
+          ],
+          "routes": [
+            12,
+            19,
+            1,
+            0
+          ],
+          "generated_tokens": 6256,
+          "reference_generated_tokens": 8062,
+          "generation_calls": 99
+        },
+        "check_chart": {
+          "n": 32,
+          "counts": [
+            19,
+            20,
+            30
+          ],
+          "controls": {
+            "joint": [
+              16,
+              16,
+              28
+            ],
+            "text": [
+              7,
+              11,
+              9
+            ],
+            "refined": [
+              16,
+              17,
+              27
+            ],
+            "fusion": [
+              20,
+              21,
+              25
+            ]
+          },
+          "avg3_floor": true,
+          "every_metric_floor": false,
+          "actions": [
+            26,
+            5,
+            1
+          ],
+          "routes": [
+            28,
+            3,
+            0,
+            1
+          ],
+          "generated_tokens": 4300,
+          "reference_generated_tokens": 4601,
+          "generation_calls": 114
+        }
+      },
+      "profiles": [
+        {
+          "penalty": 0.0,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 41291,
+          "actions": [
+            118,
+            3,
+            13
+          ]
+        },
+        {
+          "penalty": 1.0235750573016849e-07,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 41291,
+          "actions": [
+            118,
+            3,
+            13
+          ]
+        },
+        {
+          "penalty": 2.1408079149205e-06,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 41291,
+          "actions": [
+            118,
+            3,
+            13
+          ]
+        },
+        {
+          "penalty": 4.967823912103765e-06,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 39877,
+          "actions": [
+            119,
+            3,
+            12
+          ]
+        },
+        {
+          "penalty": 1.0464324071502655e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 39877,
+          "actions": [
+            119,
+            3,
+            12
+          ]
+        },
+        {
+          "penalty": 1.7605994532890434e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 38341,
+          "actions": [
+            120,
+            3,
+            11
+          ]
+        },
+        {
+          "penalty": 2.404477810003173e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 37431,
+          "actions": [
+            121,
+            3,
+            10
+          ]
+        },
+        {
+          "penalty": 2.8192875807768217e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 36242,
+          "actions": [
+            122,
+            3,
+            9
+          ]
+        },
+        {
+          "penalty": 2.8657053806770952e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 36242,
+          "actions": [
+            122,
+            3,
+            9
+          ]
+        },
+        {
+          "penalty": 2.8933393093086845e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 36242,
+          "actions": [
+            122,
+            3,
+            9
+          ]
+        },
+        {
+          "penalty": 2.9939345410427473e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 35145,
+          "actions": [
+            123,
+            3,
+            8
+          ]
+        },
+        {
+          "penalty": 3.150989840298689e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 33923,
+          "actions": [
+            123,
+            4,
+            7
+          ]
+        },
+        {
+          "penalty": 3.426341278353371e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 33923,
+          "actions": [
+            123,
+            4,
+            7
+          ]
+        },
+        {
+          "penalty": 3.663835303611989e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 33923,
+          "actions": [
+            123,
+            4,
+            7
+          ]
+        },
+        {
+          "penalty": 3.8696846652331316e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": false,
+          "qualifies": false,
+          "generated_tokens": 32917,
+          "actions": [
+            124,
+            4,
+            6
+          ]
+        },
+        {
+          "penalty": 4.192083714582676e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31960,
+          "actions": [
+            125,
+            4,
+            5
+          ]
+        },
+        {
+          "penalty": 4.443477733423985e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31960,
+          "actions": [
+            125,
+            4,
+            5
+          ]
+        },
+        {
+          "penalty": 4.80038184422336e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31960,
+          "actions": [
+            125,
+            4,
+            5
+          ]
+        },
+        {
+          "penalty": 5.0982506220182317e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 5.185021363037227e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 5.3840500678644336e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 5.552872592542486e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 5.6883611881348185e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 5.986285936497145e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 6.162026328071819e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 6.454144616879006e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 31922,
+          "actions": [
+            126,
+            3,
+            5
+          ]
+        },
+        {
+          "penalty": 6.884617633597735e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 7.12740950370364e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 7.325420130019991e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 7.738144999011076e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 9.076946096926601e-05,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00010648586790857774,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 30810,
+          "actions": [
+            126,
+            4,
+            4
+          ]
+        },
+        {
+          "penalty": 0.00011755457948260838,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 29613,
+          "actions": [
+            126,
+            5,
+            3
+          ]
+        },
+        {
+          "penalty": 0.00013496587449102887,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 29613,
+          "actions": [
+            126,
+            5,
+            3
+          ]
+        },
+        {
+          "penalty": 0.00019245612135208488,
+          "counts": [
+            46,
+            74,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 29613,
+          "actions": [
+            126,
+            5,
+            3
+          ]
+        },
+        {
+          "penalty": 0.0002443013671595916,
+          "counts": [
+            45,
+            73,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 28573,
+          "actions": [
+            127,
+            5,
+            2
+          ]
+        },
+        {
+          "penalty": 0.0002621094287556094,
+          "counts": [
+            45,
+            73,
+            71
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 27088,
+          "actions": [
+            128,
+            5,
+            1
+          ]
+        },
+        {
+          "penalty": 0.00028523986172611187,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25884,
+          "actions": [
+            129,
+            5,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00030694892280566665,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25884,
+          "actions": [
+            129,
+            5,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00031924238009936915,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25740,
+          "actions": [
+            130,
+            4,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003230735476706089,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25740,
+          "actions": [
+            130,
+            4,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0003533663290226359,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25740,
+          "actions": [
+            130,
+            4,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00039898625791840884,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25612,
+          "actions": [
+            131,
+            3,
+            0
+          ]
+        },
+        {
+          "penalty": 0.00042665458036658384,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25539,
+          "actions": [
+            132,
+            2,
+            0
+          ]
+        },
+        {
+          "penalty": 0.0005577878204030941,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25494,
+          "actions": [
+            133,
+            1,
+            0
+          ]
+        },
+        {
+          "penalty": 1.0068599571985577,
+          "counts": [
+            44,
+            72,
+            70
+          ],
+          "avg3_floor": true,
+          "token_budget": true,
+          "qualifies": true,
+          "generated_tokens": 25440,
+          "actions": [
+            134,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "token_proxy_not_actual_compute": true,
+  "all_costs_of_initial_J_SEARCH_T_included": true,
+  "no_success_claim": true,
+  "previously_inspected_check_is_development": true
+}

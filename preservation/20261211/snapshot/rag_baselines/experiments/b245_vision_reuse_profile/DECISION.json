@@ -1,0 +1,6 @@
+{
+  "advance": false,
+  "reason": "Even perfect identical-batch reuse without transfer overhead has only3.23% Qwen3 and1.68% Qwen3.5 GPU-event saving in FIT8/model. Below the5% standalone cost target; do not engineer distributed caching for this objective.",
+  "all16_readonly_generation_parity_checks_passed": true,
+  "actual_caching_not_tested": true
+}

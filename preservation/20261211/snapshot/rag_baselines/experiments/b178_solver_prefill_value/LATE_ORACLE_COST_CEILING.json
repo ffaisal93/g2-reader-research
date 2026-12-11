@@ -1,0 +1,26 @@
+{
+  "models": {
+    "q3": {
+      "safe_nonempty_oracle_cases": 97,
+      "maximum_full_solver_time_saved_percent": 15.670534184274981,
+      "overheads_and_common_prefill_not_subtracted": true,
+      "calibration_labels_used_only_for_non_deployable_diagnostic": true
+    },
+    "q35": {
+      "safe_nonempty_oracle_cases": 109,
+      "maximum_full_solver_time_saved_percent": 5.529816610916538,
+      "overheads_and_common_prefill_not_subtracted": true,
+      "calibration_labels_used_only_for_non_deployable_diagnostic": true
+    },
+    "gemma4_e4b": {
+      "safe_nonempty_oracle_cases": 48,
+      "maximum_full_solver_time_saved_percent": 12.14258498084853,
+      "overheads_and_common_prefill_not_subtracted": true,
+      "calibration_labels_used_only_for_non_deployable_diagnostic": true
+    }
+  },
+  "deployable": false,
+  "confirmation_used": false,
+  "scope": "Perfect knowledge of all three per-case metric outcomes; bound for the strict individual-no-harm rule only, not aggregate1pp-constrained policies.",
+  "is_router": false
+}

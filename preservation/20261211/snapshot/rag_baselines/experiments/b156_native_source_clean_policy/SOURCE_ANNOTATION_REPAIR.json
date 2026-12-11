@@ -1,0 +1,20 @@
+{
+  "time": 1793444378.5544786,
+  "original_primary_grades_preserved": true,
+  "primary_bank_sha256": "f0f3a138a6713427f3ee1dc258c20b75af47981e58f7ce14cc5b05fdc4830965",
+  "old_source_records": "experiments/b156_native_source_clean_policy/teacher/support_before_span_v2",
+  "old_invalid_training_data": "experiments/b156_native_source_clean_policy/data_before_span_v2",
+  "reused_primary_negative_source_markers": 2171,
+  "reannotate_primary_positive_contexts": 535,
+  "old_teacher_supported_true": 320,
+  "old_literal_quotes_and_namespace_aliases_would_accept": 20,
+  "old_alias_and_whitespace_would_accept": 107,
+  "new_method": "Source/line locators, verbatim extraction by code, then independent support verification on only those excerpts. No fuzzy quotation matching.",
+  "source_selector_token_limit": 512,
+  "excerpt_verifier_token_limit": 256,
+  "online_policy_input_or_reader_answers_changed": false,
+  "old_training_update_count": 0,
+  "preflight_uses_only_FIT_positive_and_a_synthetic_wrong_attribution": true,
+  "range_and_semantic_gate_cpu_checks_passed": true,
+  "fresh_test_answers": 0
+}

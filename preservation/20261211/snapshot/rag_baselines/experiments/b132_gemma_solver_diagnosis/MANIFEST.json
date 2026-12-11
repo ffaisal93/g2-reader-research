@@ -1,0 +1,30 @@
+{
+  "models": [
+    "gemma3_4b",
+    "gemma4_e4b"
+  ],
+  "questions_per_model": 200,
+  "panel": "fixed hash of question IDs; 40 per dataset, independent of model outcomes",
+  "identical_panel_for_both_models": true,
+  "generation_gold_fields": false,
+  "arms": [
+    "policy_only",
+    "visual_priority",
+    "fusion_visual_only",
+    "fusion_text_only",
+    "reader_visual_answer",
+    "reader_text_answer"
+  ],
+  "solver_caps": {
+    "policy_only": 512,
+    "visual_priority": 512,
+    "fusion_visual_only": 1000,
+    "fusion_text_only": 1000
+  },
+  "thinking": false,
+  "new_solver": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, a grounded visual evidence note, and optional supplementary textual evidence.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nSupplementary textual evidence may fill a missing requested item or correct an existing draft claim only when it explicitly supports the same entity, field, and condition. A complete draft can still be wrong; apply an explicit supported correction while preserving its other supported parts. For table cells, chart values, and row/column or spatial bindings, prefer precise grounded visual evidence over unbound textual claims. When the visual note is vague, do not let that vagueness block an explicit source-matched textual fact. Ignore not-found statements, unsupported interpretations, and irrelevant text. Do not add unsolicited background. If neither evidence note establishes a correction or missing fact, preserve the draft.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+  "new_solver_sha256": "b8b4e84c6fe18fabf1a846cf99b6a747b226cd83baf8ce5b9cff39acebd7de65",
+  "baseline_system": "You are the final answer editor for document question answering.\n\nYou receive the original question, a direct visual answer draft, a grounded visual evidence note, and optional supplementary textual evidence.\nUse the direct draft as the default. Correct it only when the evidence explicitly identifies the\ncontradicting entity, value, row, column, or statement. Do not replace a complete draft with a\nshorter answer. Answer every requested part and retain necessary entities, values, units,\ncomparisons, and explanations. For how/why questions, return a complete explanatory sentence.\nIf the evidence is incomplete, ambiguous, or conflicts without an explicit binding, preserve the\ndirect draft. Do not show analysis and do not use square brackets.\n\nSupplementary textual evidence has one restricted role: fill an explicitly\nrequested answer item left unanswered by both the draft and the visual evidence. It must\nexplicitly support the same entity, field, and condition. Never use text to replace, remove,\nor reinterpret an item already answered by the visual draft or visual evidence. Greater\ntextual detail does not by itself mean a requested item is missing. Text cannot trigger a\ncorrection to an existing visual answer. Ignore irrelevant text and not-found statements.\nDo not add unsolicited background or explanations from text. If no requested item is missing,\nmake no textual additions and follow the original visual-only editing rules.\n\nReturn exactly one line beginning with:\nfinal_answer: <complete answer>",
+  "caution": "exploratory benchmark-informed diagnosis, not untouched final test; reader-Answer-only ablations miss useful facts from truncated evidence sections",
+  "score_validation": "Empty candidates are deterministic failures; original raw judgments remain unchanged. Shared load() applies the guard before summary metrics."
+}

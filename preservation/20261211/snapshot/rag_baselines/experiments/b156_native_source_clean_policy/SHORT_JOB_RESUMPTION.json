@@ -1,0 +1,23 @@
+{
+  "time": 1793438645.3517978,
+  "training_not_started": true,
+  "checkpoint_interval_steps": 16,
+  "checkpoint_includes": [
+    "trainable_parameters",
+    "optimizer_state",
+    "per_rank_cpu_rng",
+    "per_rank_gpu_rng",
+    "completed_step",
+    "training_log"
+  ],
+  "commit_requires_all_ranks": true,
+  "one_epoch_budget_unchanged": true,
+  "calibration_forward_outputs_reused_only_by_exact_record_id": true,
+  "automatic_retry_only_for_scheduler_interruptions_or_prefix_soft_deadlines": true,
+  "application_errors_require_inspection": true,
+  "cpu_regression": {
+    "interrupted_adamw_matches_uninterrupted_exactly": true,
+    "committed_generation_retention": true,
+    "scope": "CPU optimizer/state check; distributed GPU training remains to be exercised"
+  }
+}

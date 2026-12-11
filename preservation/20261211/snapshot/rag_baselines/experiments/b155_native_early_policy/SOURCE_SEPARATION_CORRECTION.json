@@ -1,0 +1,52 @@
+{
+  "time": 1793435469.6339545,
+  "additional_prior_source_documents": [
+    "1606.08140",
+    "1610.08597",
+    "1703.04617",
+    "1703.08885",
+    "1704.05572",
+    "1707.07554",
+    "1708.09157",
+    "1709.06671",
+    "1712.00609",
+    "1805.12032",
+    "1812.03593",
+    "1904.04019",
+    "1906.09774",
+    "1908.06556",
+    "1908.06809",
+    "1908.11860",
+    "1910.02754",
+    "1912.11602",
+    "2001.07615",
+    "2002.02224"
+  ],
+  "reservation_v1_source_conflicts": {
+    "fit": [
+      "1606.08140",
+      "1703.08885",
+      "1707.07554",
+      "1709.06671",
+      "1712.00609",
+      "1812.03593",
+      "1908.11860",
+      "1910.02754"
+    ],
+    "calibration": [
+      "1610.08597",
+      "1904.04019"
+    ],
+    "confirmation": [
+      "1704.05572",
+      "1805.12032",
+      "1912.11602"
+    ]
+  },
+  "qasper_hashed_image_ids_all_resolved": true,
+  "all_positive_and_distractor_image_sources_audited": true,
+  "new_fit_calibration_or_test_QA_outputs_before_repair": 0,
+  "consumed_B154_sources_also_in_prior_distractor_images": [],
+  "cause": "The initial exclusion list missed arXiv paper identities behind some QASPER question-hash distractor image IDs. Supplemental audit now resolves every such image ID using public QASPER metadata.",
+  "action": "Retire B155 reservation before any QA output; reserve B156 from the strengthened source exclusion list. Reuse only source PDFs/images/embeddings, not QA outputs or labels."
+}

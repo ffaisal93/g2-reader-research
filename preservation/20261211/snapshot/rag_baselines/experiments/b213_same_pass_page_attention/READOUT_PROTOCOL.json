@@ -1,0 +1,36 @@
+{
+  "created_unix": 1793490983.2894158,
+  "confirmation_loaded": false,
+  "models": "Same algorithms and hyperparameter grids per backbone; only same-prefill attention, first hidden state and retrieval-local numeric features.",
+  "page_grid": {
+    "C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "class_weight": [
+      "uniform",
+      "balanced"
+    ]
+  },
+  "page_selection": "FIT paper-grouped OOF maximum zero-observed-mask-error confidence coverage; tie lower binary logloss. CAL sets confidence cutoff.",
+  "value_grid": {
+    "alpha": [
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "features": [
+      "attention",
+      "state",
+      "combined"
+    ],
+    "weights": [
+      "uniform",
+      "inverse gain-sign frequency"
+    ]
+  },
+  "value_selection": "FIT paper-grouped OOF maximum sum of three nonnegative gains with <=half continued; tie fewer continued then MSE. No PCA, preserving supervised state directions.",
+  "cost": "Forecast only. Actual streaming and cancelled-work cost must be measured before promotion."
+}

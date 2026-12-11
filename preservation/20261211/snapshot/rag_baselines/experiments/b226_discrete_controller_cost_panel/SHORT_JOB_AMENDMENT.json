@@ -1,0 +1,6 @@
+{
+  "created_unix": 1793493490.2295566,
+  "pending_tasks_shortened_to_minutes": 6,
+  "why": "First eight measured Q3 cases completed with all cache and warm-repeat parity checks in3m36s; request shorter pending jobs for backfill. No model token budget or policy changed. Resumable records retain completed measurements.",
+  "old_pending_limit_minutes": 10
+}

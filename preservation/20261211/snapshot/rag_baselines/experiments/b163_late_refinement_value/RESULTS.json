@@ -1,0 +1,70 @@
+{
+  "models": {
+    "q3": {
+      "existing_early_exits": 40,
+      "additional_late_exits": 2,
+      "accepted": {
+        "ne2_71c34fa9a210dcc304d948d4": "visual",
+        "ne2_4e50616e650ab093287dc13a": "visual"
+      },
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "late_solver_gpu_forecast": 17.8820341796875,
+      "thresholds": {
+        "text": 1e+30,
+        "visual": -0.23651708527442505
+      },
+      "cost_is_forecast_only": true,
+      "actual_interaction_with_early_exit_scheduling_not_measured": true
+    },
+    "q35": {
+      "existing_early_exits": 13,
+      "additional_late_exits": 0,
+      "accepted": {},
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "late_solver_gpu_forecast": 0.0,
+      "thresholds": {
+        "direct": 1e+30
+      },
+      "cost_is_forecast_only": true,
+      "actual_interaction_with_early_exit_scheduling_not_measured": true
+    },
+    "gemma4_e4b": {
+      "existing_early_exits": 7,
+      "additional_late_exits": 10,
+      "accepted": {
+        "ne2_eeb2948f87cd118bde525945": "text",
+        "ne2_2e4aae145b0b55c1339d8105": "text",
+        "ne2_23b8bf6d8537e2e8b82c2ccc": "visual",
+        "ne2_45114e41efc52012ca14ed4d": "visual",
+        "ne2_0d4da0d8fd9eb1a016b29fd5": "text",
+        "ne2_8ba20ec70d225b82182c963d": "text",
+        "ne2_370d7019088798305673321a": "text",
+        "ne2_f2c89bd1d76d5af66ac26749": "text",
+        "ne2_35ab64b5d1fc9b4be544db3e": "text",
+        "ne2_82185820350ddc5b37d3a41a": "text"
+      },
+      "quality_delta_counts": [
+        0,
+        0,
+        0
+      ],
+      "late_solver_gpu_forecast": 290.280658203125,
+      "thresholds": {
+        "text": -0.33001277229308296,
+        "visual": -0.09940603669005632
+      },
+      "cost_is_forecast_only": true,
+      "actual_interaction_with_early_exit_scheduling_not_measured": true
+    }
+  },
+  "success_demonstrated": false,
+  "fresh_confirmation_used": false
+}

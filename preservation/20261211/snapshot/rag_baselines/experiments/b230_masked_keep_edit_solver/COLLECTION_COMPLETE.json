@@ -1,0 +1,12 @@
+{
+  "additional_training_epochs": 0,
+  "resumptions": [
+    {
+      "job": "5810269",
+      "tasks": [
+        2
+      ],
+      "skip_completed_training": true
+    }
+  ]
+}

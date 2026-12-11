@@ -1,0 +1,8 @@
+{
+  "scope": "Qwen3.5 training-only copied recurrent cache out-of-place assignment smoke",
+  "foundation_weights_frozen": true,
+  "optimizer_steps": 0,
+  "original_production_cache_unchanged": true,
+  "confirmation_used": false,
+  "zero_delta_probability_tolerance": 0.05
+}

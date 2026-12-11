@@ -1,0 +1,88 @@
+{
+  "timestamp": 1793478719.9309983,
+  "reason": "Allow shorter backfill allocations, preserving completed whole three-mode cases and resuming fixed missing shards.",
+  "changes": [
+    {
+      "job": "5808993_2",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_0",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_4",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_5",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_6",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_7",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_8",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_9",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_10",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_11",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_12",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_13",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_14",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_15",
+      "rc": 0,
+      "error": ""
+    },
+    {
+      "job": "5808993_1",
+      "rc": 0,
+      "error": ""
+    }
+  ],
+  "quality_outcomes_inspected": false,
+  "no_generation_or_policy_changes": true,
+  "resume_amendment": {
+    "timestamp": 1793479310.9447553,
+    "description": "Resume individually finished shards while other original tasks remain queued. Do not submit overlapping active shard tasks. Generation, policy and all quality decisions unchanged.",
+    "coordinator_sha256": "403ab8048840b922d05fbf4fce0f54ff20de5090551fa106fe4ea9f0074ae8ce"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cases": 8,
+  "all_exact": true,
+  "normal_mean_gpu_seconds": 0.322904109954834,
+  "graph_mean_gpu_seconds": 0.32096217823028567,
+  "graph_mean_wall_seconds": 0.3273804252385162,
+  "admitted": true,
+  "graph_incremental_gpu_saving_percent": 0.6013957904778433,
+  "interpretation": "Evidence probe is small enough for a routing test. Incremental graph speedup is negligible in this sample; do not claim another verified speed gain. Exact feature preservation passes."
+}

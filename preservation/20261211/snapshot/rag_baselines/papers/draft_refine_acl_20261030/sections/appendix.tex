@@ -1,0 +1,32 @@
+\section{Reproducibility and Interpretation}
+The local draft contains a generated ledger for twelve base checkpoints and five systems. Displayed means come from validated aggregate reports, not means recomputed from rounded percentages. Exported source files are recorded with SHA-256 hashes. The main benchmark ledger uses existing outputs; Appendix~\ref{app:execution-speed} reports a separate follow-up execution experiment. The visual retriever and ingestion are shared infrastructure: the method does not change visual retrieval, execute a crop tool, train a router, or use the 27B evaluator at inference.
+
+\subsection{Generation Budgets}
+\begin{center}\small
+\begin{tabular}{lr}\toprule
+Role & Output cap\\\midrule
+Direct visual / textual answer & 256\\
+Question-only evidence request & 160\\
+Visual localization & 192\\
+Visual grounding & 320\\
+Text grounding & 512\\
+Preserving final editor & 512\\
+Fusion baseline: each reader & 512\\
+Fusion baseline: final fusion & 1,000\\\bottomrule
+\end{tabular}\end{center}
+Temperature is zero and thinking is disabled. Generation replicas and tensor-parallel judging improve experimental throughput, but do not change the logical inference dependency schedule. Model-specific context and numerical-precision settings should be retained when reproducing the measured instances.
+
+\subsection{Preservation Is an Instruction}
+The visual rule permits an explicitly supported correction and asks the editor to preserve other requested information. The text rule permits only missing requested items. Neither is a formal theorem, deterministic edit constraint, or automatic verification of evidence truth. A complete-looking draft can still be false.
+
+\section{Exact Instruction Snapshots}
+\label{app:prompts}
+The following instructions are exported from the implementation. Questions and retrieved evidence are separate user content; reference answers are excluded from generation requests.
+\input{data/prompts_tex}
+
+\section{Additional Judged Metrics}
+\input{tables/appendix_qwen_metrics}
+\input{tables/appendix_other_metrics}
+
+\section{Submission-Stage Work}
+Essential remaining work is to freeze the method, evaluate an untouched document/source split, add blinded human and independent-judge checks, report paired uncertainty and repair/harm transitions, and compare against call- and token-budget-matched baselines. Timing, total token usage, and per-dataset results should accompany deployment claims. The fine-tuned reader needs a complete data-exposure and checkpoint-selection audit. A final submission must replace provisional framing with completed controls rather than treating exploratory development results as an untouched test.

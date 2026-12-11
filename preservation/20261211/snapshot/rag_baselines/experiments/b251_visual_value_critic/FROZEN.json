@@ -1,0 +1,15 @@
+{
+  "files": {
+    "systems/b251_visual_value_critic/data.py": "2aaacc46395526ef33c0130e85f14721a71a59ef51e0777a4050f236a31654f0",
+    "systems/b251_visual_value_critic/train.py": "c522e5130af07ef75ca8222488871a66ab29c27949b075187280d9228ce338a7",
+    "experiments/b251_visual_value_critic/data/q3.jsonl": "ade05d755363a02ddcf678ffe6fa71e2ac972c930d0f1acfea2452d6853b7e21",
+    "experiments/b251_visual_value_critic/data/q35.jsonl": "acf5f2ec264460850719eac1da58b5c5fc6f5d24a2b1e0580303e86d8cd28a6e"
+  },
+  "weights_fit_only": true,
+  "confirmation_loaded": false,
+  "checkpoint_amendment": {
+    "old_sha256": "a2f9fce02bd2136f5b85f9c56af6f7219bd75f673da348673ceef79c264698c6",
+    "new_sha256": "c522e5130af07ef75ca8222488871a66ab29c27949b075187280d9228ce338a7",
+    "reason": "Add exact adapter/optimizer/RNG continuation and completed CAL-score reuse. Initial uncheckpointed owned training jobs canceled; public scores retained, no trained validation scores existed. Fixed one epoch remains64updates; allocation6min, checkpoint before timeout."
+  }
+}

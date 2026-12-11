@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Generator & \shortstack{Extra\\action (\%)} & \shortstack{Answers\\changed (\%)} & \shortstack{Wrong answers\\repaired (\%)} & \shortstack{Correct answers\\harmed (\%)} & \shortstack{Strict accuracy\\before$\to$after (\%)} & \shortstack{$\Delta$ strict\\(pp)} & \shortstack{$\Delta$ Avg3\\(pp)}\\
+\midrule
+\multicolumn{8}{l}{\textbf{DR-V}}\\
+Qwen3-VL-2B & 100.00 & 90.00 & 18.97 & 14.50 & 37.34$\to$43.81 & +6.47 & +7.19\\
+Qwen3.5-2B & 100.00 & 94.28 & 15.70 & 12.69 & 47.56$\to$49.76 & +2.20 & +3.13\\
+Qwen3.5-4B & 100.00 & 85.65 & 25.74 & 12.22 & 52.62$\to$58.39 & +5.77 & +4.54\\
+Gemma-4-E4B & 100.00 & 48.35 & 6.84 & 12.37 & 29.19$\to$30.43 & +1.23 & +1.22\\
+Qwen3-VL-32B & 100.00 & 92.16 & 31.76 & 5.56 & 56.19$\to$66.97 & +10.79 & +9.50\\
+\midrule
+\multicolumn{8}{l}{\textbf{Check-and-Refine}}\\
+Qwen3-VL-2B & 43.64 & 17.88 & 5.75 & 2.31 & 45.66$\to$47.73 & +2.07 & +1.81\\
+Qwen3.5-2B & 29.72 & 12.55 & 5.23 & 0.89 & 49.45$\to$51.65 & +2.20 & +2.04\\
+Qwen3.5-4B & 0.00 & 0.00 & 0.00 & 0.00 & 63.41$\to$63.41 & +0.00 & +0.00\\
+Gemma-4-E4B & 12.90 & 4.05 & 1.31 & 0.44 & 49.76$\to$50.20 & +0.44 & +0.34\\
+Qwen3-VL-32B & 0.00 & 0.00 & 0.00 & 0.00 & 69.09$\to$69.09 & +0.00 & +0.00\\
+\midrule
+\multicolumn{8}{l}{\textbf{Adaptive-Refine}}\\
+Qwen3-VL-2B & 0.00 & 0.00 & 0.00 & 0.00 & 47.86$\to$47.86 & +0.00 & +0.00\\
+Qwen3.5-2B & 0.79 & 0.70 & 0.37 & 0.25 & 51.96$\to$52.00 & +0.04 & +0.03\\
+Qwen3.5-4B & 0.00 & 0.00 & 0.00 & 0.00 & 63.41$\to$63.41 & +0.00 & +0.00\\
+Gemma-4-E4B & 61.03 & 60.06 & 21.68 & 12.80 & 50.24$\to$54.60 & +4.36 & +3.45\\
+Qwen3-VL-32B & 0.00 & 0.00 & 0.00 & 0.00 & 69.00$\to$69.00 & +0.00 & +0.00\\
+\bottomrule\end{tabular}
+\caption{Paired answer changes on all 2,271 questions per generator. Extra-action and changed-answer percentages use all questions. Repair rate is the percentage of initially wrong answers made correct (higher is better); harm rate is the percentage of initially correct answers made wrong (lower is better). These two rates have different denominators; net accuracy uses all questions. ``Wrong means failing strict correctness, including incomplete answers. The controls are DR-V	extquotesingle s own visual draft, Check-and-Refine	extquotesingle s selected initial joint/textual draft and Adaptive-Refine	extquotesingle s checked answer. Their different starting accuracies are shown explicitly; the panels are not a controlled comparison starting from identical drafts. Extra action means refinement in the first two panels and alternative-route selection in the third. Changes are string differences and may include wording-only edits. For the 18 Qwen3.5 routing cases that bypass checking, the control is the separate Check-and-Refine run; Gemma uses same-execution controls. Accuracy and Avg3 gains are percentage points, not relative percentages. Raw counts appear in Appendix~
+ef{app:transition-details}.}
+\label{tab:answer-transitions}
+\end{table*}

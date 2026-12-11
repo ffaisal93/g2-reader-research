@@ -1,0 +1,7 @@
+{
+  "timestamp": 1793483509.2806451,
+  "training_only": true,
+  "reason": "Raw-source editor with KEEP lowered Qwen3.5 strict correctness by1/32 and completeness by2/32; Qwen3 had no strict gain. KEEP was used1/32 q3 and0/32 q35. Do not promote this prompt-only variant as a general improvement.",
+  "confirmation_quality_inspected": false,
+  "no_full_training_or_heldout_run_authorized_by_this_screen": true
+}

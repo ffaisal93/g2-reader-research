@@ -1,0 +1,230 @@
+{
+  "models": {
+    "q3": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 25.0,
+          "factual": 34.375,
+          "complete": 53.125,
+          "average": 37.5,
+          "nonempty_answers": 27,
+          "hit_token_cap": 8,
+          "mean_output_tokens": 389.28125
+        },
+        "answer_first": {
+          "strict": 31.25,
+          "factual": 53.125,
+          "complete": 46.875,
+          "average": 43.75,
+          "nonempty_answers": 28,
+          "hit_token_cap": 10,
+          "mean_output_tokens": 412.125
+        },
+        "answer_boundary": {
+          "strict": 21.875,
+          "factual": 28.125,
+          "complete": 28.125,
+          "average": 26.041666666666668,
+          "nonempty_answers": 14,
+          "hit_token_cap": 0,
+          "mean_output_tokens": 42.8125
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 12.698710678100586,
+          "response_seconds": 13.39475755879539
+        },
+        "answer_first": {
+          "gpu_seconds": 13.492171890258788,
+          "response_seconds": 14.152461145800771
+        },
+        "answer_boundary": {
+          "gpu_seconds": 1.9478787517547609,
+          "response_seconds": 2.5741459291020874
+        }
+      },
+      "boundary_answer_identity": 9,
+      "quality_delta_pp": [
+        -3.125,
+        -6.25,
+        -25.0
+      ],
+      "gains": [
+        3,
+        4,
+        2
+      ],
+      "harms": [
+        4,
+        6,
+        10
+      ],
+      "boundary_vs_completed_metric_gains": [
+        2,
+        0,
+        2
+      ],
+      "boundary_vs_completed_metric_harms": [
+        5,
+        8,
+        8
+      ],
+      "boundary_preserves_completed_per_case_metric_vectors": false,
+      "all_matched_warmup_answer_parity": true
+    },
+    "q35": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 31.25,
+          "factual": 43.75,
+          "complete": 46.875,
+          "average": 40.625,
+          "nonempty_answers": 27,
+          "hit_token_cap": 6,
+          "mean_output_tokens": 392.09375
+        },
+        "answer_first": {
+          "strict": 37.5,
+          "factual": 56.25,
+          "complete": 46.875,
+          "average": 46.875,
+          "nonempty_answers": 30,
+          "hit_token_cap": 17,
+          "mean_output_tokens": 420.9375
+        },
+        "answer_boundary": {
+          "strict": 31.25,
+          "factual": 46.875,
+          "complete": 37.5,
+          "average": 38.541666666666664,
+          "nonempty_answers": 27,
+          "hit_token_cap": 1,
+          "mean_output_tokens": 71.40625
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 14.899921630859374,
+          "response_seconds": 15.563760255354282
+        },
+        "answer_first": {
+          "gpu_seconds": 15.991488998413086,
+          "response_seconds": 16.620143999432912
+        },
+        "answer_boundary": {
+          "gpu_seconds": 3.3620334701538086,
+          "response_seconds": 3.989411782946263
+        }
+      },
+      "boundary_answer_identity": 16,
+      "quality_delta_pp": [
+        0.0,
+        3.125,
+        -9.375
+      ],
+      "gains": [
+        3,
+        5,
+        4
+      ],
+      "harms": [
+        3,
+        4,
+        7
+      ],
+      "boundary_vs_completed_metric_gains": [
+        1,
+        0,
+        1
+      ],
+      "boundary_vs_completed_metric_harms": [
+        3,
+        3,
+        4
+      ],
+      "boundary_preserves_completed_per_case_metric_vectors": false,
+      "all_matched_warmup_answer_parity": true
+    },
+    "gemma4_e4b": {
+      "n": 32,
+      "arms": {
+        "baseline": {
+          "strict": 18.75,
+          "factual": 40.625,
+          "complete": 21.875,
+          "average": 27.083333333333332,
+          "nonempty_answers": 17,
+          "hit_token_cap": 20,
+          "mean_output_tokens": 462.625
+        },
+        "answer_first": {
+          "strict": 25.0,
+          "factual": 37.5,
+          "complete": 56.25,
+          "average": 39.583333333333336,
+          "nonempty_answers": 32,
+          "hit_token_cap": 16,
+          "mean_output_tokens": 438.4375
+        },
+        "answer_boundary": {
+          "strict": 28.125,
+          "factual": 37.5,
+          "complete": 56.25,
+          "average": 40.625,
+          "nonempty_answers": 32,
+          "hit_token_cap": 0,
+          "mean_output_tokens": 41.28125
+        }
+      },
+      "costs": {
+        "baseline": {
+          "gpu_seconds": 31.549378051757813,
+          "response_seconds": 32.12522160769731
+        },
+        "answer_first": {
+          "gpu_seconds": 30.014632080078126,
+          "response_seconds": 30.590691636083648
+        },
+        "answer_boundary": {
+          "gpu_seconds": 3.157756404876709,
+          "response_seconds": 3.7350455264095217
+        }
+      },
+      "boundary_answer_identity": 25,
+      "quality_delta_pp": [
+        9.375,
+        -3.125,
+        34.375
+      ],
+      "gains": [
+        4,
+        4,
+        11
+      ],
+      "harms": [
+        1,
+        5,
+        0
+      ],
+      "boundary_vs_completed_metric_gains": [
+        1,
+        1,
+        0
+      ],
+      "boundary_vs_completed_metric_harms": [
+        0,
+        1,
+        0
+      ],
+      "boundary_preserves_completed_per_case_metric_vectors": false,
+      "all_matched_warmup_answer_parity": true
+    }
+  },
+  "fit_only": true,
+  "confirmation_used": false,
+  "efficiency_success_demonstrated": false,
+  "limitation": "Small training-only pilot with matched actual GPU intervals. Boundary answers need not equal completed answers; primary grades evaluate each exact answer. This does not establish quality/cost success on the full system or untouched questions."
+}

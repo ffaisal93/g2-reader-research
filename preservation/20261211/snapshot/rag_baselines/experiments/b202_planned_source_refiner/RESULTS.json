@@ -1,0 +1,204 @@
+{
+  "training_only": true,
+  "confirmation_used": false,
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "four_role": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "no_plan_source_editor": {
+          "correct": 28.125,
+          "factually_correct": 43.75,
+          "complete": 56.25
+        },
+        "planned_source_editor": {
+          "correct": 28.125,
+          "factually_correct": 43.75,
+          "complete": 59.375
+        },
+        "all_pages_ground": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "planned_all_pages_ground": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        }
+      },
+      "delta_vs_four_role_counts": {
+        "joint": [
+          -1,
+          -1,
+          -2
+        ],
+        "four_role": [
+          0,
+          0,
+          0
+        ],
+        "no_plan_source_editor": [
+          -1,
+          1,
+          -2
+        ],
+        "planned_source_editor": [
+          -1,
+          1,
+          -1
+        ],
+        "all_pages_ground": [
+          0,
+          0,
+          0
+        ],
+        "planned_all_pages_ground": [
+          0,
+          0,
+          0
+        ]
+      },
+      "delta_vs_joint_counts": {
+        "joint": [
+          0,
+          0,
+          0
+        ],
+        "four_role": [
+          1,
+          1,
+          2
+        ],
+        "no_plan_source_editor": [
+          0,
+          2,
+          0
+        ],
+        "planned_source_editor": [
+          0,
+          2,
+          1
+        ],
+        "all_pages_ground": [
+          1,
+          1,
+          2
+        ],
+        "planned_all_pages_ground": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "four_role": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        },
+        "no_plan_source_editor": {
+          "correct": 34.375,
+          "factually_correct": 46.875,
+          "complete": 59.375
+        },
+        "planned_source_editor": {
+          "correct": 37.5,
+          "factually_correct": 50.0,
+          "complete": 65.625
+        },
+        "all_pages_ground": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 53.125
+        },
+        "planned_all_pages_ground": {
+          "correct": 34.375,
+          "factually_correct": 43.75,
+          "complete": 75.0
+        }
+      },
+      "delta_vs_four_role_counts": {
+        "joint": [
+          -1,
+          -5,
+          1
+        ],
+        "four_role": [
+          0,
+          0,
+          0
+        ],
+        "no_plan_source_editor": [
+          -2,
+          -3,
+          -1
+        ],
+        "planned_source_editor": [
+          -1,
+          -2,
+          1
+        ],
+        "all_pages_ground": [
+          -3,
+          -5,
+          -3
+        ],
+        "planned_all_pages_ground": [
+          -2,
+          -4,
+          4
+        ]
+      },
+      "delta_vs_joint_counts": {
+        "joint": [
+          0,
+          0,
+          0
+        ],
+        "four_role": [
+          1,
+          5,
+          -1
+        ],
+        "no_plan_source_editor": [
+          -1,
+          2,
+          -2
+        ],
+        "planned_source_editor": [
+          0,
+          3,
+          0
+        ],
+        "all_pages_ground": [
+          -2,
+          0,
+          -4
+        ],
+        "planned_all_pages_ground": [
+          -1,
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "pilot_panel_reused_for_multiple_development_tests": true,
+  "not_a_measured_cost_quality_success_claim": true
+}

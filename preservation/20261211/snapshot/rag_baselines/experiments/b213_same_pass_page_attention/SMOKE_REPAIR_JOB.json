@@ -1,0 +1,1 @@
+{"job": "5809854", "previous_failure": "HF precomputes multimodal encoder inputs and removes image_grid_thw before the model forward. Fixed probe to recover five contiguous image-token spans. No model output modification."}

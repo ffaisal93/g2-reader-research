@@ -1,0 +1,22 @@
+{
+  "phase": "FIT_cached_prompt_training_and_calibration_scoring",
+  "models": {
+    "q3": {
+      "smoke_pass": true,
+      "calibration_scores": 128,
+      "expected_scores": 128
+    },
+    "q35": {
+      "smoke_pass": true,
+      "calibration_scores": 0,
+      "expected_scores": 128
+    },
+    "gemma4_e4b": {
+      "smoke_pass": true,
+      "calibration_scores": 0,
+      "expected_scores": 128
+    }
+  },
+  "confirmation_used": false,
+  "quality_cost_success_demonstrated": false
+}

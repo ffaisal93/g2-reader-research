@@ -1,0 +1,15 @@
+{
+  "time": 1793439767.2701275,
+  "old_visual_array": "5806553",
+  "new_visual_array": "5806631",
+  "only_pending_requests_cancelled": true,
+  "all_existing_answer_records_preserved": true,
+  "new_visual_request_minutes": 12,
+  "new_visual_soft_deadline_minutes": 9,
+  "new_text_request_minutes": 12,
+  "new_text_soft_deadline_minutes": 10,
+  "visual_resubmission_only_for_incomplete_family": true,
+  "text_resume_avoids_loading_models_for_completed_shards": true,
+  "reader_prompts_token_caps_and_reserved_questions_unchanged": true,
+  "verified_no_orphan_original_visual_claim_files": true
+}

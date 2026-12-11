@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Use the original solver without changing its answer generation. Predict its actual non-harmful gain from retained multimodal draft context and the observed GROUND note.",
+  "online_teacher": false,
+  "no_future_solver_answer_in_gate_input": true,
+  "reference_and_solver_prompts_weights_caps_unchanged": true,
+  "calibration": "Actual greedy draft cache, both public/trained gate scores. Source GroupKFold2: choose mode/threshold on first half only. Highest sum3 subject to each metric within1pp of stronger J/R and average at least the stronger constant; tie smaller forecast cost, fewer refinements, public mode.",
+  "check": "Other source-group half must pass same metric floors, positive cost forecast and nontrivial routing before actual serving/source audit. No check-driven threshold changes.",
+  "cost": "Extra cached one-forward gate; skip original SOLVE on KEEP, invoke exact original SOLVE on REFINE. Charge every actual forward, cache handling and wall time; forecasts do not count as measured savings.",
+  "no_quality_or_cost_claim": true,
+  "all_calibration_is_reused_development": true,
+  "fresh_source_confirmation_required": true
+}

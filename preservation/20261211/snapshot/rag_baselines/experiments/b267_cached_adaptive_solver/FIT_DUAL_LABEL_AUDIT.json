@@ -1,0 +1,106 @@
+{
+  "families": {
+    "q3": {
+      "edit_targets": 51,
+      "targets_failing_legacy_perfect": 14,
+      "examples": [
+        {
+          "id": "ne2_52091be05c8d363273614c4e",
+          "source_question_id": "ne2_52091be05c8d363273614c4e",
+          "question": "What else is tried to be solved other than 12 tenses, model verbs and negative form?",
+          "grade": [
+            0,
+            0,
+            1
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_d0d6571fd331680b18e7a350",
+          "source_question_id": "ne2_d0d6571fd331680b18e7a350",
+          "question": "How are multimodal representations combined?",
+          "grade": [
+            0,
+            1,
+            0
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_18b3a94910f9b6f3e75957d5",
+          "source_question_id": "ne2_18b3a94910f9b6f3e75957d5",
+          "question": "What downstream tasks are evaluated?",
+          "grade": [
+            0,
+            0,
+            0
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_7e76a10ea9f1e2f0b3bd1f8a",
+          "source_question_id": "ne2_7e76a10ea9f1e2f0b3bd1f8a",
+          "question": "What features do they experiment with?",
+          "grade": [
+            0,
+            0,
+            0
+          ],
+          "intervention": false
+        }
+      ]
+    },
+    "q35": {
+      "edit_targets": 22,
+      "targets_failing_legacy_perfect": 8,
+      "examples": [
+        {
+          "id": "ne2_b483b4c1022af0d9c01402a6",
+          "source_question_id": "ne2_b483b4c1022af0d9c01402a6",
+          "question": "what was the evaluation metrics studied in this work?",
+          "grade": [
+            0,
+            0,
+            0
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_a0c7aeafec5485a92cca5bd8",
+          "source_question_id": "ne2_a0c7aeafec5485a92cca5bd8",
+          "question": "How was the dataset annotated?",
+          "grade": [
+            0,
+            1,
+            0
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_af0d1884af404b4907ae9fe1",
+          "source_question_id": "ne2_af0d1884af404b4907ae9fe1",
+          "question": "what language models do they use?",
+          "grade": [
+            0,
+            0,
+            0
+          ],
+          "intervention": false
+        },
+        {
+          "id": "ne2_59f9db2e036dae1745465c6e",
+          "source_question_id": "ne2_59f9db2e036dae1745465c6e",
+          "question": "What dataset is used to measure accuracy?",
+          "grade": [
+            0,
+            0,
+            1
+          ],
+          "intervention": false
+        }
+      ]
+    }
+  },
+  "FIT_only": true,
+  "no_CAL_outcomes_read_for_this_check": true
+}

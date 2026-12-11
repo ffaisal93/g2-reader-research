@@ -1,0 +1,16 @@
+{
+  "questions": 134,
+  "public_train_dev_calibration_only": true,
+  "old_check_and_B318_not_generated_or_fitted": true,
+  "one_change": "After J/T, optionally generate one balanced text-only final answer from the actual J/T proposals plus the same raw retrieved chunks. Source-score it with the existing frozen verifier before optionally planning.",
+  "same_source_adapter_ranker_absolute_head_as_B313": true,
+  "no_new_weights": true,
+  "no_teacher_online": true,
+  "generation_cap": 512,
+  "system": "Answer the original question using the retrieved source passages and the two provisional answers. Neither provisional answer has automatic priority. Keep supported information, resolve disagreements against the sources, and cover every requested part. Do not invent a missing fact or an unresolved disputed value. Return only the final answer, without commentary about the candidates.",
+  "predeclared_policy": "Two adequacy thresholds: if current J/T adequacy < tau_f, generate cheap fusion and source-rank observed answers; if selected answer adequacy < tau_r, execute SEARCH/LOCATE/GROUND/SOLVE and source-rank observed answers. Tau_f=0 disables the new option.",
+  "selection": "CAL only: preserve each of the three B313 CAL counts, reach strongest fixed strict correctness and Avg3 (including the new fixed cheap-fusion actor), and generated tokens <= always planning. Then maximize strict, then Avg3, then minimize tokens. No CHECK or B318 choice.",
+  "not_a_new_clean_test": true,
+  "no_full_collection_until_calibration_signal": true,
+  "threshold_grid": "Empirical midpoints between adjacent observed CAL adequacy values, plus0 and1.000001. No one-ULP split points; fixed before inspecting new labels."
+}

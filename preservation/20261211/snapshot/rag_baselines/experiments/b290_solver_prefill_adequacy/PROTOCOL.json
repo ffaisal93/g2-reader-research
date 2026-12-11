@@ -1,0 +1,10 @@
+{
+  "train": 174,
+  "validation": 64,
+  "no_eval_records": true,
+  "same_frozen_solver_prompt": true,
+  "no_future_solver_output_in_features": true,
+  "target": "Observed original joint draft already correct, factual and complete; primary labels only in this initial screen. Source audits required.",
+  "online_hypothesis": "At the first forward of the already-required preserving solver, use its prefill hidden state to decide whether to return the existing draft or continue ordinary solver decoding. No additional critique generation or image encoding. Actual stopping and cost still unverified.",
+  "mechanics": "For8 metadata-selected cases per reader, compare cap1 prefill vector to the first prefill of unchanged512-token generation and assert full answer byte identity against cached reference."
+}

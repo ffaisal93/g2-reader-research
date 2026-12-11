@@ -1,0 +1,23 @@
+{
+  "questions": 128,
+  "official_human_train_only": true,
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "arms": [
+    "visual",
+    "text",
+    "joint"
+  ],
+  "same_base_instruction": true,
+  "cap512": true,
+  "thinking": false,
+  "known_source_chart_no_retrieval": true,
+  "actual_ocr_text_only_no_underlying_csv_or_reference_in_model_inputs": true,
+  "purpose": "Expand actual expert-outcome coverage on real human chart questions. Existing counterfactual scalar contrasts do not by themselves teach which deployed reader fails.",
+  "no_weight_updates_during_rollout": true,
+  "not_an_evaluation_or_quality_win_claim": true,
+  "prior_image_overlap_audit": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b270_human_chart_training/PIXEL_OVERLAP_AUDIT.json"
+}

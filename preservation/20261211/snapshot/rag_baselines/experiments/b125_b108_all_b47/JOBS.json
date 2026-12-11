@@ -1,0 +1,20 @@
+{
+  "generation_array": "5777270",
+  "tasks": 20,
+  "task_mapping": "0-9: Qwen3 B47; 10-19: Qwen3.5 B47",
+  "nodes_per_job": 1,
+  "gpus_per_node": 8,
+  "generation_runtime_minutes": 15,
+  "gpu_servers_per_node": 8,
+  "workers_per_gpu_server": 2,
+  "evaluation_questions_per_family": 2271,
+  "judge_q3_array": "5777336",
+  "judge_q3_tasks": "0-9",
+  "judge_q35_array": "5777353",
+  "judge_q35_tasks": "10-19",
+  "generation_complete": true,
+  "judging_complete": true,
+  "status": "complete",
+  "judge_submission": "Submitted in two waves after generation freed slots; no more than 20 queued/running jobs in total",
+  "priority": "Complete this evaluation before starting other experiments"
+}

@@ -1,0 +1,10 @@
+{
+  "why": "The frozen observed-choice probe improves two readers but does not protect the strongest cheap Qwen3.5 text control. Test a TRAIN-chosen default with empirically protected overrides, instead of assuming joint is always the fallback.",
+  "default": "Higher mean equal-weight strict/factual/complete utility on native TRAIN contexts only.",
+  "threshold": "Nested5outer/3inner connected-source TRAIN CV; override only for positive predicted mean gain. Threshold maximizes training OOF equal-metric utility subject to each empirical metric no worse than cross-fitted default; ties favor fewer deviations. No threshold uses the32 native checks.",
+  "static_specialization": "If no override is supported, compile infinite-threshold policy to default reader alone. This is a static policy for that checkpoint, not hidden adaptive behavior.",
+  "inspiration": "Safe Policy Improvement with Baseline Bootstrapping (arXiv:1712.06924). Its MDP guarantees do not transfer to this empirical QA procedure.",
+  "no_new_model_generation_or_weight_updates": true,
+  "no_new_fresh_test_consumed": true,
+  "not_a_confirmed_win": true
+}

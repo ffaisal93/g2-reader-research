@@ -1,0 +1,19 @@
+{
+  "calibration_timing": "5805721",
+  "scope": "Gemma-only calibration forecast is promising; no new evaluation answers",
+  "submitted_unix": 1793425405.3534484,
+  "missing_only_retry": {
+    "job": "5805791",
+    "missing": [
+      [
+        21,
+        "original_eadfc67596eec014d037eb02"
+      ]
+    ],
+    "earlier_array": "5805721",
+    "one_task_timed_out_after_other_tasks_completed": true,
+    "time_extension_requested_but_denied": true,
+    "prior_completed_records_reused": 23,
+    "submitted_unix": 1793427155.0529053
+  }
+}

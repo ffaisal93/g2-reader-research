@@ -1,0 +1,65 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 23.4375,
+          "factually_correct": 38.28125,
+          "complete": 42.1875
+        },
+        "reference": {
+          "correct": 17.1875,
+          "factually_correct": 28.125,
+          "complete": 38.28125
+        },
+        "selected": {
+          "correct": 17.96875,
+          "factually_correct": 28.125,
+          "complete": 39.84375
+        }
+      },
+      "selected_delta_vs_reference_pp": {
+        "correct": 0.78125,
+        "factually_correct": 0.0,
+        "complete": 1.5625
+      },
+      "selected_delta_vs_joint_pp": {
+        "correct": -5.46875,
+        "factually_correct": -10.15625,
+        "complete": -2.34375
+      }
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 42.96875
+        },
+        "reference": {
+          "correct": 29.6875,
+          "factually_correct": 42.96875,
+          "complete": 45.3125
+        },
+        "selected": {
+          "correct": 29.6875,
+          "factually_correct": 39.0625,
+          "complete": 46.09375
+        }
+      },
+      "selected_delta_vs_reference_pp": {
+        "correct": 0.0,
+        "factually_correct": -3.90625,
+        "complete": 0.78125
+      },
+      "selected_delta_vs_joint_pp": {
+        "correct": 0.0,
+        "factually_correct": -3.90625,
+        "complete": 3.125
+      }
+    }
+  },
+  "calibration_only": true,
+  "confirmation_used": false,
+  "not_a_measured_cost_quality_success_claim": true
+}

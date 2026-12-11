@@ -1,0 +1,32 @@
+{
+  "training_only": true,
+  "not_deployable_ground_truth_oracle": true,
+  "families": {
+    "q3": {
+      "source_strict_gains": 0,
+      "source_strict_harms": 0,
+      "source_factual_gains": 2,
+      "source_factual_harms": 0,
+      "pareto_safe_edits": 2,
+      "pareto_oracle_delta_counts": [
+        0,
+        2,
+        0
+      ],
+      "strict_union_ceiling_percent": 28.125
+    },
+    "q35": {
+      "source_strict_gains": 1,
+      "source_strict_harms": 2,
+      "source_factual_gains": 3,
+      "source_factual_harms": 0,
+      "pareto_safe_edits": 3,
+      "pareto_oracle_delta_counts": [
+        1,
+        3,
+        0
+      ],
+      "strict_union_ceiling_percent": 40.625
+    }
+  }
+}

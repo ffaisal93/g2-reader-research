@@ -1,0 +1,6 @@
+{
+  "job": "5805568",
+  "reason": "Qwen3.5 recurrent cache used in-place state writes incompatible with backpropagation. Verify per-cache functional writes on eight FIT-only dummy gradient cases; inference library and reading weights stay unchanged.",
+  "jobs_before": 4,
+  "submitted_unix": 1793422657.081819
+}

@@ -1,0 +1,18 @@
+{
+  "qwen_checkpoints": 7,
+  "qwen_drvt_over_fusion_pp": [
+    "2.81",
+    "2.81",
+    "5.74",
+    "3.14",
+    "1.17",
+    "1.38",
+    "2.82"
+  ],
+  "qwen_mean_drvt_over_fusion_pp": "2.838571428571428571428571429",
+  "qwen_min_pp": "1.17",
+  "qwen_max_pp": "5.74",
+  "small_model_gain_pp": "6.25",
+  "fine_tuning_mean_gain_vs_q35_pp": "1.76",
+  "fine_tuning_strict_gain_vs_q35_pp": "-0.48"
+}

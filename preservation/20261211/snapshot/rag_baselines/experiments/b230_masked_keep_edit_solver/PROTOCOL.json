@@ -1,0 +1,16 @@
+{
+  "created_unix": 1793494323.1187687,
+  "problem": "B228 Q35 forced EDIT branch returned no answer text in128/128 CAL cases. KEEP-EOS termination loss may dominate revision learning.",
+  "controls": {
+    "masked": "Remove KEEP termination-token loss only; retain .5 decision loss for every record and .5 mean continuation loss for EDIT records.",
+    "normalized": "Same mask plus data-derived N/N_EDIT multiplier for the edit-continuation objective. No handwritten class weights."
+  },
+  "same_training_questions_and_labels": true,
+  "same_seed_and_optimizer": true,
+  "one_epoch_from_public_base_per_control": true,
+  "no_continued_training_from_b228": true,
+  "public_prompt_control_exact_reuse": true,
+  "scope": "Small source-clean FIT512/CAL128 study, not full benchmark",
+  "confirmation_used": false,
+  "online_teacher": false
+}

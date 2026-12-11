@@ -1,0 +1,10 @@
+{
+  "all_candidate_image_overlap": {
+    "fit vs calibration": 61,
+    "fit vs confirmation": 77,
+    "calibration vs confirmation": 43
+  },
+  "confirmation_primary_images_seen_as_development_distractors": 15,
+  "split_claim": "primary source documents/relevant-image hashes are disjoint; retrieval distractor images can overlap",
+  "strict_transfer_test": "natural_transfer excludes all five candidate images against all prior supplied images"
+}

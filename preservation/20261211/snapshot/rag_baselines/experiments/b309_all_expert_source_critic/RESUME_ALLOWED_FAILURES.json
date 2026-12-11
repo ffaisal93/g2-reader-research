@@ -1,0 +1,9 @@
+{
+  "allowed_task_ids": [
+    "5816201_0"
+  ],
+  "reason": "Training saved valid step30 checkpoint and exited normally at deadline. Scheduler continuation submission rejected comma-separated partition string; wrapper only failure. Resume same optimizer/RNG/state, no training reset.",
+  "checkpoint_sha256": "b86efd829c99b4644165f109ecb65301fb8cfb6a35e9e0e1f9e242c266ce642f",
+  "error_log_sha256": "5bb69b4c1120ba5fef1f98a853ac939b2151cc8036bc7a43fe490b10ba88d765",
+  "optimizer_and_rng_present": true
+}

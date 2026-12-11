@@ -1,0 +1,9 @@
+{
+  "change": "Only source-label coverage: recover151 formerly invalid, semantically consistent source negatives with exact sentence citations. Keep81 disagreements/unknown cases unresolved. Same234 questions, frozen representations, C=1 and six-source-readout calibration alternatives.",
+  "no_student_qa_or_backbone_update": true,
+  "no_new_questions": true,
+  "no_held_source_label_fitting": true,
+  "source_label_view": "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b300_extractable_source_labels/merged_source",
+  "source_merge_audit_sha256": "5834420880f3fc75e0a2634c04e2771f60b15170293c862fda30c7aa180a0a80",
+  "manual_source_checks": "One mathematical negative verified, one false positive withheld by the universal agreement gate; selected audits are not label-error prevalence."
+}

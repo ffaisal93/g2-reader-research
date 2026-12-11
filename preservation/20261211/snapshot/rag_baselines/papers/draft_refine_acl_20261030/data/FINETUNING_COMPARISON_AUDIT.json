@@ -1,0 +1,38 @@
+{
+  "pipeline_avg3": {
+    "q3": {
+      "base_base": 55.51152209012183,
+      "base_trained": 51.900777924555996,
+      "b47_base": 54.83634228680464,
+      "b47_trained": 52.076911786290914
+    },
+    "q35": {
+      "base_base": 61.4120064582416,
+      "base_trained": 53.530016145603994,
+      "b47_base": 60.19374724790841,
+      "b47_trained": 55.79040070453545
+    }
+  },
+  "training": {
+    "stages": 3,
+    "records_per_stage": 1000,
+    "epochs_per_stage": 1,
+    "method": "LoRA supervised fine-tuning",
+    "final_stage": "500 answer + 500 answer_crop_replace examples"
+  },
+  "protocol_notes": [
+    "Historical direct comparisons are matched within their own protocol.",
+    "Historical component experiment fixes preserving prompt, 192-token cap and no text retrieval.",
+    "Current joint and DR-VT scores are contextual references, not matched fine-tuned versions.",
+    "Older tuned Qwen3-VL exceeds untuned Qwen3.5 only in the historical matched direct-answer comparison."
+  ],
+  "sources_sha256": {
+    "experiments/b121_b116_component_matrix/RESULTS.json": "703e11bb1fe4393150689acd69ab0aa45ef454859d7d94e13307df60a1be6d55",
+    "experiments/b121_b116_component_matrix/MANIFEST.json": "0544b8d6a30d05482dd260806c46721ef83d8d183d17959150abf8f74417f157",
+    "training_packets/qwen35_b40_b47_optimized_20261022/DEPLOYMENT.json": "4a37934051358db4ee1b86e53784f62ecb4fd83d1639c52107e7d3a79c7b84b1",
+    "training_packets/qwen35_b40_b47_optimized_20261022/CURRENT_FULL_EVAL_TABLE.md": "c692fa5ea14ca42ebd18dae04f4dec6dcd17b70dc0dd13f8f9a563ce01727c48",
+    "training_packets/qwen35_b40_b47_replication_20261022/provenance/original_run_b39.sh": "07dc4970192cf2745c1eea123e73e4aa08addeaccb6329d760b0ab37e35ce7ce",
+    "training_packets/qwen35_b40_b47_replication_20261022/provenance/original_run_b40_v2.sh": "909b56e325593b7ebe00b45a5b97d79423ccccbd331426074b23bb3b8242d408",
+    "training_packets/qwen35_b40_b47_replication_20261022/provenance/original_run_b47_v2.sh": "344f60ecac89c28e1a6c08a7350762076957fa951e4084b171522f17f289ade0"
+  }
+}

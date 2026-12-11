@@ -1,0 +1,69 @@
+{
+  "families": {
+    "q3": {
+      "percent": {
+        "joint": {
+          "correct": 28.125,
+          "factually_correct": 37.5,
+          "complete": 56.25
+        },
+        "focused": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        },
+        "identity": {
+          "correct": 31.25,
+          "factually_correct": 40.625,
+          "complete": 62.5
+        }
+      },
+      "delta_vs_joint_counts": [
+        1,
+        1,
+        2
+      ],
+      "delta_vs_focused_counts": [
+        0,
+        0,
+        0
+      ],
+      "same_ground_solver_inputs": 32,
+      "passes_point_floor": true
+    },
+    "q35": {
+      "percent": {
+        "joint": {
+          "correct": 37.5,
+          "factually_correct": 40.625,
+          "complete": 65.625
+        },
+        "focused": {
+          "correct": 40.625,
+          "factually_correct": 56.25,
+          "complete": 62.5
+        },
+        "identity": {
+          "correct": 40.625,
+          "factually_correct": 53.125,
+          "complete": 65.625
+        }
+      },
+      "delta_vs_joint_counts": [
+        1,
+        4,
+        0
+      ],
+      "delta_vs_focused_counts": [
+        0,
+        -1,
+        1
+      ],
+      "same_ground_solver_inputs": 19,
+      "passes_point_floor": false
+    }
+  },
+  "training_only": true,
+  "confirmation_used": false,
+  "actual_parallel_pipeline_cost_not_measured": true
+}

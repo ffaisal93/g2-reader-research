@@ -1,0 +1,8 @@
+{
+  "created_unix": 1793497804.4807184,
+  "calibration_grounding": "Use the profiles frozen in B243: fixed all-five grounding for Qwen3; direct LOCATE(question) for Qwen3.5. Cache identity is resolved from B209/B223 with exact G input reuse only.",
+  "training_grounding": "Existing FIT B217 generated grounding, with same five raw policy chunks added to solver input.",
+  "fresh_B243_quality_not_read": true,
+  "public_and_trained_solver_get_identical_observations": true,
+  "extra_text_reader_calls": 0
+}

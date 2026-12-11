@@ -1,0 +1,30 @@
+{
+  "families": {
+    "q3": {
+      "natural_source_valid_fit": 88,
+      "intervention_and_matched_control_fit": 39,
+      "calibration": 128,
+      "calibration_paired_source_labels": 98,
+      "targets": {
+        "A": 102,
+        "B": 25
+      }
+    },
+    "q35": {
+      "natural_source_valid_fit": 89,
+      "intervention_and_matched_control_fit": 12,
+      "calibration": 128,
+      "calibration_paired_source_labels": 98,
+      "targets": {
+        "A": 94,
+        "B": 7
+      }
+    }
+  },
+  "teacher_labels_not_human_gold": true,
+  "calibration_weights_never_updated": true,
+  "no_benchmark_records_used": true,
+  "matched_controls_share_question_and_sources": true,
+  "unknown_source_FIT_pairs_excluded_not_labeled_false": true,
+  "reference_only_eval_protocol_unchanged": true
+}

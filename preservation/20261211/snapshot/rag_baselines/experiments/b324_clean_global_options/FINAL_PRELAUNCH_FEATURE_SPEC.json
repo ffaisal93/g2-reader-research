@@ -1,0 +1,22 @@
+{
+  "unix": 1793573123.561658,
+  "before_new_student_generation_or_target_labels": true,
+  "source_projection": 16,
+  "observed_quality_probabilities": 3,
+  "observed_ranking": 1,
+  "incumbent_route": 3,
+  "expanded_flag": 1,
+  "joint_text_quality": 6,
+  "observed_answer_lengths": 3,
+  "observed_agreement": 4,
+  "source_metadata_statistics": 4,
+  "total_features": 41,
+  "output_signed_gains": 12,
+  "trainable_coefficients_with_bias": 504,
+  "old_postfit_sha256": "3498b27d5041dd08efdb1ce09cef83071ab725b98c031e97e1c998e6edf25c6d",
+  "new_postfit_sha256": "72f6cf7aff0d35a68534d3fd79272a9e0e2cb06d83ede0fc819e2aec4f1e0e86",
+  "validation_all368_metadata_rows": true,
+  "version_identity_check_passed": true,
+  "design_frozen_until_actual_development_outcomes": true,
+  "no_online_model_calls_added": true
+}

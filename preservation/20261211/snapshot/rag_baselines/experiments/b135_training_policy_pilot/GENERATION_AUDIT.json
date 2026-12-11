@@ -1,0 +1,92 @@
+{
+  "q3": {
+    "records_per_policy": 128,
+    "empty": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "finish_length": {
+      "preserve": 1,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "changed_answers_vs_preserve": {
+      "preserve": 0,
+      "evidence_first": 83,
+      "conservative": 69
+    }
+  },
+  "q35": {
+    "records_per_policy": 128,
+    "empty": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "finish_length": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "changed_answers_vs_preserve": {
+      "preserve": 0,
+      "evidence_first": 94,
+      "conservative": 94
+    }
+  },
+  "gemma3_4b": {
+    "records_per_policy": 128,
+    "empty": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "finish_length": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "changed_answers_vs_preserve": {
+      "preserve": 0,
+      "evidence_first": 55,
+      "conservative": 42
+    }
+  },
+  "gemma4_e4b": {
+    "records_per_policy": 128,
+    "empty": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "finish_length": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "changed_answers_vs_preserve": {
+      "preserve": 0,
+      "evidence_first": 72,
+      "conservative": 50
+    }
+  },
+  "smolvlm2_22b": {
+    "records_per_policy": 128,
+    "empty": {
+      "preserve": 0,
+      "evidence_first": 0,
+      "conservative": 0
+    },
+    "finish_length": {
+      "preserve": 2,
+      "evidence_first": 2,
+      "conservative": 3
+    },
+    "changed_answers_vs_preserve": {
+      "preserve": 0,
+      "evidence_first": 46,
+      "conservative": 48
+    }
+  }
+}

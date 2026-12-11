@@ -1,0 +1,13 @@
+{
+  "unix": 1793525101.5080984,
+  "cases": 64,
+  "all_existing_qa_caps_unchanged": true,
+  "same_protocol_as_gemma_except": "Both reference and adaptive use B250 one-token graph replay. Adapted multi-token verification takes the ordinary forward. No execution-speed claim against an unoptimized Qwen baseline.",
+  "mandatory": "Every root/planning raw output byte, critic probability and frozen selected answer must reproduce old controls. A graph/adapter interaction failure invalidates the run rather than being ignored.",
+  "code_sha256": {
+    "systems/b293_late_source_comparison/serve.py": "4bcdc0cbff552d8d4d3a56f1d7321c8090f71cc12864b1e5bdc9bd240960d70e",
+    "systems/b292_trained_source_critic/core.py": "7637d4c4b87011e21cbea05089dac061acd667ef8f68172d527290bfaed58624",
+    "systems/b249_component_graph_decode/graphs.py": "5203563b8c8c8dc97a860d4370a18a09d2dc0780dd9f684a86fc73ce01a54259",
+    "experiments/b293_late_source_comparison/frozen/q3.json": "884a4dce19ae5be7b6aa868c0495c90af8563ec2d5bd36de4a4a24c73f04bda0"
+  }
+}

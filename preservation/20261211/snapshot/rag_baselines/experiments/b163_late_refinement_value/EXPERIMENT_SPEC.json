@@ -1,0 +1,12 @@
+{
+  "hypothesis": "After available branches finish, use cheap agreement/coverage features to decide whether final rewriting helps.",
+  "same_native_fit_question_pool": 512,
+  "calibration_questions": 128,
+  "extra_reader_or_teacher_generations": 0,
+  "new_training_labels": false,
+  "online_neural_forwards": 0,
+  "features": "Question, draft, two prior evidence branches, token/number overlap and existing metadata; excludes final answer, grade and gold document ID.",
+  "objective": "Same binary continuation-improves-any-metric target; FIT-only grouped CV; zero observed relative harm threshold on development cases not exited by the fixed early metadata gate.",
+  "fresh_confirmation_used": false,
+  "success_demonstrated": false
+}

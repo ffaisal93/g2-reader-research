@@ -1,0 +1,30 @@
+{
+  "questions": 32,
+  "source": "Same fixed FIT-only panel as B160/B162/B167.",
+  "models": [
+    "q3",
+    "q35",
+    "gemma4_e4b"
+  ],
+  "factorial_arms": [
+    "global_boundary",
+    "aligned_boundary",
+    "global_direct",
+    "aligned_direct"
+  ],
+  "caps": 512,
+  "image_generation_calls": 0,
+  "alignment": "Top-five BM25 chunks restricted to document IDs of the already retrieved visual pages; never the target document ID.",
+  "teacher": "Same anonymous primary prompt and exact UID grade reuse; offline only.",
+  "FIT_full512_coverage_diagnostic": {
+    "global_target_document_present": 290,
+    "visual_aligned_target_document_present": 458,
+    "n": 512,
+    "gold_target_used_only_for_this_training_diagnostic_not_routing": true
+  },
+  "stage_costs_only": true,
+  "fresh_confirmation_used": false,
+  "no_head_or_full_pipeline_promotion_without_pilot_review": true,
+  "success_demonstrated": false,
+  "max_total_jobs": 20
+}

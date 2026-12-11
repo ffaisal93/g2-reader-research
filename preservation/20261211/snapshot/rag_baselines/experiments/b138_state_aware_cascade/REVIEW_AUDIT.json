@@ -1,0 +1,51 @@
+{
+  "prior_findings_reviewed": [
+    "B108/B116 bridge: text can overwrite correct entity, requested category or chart/table binding; preservation can also protect a wrong explanation",
+    "B89/B98/B100: source coverage and synthetic-vs-natural distribution matter; model families need outcomes from their own frozen model",
+    "B137: early router beating a weaker fallback is insufficient; external embeddings and question-only taxonomy were unreliable",
+    "B136: text-only can be strong for some backbones; do not assume universal visual priority",
+    "Known reader truncation and method-labelled judge inconsistency require implementation controls"
+  ],
+  "corrected_before_controller_freezing": {
+    "blind_grading": "One anonymous score per exact question/answer pair across every family and route; original route-labelled grades retained",
+    "source_alias_grouping": "Three relevant-image overlaps between fitting and calibration removed by grouping document IDs plus shared relevant-image hashes; all pairwise split overlaps now zero",
+    "fallback_bank": [
+      "B116 visual-only preserving",
+      "B116 visual+text preserving",
+      "B108-style visual-priority",
+      "VisDoM fusion"
+    ],
+    "same_algorithm_all_families": "Fallback and controller are selected from training-source outcomes, not benchmark outcomes or a manually chosen family priority",
+    "cost": "Measure feature/controller overhead, distinguish actual sequential timing from estimated parallel critical path; standard VisDoM has three calls and two dependency rounds"
+  },
+  "remaining_checks_before_broad_success_claim": [
+    "Fresh96 held-out source quality and paired measured inference cost; source-group uncertainty intervals",
+    "Natural-question transfer, not only synthetic balanced questions; never tune using those confirmation outcomes",
+    "A budget-matched direct512 control before claiming compute-optimality beyond existing fixed pipelines",
+    "Manual blinded inspection of repaired and harmed cases; one reference-conditioned teacher cannot certify source faithfulness",
+    "Serving-runtime port and actual parallel/batched latency; HF sequential timings are not vLLM production latency"
+  ],
+  "offline_ingestion": "Visual+text corpus always available to this controller; OCR/index setup is offline, not free inference or eliminated cost",
+  "no_27B_inference": true,
+  "training_outcome_metric": "Strict-correctness gain, no invented reward weights; calibration constrains strict and three-metric mean",
+  "budgets": {
+    "draft": 256,
+    "search": 160,
+    "locate": 192,
+    "visual_ground": 320,
+    "text_ground": 512,
+    "proposed_solver": 512,
+    "legacy_visdom_fusion": 1000
+  },
+  "evaluation_training_separation": "B99 train1500 and eval1500 have zero exact-question, document-ID and relevant-image-hash overlap; no evaluation outcomes are controller inputs",
+  "controller_candidates_before_confirmation": {
+    "linear": "uncertainty only, uncertainty+retrieval, PCA16 state+uncertainty+retrieval, or full L2 state probe; alpha10/100/1000",
+    "nonlinear": "128 trees, depth4, minimum leaf8, first38 numeric uncertainty/context features",
+    "selection": "13 candidates by source-group cross-validated MSE on fitting rows; shared nine-value calibration margin; no confirmation results used"
+  },
+  "teacher_serving_optimization": {
+    "future_jobs_only": "same27B bf16 TP8, max_num_seqs32 instead of8; 48client workers instead of24; prompts, maxoutput128,temperature0 unchanged",
+    "reason": "Use the node GPUs more effectively; current servers remain unchanged. All identical candidates still reuse one grade."
+  },
+  "predeclared_replay_control": "Truncation-only gate: return nonempty uncapped direct draft; otherwise same train-selected full fallback. No tuning. Compare with learned gate; label call counts as replay, not measured heuristic latency."
+}

@@ -1,0 +1,247 @@
+{
+  "models": {
+    "q3": {
+      "n": 2271,
+      "empty": 117,
+      "format_failures": 117,
+      "mean_calls": 7.765301629238221,
+      "mean_generated_tokens": 3685.071774548657,
+      "mean_retrievals": 4.232496697490093,
+      "mean_dag_plans": 2.3025099075297226,
+      "stages": {
+        "DAG": {
+          "calls": 5288,
+          "length": 59,
+          "tokens": 1787892,
+          "truncated_text": 0,
+          "image_calls": 4527,
+          "percent_length": 1.115733736762481,
+          "mean_tokens": 338.1036308623298
+        },
+        "Reasoner2048": {
+          "calls": 9490,
+          "length": 2106,
+          "tokens": 6433346,
+          "truncated_text": 0,
+          "image_calls": 8286,
+          "percent_length": 22.19178082191781,
+          "mean_tokens": 677.9079030558482
+        },
+        "Checker216": {
+          "calls": 2857,
+          "length": 37,
+          "tokens": 147560,
+          "truncated_text": 0,
+          "image_calls": 2392,
+          "percent_length": 1.2950647532376618,
+          "mean_tokens": 51.648582429121454
+        }
+      },
+      "final_round_counts": {
+        "1": 1737,
+        "2": 159,
+        "3": 253,
+        "fallback_no_final_file": 5
+      },
+      "datasets": {
+        "scigraphqa": {
+          "n": 407,
+          "avg3": 20.31122031122031,
+          "strict": 12.776412776412776
+        },
+        "spiqa": {
+          "n": 586,
+          "avg3": 38.05460750853242,
+          "strict": 30.887372013651877
+        },
+        "paper_tab": {
+          "n": 377,
+          "avg3": 27.939876215738284,
+          "strict": 20.424403183023873
+        },
+        "slidevqa": {
+          "n": 551,
+          "avg3": 39.44343617664852,
+          "strict": 31.03448275862069
+        },
+        "feta_tab": {
+          "n": 350,
+          "avg3": 40.57142857142857,
+          "strict": 31.714285714285715
+        }
+      },
+      "final_answer_diagnostics": {
+        "thought_in_saved_answer": 610,
+        "initial_no_images": 347,
+        "final_calls": 2154,
+        "final_length": 609,
+        "final_cap_percent": 28.27298050139276,
+        "thought_in_saved_answer_percent": 26.860413914575076,
+        "avg3_excluding_empty": 35.762921696069334
+      }
+    },
+    "q35": {
+      "n": 2271,
+      "empty": 1,
+      "format_failures": 1,
+      "mean_calls": 13.087626596213122,
+      "mean_generated_tokens": 10972.016732716866,
+      "mean_retrievals": 8.098634962571554,
+      "mean_dag_plans": 2.8014090708938792,
+      "stages": {
+        "DAG": {
+          "calls": 6389,
+          "length": 27,
+          "tokens": 2256570,
+          "truncated_text": 0,
+          "image_calls": 5943,
+          "percent_length": 0.4226013460635467,
+          "mean_tokens": 353.1961183283769
+        },
+        "Reasoner2048": {
+          "calls": 18390,
+          "length": 6719,
+          "tokens": 22016974,
+          "truncated_text": 0,
+          "image_calls": 17230,
+          "percent_length": 36.53616095704187,
+          "mean_tokens": 1197.2253398586188
+        },
+        "Checker216": {
+          "calls": 4943,
+          "length": 1786,
+          "tokens": 643906,
+          "truncated_text": 0,
+          "image_calls": 4567,
+          "percent_length": 36.131903702205136,
+          "mean_tokens": 130.26623507991098
+        }
+      },
+      "final_round_counts": {
+        "2": 285,
+        "3": 1193,
+        "1": 791,
+        "fallback_no_final_file": 1
+      },
+      "datasets": {
+        "paper_tab": {
+          "n": 377,
+          "avg3": 18.83289124668435,
+          "strict": 11.405835543766578
+        },
+        "spiqa": {
+          "n": 586,
+          "avg3": 27.986348122866893,
+          "strict": 20.648464163822524
+        },
+        "slidevqa": {
+          "n": 551,
+          "avg3": 36.29764065335753,
+          "strict": 28.67513611615245
+        },
+        "scigraphqa": {
+          "n": 407,
+          "avg3": 20.31122031122031,
+          "strict": 13.75921375921376
+        },
+        "feta_tab": {
+          "n": 350,
+          "avg3": 32.285714285714285,
+          "strict": 24.857142857142858
+        }
+      },
+      "final_answer_diagnostics": {
+        "thought_in_saved_answer": 667,
+        "initial_no_images": 201,
+        "final_calls": 2270,
+        "final_length": 623,
+        "final_cap_percent": 27.444933920704845,
+        "thought_in_saved_answer_percent": 29.370321444297666,
+        "avg3_excluding_empty": 27.78267254038179
+      }
+    },
+    "gemma4_e4b": {
+      "n": 2271,
+      "empty": 0,
+      "format_failures": 0,
+      "mean_calls": 7.093350946719506,
+      "mean_generated_tokens": 4094.656538969617,
+      "mean_retrievals": 4.152355790400705,
+      "mean_dag_plans": 1.4808454425363275,
+      "stages": {
+        "DAG": {
+          "calls": 3364,
+          "length": 1,
+          "tokens": 917591,
+          "truncated_text": 0,
+          "image_calls": 2796,
+          "percent_length": 0.029726516052318668,
+          "mean_tokens": 272.7678359096314
+        },
+        "Reasoner2048": {
+          "calls": 9430,
+          "length": 371,
+          "tokens": 8200130,
+          "truncated_text": 0,
+          "image_calls": 8535,
+          "percent_length": 3.934252386002121,
+          "mean_tokens": 869.5790031813361
+        },
+        "Checker216": {
+          "calls": 3315,
+          "length": 18,
+          "tokens": 181244,
+          "truncated_text": 0,
+          "image_calls": 2749,
+          "percent_length": 0.5429864253393665,
+          "mean_tokens": 54.67390648567119
+        }
+      },
+      "final_round_counts": {
+        "2": 248,
+        "3": 398,
+        "1": 1625
+      },
+      "datasets": {
+        "scigraphqa": {
+          "n": 407,
+          "avg3": 41.03194103194103,
+          "strict": 31.695331695331696
+        },
+        "paper_tab": {
+          "n": 377,
+          "avg3": 50.83996463306808,
+          "strict": 38.9920424403183
+        },
+        "spiqa": {
+          "n": 586,
+          "avg3": 69.05574516496019,
+          "strict": 59.89761092150171
+        },
+        "slidevqa": {
+          "n": 551,
+          "avg3": 65.03327283726557,
+          "strict": 56.62431941923775
+        },
+        "feta_tab": {
+          "n": 350,
+          "avg3": 62.666666666666664,
+          "strict": 54.285714285714285
+        }
+      },
+      "final_answer_diagnostics": {
+        "thought_in_saved_answer": 195,
+        "initial_no_images": 328,
+        "final_calls": 2271,
+        "final_length": 7,
+        "final_cap_percent": 0.30823425803610743,
+        "thought_in_saved_answer_percent": 8.58652575957728,
+        "avg3_excluding_empty": 59.04887714663144
+      }
+    }
+  },
+  "offline_only": true,
+  "official_results_unchanged": true,
+  "round_file_counts_are_trace_diagnostics_not_causal_ablation": true,
+  "unix": 1793810880.4461718
+}

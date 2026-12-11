@@ -1,0 +1,7 @@
+{
+  "unix": 1793571891.7023268,
+  "old_sha256": "e7aefd142dea1700da5882809036bf58a9b9a87ef0805956446f642a5bba4ae1",
+  "new_sha256": "aa87f8229d797cee4014307499f48f1f5fc686b498e610e62ecc9229cff384a4",
+  "no_training_or_calibration_outcomes_inspected": true,
+  "reason": "Reject a trivial always-fallback imitation of the fixed best route; require strict Avg3 gain and a cost screen, then independent timing. Proxy omits verification and cannot establish measured savings."
+}

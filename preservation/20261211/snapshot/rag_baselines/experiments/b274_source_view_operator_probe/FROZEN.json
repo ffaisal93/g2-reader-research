@@ -1,0 +1,9 @@
+{
+  "files": {
+    "systems/b274_source_view_operator_probe/run.py": "54d1be6e34445507a9b4875c8aac7a61e8fb2b12853bb1db6b8cf0c6608c638b",
+    "systems/b274_source_view_operator_probe/grade.py": "63e50aee8ce9d4d06a2d435086f7131b4399d6dd372e5c75aad87f794bb384dc",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b274_source_view_operator_probe/INPUTS.jsonl": "23f75e7495ef87fdac68a52eb984bbcb1ffe4a5c05aef9ce7772e966e20d62e4",
+    "/lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b274_source_view_operator_probe/PROTOCOL.json": "201ac2b629196ed78a453939f69fbcecb42ca4e2cd7e72d4819b8533aa598c22"
+  },
+  "before_any_new_reader_outputs": true
+}

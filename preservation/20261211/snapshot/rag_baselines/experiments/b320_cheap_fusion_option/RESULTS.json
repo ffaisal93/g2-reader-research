@@ -1,0 +1,164 @@
+{
+  "models": {
+    "q3": {
+      "chosen": {
+        "tau_f": 0.0,
+        "tau_r": 0.2376000142761464,
+        "counts": [
+          55,
+          72,
+          94
+        ],
+        "qualifies": true,
+        "generated_tokens": 57661,
+        "fusion_expansions": 0,
+        "planning_expansions": 45
+      },
+      "baseline_B313_counts": [
+        55,
+        72,
+        94
+      ],
+      "fixed_counts": {
+        "joint": [
+          45,
+          62,
+          82
+        ],
+        "text": [
+          32,
+          43,
+          82
+        ],
+        "refined": [
+          47,
+          60,
+          80
+        ],
+        "fusion": [
+          50,
+          63,
+          76
+        ],
+        "cheap_fusion": [
+          34,
+          44,
+          84
+        ]
+      },
+      "strict_target": 50,
+      "best_fixed_avg3_sum": 189,
+      "reference_generated_tokens": 64595,
+      "qualified_profiles": 59,
+      "calibration_only": true
+    },
+    "q35": {
+      "chosen": {
+        "tau_f": 0.28610374034241415,
+        "tau_r": 0.0046773743226133,
+        "counts": [
+          58,
+          72,
+          87
+        ],
+        "qualifies": true,
+        "generated_tokens": 61145,
+        "fusion_expansions": 48,
+        "planning_expansions": 20
+      },
+      "baseline_B313_counts": [
+        58,
+        72,
+        86
+      ],
+      "fixed_counts": {
+        "joint": [
+          57,
+          64,
+          88
+        ],
+        "text": [
+          33,
+          44,
+          71
+        ],
+        "refined": [
+          54,
+          63,
+          90
+        ],
+        "fusion": [
+          36,
+          51,
+          51
+        ],
+        "cheap_fusion": [
+          53,
+          59,
+          85
+        ]
+      },
+      "strict_target": 57,
+      "best_fixed_avg3_sum": 209,
+      "reference_generated_tokens": 77394,
+      "qualified_profiles": 105,
+      "calibration_only": true
+    },
+    "gemma4_e4b": {
+      "chosen": {
+        "tau_f": 0.9966848524343999,
+        "tau_r": 0.0014491098571942401,
+        "counts": [
+          47,
+          75,
+          73
+        ],
+        "qualifies": true,
+        "generated_tokens": 32004,
+        "fusion_expansions": 79,
+        "planning_expansions": 6
+      },
+      "baseline_B313_counts": [
+        46,
+        75,
+        71
+      ],
+      "fixed_counts": {
+        "joint": [
+          41,
+          74,
+          66
+        ],
+        "text": [
+          32,
+          65,
+          54
+        ],
+        "refined": [
+          45,
+          73,
+          65
+        ],
+        "fusion": [
+          41,
+          53,
+          53
+        ],
+        "cheap_fusion": [
+          38,
+          69,
+          68
+        ]
+      },
+      "strict_target": 45,
+      "best_fixed_avg3_sum": 183,
+      "reference_generated_tokens": 32563,
+      "qualified_profiles": 156,
+      "calibration_only": true
+    }
+  },
+  "common_CAL_signal": true,
+  "no_test_or_B318_outcomes_used_for_selection": true,
+  "three_existing_metrics_preserved_on_CAL": true,
+  "not_actual_cost_or_success_evidence": true
+}
