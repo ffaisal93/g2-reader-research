@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Direct visual reader & Strict & Factual & Complete & Avg3\\
+\midrule
+Qwen3-VL-2B base & 36.50 & 47.51 & 59.05 & 47.69\\
+Qwen3-VL-2B tuned & 40.60 & 55.66 & 62.57 & 52.94\\
+Qwen3.5-2B base & 41.08 & 52.18 & 60.28 & 51.18\\
+Qwen3.5-2B tuned & 44.65 & 54.12 & 69.18 & 55.98\\
+\bottomrule\end{tabular}
+\caption{Historical matched one-call visual comparisons on 2,271 questions. Tuned denotes the recorded B47 reader of that family. These direct-answer results are separate from the role-composition matrix and current BGE@7 comparison.}
+\label{tab:training}
+\end{table*}

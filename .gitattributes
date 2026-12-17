@@ -2,3 +2,5 @@
 preservation/20261211/artifacts/** filter=lfs diff=lfs merge=lfs -text
 preservation/20261211/manifests/inventory.json filter=lfs diff=lfs merge=lfs -text
 preservation/20261211/manifests/selected-experiments.json filter=lfs diff=lfs merge=lfs -text
+
+preservation/20261217_matched_timing/artifacts/** filter=lfs diff=lfs merge=lfs -text

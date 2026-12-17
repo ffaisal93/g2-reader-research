@@ -1,0 +1,26 @@
+\begin{table*}[p]
+\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Stage & Generator & Initial correct & Wrong$\to$correct & Correct$\to$wrong & Correct$\to$correct & Wrong$\to$wrong & Repair / harm (\%)\\
+\midrule
+DR-V & Qwen3-VL-2B & 848 & 270 & 123 & 725 & 1153 & 18.97 / 14.50\\
+DR-V & Qwen3.5-2B & 1080 & 187 & 137 & 943 & 1004 & 15.70 / 12.69\\
+DR-V & Qwen3.5-4B & 1195 & 277 & 146 & 1049 & 799 & 25.74 / 12.22\\
+DR-V & Gemma-4-E4B & 663 & 110 & 82 & 581 & 1498 & 6.84 / 12.37\\
+DR-V & Qwen3-VL-32B & 1276 & 316 & 71 & 1205 & 679 & 31.76 / 5.56\\
+Check-and-Refine & Qwen3-VL-2B & 1037 & 71 & 24 & 1013 & 1163 & 5.75 / 2.31\\
+Check-and-Refine & Qwen3.5-2B & 1123 & 60 & 10 & 1113 & 1088 & 5.23 / 0.89\\
+Check-and-Refine & Qwen3.5-4B & 1440 & 0 & 0 & 1440 & 831 & 0.00 / 0.00\\
+Check-and-Refine & Gemma-4-E4B & 1130 & 15 & 5 & 1125 & 1126 & 1.31 / 0.44\\
+Check-and-Refine & Qwen3-VL-32B & 1569 & 0 & 0 & 1569 & 702 & 0.00 / 0.00\\
+Adaptive-Refine & Qwen3-VL-2B & 1087 & 0 & 0 & 1087 & 1184 & 0.00 / 0.00\\
+Adaptive-Refine & Qwen3.5-2B & 1180 & 4 & 3 & 1177 & 1087 & 0.37 / 0.25\\
+Adaptive-Refine & Qwen3.5-4B & 1440 & 0 & 0 & 1440 & 831 & 0.00 / 0.00\\
+Adaptive-Refine & Gemma-4-E4B & 1141 & 245 & 146 & 995 & 885 & 21.68 / 12.80\\
+Adaptive-Refine & Qwen3-VL-32B & 1567 & 0 & 0 & 1567 & 704 & 0.00 / 0.00\\
+\bottomrule\end{tabular}
+\caption{Full strict-correctness transition counts for Table~\ref{tab:answer-transitions}. Repair rate divides wrong-to-correct transitions by initially wrong answers; harm rate divides correct-to-wrong transitions by initially correct answers. These rates describe delivered answers, not checker classification accuracy or evidence-selection precision.}
+\label{tab:transition-details}
+\end{table*}

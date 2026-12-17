@@ -35,9 +35,23 @@ def main():
                 print('Transferred pending timing shard '+str(task_id)+' to '+os.environ['SLURM_JOB_ID'],flush=True)
                 return task_id
         return None
+    def boost_pending():
+        array=os.environ.get('TIMING_BACKLOG_ARRAY')
+        if not array:return
+        queued=subprocess.check_output(['squeue','-h','-r','-u','faisalf','-o','%i|%T|%q'],text=True).splitlines()
+        rows=[r.split('|') for r in queued]
+        if any(r[2]=='debug' for r in rows):return
+        pending=[r[0] for r in rows if r[0].startswith(array+'_') and r[1]=='PENDING']
+        if pending:
+            job=min(pending,key=lambda j:int(j.rsplit('_',1)[1]))
+            result=subprocess.run(['scontrol','update','JobId='+job,'QOS=debug'],capture_output=True,text=True)
+            print('Timing batch priority request '+job+': '+str(result.returncode),flush=True)
     for task_id,node in zip(ids,nodes):start(task_id,node)
     path=HERE/('ALLOCATION_'+os.environ['SLURM_JOB_ID']+'.json')
+    next_boost=0
     while processes:
+        if time.time()>=next_boost:
+            boost_pending();next_boost=time.time()+60
         for task_id,process in list(processes.items()):
             rc=process.poll()
             if rc is not None:

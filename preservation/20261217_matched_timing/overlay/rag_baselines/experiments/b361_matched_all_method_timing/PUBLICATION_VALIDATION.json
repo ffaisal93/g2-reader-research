@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "model_method_cells": 45,
+  "questions_per_model": 64,
+  "question_records": 320,
+  "method_measurements": 2880,
+  "all_original_quality_fields_unchanged": true,
+  "publication_hashes_match": true,
+  "time_cells_in_main_table": 45,
+  "table_pdf_visually_checked": true,
+  "standalone_previews_compiled": [
+    "compact_comparison_preview",
+    "results_review",
+    "results_and_ablations_review"
+  ]
+}

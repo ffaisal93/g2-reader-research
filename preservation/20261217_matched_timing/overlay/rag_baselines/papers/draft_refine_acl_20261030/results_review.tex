@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times,latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype,inconsolata}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\method}{\textsc{Draft-Refine}}
+\newcommand{\drv}{\textsc{DR-V}}
+\newcommand{\drvt}{\textsc{DR-VT}}
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+\usepackage{xcolor}
+\newcommand{\zffcomment}[1]{{\color{red}\bfseries[Comment: #1]}}
+% \title{A Study on Better Utilization of Small-Model Strengths for Document Question Answering...a }
+\title{Towards a methodology on overcoming the weakness of small multimodal models in Document Question Answering}
+\author{Anonymous ACL submission}
+\begin{document}
+\section{Results and Findings}
+\label{sec:results}
+Table~\ref{tab:current} compares nine answering procedures across five generators on all 2,271 questions. Each cell reports overall Avg3 and mean answering-stage seconds on the matched 64-question panel. Dataset-level scores appear in Appendix~\ref{app:dataset-breakdown}, and the three individual quality scores appear in the supplementary rubric table.
+
+\input{tables/current_comparison}
+\input{tables/learned_routes}
+
+\paragraph{Baseline comparison: additional planning does not consistently improve answering.}
+G$^2$-Reader is our elaborate graph-guided planning baseline. Its released evaluation code builds and caches a Content Graph for each question's document pool. To remove this question dependence, each generator instead builds one reusable graph over all 1,277 documents, before receiving evaluation questions. During answering, similarity retrieval and graph-neighbor expansion are restricted to the question's allowed documents. This matches the permitted raw sources, although corpus-wide graph descriptions can incorporate context from other documents. The construction and execution settings are reported in the implementation details; this comparison does not isolate graph organization or model size alone.
+
+Modality fusion exceeds G$^2$-Reader's overall Avg3 for all five models, by 3.70--29.85 points. Joint RAG also exceeds it for four models; Gemma's graph result is only 0.10 points higher than joint answering. Joint RAG reads text and images together in one call, whereas fusion generates separate answers from each modality and combines them in a third call. This separation improves over joint answering by 5.17 points for Qwen3-VL-2B and 3.80 for Gemma, but gives no overall gain for Qwen3.5-2B, only 0.21 points for Qwen3.5-4B and loses 2.35 points for Qwen3-VL-32B. Thus, neither more calls nor separate modality processing is consistently better. On the matched panel, G$^2$-Reader takes 2.53--6.92 times as long as fusion, with mean answering times of 47.64--263.60 seconds across generators. These measurements exclude initial retrieval for both methods and include any further retrieval and reasoning requested during answering.
+
+\paragraph{Where graph-guided execution struggles.}
+Table~\ref{tab:g2-step-diagnostics} examines three parts of the pipeline: planning forms smaller questions, reasoning reads evidence and combines findings, and evidence checking decides whether the plan needs further work. A deterministic Python script counts recorded plan exceptions and generation stop reasons; no additional model judges these steps. Qwen3-VL-2B fails to produce a valid plan after the allowed retries on 108 questions, including 39 failures during plan adjustment. Qwen3.5-2B has only one such failure, but 31.94\% of checker calls and 36.47\% of reasoning calls stop at their output limits, compared with 0.59\% and 3.11\% for Gemma. It also uses 12.66 calls per question versus Gemma's 7.19. Qwen3.5-4B reduces the checker cap rate to 7.29\% and reaches 57.39 Avg3, while Qwen3-VL-32B has few cap stops and reaches 69.48. These traces identify different execution difficulties, but a valid plan or an output-limit stop does not establish whether the reasoning is correct. Gemma's stronger graph result also does not make graph planning its best procedure: fusion still scores higher, although graph planning is strongest on PaperTab.
+
+\input{tables/g2_step_diagnostics}
+
+\paragraph{Draft refinement improves completeness, but visual priority does not suit every model.}
+Adding the textual branch improves \texttt{DR-V} for every generator, by 0.31--9.10 Avg3 points. Relative to fusion, \texttt{DR-VT} improves Qwen3-VL-2B, Qwen3.5-2B and Qwen3-VL-32B by 1.39, 3.98 and 3.73 points, but is 0.48 points lower for Qwen3.5-4B and 9.79 lower for Gemma. Across the Qwen models, \texttt{DR-VT} improves completeness over Visual RAG by 9.03--22.77 points. However, Gemma's direct textual answer exceeds its visual answer by 8.47 Avg3 points. All four Qwen models favor visual answering instead, by 0.54--14.56 points (6.53 on average). This is a difference in modality preference, not evidence that Gemma is stronger in both modalities. Because both refinement configurations start from images and restrict changes to existing visual answers, they may preserve a visual mistake even when text could support a correction. The pattern is consistent with this limitation; the table alone does not isolate its cause.
+
+\paragraph{Selective checking and route selection provide different gains.}
+\texttt{Check-and-Refine} improves over \texttt{DR-VT} for both 2B Qwen models, Qwen3.5-4B and Gemma, but loses 1.01 points for Qwen3-VL-32B. It refines 43.64\%, 29.72\% and 12.90\% of questions for Qwen3-VL-2B, Qwen3.5-2B and Gemma respectively; the 4B and 32B configurations perform no refinement and rank the two drafts. On the matched panel, checking is faster than DR-VT for 4 of the five generators; both times include checker and conditional-generation work where applicable. Checking therefore saves work selectively, not automatically. Its quality gains reflect the combined change in candidate drafts, checking and conditional refinement; they do not separately measure checker accuracy.
+
+Table~\ref{tab:learned-routes} shows where the outer policy adds a new route. Only Qwen3.5-2B and Gemma obtain an alternative-route tree that passes calibration. Qwen3.5-2B chooses structured visual answering for 18 questions and otherwise retains \texttt{Check-and-Refine}, gaining 0.12 Avg3 points over it. Gemma chooses fusion for 1,386 questions when the selected answer's ranking score is low, improving by 3.45 points over \texttt{Check-and-Refine} and 1.79 over always using fusion. Gemma takes 6.99 seconds for Check-and-Refine, 32.59 for Adaptive-Refine and 40.77 for fusion. The other models retain the checking procedure; small score or timing differences between their separately generated runs are not routing gains. Across all five models, \texttt{Adaptive-Refine} exceeds fusion by 0.63--5.78 Avg3 points and reduces matched warm-panel mean time by 20.06--68.89\%. It has the highest overall Avg3 for four models, while \texttt{DR-VT} remains best for the 32B model at 77.92. Fusion is strongest on SlideVQA for every Qwen model, further showing that no procedure wins across all models and subsets. The supported conclusion is to preserve useful answers and validate selective extra work for each generator, rather than assume that either fixed refinement or learned routing will always improve quality.
+
+\paragraph{Which additional steps repair an answer, and which harm it?}
+Table~\ref{tab:answer-transitions} compares the answer available before each additional step with the delivered answer. We report the percentage of initially wrong answers repaired and initially correct answers harmed, together with how often the extra step runs and the answer changes. Higher repair rates and lower harm rates are preferable; the before/after accuracy and net gains show their combined effect. Each method starts from its own available answer, so the starting accuracy is also reported. String changes alone may reflect wording rather than quality. Appendix~\ref{app:transition-details} retains the raw counts.
+
+\texttt{DR-V} changes 48.35--94.28\% of its direct drafts and repairs more answers than it harms for every generator. For Qwen3-VL-2B, 270 repairs versus 123 harms yield a 6.47-point strict-accuracy gain over its own draft; the 32B model gains 10.79 points from 316 repairs versus 71 harms. Gemma gains only 1.23 points, with 110 repairs and 82 harms. Thus, planned evidence collection can improve a draft, but preservation instructions do not prevent damaging edits. \texttt{Check-and-Refine} reduces refinement from every question to 43.64\%, 29.72\% and 12.90\% for Qwen3-VL-2B, Qwen3.5-2B and Gemma. Only 406, 285 and 92 revisions are retained, producing 71/24, 60/10 and 15/5 repairs/harms respectively. The 4B and 32B models skip refinement entirely; their checker still selects between the initial drafts. These comparisons measure the effect of conditional refinement after draft selection, not the separate contribution of selecting a textual rather than a joint draft.
+
+\texttt{Adaptive-Refine} adds a route change on only 18 Qwen3.5-2B questions, giving four repairs and three harms. Its paired Avg3 gain is 0.03 points; this modest change should not be confused with the 0.12-point difference between independently generated complete runs in Table~\ref{tab:current}. Gemma switches to fusion on 1,386 questions, giving 245 repairs and 146 harms: +4.36 strict-accuracy points and +3.45 Avg3 points over the checked answers from those same executions, with unchanged answers on the remaining questions. The other models select no alternative route and consequently have no routing-induced transitions. This supports selective refinement and model-specific routing as useful additions, while showing that their benefit is a net improvement across questions rather than protection against every individual error.
+
+\input{tables/answer_transitions}
+
+\section{Ablation Studies}
+\label{sec:ablations}
+
+\paragraph{Direct-answer fine-tuning helps the older model, but the gain does not carry through refinement.}
+We fine-tune each 2B Qwen model with LoRA for one epoch on each of three successive 1,000-example sets of document images, questions and target answers. Training progresses from mixed document QA to table-value binding and slide questions, with crop-replacement examples in the final stage. In the matched historical direct-answer comparison, Avg3 rises from 47.69 to 52.94 for Qwen3-VL and from 51.18 to 55.98 for Qwen3.5 (Table~\ref{tab:tuning-ablation}). The tuned older model therefore exceeds the untuned newer model by 1.76 points under that protocol. However, replacing only the draft generator with its tuned version reduces historical visual Draft-Refine from 55.51 to 54.84 and from 61.41 to 60.19 respectively. Training the evidence-collection and editing stages also fails to improve the all-base pipeline. For context, current joint RAG scores 50.68/57.07 and \texttt{DR-VT} scores 57.24/61.05 for the two generators. The tuned older model exceeds the former joint score but remains below \texttt{DR-VT}; the tuned newer model remains below both. These cross-protocol values are reference points, not controlled estimates of a tuning effect: prompts, output limits and evidence settings differ. The matched comparisons support a narrower conclusion: direct-answer tuning can close a generation gap without improving the multistep procedure that uses the tuned answer.
+
+\input{tables/tuning_ablation}
+
+\paragraph{Changing text retrieval gives mixed gains.}
+We replace lexical BM25 top-five retrieval with embedding-based BGE top-seven retrieval while keeping the question-specific document pools, chunk collection, visual pages, prompts and model and policy weights fixed (Table~\ref{tab:retriever}). BGE changes \texttt{Adaptive-Refine}'s Avg3 by +0.06, +1.16 and +0.13 points for Qwen3-VL, Qwen3.5 and Gemma respectively. However, Qwen3-VL's \texttt{DR-VT} loses 1.31 points and Qwen3.5's Text RAG loses 0.16 points. Thus, BGE does not improve every model or procedure, although \texttt{Adaptive-Refine} retains the highest Avg3 under both retrieval settings. This comparison changes both the retriever and the number of chunks, so it does not isolate the effect of embeddings alone.
+
+\input{tables/retriever_sensitivity}
+
+
+\clearpage\appendix\section{Dataset Breakdown and Answering Time}\label{app:dataset-breakdown}\input{tables/dataset_comparison}\clearpage
+\section{Paired Answer-Transition Accounting}
+\label{app:transition-details}
+The DR-V control is the direct visual draft from that exact run. The conditional-refinement control is the higher-ranked initial joint/textual draft from that Check-and-Refine run. The route-selection control is the checked answer from the same Adaptive-Refine execution, except for 18 Qwen3.5-2B alternative-route cases that bypass checking; those use the separately measured Check-and-Refine answer. Constant-keep cases compare the delivered answer with itself, avoiding attribution of independent generation differences to routing. We match existing judgments by question identifier and exact stripped answer string, verifying the judge prompt hash. An additional 2,046 previously ungraded saved answers receive the unchanged Qwen3.5-27B rubric; no QA answers or policy parameters are regenerated. Every final quality total matches the selected main result. Changed strings may reflect wording differences, so we separately count strict-correctness transitions and changes in Avg3. Repair rate divides wrong-to-correct transitions by initially wrong answers; harm rate divides correct-to-wrong transitions by initially correct answers. Neither is an estimate of source-checker classification accuracy.
+\input{tables/transition_details}
+
+\clearpage\section{Individual Quality Scores}\input{tables/main_rubric_scores}\clearpage\end{document}

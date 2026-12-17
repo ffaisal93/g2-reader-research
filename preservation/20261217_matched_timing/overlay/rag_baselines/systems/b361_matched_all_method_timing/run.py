@@ -39,8 +39,9 @@ def main(a):
    warm[method]=execution(rows[0],method,'warm',a.family,baseline,learned,graph,nonce)
    print(json.dumps(dict(phase='warm',method=method,seconds=warm[method]['wall_seconds'])),flush=True)
   atomic(warm_path,dict(question=rows[0]['id'],methods=warm,excluded_from_measurement=True,all_methods_explicitly_warmed=True))
-  warm_seconds=sum(v['wall_seconds'] for v in warm.values())
-  row_budget=max(180.,1.25*warm_seconds+60.)
+  # Use the allocated slot rather than stopping early after a slow warmup.
+  # If a question is interrupted, the resume check remeasures all nine methods.
+  row_budget=180.
   for row in rows:
    if time.time()>float(os.environ.get('SLURM_JOB_END_TIME','inf'))-row_budget:break
    with (HERE/'locks'/a.family/(stem(row)+'.lock')).open('a') as lock:
@@ -58,7 +59,6 @@ def main(a):
      print(json.dumps(dict(phase='measured',id=row['id'],method=method,seconds=value['wall_seconds'])),flush=True)
     atomic(dest,dict(id=row['id'],dataset=row['dataset'],family=a.family,modes=modes,complete=True,no_online_reference_or_teacher=True,
      source_config_sha256=sha(config_path(a.family)),route_policy_sha256=sha(policy_path(a.family)),method_order=order))
-    row_budget=max(180.,1.25*max(warm_seconds,sum(v['wall_seconds'] for v in modes.values()))+60.)
  finally:
   baseline.pool.shutdown(wait=True);learned.pool.shutdown(wait=True);learned.cache_pool.shutdown(wait=True)
 if __name__=='__main__':

@@ -45,7 +45,9 @@ def main():
             values.append(value)
         lines.append(models[family]['joint']['model'] + ' & ' +
                      ' & '.join(values) + r'\\')
-    time_caption = (r' Each cell shows Avg3 above mean warm answering time in seconds. '
+        if show_time and family != FAMILIES[-1]:
+            lines.append(r'\addlinespace[2pt]')
+    time_caption = (r' Mean answering time in seconds appears below each score in parentheses. '
                     r'Times use the same 64-question panel for all methods and exclude initial retrieval, '
                     r'model loading and warmup; additional retrieval and checking are included.' if show_time else '')
     lines += [r'\bottomrule', r'\end{tabular}',

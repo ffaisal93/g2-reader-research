@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\toprule
+Reader & Method & BM25@5 & BGE@7 & Change (pp)\\
+\midrule
+Qwen3-VL-2B & Text RAG & 46.62 & 47.17 & +0.56\\
+Qwen3-VL-2B & VisDoM control & 55.25 & 55.85 & +0.60\\
+Qwen3-VL-2B & DR-VT & 58.55 & 57.24 & -1.31\\
+Qwen3-VL-2B & Adaptive-Refine & 59.81 & 59.87 & +0.06\\
+Qwen3.5-2B & Text RAG & 43.21 & 43.05 & -0.16\\
+Qwen3.5-2B & VisDoM control & 56.41 & 57.07 & +0.66\\
+Qwen3.5-2B & DR-VT & 60.62 & 61.05 & +0.43\\
+Qwen3.5-2B & Adaptive-Refine & 61.69 & 62.85 & +1.16\\
+Gemma-4-E4B & Text RAG & 50.67 & 51.52 & +0.85\\
+Gemma-4-E4B & VisDoM control & 62.70 & 62.84 & +0.13\\
+Gemma-4-E4B & DR-VT & 52.71 & 53.05 & +0.34\\
+Gemma-4-E4B & Adaptive-Refine & 64.49 & 64.63 & +0.13\\
+\bottomrule\end{tabular}
+\caption{Question-pool BM25 top five versus BGE top seven, with weights, policies, prompts, source chunks and visual pages fixed. Both the retriever and chunk count change; this is not an isolated embedding ablation. Each score covers 2,271 questions.}
+\label{tab:retriever}
+\end{table*}

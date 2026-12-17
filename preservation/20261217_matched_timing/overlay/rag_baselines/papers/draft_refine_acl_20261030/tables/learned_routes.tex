@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lp{0.40\textwidth}rr}
+\toprule
+Generator & Frozen answer-route rule & Alternative route & C\&R refined (\%)\\
+\midrule
+Qwen3-VL-2B & Always keep C\&R; no alternative-route tree passed calibration. & 0 (0.00\%) & 43.64\\
+Qwen3.5-2B & Keep C\&R if first text--image document-match rank divided by chunk count is $\leq0.5$; otherwise use structured visual answering. & 18 (0.79\%) & 29.72\\
+Qwen3.5-4B & Always keep C\&R; no alternative-route tree passed calibration. & 0 (0.00\%) & 0.00\\
+Gemma-4-E4B & Use fusion if the selected C\&R answer\textquotesingle s ranking score is $\leq0.2010835$; otherwise keep C\&R. & 1,386 (61.03\%) & 12.90\\
+Qwen3-VL-32B & Always keep C\&R; no alternative-route tree passed calibration. & 0 (0.00\%) & 0.00\\
+\bottomrule\end{tabular}
+\caption{Frozen Adaptive-Refine rules and route counts on all 2,271 questions. C\&R denotes Check-and-Refine. Alternative-route counts come from Adaptive-Refine execution; refinement rates come from standalone C\&R runs. The document-match feature uses the first text chunk whose document also supplies a retrieved image, normalized by chunk count; no match is assigned $(m+1)/m$. Ranking-score rules require C\&R first; retrieval-only rules can select an alternative before drafting. Constant-keep policies use the same answering rule as C\&R; differences between independent runs do not establish a routing gain.}
+\label{tab:learned-routes}
+\end{table*}

@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrrrrr}
+\toprule
+Reader & Draft & Later stages & Strict & Factual & Complete & Avg3 & Repairs & Harms\\
+\midrule
+Qwen3-VL-2B & Base & Base & 43.77 & 51.21 & 71.55 & 55.51 & 0 & 0\\
+Qwen3-VL-2B & Base & Trained & 39.89 & 50.15 & 65.65 & 51.90 & 162 & 250\\
+Qwen3-VL-2B & Tuned & Base & 42.76 & 52.49 & 69.26 & 54.84 & 147 & 170\\
+Qwen3-VL-2B & Tuned & Trained & 39.41 & 51.87 & 64.95 & 52.08 & 212 & 311\\
+Qwen3.5-2B & Base & Base & 50.46 & 58.30 & 75.47 & 61.41 & 0 & 0\\
+Qwen3.5-2B & Base & Trained & 41.57 & 59.00 & 60.02 & 53.53 & 131 & 333\\
+Qwen3.5-2B & Tuned & Base & 48.35 & 55.97 & 76.27 & 60.19 & 213 & 261\\
+Qwen3.5-2B & Tuned & Trained & 43.68 & 57.33 & 66.36 & 55.79 & 215 & 369\\
+\bottomrule\end{tabular}
+\caption{Matched historical visual-only component experiment on 2,271 questions. All arms use the same preserving solver instruction and 192-token final cap, with no text retrieval. Later stages are SEARCH/LOCATE/GROUND/SOLVE; trained stages use their recorded role checkpoints. Repairs and harms count strict-correctness changes against the all-base arm of the same reader. This is a separate protocol from Table~\ref{tab:current}; direct tuning and later-stage tuning are distinct interventions.}
+\label{tab:tuning-components}
+\end{table*}

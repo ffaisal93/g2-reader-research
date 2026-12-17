@@ -1,0 +1,38 @@
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Model & System & Strict & Factual & Complete & Mean \\
+\midrule
+Ministral-3-3B & Visual & 51.78 & 62.09 & 71.42 & 61.76 \\
+Ministral-3-3B & Text & 39.54 & 47.82 & 62.97 & 50.11 \\
+Ministral-3-3B & Fusion & 52.71 & 59.93 & 74.99 & 62.54 \\
+Ministral-3-3B & DR-V & 53.46 & 60.55 & 76.71 & 63.57 \\
+Ministral-3-3B & DR-VT & 53.94 & 60.11 & 78.47 & 64.17 \\
+\midrule
+SmolVLM2-2.2B & Visual & 27.30 & 37.08 & 59.27 & 41.22 \\
+SmolVLM2-2.2B & Text & 3.13 & 20.78 & 6.87 & 10.26 \\
+SmolVLM2-2.2B & Fusion & 8.15 & 21.58 & 26.90 & 18.88 \\
+SmolVLM2-2.2B & DR-V & 27.61 & 39.50 & 54.43 & 40.51 \\
+SmolVLM2-2.2B & DR-VT & 24.97 & 35.40 & 52.75 & 37.71 \\
+\midrule
+Gemma-3-4B & Visual & 21.93 & 34.57 & 43.90 & 33.47 \\
+Gemma-3-4B & Text & 28.05 & 41.04 & 49.23 & 39.44 \\
+Gemma-3-4B & Fusion & 25.23 & 33.91 & 50.02 & 36.39 \\
+Gemma-3-4B & DR-V & 22.46 & 34.52 & 46.24 & 34.40 \\
+Gemma-3-4B & DR-VT & 22.59 & 33.38 & 47.25 & 34.40 \\
+\midrule
+Gemma-4-E4B & Visual & 29.63 & 49.27 & 49.23 & 42.71 \\
+Gemma-4-E4B & Text & 34.79 & 60.15 & 46.76 & 47.23 \\
+Gemma-4-E4B & Fusion & 50.37 & 66.05 & 63.98 & 60.14 \\
+Gemma-4-E4B & DR-V & 31.18 & 51.78 & 50.02 & 44.33 \\
+Gemma-4-E4B & DR-VT & 40.07 & 57.20 & 59.49 & 52.25 \\
+\midrule
+InternVL3.5-4B & Visual & 3.65 & 11.36 & 7.18 & 7.40 \\
+InternVL3.5-4B & Text & 2.69 & 10.61 & 3.48 & 5.59 \\
+InternVL3.5-4B & Fusion & 1.14 & 3.04 & 1.81 & 2.00 \\
+InternVL3.5-4B & DR-V & 3.92 & 15.81 & 7.71 & 9.14 \\
+InternVL3.5-4B & DR-VT & 3.48 & 15.41 & 7.71 & 8.87 \\
+\bottomrule\end{tabular}
+\caption{Individual judge metrics for additional model-family checkpoints (\%). InternVL has repetitive-generation problems.}
+\end{table*}

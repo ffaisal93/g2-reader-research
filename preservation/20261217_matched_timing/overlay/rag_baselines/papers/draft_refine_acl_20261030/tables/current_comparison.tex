@@ -7,13 +7,17 @@
 \cmidrule(lr){2-6}\cmidrule(lr){7-10}
 Model & \shortstack{Visual\\RAG} & \shortstack{Textual\\RAG} & \shortstack{Joint\\RAG} & \shortstack{Modality\\fusion} & G$^2$-Reader & DR-V & DR-VT & \shortstack{Check-and-\\Refine} & \shortstack{Adaptive-\\Refine}\\
 \midrule
-Qwen3-VL-2B & 47.72 & 47.17 & 50.68 & 55.85 & 36.18 & 55.60 & 57.24 & 59.86 & \textbf{59.87}\\
-Qwen3.5-2B & 57.61 & 43.05 & 57.07 & 57.07 & 27.21 & 60.74 & 61.05 & 62.73 & \textbf{62.85}\\
-Qwen3.5-4B & 62.89 & 54.79 & 71.38 & 71.58 & 57.39 & 67.43 & 71.10 & \textbf{72.21} & \textbf{72.21}\\
-Gemma-4-E4B & 43.05 & 51.52 & 59.03 & 62.84 & 59.14 & 43.95 & 53.05 & 61.18 & \textbf{64.63}\\
-Qwen3-VL-32B & 65.26 & 62.35 & 76.54 & 74.20 & 69.48 & 75.22 & \textbf{77.92} & 76.91 & 76.78\\
+Qwen3-VL-2B & \shortstack{47.72\\(3.12\,s)} & \shortstack{47.17\\(2.67\,s)} & \shortstack{50.68\\(4.50\,s)} & \shortstack{55.85\\(15.19\,s)} & \shortstack{36.18\\(47.64\,s)} & \shortstack{55.60\\(10.32\,s)} & \shortstack{57.24\\(11.51\,s)} & \shortstack{59.86\\(12.41\,s)} & \shortstack{\textbf{59.87}\\(10.97\,s)}\\
+\addlinespace[2pt]
+Qwen3.5-2B & \shortstack{57.61\\(4.53\,s)} & \shortstack{43.05\\(4.44\,s)} & \shortstack{57.07\\(6.55\,s)} & \shortstack{57.07\\(38.08\,s)} & \shortstack{27.21\\(263.60\,s)} & \shortstack{60.74\\(15.52\,s)} & \shortstack{61.05\\(18.76\,s)} & \shortstack{62.73\\(16.55\,s)} & \shortstack{\textbf{62.85}\\(17.07\,s)}\\
+\addlinespace[2pt]
+Qwen3.5-4B & \shortstack{62.89\\(5.95\,s)} & \shortstack{54.79\\(4.20\,s)} & \shortstack{71.38\\(8.84\,s)} & \shortstack{71.58\\(49.23\,s)} & \shortstack{57.39\\(175.21\,s)} & \shortstack{67.43\\(18.75\,s)} & \shortstack{71.10\\(24.85\,s)} & \shortstack{\textbf{72.21}\\(15.22\,s)} & \shortstack{\textbf{72.21}\\(15.31\,s)}\\
+\addlinespace[2pt]
+Gemma-4-E4B & \shortstack{43.05\\(3.08\,s)} & \shortstack{51.52\\(3.58\,s)} & \shortstack{59.03\\(4.59\,s)} & \shortstack{62.84\\(40.77\,s)} & \shortstack{59.14\\(147.54\,s)} & \shortstack{43.95\\(8.10\,s)} & \shortstack{53.05\\(9.42\,s)} & \shortstack{61.18\\(6.99\,s)} & \shortstack{\textbf{64.63}\\(32.59\,s)}\\
+\addlinespace[2pt]
+Qwen3-VL-32B & \shortstack{65.26\\(10.25\,s)} & \shortstack{62.35\\(8.85\,s)} & \shortstack{76.54\\(15.54\,s)} & \shortstack{74.20\\(52.00\,s)} & \shortstack{69.48\\(131.80\,s)} & \shortstack{75.22\\(23.43\,s)} & \shortstack{\textbf{77.92}\\(27.79\,s)} & \shortstack{76.91\\(22.11\,s)} & \shortstack{76.78\\(22.75\,s)}\\
 \bottomrule
 \end{tabular}
-\caption{Overall Avg3 (\%) on all 2,271 VisDoMBench questions. Avg3 is the mean of judged correctness, factuality and completeness, pooled across questions. Bold marks the highest score in each model row. Appendix~\ref{app:dataset-breakdown} reports dataset-level scores and answering times.}
+\caption{Overall Avg3 (\%) on all 2,271 VisDoMBench questions. Avg3 is the mean of judged correctness, factuality and completeness, pooled across questions. Bold marks the highest score in each model row.  Mean answering time in seconds appears below each score in parentheses. Times use the same 64-question panel for all methods and exclude initial retrieval, model loading and warmup; additional retrieval and checking are included. Appendix~\ref{app:dataset-breakdown} reports dataset-level scores and answering times.}
 \label{tab:current}
 \end{table*}

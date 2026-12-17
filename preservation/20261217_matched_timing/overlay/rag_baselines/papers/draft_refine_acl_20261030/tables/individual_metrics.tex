@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+Model & System & Strict & Factual & Complete \\
+\midrule
+Q3-2B & Visual & 36.50 & 47.51 & 59.05 \\
+Q3-2B & Fusion & 43.99 & 54.82 & 66.05 \\
+Q3-2B & DR-VT & 45.40 & 51.92 & 75.96 \\
+\midrule
+Q3.5-2B & Visual & 41.08 & 52.18 & 60.28 \\
+Q3.5-2B & Fusion & 46.24 & 53.81 & 63.85 \\
+Q3.5-2B & DR-VT & 49.05 & 56.54 & 75.52 \\
+\bottomrule\end{tabular}
+\caption{Individual judge metrics (\%) for the two 2B base checkpoints. The composite in Table~\ref{tab:main} does not replace these distinct outcomes.}
+\label{tab:individual}
+\end{table}
