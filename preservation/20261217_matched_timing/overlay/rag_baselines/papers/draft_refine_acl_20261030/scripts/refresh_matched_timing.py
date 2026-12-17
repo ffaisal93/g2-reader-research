@@ -52,6 +52,7 @@ p=P/'main.tex';s=p.read_text();a=s.index(r'\section{Results and Findings}');b=s.
 part=part.replace('Non-graph timings use the matched 64-question warm panel; graph timings are full-run means with additional retrieval work, as marked in the table.','All methods are being measured on the same fixed 64-question warm panel; graph timing cells remain blank until the matched run is complete.')
 part=re.sub(r'G\$\^2\$-Reader has the longest recorded mean online time for every model:.*?Offline graph construction is excluded\.', 'The earlier graph and non-graph timings used different protocols and do not establish a matched speed comparison. The new timing panel uses the same questions and a common answering-stage clock.',part,flags=re.S)
 if ready:
+ part=part.replace('It reports overall Avg3 for each model. Dataset-level scores and available answering times appear in Appendix~\\ref{app:dataset-breakdown}', 'Each cell reports overall Avg3 and mean answering-stage seconds on the matched 64-question panel. Dataset-level scores appear in Appendix~\\ref{app:dataset-breakdown}')
  part=part.replace('All methods are being measured on the same fixed 64-question warm panel; graph timing cells remain blank until the matched run is complete.','All timing entries use fresh measurements on the same fixed 64-question panel, with explicit method warmup and a common clock after initial evidence retrieval. Additional retrieval and checker work remain included.')
  g=[models[f]['g2_reader']['mean_seconds'] for f in families];fu=[models[f]['visdom']['mean_seconds'] for f in families]
  replacement=f"On the matched panel, G$^2$-Reader requires {min(g):.2f}--{max(g):.2f} seconds per question across generators, compared with {min(fu):.2f}--{max(fu):.2f} for fusion. These measurements exclude initial retrieval for both methods and include any further retrieval and reasoning requested during answering."
@@ -64,6 +65,8 @@ if ready:
  if min(savings)>0:part=re.sub(r'reduces warm-panel mean time by [\d.]+--[\d.]+\\%',lambda _: f'reduces matched warm-panel mean time by {min(savings):.2f}--{max(savings):.2f}'+r'\%',part)
  else:part=re.sub(r'and reduces warm-panel mean time by [\d.]+--[\d.]+\\%',lambda _:r'with matched answer-stage time reported separately in Table~\ref{tab:dataset-comparison}',part)
 new=s[:a]+part+s[b:]
+if ready:
+ new=new.replace("Online timing includes graph loading on each worker's first question, pool filtering, query embedding, retrieval, planning, checking and answer generation. Offline graph construction, server startup and judging are excluded.", 'Matched answering-stage timing starts after model and graph loading, document-pool filtering and initial evidence retrieval. It includes all subsequent planning, retrieval, checking, answer generation and executed fallback work. Every method is warmed before measurement on the same 64 questions. Offline graph construction, server startup and judging are excluded.')
 if new!=s:
  backup=P/'backups'/('main_before_matched_timing_'+datetime.datetime.now().strftime('%Y%m%d_%H%M%S')+'.tex');shutil.copy2(p,backup);p.write_text(new)
 if ready:
