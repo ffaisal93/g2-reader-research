@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr@{\hspace{12pt}}rrrr}
+\toprule
+ & \multicolumn{5}{c}{Baselines} & \multicolumn{4}{c}{Proposed approaches}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-10}
+Model & \shortstack{Visual\\RAG} & \shortstack{Textual\\RAG} & \shortstack{Joint\\RAG} & \shortstack{Modality\\fusion} & G$^2$-Reader & DR-V & DR-VT & \shortstack{Check-and-\\Refine} & \shortstack{Adaptive-\\Refine}\\
+\midrule
+Qwen3-VL-2B & 47.72 & 47.17 & 50.68 & 55.85 & 36.18 & 55.60 & 57.24 & 59.86 & \textbf{59.87}\\
+Qwen3.5-2B & 57.61 & 43.05 & 57.07 & 57.07 & 27.21 & 60.74 & 61.05 & 62.73 & \textbf{62.85}\\
+Qwen3.5-4B & 62.89 & 54.79 & 71.38 & 71.58 & 57.39 & 67.43 & 71.10 & \textbf{72.21} & \textbf{72.21}\\
+Gemma-4-E4B & 43.05 & 51.52 & 59.03 & 62.84 & 59.14 & 43.95 & 53.05 & 61.18 & \textbf{64.63}\\
+Qwen3-VL-32B & 65.26 & 62.35 & 76.54 & 74.20 & 69.48 & 75.22 & \textbf{77.92} & 76.91 & 76.78\\
+\bottomrule
+\end{tabular}
+\caption{Overall Avg3 (\%) on all 2,271 VisDoMBench questions. Avg3 is the mean of judged correctness, factuality and completeness, pooled across questions. Bold marks the highest score in each model row. Appendix~\ref{app:dataset-breakdown} reports dataset-level scores and answering times.}
+\label{tab:current}
+\end{table*}

@@ -1,0 +1,116 @@
+{
+  "methods": [
+    "visual_rag",
+    "text_rag",
+    "joint",
+    "visdom",
+    "g2_reader",
+    "dr_v",
+    "dr_vt",
+    "check_refine",
+    "adaptive_refine"
+  ],
+  "models": {
+    "q3": {
+      "name": "Qwen3-VL-2B-Instruct",
+      "directory": "Qwen-Qwen3-VL-2B-Instruct",
+      "base": "q3",
+      "index": 0,
+      "old": true,
+      "tp": 1
+    },
+    "q35": {
+      "name": "Qwen3.5-2B",
+      "directory": "Qwen-Qwen3.5-2B",
+      "base": "q35",
+      "index": 1,
+      "old": true,
+      "tp": 1
+    },
+    "q35_4b": {
+      "name": "Qwen3.5-4B",
+      "directory": "Qwen-Qwen3.5-4B",
+      "base": "q35",
+      "index": 1,
+      "old": false,
+      "tp": 1
+    },
+    "gemma4_e4b": {
+      "name": "Gemma-4-E4B-it",
+      "directory": "google-gemma-4-E4B-it",
+      "base": "gemma4_e4b",
+      "index": 2,
+      "old": true,
+      "tp": 1
+    },
+    "q3vl_32b": {
+      "name": "Qwen3-VL-32B-Instruct",
+      "directory": "Qwen-Qwen3-VL-32B-Instruct",
+      "base": "q3",
+      "index": 0,
+      "old": false,
+      "tp": 2
+    }
+  },
+  "batches": {
+    "q3": 3,
+    "q35": 5,
+    "q35_4b": 4,
+    "gemma4_e4b": 4,
+    "q3vl_32b": 9
+  },
+  "tasks": 25,
+  "questions": 64,
+  "input_sha256": "e31786778ab55b45242d8afbc9007d5ae4c70e34b213226f9306e1a8c48e44e8",
+  "quality_scores_not_recomputed": true,
+  "frozen_original_policies": true,
+  "no_training": true,
+  "no_teacher": true,
+  "clock": "Warm answer-stage wall time after initial evidence retrieval for all methods. Fixed baseline V/T are precomputed; G2 initial graph evidence is prefetched outside the clock. All subsequent retrieval/checking/planning/generation/fallback work is timed.",
+  "graph_setup": "Reuse each model existing frozen corpus graph. Graph loading and question-pool index binding are outside answering clock, recorded separately.",
+  "extra_graph_time": "Also record pool binding + initial retrieval + answering as a separate diagnostic, never mix with matched answering times.",
+  "warmup": "Every method on first assigned question discarded, per worker and allocation restart; independent warm/measured cache salts.",
+  "order": "Per-question deterministic shuffled order; same worker and generator/checker allocation for all nine methods.",
+  "resources": "TP1 generator + TP1 native checker for 2B/4B; TP2+TP2 for 32B. Fixed methods leave allocated checker idle.",
+  "global_gpu_job_limit": 25,
+  "created": 1796749886.9045115,
+  "source_sha256": {
+    "systems/b361_matched_all_method_timing/report.py": "2c6c4cc1b7a5c7bf665a3c8329076e94713ce7b9534a42ec137cf726bb7ea211",
+    "systems/b361_matched_all_method_timing/ports.py": "8c8a8d836c3af0845d7419b62f4747b87babef2fdac4f1203533f9025d216ddd",
+    "systems/b361_matched_all_method_timing/test_timing.py": "2a4346097beb467c5e947f6beca9950c619f237e59297cc13468e708fa8274d5",
+    "systems/b361_matched_all_method_timing/graph.py": "c68725de57883cf2f557dc87b9e27e452250e5fd7a829707b3f4e1ee4f5761e7",
+    "systems/b361_matched_all_method_timing/launch.py": "3329e02fcc89a11894811e8f11b37b12e9e2f2876f24998c2f385ad1b97ba2c0",
+    "systems/b361_matched_all_method_timing/workflow.py": "45e89b4374c888dba0c3d480d21505fde3cf0e494aa9c69a73bd4bdd47750931",
+    "systems/b361_matched_all_method_timing/run.py": "8c729b51fb60145a4e233071b522d8a84c1f4c1a9c6cf28504303071cefedc38",
+    "systems/b361_matched_all_method_timing/common.py": "839c19cd834f5bf2c691af335f96fdf7e520307c53cf5fc310536d5036033145",
+    "systems/b331_matched_baselines/run.py": "83d0a749e995c61fc63e1c9d170ac8916e837dc0163c17c230081f9cf52bf5c1",
+    "systems/b334_bge7/run.py": "5f08d9f927c332dafd2cad5d0dabbeaf4133bab4e44765aa20325f6f9a5c29a3",
+    "systems/b339_complete_model_suite/critic.py": "ca2f138e99a57d70f95ada28de5066d64e67572bc8ec6d8604914b27413c83d4",
+    "systems/b337_g2_qwen3vl32b/online.py": "b0bf8971924f5310b57fefc4e059aa4faaffe2c3bd6796d6f67f8dd37f44b73f",
+    "vendor/G2_Reader/agent_search/pred_kw.py": "11b0873f5f18c30ad43fa9a54e86ce00f00c2bc14c850007094f0bf5c941c355",
+    "systems/b361_matched_all_method_timing/offline_cache.py": "52f48b272aed32e795b03b1e8840973fa7afb73fe69f82ca2543d6445b285d2e",
+    "experiments/b361_matched_all_method_timing/frontier/batch.sbatch": "67657177ef5c79e6696e8de9fde8928730d1a26ac0d6ec43f2420b76767f2576",
+    "experiments/b361_matched_all_method_timing/frontier/controller.sbatch": "8db859bd1da2b4891435ad39fdcdffa821add8052a4cf3cfa65b85b4c6fe3860",
+    "experiments/b361_matched_all_method_timing/frontier/server_env.sh": "d54318800f33b752164f8d4f71c76e64c41c2b48de6088a1b7ca71b1dffe64ef",
+    "experiments/b361_matched_all_method_timing/frontier/worker.sh": "f45505c0315e2b98fbd8e57b8aa470cb848625dd0a7d20686636f93da855f2e4",
+    "systems/b361_matched_all_method_timing/packed.py": "3704bf1be0806426dcde549aaaf2c3bdc93704fa134739567382fa4afffb6451",
+    "systems/b361_matched_all_method_timing/packed_workflow.py": "9930eb807bdb9d17a9315f14cb243269282af9d5825399fe8b3f83ad7b5f0121",
+    "experiments/b361_matched_all_method_timing/frontier/packed.sbatch": "35b3fec47bc03e4305611d6bcf71f4ec8e4903470c8c59fad6cb08f1f022dfa3"
+  },
+  "CPU_validation": {
+    "tests_passed": 4,
+    "real_frozen_graphs_tested": 5,
+    "initial_prefetch_and_nested_clock_tested": true
+  },
+  "recovery": {
+    "date": "2026-12-17",
+    "cause": "Tiktoken cache was not exported; compute nodes attempted unavailable external downloads.",
+    "fix": "Use unchanged validated cl100k_base/o200k_base cache with no network fallback.",
+    "smoke": "One measured question per worker after warming all nine methods; each family must pass before its full shards launch.",
+    "scientific_protocol_unchanged": true,
+    "unix": 1797532180.4705443,
+    "allocation": "One node per shard, grouped into one submission to satisfy debug QoS submission limit; at most25 GPU nodes.",
+    "same_worker_guard": "Never combine partial method times from different jobs/hosts/workers/warmups.",
+    "backfill": "First full allocations may use 30-minute backfill slots; incomplete shards resume in longer slots. Next-question budget uses measured warmup cost. Every delivered question retains all nine methods from one worker/warmup."
+  }
+}

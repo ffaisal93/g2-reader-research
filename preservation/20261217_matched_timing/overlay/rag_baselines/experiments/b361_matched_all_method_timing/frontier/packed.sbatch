@@ -1,0 +1,24 @@
+#!/bin/bash
+#SBATCH -J b361-matched-panel
+#SBATCH -p batch
+#SBATCH --qos=debug
+#SBATCH -A lrn088
+#SBATCH --ntasks-per-node=1
+#SBATCH --gpus-per-node=8
+#SBATCH --cpus-per-task=56
+#SBATCH -t 02:00:00
+#SBATCH --time-min=00:45:00
+#SBATCH -o /lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b361_matched_all_method_timing/logs/packed-%j.out
+#SBATCH -e /lustre/orion/lrn088/scratch/faisalf/rag_baselines/experiments/b361_matched_all_method_timing/logs/packed-%j.err
+set -euo pipefail
+export PROJECT=/lustre/orion/lrn088/scratch/faisalf/rag_baselines
+export SCOPE_CONTAINER=/lustre/orion/lrn088/scratch/faisalf/containers/scope_vllm_rocm_readonly_rootfs
+export RUNTIME=$PROJECT/experiments/b361_matched_all_method_timing/runtime/$SLURM_JOB_ID
+mkdir -p "$RUNTIME"/{hf,xdg,config,tmp,torch,triton,apptainer}
+export HF_HOME=$RUNTIME/hf XDG_CACHE_HOME=$RUNTIME/xdg XDG_CONFIG_HOME=$RUNTIME/config TMPDIR=$RUNTIME/tmp TORCH_HOME=$RUNTIME/torch TRITON_CACHE_DIR=$RUNTIME/triton APPTAINER_CACHEDIR=$RUNTIME/apptainer APPTAINER_TMPDIR=$RUNTIME/tmp PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=$PROJECT HF_HUB_OFFLINE=1 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false
+export TIKTOKEN_CACHE_DIR=$PROJECT/experiments/b333_g2_reader/tiktoken_cache
+export APPTAINERENV_TIKTOKEN_CACHE_DIR=$TIKTOKEN_CACHE_DIR
+cd "$PROJECT"
+PY=/lustre/orion/lrn088/scratch/faisalf/multilingual_uncertainty/.venv/bin/python
+"$PY" -B -m systems.b361_matched_all_method_timing.offline_cache
+exec "$PY" -u -B -m systems.b361_matched_all_method_timing.packed
